@@ -36,6 +36,7 @@ export function CompanySide({ s }: { s: CampaignState }) {
           <dt className="text-slate-500">Fijos</dt><dd className="font-semibold">{eur(weeklyFixed(c, s.abs))}/sem</dd>
           <dt className="text-slate-500">Contratos</dt><dd className="font-semibold">{deals.length}</dd>
           <dt className="text-slate-500">Te deben</dt><dd className="font-semibold">{eur(pending)}</dd>
+          {c.growth && <><dt className="text-slate-500">Embudo</dt><dd className="font-semibold">{c.growth.leads.filter((l) => l.stage !== "perdido" && l.stage !== "ganado").length} en curso</dd></>}
           <dt className="text-slate-500">Equipo</dt><dd className="font-semibold">{staff.length + 1} {staff.length ? "personas" : "(tú)"}</dd>
         </dl>
       </section>
@@ -43,7 +44,7 @@ export function CompanySide({ s }: { s: CampaignState }) {
         <summary className={sum}>Equipo</summary>
         <ul className="mt-1 space-y-1">
           <li><b>Tú</b>: dirección (tu sueldo: {eur(1_200)} al mes)</li>
-          {staff.map((p) => <li key={p.id}><b>{p.name}</b>: {p.role === "conductor" ? "conductor/a" : p.role === "mozo" ? "mozo/a" : "temporal"}, {p.contract}, {eur(p.salaryMonthly)} brutos al mes · te cuesta {eur(personWeekly(p))} a la semana con cotizaciones{p.endAbs ? ` · hasta la semana ${p.endAbs - s.abs + s.week} del nivel` : ""}{s.abs <= p.trialUntilAbs ? " · en periodo de prueba" : ""}</li>)}
+          {staff.map((p) => <li key={p.id}><b>{p.name}</b>: {({ conductor: "conductor/a", mozo: "mozo/a", temporal: "temporal", comercial: "comercial" } as const)[p.role]}, {p.contract}, {eur(p.salaryMonthly)} brutos al mes · te cuesta {eur(personWeekly(p))} a la semana con cotizaciones{p.endAbs ? ` · hasta la semana ${p.endAbs - s.abs + s.week} del nivel` : ""}{s.abs <= p.trialUntilAbs ? " · en periodo de prueba" : ""}</li>)}
         </ul>
       </details>
       <details className={box}>

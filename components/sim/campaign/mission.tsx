@@ -5,6 +5,7 @@ import { activeDeals, capacityKm, levelDef, levelResult, palletCapacity, RESCUE,
 import { LEVELS } from "@/lib/sim/campaign/levels";
 import type { Action, CampaignState, Decision } from "@/lib/sim/campaign/model";
 import { has } from "@/lib/sim/campaign/upgrades";
+import { growthOn } from "@/lib/sim/campaign/growth/core";
 import { displayOrder } from "@/lib/learning/order";
 import { GradeBadge } from "../../learning/grade-badge";
 import { eur } from "./campaign";
@@ -41,6 +42,7 @@ function Sede({ s, onAction }: { s: CampaignState; onAction: (a: Action) => void
         <p className="rounded bg-indigo-50 p-2 text-sm text-indigo-900"><b>Nuevo en este nivel:</b> {def.mechanic}</p>
         <h3 className="text-sm font-semibold">Objetivos ({def.weeks} semanas)</h3>
         <Objectives s={s} />
+        {growthOn(s) && !s.company.growth && <p className="rounded border border-indigo-300 bg-white p-2 text-sm"><b>Nuevo: pestaña «Estrategia».</b> Desde este nivel puedes investigar mercados, elegir a quién venderle, captar clientes, especializar tu empresa y vivir historias con consecuencias.</p>}
         <details className="text-sm"><summary className="cursor-pointer text-indigo-800">Formas de superarlo (si quieres pistas)</summary><ul className="mt-1 list-disc pl-5">{def.strategies.map((x) => <li key={x}>{x}</li>)}</ul></details>
       </section>
       {ups.length > 0 && (

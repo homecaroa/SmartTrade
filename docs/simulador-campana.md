@@ -297,6 +297,90 @@ Con las reglas 2, todas las estrategias buenas quedan igual o mejor que con las 
 - 13 mutaciones, todas en rojo. Una estaba hueca y se cubrió: el sitio que no contaba lo firmado.
 - App abierta en escritorio y móvil con las cartas nuevas, sin errores.
 
+## 4 quinquies. Reglas 3 (25/11/2026): marketing, especialización e historias (fase 2: primera experiencia jugable)
+
+**Encargo del dueño:** evolucionar hacia un *tycoon* con tres sistemas conectados (marketing internacional, árbol de especialización e historias ramificadas), con aprendizaje integrado y prioridad a 0823, 0822 y 0827. Este apartado cubre las fases 1 (arquitectura) y 2 (primera experiencia). La fase 3 (ampliación) no se ha empezado.
+
+### Arquitectura compartida (`lib/sim/campaign/growth/`)
+
+Los tres sistemas comparten un solo camino, no tres motores:
+- **Estado:** `Company.growth`, opcional. Se crea la primera vez que se usa: una partida que no usa la estrategia no lo lleva y juega igual que con las reglas 2 (está probado).
+- **Requisitos:** `core.ts` tiene un evaluador común (`Req` y `unmet`) que dice en lenguaje llano por qué algo no está disponible. Lo usan las especializaciones, los segmentos y las opciones de las historias.
+- **Acción del jugador:** una sola acción nueva, `estrategia`, con cinco variantes: investigar, segmento, canal, especializar y cartera.
+- **Cartas:** propuestas, contraofertas, resultados de estudios y episodios llegan a la bandeja de siempre, con pista, calificación, explicación, Manual y dominio.
+- **Pulso semanal:** cobra los canales, el mantenimiento y la comisión; hace avanzar el embudo; dispara y prepara las historias.
+- **Motor:** solo llama a cinco funciones (`growth/index.ts`) y solo con `version >= 3`. Todo es puro y determinista, con el azar de `stream(semilla, semana, etiqueta)`.
+- **Desde el nivel 4.** Antes, el juego enseña lo básico.
+
+Cómo se conectan:
+- **Especialización → marketing:** abre segmentos (la última milla abre las tiendas online; las rutas regionales, la industria) y canales (la presencia digital abre el marketing digital y pide la mejora «Web» que ya existía, sin duplicarla).
+- **Especialización → historias:** abre opciones (el agente comercial permite la exclusividad parcial o una rebaja a cambio de permanencia).
+- **Marketing → historias:** el primer cliente ganado con marketing dispara la historia.
+- **Historias → marketing:** la exclusividad cierra el segmento a la captación, y una recomendación trae contactos.
+
+### Qué hay en la fase 2
+
+| Sistema | Contenido |
+|---|---|
+| **Marketing** | Tres segmentos simulados de la zona: distribución alimentaria, tiendas online y cerámica de Castellón. Investigación por fuentes secundarias (150 €, 1 semana) o entrevistas a 5 o a 15 empresas (500 o 1.100 €; ±6 % o ±2 % de error de muestreo). Elegir segmento. Dos canales: prospección directa (150 €/semana) y marketing digital (250 €/semana). Embudo: contacto, interés, propuesta (precio de referencia, por encima, por debajo, al límite de las entrevistas o empezar dentro de 4 semanas), contraoferta, y contrato o rechazo con el motivo. **Cartera:** dejar a un cliente poco rentable con 4 semanas de preaviso (simulado), salvo si tiene permanencia o plazo cerrado |
+| **Especialización** | Árbol visual de 6 líneas. Con contenido, dos: transporte (última milla o rutas regionales, excluyentes) y marketing y ventas (agente comercial a comisión; marca y presencia digital). Las otras cuatro muestran lo que traerán. Cada nodo dice qué abre y qué limita |
+| **Historias** | «Crecer demasiado rápido», con seis episodios posibles (volumen, aprieto, exclusiva, rival, dependencia y recomendación). El que llega depende del estado: capacidad libre, semanas sin servir al cliente, peso del cliente en tu facturación y especializaciones. Desenlaces: perdido, compartido, dependiente, firme, pacto, recomendación y estable. Las consecuencias se quedan: km y precio del contrato, permanencia, plantilla temporal, segmentos cerrados, contactos extra y marcas en la memoria |
+
+**Aprendizaje.** Cada experiencia sigue el ciclo contexto → pista → decisión → resultado → explicación → Manual → dominio. Hay 10 conceptos nuevos en el Manual. La correspondencia con el currículo (RD 1574/2011, anexo I; ver `docs/curriculo.md`) es una **aplicación** a una empresa de servicios logísticos, porque los RA hablan de productos y mercados exteriores:
+- 0822: RA1 (variables del mercado), RA3 (fuentes de información), RA4 (muestreo) y RA5 (tratamiento de datos);
+- 0823: RA1 (oportunidad de entrada), RA2 (precios), RA3 (canales) y RA4 (comunicación comercial);
+- 0827: RA1 y RA2 (marketing digital e Internet como canal);
+- además, negociación (0824-RA3), gestión económica (0623-RA1, RA7) y personal (0625-RA2).
+
+**Validación de archivos.** Las campañas importadas se validan con Zod (`lib/sim/campaign/save.ts`); antes solo se comprobaba `app`. Sin versión son reglas 1, y una versión desconocida avisa.
+
+### Calibrado (estrategias automáticas, 12 semillas, ruta de los 9 niveles)
+
+| Hallazgo medido | Corrección |
+|---|---|
+| Una comercial en plantilla (1.700 € brutos) hacía quebrar las 12 campañas en el nivel 5: sueldo fijo sin capacidad para servir lo que trae y sin forma de prescindir de ella | Agente comercial a comisión (8 % de lo que facturan los clientes de marketing). Enseña fuerza de ventas propia frente a agente |
+| Los segmentos pagaban menos (0,90–1,00 €/km) que los clientes que llegan solos (0,95–1,15): buscar clientes nunca compensaba | Cada segmento aporta algo que no llega solo: más volumen o más precio |
+| La capacidad va siempre llena y el marketing no podía cerrar nada | Cartera (dejar clientes malos con preaviso) y propuestas para empezar dentro de 4 semanas, con la capacidad libre en esa fecha |
+| La historia calificaba «por fases» como correcto aunque no cupiera ni la mitad | Calificación según la capacidad real |
+| Un estudio de «1 semana» tardaba 2 | Corregido (cambia los tiempos del marketing: ver la nota bajo la tabla de resultados) |
+| **Fallo antiguo destapado:** en el nivel 5, si ya ibas por encima de tu capacidad, el reparto de Hiper quedaba con km negativos y el balance se descuadraba (330 € en una partida) | Lo que falta nunca supera el propio acuerdo. Las 928 campañas guardadas siguen idénticas: ninguna había pasado por ese caso |
+
+**Resultado** (caja más activo al final de los 9 niveles, media de 12 campañas):
+
+| Estrategia | Caja más activo | Quiebras |
+|---|---|---|
+| Sin estrategia comercial | 53.483 € | 0 |
+| Distribución con entrevistas y cartera | 71.101 € | 0 |
+| Agente comercial | 64.353 € | 0 |
+| Tiendas online con última milla | 50.487 € | 0 |
+| La mala (segmento que no puedes servir, precio alto) | 53.018 € | 0 |
+
+**Corrección del 29/11/2026.** La primera versión de esta tabla se midió **antes** de corregir el estudio de «1 semana» que tardaba 2. Daba a las tiendas online 68.139 €, a distribución 70.380 € y al agente 63.296 €. Medido de nuevo con el código final, **las tiendas online quedan por debajo de no hacer marketing**. Pierden capacidad por la última milla (un 10 % menos de km) y consiguen pocos clientes, y 5 de 12 campañas no superan el nivel 7. Es un desequilibrio pendiente para la fase 3, no un resultado aceptado.
+
+**Recuperación del 29/11/2026.** Este trabajo se perdió al reiniciarse el entorno (estaba sin commit a la espera de revisión) y se reconstruyó reaplicando, en orden, las operaciones del historial de la sesión. Comprobación: deshaciendo la corrección del estudio, el calibrado reproduce exactamente las cinco cifras originales.
+
+La mala no gana clientes y pierde algo de dinero; sus errores se califican como graves en el aprendizaje.
+
+**Simulado:** el mercado, los tamaños, los precios, las conversiones, la paciencia, el preaviso, los costes y la comisión. Son hipótesis de diseño calibradas, no estadísticas. No se usa `/mercados` ni ningún dato externo.
+
+### Verificación de la fase 2
+
+- **Pruebas:** 22 en `tests/campaign-growth.test.ts` (determinismo, persistencia, migración, Zod, casos límite y combinaciones entre sistemas); 706 en total tras la recuperación, junto con las de `/practica`.
+- **Mutaciones:** 20, todas en rojo. Cinco estaban huecas en la primera pasada y se reforzaron.
+- **Campañas guardadas:** las 928 de las reglas 1 se reproducen idénticas. Tras la recuperación, 144 nuevas, generadas con el código de `main` (reglas 1 y 2), también.
+- **App:** abierta en escritorio y móvil (Mercado, Embudo y cartera, Especialización, Historias, carta del episodio y sede del nivel 4). Un desbordamiento en el móvil se corrigió.
+- **Sin commit:** por indicación del dueño, no hay commit, push ni PR.
+
+### Pendiente (fase 3 y siguientes)
+
+- **Marketing:**
+  - más canales (ferias, catálogos, distribuidores, licitaciones);
+  - segmentos exteriores, enlazados con los niveles internacionales;
+  - conexión opcional y transparente con `/mercados`.
+- **Especialización:** contenido de las otras cuatro líneas.
+- **Historias:** más (oportunidad de internacionalización, competidor que amenaza, socio que propone expandirse, crisis por una decisión anterior).
+- **Bots:** las estrategias automáticas solo usan la historia de forma sencilla.
+
 ## 5. Conservación de los modos actuales
 
 - **`/simulador`** es ahora el menú. La **Temporada** se ha movido a `/simulador/temporada` y lee **la misma clave** de siempre (`smartrade:simulador:partida`). La **Carrera** sigue en `/simulador/carrera` con su clave.

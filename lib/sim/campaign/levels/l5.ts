@@ -72,7 +72,9 @@ export const LEVEL5: LevelDef = {
     if (s.data.signed === "hiper" && !s.answers["capacidad"] && s.abs >= Number(s.data.signedAbs ?? 0)) {
       const hk = HIPER.km, kmFree = capacityKm(c) - transportKm(c, s.abs) + (activeDeals(c, s.abs).some((x) => x.id === "l5-hiper-reparto") ? hk : 0);
       const pFree = c.facility ? palletCapacity(c, s.abs) - sum(activeDeals(c, s.abs).filter((d) => d.kind === "almacen" && !d.external && d.client !== "hiper").map((d) => d.pallets!)) : 0;
-      const shortKm = Math.max(0, hk - kmFree), shortPal = c.facility ? Math.max(0, HIPER.pallets - pFree) : 0;
+      // Lo que falta nunca puede pasar del propio acuerdo (25/11/2026): si ya ibas por encima de tu capacidad, antes salía
+      // un reparto de Hiper con km negativos, que restaba ingresos sin facturarlos y descuadraba el balance.
+      const shortKm = Math.min(hk, Math.max(0, hk - kmFree)), shortPal = c.facility ? Math.min(HIPER.pallets, Math.max(0, HIPER.pallets - pFree)) : 0;
       if (shortKm > 0 || shortPal > 0) out.push({ id: "capacidad", key: true, title: "Te falta capacidad para Hiper",
         prompt: `Para cumplir el acuerdo te faltan ${shortKm ? `${shortKm.toLocaleString("es-ES")} km a la semana` : ""}${shortKm && shortPal ? " y " : ""}${shortPal ? `sitio para ${shortPal} palés` : ""}. Si no lo resuelves, fallarás y pagarás penalizaciones.`,
         hint: "Compara lo que cuesta cada salida con lo que aporta el acuerdo. Lo ideal era comprobarlo antes de firmar.",
