@@ -11,7 +11,10 @@
     "verify:comext": "node scripts/verify-comext.mjs",
     "verify:comtrade": "node scripts/verify-comtrade.mjs",
     "buyers:generar": "npx --yes tsx scripts/generar-pistas.ts",
-    "datos:actualizar": "npx --yes tsx scripts/actualizar-datos.ts"
+    "datos:actualizar": "npx --yes tsx scripts/actualizar-datos.ts",
+    "practica:validar": "node scripts/practica/validar.mjs",
+    "practica:auditar": "node scripts/practica/auditar.mjs",
+    "practica:estado": "node scripts/practica/estadisticas.mjs"
   },
   "dependencies": {
     "next": "^16.4.6",

@@ -1,7 +1,8 @@
+import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { calificar, muestraFinal, repartoFinal, rng, semillaDe, barajar, TAM_FINAL } from "@/lib/practica/engine";
-import { catalogo, modulosDisponibles, preguntasDe, totalPreguntas } from "@/lib/practica/catalog";
+import { catalogo, ejerciciosDe, modulosDisponibles, preguntasDe, totalPreguntas } from "@/lib/practica/catalog";
 
 const sinComentarios = (s: string) => s.replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|[^:])\/\/.*$/gm, "$1");
 
@@ -90,5 +91,22 @@ describe("motor de los tests", () => {
     for (const f of ["lib/practica/engine.ts", "lib/practica/catalog.ts", "components/practica/quiz.tsx"]) {
       expect(sinComentarios(readFileSync(f, "utf8")), f).not.toMatch(/Math\.random|Date\.now|new Date\(/);
     }
+  });
+});
+
+// Las auditorías SON los tests: los scripts salen con código 1 si fallan, y execFileSync lanza entonces. Se comprueba el código
+// de salida, no un grep de «❌»: un script que PETA no imprime ❌ y se leería como verde.
+describe("auditorías del banco (scripts/practica)", () => {
+  const ejecutar = (f: string) => execFileSync("node", [`scripts/practica/${f}`], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+  it("validar.mjs: esquema, criterios, ids únicos y comprobación de cálculo de cada ejercicio", () => {
+    expect(ejecutar("validar.mjs")).toMatch(/✅ 1887 preguntas y 10 ejercicios válidos/);
+  });
+  it("auditar.mjs: sesgo de longitud, duplicados casi literales y coherencia verificación/fuente", () => {
+    expect(ejecutar("auditar.mjs")).toMatch(/✅ Auditoría de calidad superada/);
+  });
+  it("los ejercicios se cargan por la ruta de la app y suman sus puntos", () => {
+    const todos = modulosDisponibles().flatMap((m) => m.unidades.flatMap((u) => u.tests)).map((t) => ejerciciosDe(t)).filter((x) => x !== null);
+    expect(todos.length).toBe(8);
+    expect(todos.reduce((s, x) => s + x.ejercicios.length, 0)).toBe(10);
   });
 });

@@ -1,0 +1,61 @@
+{
+  "modulo": "0622",
+  "tema": "3.8",
+  "nota": "Ejercicio original de cálculo de costes y tarifa en transporte por carretera. Datos inventados.",
+  "ejercicios": [
+    {
+      "id": "0622-3.8-E1",
+      "titulo": "Coste por kilómetro y precio de un servicio con retorno en vacío",
+      "criterios": ["RA3.e", "RA3.c", "RA3.d"],
+      "puntos": 4,
+      "dificultad": 2,
+      "visto_en": [],
+      "enunciado": "Una empresa de transporte calcula la tarifa de un servicio de carga completa entre dos ciudades distantes 800 km. Tras la descarga, el camión regresa en vacío.",
+      "datos": [
+        "Costes fijos anuales del camión: 60.000,00 €.",
+        "Kilómetros anuales previstos: 100.000 km.",
+        "Costes variables: 0,50 €/km (combustible, neumáticos, mantenimiento y peajes).",
+        "Margen comercial que se quiere obtener: 10 % sobre el coste del viaje."
+      ],
+      "partes": [
+        {
+          "id": "a",
+          "puntos": 1,
+          "texto": "Calcula el coste fijo por kilómetro.",
+          "solucion": [
+            "Coste fijo por km = 60.000,00 ÷ 100.000 = 0,60 €/km."
+          ]
+        },
+        {
+          "id": "b",
+          "puntos": 1,
+          "texto": "Calcula el coste total por kilómetro.",
+          "solucion": [
+            "Coste total por km = coste fijo + coste variable = 0,60 + 0,50 = 1,10 €/km."
+          ]
+        },
+        {
+          "id": "c",
+          "puntos": 1,
+          "texto": "Calcula el coste del viaje completo (ida cargado y vuelta en vacío).",
+          "solucion": [
+            "Kilómetros del viaje: 800 ida + 800 vuelta en vacío = 1.600 km.",
+            "Coste del viaje = 1.600 × 1,10 = 1.760,00 €."
+          ]
+        },
+        {
+          "id": "d",
+          "puntos": 1,
+          "texto": "Calcula el precio del servicio con un margen del 10 % y el precio por kilómetro cargado.",
+          "solucion": [
+            "Precio = 1.760,00 × 1,10 = 1.936,00 €.",
+            "Precio por km cargado = 1.936,00 ÷ 800 = 2,42 €/km (casi el doble del coste por km, porque hay que pagar también el retorno en vacío)."
+          ]
+        }
+      ],
+      "resultado_final": "Coste fijo 0,60 €/km · Coste total 1,10 €/km · Coste del viaje 1.760,00 € · Precio 1.936,00 € (2,42 €/km cargado)",
+      "verificacion": "general",
+      "fuente": "Cálculo de costes fijos y variables (Decreto 95/2012, «Costes: cálculo y control»). Datos inventados."
+    }
+  ]
+}

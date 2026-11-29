@@ -1,6 +1,6 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { bancoSchema, catalogoSchema, type Catalogo, type ModuloCat, type Pregunta, type TestCat } from "./schema";
+import { bancoSchema, catalogoSchema, ejerciciosSchema, type Catalogo, type ModuloCat, type Pregunta, type TestCat } from "./schema";
 
 /**
  * Carga (en el servidor, con fs) y valida el banco de data/practica. Se cachea en el proceso: son ficheros estáticos
@@ -39,3 +39,11 @@ export const preguntasDeUnidad = (m: ModuloCat, unidadNum: number): Pregunta[] =
   (m.unidades.find((u) => u.num === unidadNum)?.tests ?? []).flatMap(preguntasDe);
 
 export const totalPreguntas = (m: ModuloCat): number => m.unidades.reduce((s, u) => s + u.tests.reduce((t, x) => t + preguntasDe(x).length, 0), 0);
+
+/** Ejercicios de cálculo de un test (`<archivo>.ejercicios.json`), o null si ese test no tiene. Se validan al cargarse. */
+export function ejerciciosDe(test: TestCat) {
+  const f = join(RAIZ, `${test.archivo}.ejercicios.json`);
+  if (!existsSync(f)) return null;
+  try { return ejerciciosSchema.parse(JSON.parse(readFileSync(f, "utf8"))); }
+  catch (e) { throw new Error(`Ejercicios no válidos (${test.archivo}): ${e instanceof Error ? e.message : String(e)}`); }
+}

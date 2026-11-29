@@ -1,0 +1,66 @@
+{
+  "modulo": "0622",
+  "tema": "3.10",
+  "nota": "Ejercicio original de construcción del precio EXW → FOB → CFR → CIF con prima de seguro. Datos inventados.",
+  "ejercicios": [
+    {
+      "id": "0622-3.10-E1",
+      "titulo": "Del precio EXW al precio CIF con seguro",
+      "criterios": ["RA3.a", "RA3.e", "RA3.f"],
+      "puntos": 4,
+      "dificultad": 3,
+      "visto_en": [],
+      "enunciado": "Una empresa de Zaragoza vende mercancía a un cliente de Yeda (Arabia Saudí). El precio de venta en fábrica (EXW) es de 48.000,00 €. Debe calcular el precio de oferta según el Incoterm que pida el cliente.",
+      "datos": [
+        "Transporte por carretera de la fábrica al puerto de Valencia: 800,00 €.",
+        "Despacho de exportación: 150,00 €. Gastos de manipulación (THC) y carga a bordo en origen: 350,00 €.",
+        "Flete marítimo Valencia–Yeda: 2.300,00 €.",
+        "Seguro: se asegura el 110 % del valor CIF con una tasa del 0,40 % (sobre el valor asegurado). La prima forma parte del valor CIF.",
+        "No hay otros costes ni márgenes adicionales."
+      ],
+      "partes": [
+        {
+          "id": "a",
+          "puntos": 1,
+          "texto": "Calcula el precio FOB Valencia.",
+          "solucion": [
+            "FOB = EXW + transporte al puerto + despacho de exportación + THC y carga a bordo.",
+            "FOB = 48.000,00 + 800,00 + 150,00 + 350,00 = 49.300,00 €."
+          ]
+        },
+        {
+          "id": "b",
+          "puntos": 0.5,
+          "texto": "Calcula el precio CFR Yeda.",
+          "solucion": [
+            "CFR = FOB + flete = 49.300,00 + 2.300,00 = 51.600,00 €."
+          ]
+        },
+        {
+          "id": "c",
+          "puntos": 1.5,
+          "texto": "Calcula el precio CIF Yeda y la prima del seguro.",
+          "solucion": [
+            "La prima depende del valor CIF (que la incluye): prima = 110 % × CIF × 0,40 % = 0,44 % × CIF.",
+            "CIF = CFR + prima = CFR + 0,0044 × CIF; despejando: CIF = CFR ÷ (1 − 0,0044).",
+            "CIF = 51.600,00 ÷ 0,9956 = 51.828,04 €.",
+            "Prima del seguro = 51.828,04 − 51.600,00 = 228,04 €."
+          ]
+        },
+        {
+          "id": "d",
+          "puntos": 1,
+          "texto": "Con precio CIF, ¿qué documentos debe proporcionar el vendedor y quién soporta el riesgo si el buque sufre un siniestro durante la travesía?",
+          "solucion": [
+            "El vendedor debe entregar la factura, el documento de transporte (B/L) y la póliza o certificado de seguro con la cobertura mínima (Institute Cargo Clauses C).",
+            "El riesgo de pérdida o daño pasa al comprador cuando la mercancía está a bordo en Valencia, aunque el vendedor haya pagado el flete y el seguro hasta Yeda.",
+            "El comprador reclama a la aseguradora: por eso el seguro se contrata a su favor."
+          ]
+        }
+      ],
+      "resultado_final": "FOB 49.300,00 € · CFR 51.600,00 € · CIF 51.828,04 € (prima 228,04 €)",
+      "verificacion": "secundaria",
+      "fuente": "Cálculo con los datos del enunciado. Reglas CIF según ICC (Incoterms 2020): seguro mínimo (C) y riesgo a bordo; el detalle de los documentos del vendedor no lo he contrastado con el texto de las reglas."
+    }
+  ]
+}
