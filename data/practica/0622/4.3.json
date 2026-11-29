@@ -8,10 +8,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué información incluye normalmente la marca de expedición de un bulto?",
       "opciones": [
-        "Solo el precio de venta del contenido del bulto",
-        "Solo el nombre del transportista que lo lleva",
+        "Precio, contenido detallado y destinatario",
+        "Transportista, seguro y valor del contenido",
         "Destinatario, destino, número de bulto y pesos",
-        "Solo el seguro que se ha contratado para el envío"
+        "Remitente, valor declarado y número de factura"
       ],
       "respuesta": 2,
       "explicacion": "Permite identificar y dirigir el bulto en toda la cadena de transporte.",

@@ -207,9 +207,9 @@
       "enunciado": "¿Cuándo debe actualizarse el estado del envío en el sistema de seguimiento?",
       "opciones": [
         "En cada hito relevante del recorrido",
-        "Solo al final, cuando la mercancía ya ha sido entregada",
-        "Una sola vez al mes, al cerrar la facturación",
-        "Nunca, porque el sistema se actualiza por sí solo"
+        "Al final, cuando la mercancía ya está entregada",
+        "Una vez al día, al cerrar la jornada",
+        "Al salir y al llegar, sin hitos intermedios"
       ],
       "respuesta": 0,
       "explicacion": "La información en tiempo casi real es clave en logística.",

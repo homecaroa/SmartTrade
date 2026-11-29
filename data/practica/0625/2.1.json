@@ -44,10 +44,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Tiene derecho el depositario mercantil a exigir una retribución?",
       "opciones": [
-        "No, porque el depósito mercantil es siempre gratuito",
-        "Solo si el depósito dura más de un año natural",
+        "No, salvo que se pacte expresamente una retribución",
+        "Solo si el depositante es otro comerciante",
         "Sí, salvo pacto en contrario",
-        "Solo si el depositario contrata un seguro de las mercancías"
+        "Sí, pero solo por los gastos de conservación"
       ],
       "respuesta": 2,
       "explicacion": "Art. 304 Código de Comercio.",
@@ -98,10 +98,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿De qué daños responde el depositario?",
       "opciones": [
-        "De ninguno, salvo que exista fuerza mayor acreditada",
+        "De todos los daños, también por caso fortuito",
         "De los daños por malicia o negligencia",
-        "Solo de los robos cometidos por terceros en el almacén",
-        "Solo de los incendios que se produzcan en las instalaciones"
+        "De los daños por fuerza mayor y vicio propio",
+        "Solo de los daños que figuren en el resguardo"
       ],
       "respuesta": 1,
       "explicacion": "Art. 306, párrafo segundo.",
@@ -134,9 +134,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué normas rigen los depósitos hechos en almacenes generales, bancos y sociedades de crédito?",
       "opciones": [
-        "Solo el Código Civil, que desplaza a cualquier otra norma",
-        "Solo el Reglamento aduanero de los depósitos de mercancías",
-        "Solo la LOTT, que regula la actividad del almacenista",
+        "El Código Civil y, en lo que falte, el de Comercio",
+        "Los usos del almacén y la normativa aduanera",
+        "El Código de Comercio, con exclusión de estatutos",
         "Estatutos, Código de Comercio y Derecho común"
       ],
       "respuesta": 3,
@@ -153,9 +153,9 @@
       "enunciado": "¿Qué elementos debe incluir un contrato de depósito de mercancías en un almacén?",
       "opciones": [
         "Partes, mercancías, plazo, tarifas y responsabilidad",
-        "Solo el nombre del depositario y su domicilio fiscal",
-        "Solo el precio del servicio y la forma de pago pactada",
-        "Solo la fecha de entrada y la fecha de retirada"
+        "Partes, mercancías y plazo; la responsabilidad, no",
+        "Partes, tarifas y seguro; las mercancías, no",
+        "Mercancías, plazo y precio de venta de los bienes"
       ],
       "respuesta": 0,
       "explicacion": "Un contrato claro evita conflictos sobre inventario, daños y reclamaciones.",
@@ -225,9 +225,9 @@
       "enunciado": "¿Puede el depositario servirse de las cosas depositadas sin permiso del depositante?",
       "opciones": [
         "No: usarlas sin consentimiento es un incumplimiento",
-        "Sí, siempre que las conserve en buen estado",
-        "Solo si las cosas son perecederas y van a estropearse",
-        "Solo si paga al depositante una indemnización por el uso"
+        "Sí, si las conserva en buen estado",
+        "Sí, si las mercancías son fungibles",
+        "Sí, pagando después un interés legal"
       ],
       "respuesta": 0,
       "explicacion": "El uso sin permiso transforma el contrato (art. 309 Código de Comercio) y genera responsabilidad.",
@@ -242,10 +242,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cómo suele cobrar un almacén por el depósito de mercancías?",
       "opciones": [
-        "Solo por los kilos transportados desde el origen",
+        "Por el valor de la mercancía depositada",
         "Por espacio y tiempo, más los servicios añadidos",
-        "Solo por la factura de venta de cada mercancía",
-        "No cobra nada, porque el depósito es gratuito"
+        "Por kilos recibidos, sin contar el tiempo",
+        "Por la entrada y la salida, no por el tiempo"
       ],
       "respuesta": 1,
       "explicacion": "Las tarifas de depósito se pactan en el contrato (art. 304 Código de Comercio).",

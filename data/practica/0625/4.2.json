@@ -8,10 +8,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué incluye el coste de adquisición de una mercancía?",
       "opciones": [
-        "Solo el precio de venta al cliente final",
+        "Precio de compra más IVA soportado deducible",
         "Precio de compra más gastos hasta el almacén, menos descuentos",
-        "Solo el flete del transporte desde el proveedor",
-        "Solo los impuestos que se pueden recuperar después"
+        "Precio de venta menos el margen comercial",
+        "Precio de compra, sin gastos hasta el almacén"
       ],
       "respuesta": 1,
       "explicacion": "Es la base de la valoración de existencias.",
@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cómo se trata el IVA soportado deducible en el coste de adquisición?",
       "opciones": [
-        "Se suma siempre al precio de compra de la mercancía",
-        "Se resta siempre del precio que se paga al proveedor",
+        "Se suma al precio de compra como un gasto más",
+        "Se resta del precio pagado al proveedor",
         "No forma parte del coste, porque es deducible",
-        "Se duplica cuando la compra se hace a otro Estado miembro"
+        "Se reparte entre las unidades como portes"
       ],
       "respuesta": 2,
       "explicacion": "El IVA no deducible sí se incluye.",

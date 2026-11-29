@@ -243,9 +243,9 @@
       "enunciado": "¿Qué debe valorarse al elegir el embalaje de exportación?",
       "opciones": [
         "Producto, modo, clima, destino y coste",
-        "Solo el color del embalaje que se va a utilizar",
-        "Solo el precio más barato que ofrezca el proveedor",
-        "Solo la marca comercial del fabricante del embalaje"
+        "Precio, color y marca del embalaje",
+        "Producto y coste, sin valorar el clima",
+        "Modo y destino, sin valorar el producto"
       ],
       "respuesta": 0,
       "explicacion": "El embalaje es una decisión de coste-protección; un exceso encarece y un defecto aumenta las pérdidas.",
@@ -260,10 +260,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué diferencia hay entre el embalaje de transporte marítimo y el aéreo?",
       "opciones": [
-        "No existe ninguna diferencia entre ambos embalajes",
+        "El aéreo, humedad y apilado; el marítimo, menos peso",
         "El marítimo, humedad y apilado; el aéreo, menos peso",
-        "El aéreo exige siempre embalaje de madera maciza",
-        "El marítimo no necesita ningún tipo de embalaje"
+        "El aéreo exige madera maciza; el marítimo, cartón",
+        "El marítimo pesa menos; el aéreo resiste el apilado"
       ],
       "respuesta": 1,
       "explicacion": "El peso volumétrico aéreo (6.000 cm³/kg) penaliza los embalajes voluminosos.",
@@ -315,9 +315,9 @@
       "enunciado": "¿Qué medios se usan para asegurar la carga unitarizada sobre el palé?",
       "opciones": [
         "Film, flejes, esquineros y cantoneras",
-        "Solo cinta de pintor alrededor de los bultos",
-        "Nada, porque el palé ya sujeta la carga",
-        "Solo sellos de plomo en los extremos del palé"
+        "Cinta adhesiva y sellos de plomo",
+        "Precintos aduaneros y etiquetas",
+        "Cuerdas y lonas sin anclaje al palé"
       ],
       "respuesta": 0,
       "explicacion": "Evitan el desplazamiento y refuerzan las esquinas frente al apilado.",

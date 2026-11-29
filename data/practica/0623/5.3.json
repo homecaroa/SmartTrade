@@ -8,10 +8,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué medios de pago son habituales en una empresa?",
       "opciones": [
-        "Solo el pago en efectivo por caja",
-        "Solo el cheque nominativo bancario",
+        "Efectivo, cheque y tarjeta, sin transferencias",
+        "Transferencia y efectivo, sin letras ni pagarés",
         "Transferencia, cheque, recibo, tarjeta, letra y pagaré",
-        "Solo la tarjeta de crédito de empresa"
+        "Cheque, letra y pagaré, sin recibos domiciliados"
       ],
       "respuesta": 2,
       "explicacion": "Cada uno tiene coste, riesgo y plazo distintos.",

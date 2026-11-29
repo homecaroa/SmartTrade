@@ -208,9 +208,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿En qué condiciones puede emitirse un conocimiento de embarque en soporte electrónico según la Ley de Navegación Marítima?",
       "opciones": [
-        "Siempre, sin necesidad de ningún acuerdo previo entre las partes",
-        "Solo si lo autoriza expresamente la aduana de salida",
-        "Nunca, porque la ley exige siempre el soporte en papel",
+        "Siempre, sin necesidad de acuerdo previo",
+        "Si lo autoriza la aduana del puerto de carga",
+        "Si el cargador lo pide después de la carga",
         "Si cargador y porteador lo acordaron por escrito antes de la carga"
       ],
       "respuesta": 3,
@@ -227,9 +227,9 @@
       "enunciado": "En el CMR, ¿qué efecto tiene que el transportista no anote reservas en la carta de porte al recibir la mercancía?",
       "opciones": [
         "Se presume buen estado aparente y conformidad con la carta de porte",
-        "Se presume que la mercancía estaba dañada al recibirla",
-        "Se presume que no existe contrato de transporte",
-        "No tiene ningún efecto jurídico para las partes"
+        "Se presume que la mercancía estaba dañada",
+        "Se presume que el remitente renunció a reclamar",
+        "Se presume que el transportista no la verificó"
       ],
       "respuesta": 0,
       "explicacion": "Art. 9.2 CMR: en ausencia de anotación de reservas motivadas del transportista en la carta de porte, se presume que la mercancía y su embalaje estaban en buen estado aparente al hacerse cargo de ella y que el número de bultos, marcas y números eran conformes. Por eso el transportista debe revisar y anotar reservas (art. 8).",

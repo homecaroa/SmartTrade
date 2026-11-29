@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué factores forman el macroentorno (entorno general)?",
       "opciones": [
-        "Solo los clientes actuales y potenciales",
+        "Clientes, proveedores, competidores y bancos",
         "Económicos, sociales, demográficos y legales",
-        "Solo la competencia directa del sector",
-        "Solo los proveedores de materias primas"
+        "Económicos, competidores, clientes y legales",
+        "Sociales, proveedores, demográficos y bancos"
       ],
       "respuesta": 1,
       "explicacion": "El análisis PESTEL (político, económico, social, tecnológico, ecológico, legal) los recoge.",
@@ -170,10 +170,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Quiénes son los grupos de interés (stakeholders) de una empresa?",
       "opciones": [
-        "Solo los accionistas que aportan el capital",
+        "Los accionistas que aportan el capital",
         "Quienes se ven afectados por la empresa",
-        "Solo los clientes que compran los productos",
-        "Solo la Administración que regula el sector"
+        "Los clientes y proveedores habituales",
+        "Los trabajadores y sus representantes"
       ],
       "respuesta": 1,
       "explicacion": "La RSC busca equilibrar sus intereses.",

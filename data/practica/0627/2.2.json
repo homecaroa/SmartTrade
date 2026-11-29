@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué datos debe contener la ficha de un cliente extranjero?",
       "opciones": [
-        "Solo el nombre comercial, el logotipo y la página web del cliente",
+        "Nombre comercial, logotipo y página web",
         "Razón social, dirección, NIF, contacto, moneda y condiciones de pago",
-        "Solo el correo electrónico, el teléfono y el nombre del contacto",
-        "Solo el volumen de compras del último año y el saldo pendiente"
+        "Correo, teléfono y nombre del contacto, sin NIF ni condiciones de pago",
+        "Volumen de compras y saldo, sin condiciones de pago"
       ],
       "respuesta": 1,
       "explicacion": "El NIF-IVA intracomunitario (VAT) es esencial en operaciones con la UE para aplicar la exención de IVA.",
@@ -98,10 +98,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuál es una ventaja de usar una base de datos frente a hojas dispersas de cálculo?",
       "opciones": [
-        "Es siempre más barata de mantener que cualquier hoja de cálculo",
+        "Es más barata que cualquier hoja de cálculo",
         "Evita duplicidades y centraliza la información",
-        "No requiere ningún mantenimiento una vez instalada en la empresa",
-        "Elimina la necesidad de hacer copias de seguridad de los datos"
+        "No requiere mantenimiento una vez instalada",
+        "Evita hacer copias de seguridad de los datos"
       ],
       "respuesta": 1,
       "explicacion": "Una base de datos relacional con claves únicas reduce errores y mejora la integridad de la información.",
@@ -170,10 +170,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué debe cumplir el tratamiento de datos personales de clientes y proveedores personas físicas?",
       "opciones": [
-        "Ninguna norma, porque son datos comerciales y no personales",
+        "El Código de Comercio, en las normas sobre libros",
         "La normativa de protección de datos (RGPD y LOPDGDD)",
-        "Solo el Código de Comercio y sus normas sobre libros de contabilidad",
-        "Solo la normativa aduanera sobre la conservación de documentos"
+        "La normativa aduanera sobre conservación de documentos",
+        "La Ley de Firma Electrónica, sin el RGPD"
       ],
       "respuesta": 1,
       "explicacion": "Hay que informar al interesado, limitar la finalidad, proteger los datos y permitir ejercer sus derechos.",
@@ -260,10 +260,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuál es una ventaja del archivo informático frente al manual?",
       "opciones": [
-        "No necesita ninguna copia, porque el sistema nunca pierde los datos",
-        "Es siempre válido sin firma ni certificado, sea cual sea el documento",
+        "El sistema no pierde datos y no necesita copias",
+        "Vale como original sin firma ni certificado",
         "Búsqueda rápida y copias de seguridad, con medidas de seguridad",
-        "No ocupa nada de memoria y no requiere ningún mantenimiento"
+        "No ocupa memoria ni requiere mantenimiento"
       ],
       "respuesta": 2,
       "explicacion": "El archivo electrónico debe garantizar integridad, autenticidad y legibilidad durante el plazo de conservación.",
@@ -297,9 +297,9 @@
       "enunciado": "¿Qué diferencia hay entre un cliente y un proveedor en la base de datos de la empresa exportadora?",
       "opciones": [
         "El cliente compra a la empresa y el proveedor le vende bienes o servicios",
-        "Ninguna, porque en la base de datos ambos tipos de registro son iguales",
-        "El proveedor siempre está establecido en el extranjero y el cliente, en España",
-        "El cliente siempre es una empresa nacional y el proveedor, una persona física"
+        "El proveedor está establecido en el extranjero y el cliente, en España, por definición",
+        "El cliente es una empresa; el proveedor, una persona física",
+        "El cliente paga al contado; el proveedor, a plazo"
       ],
       "respuesta": 0,
       "explicacion": "Ambos necesitan ficha maestra con sus condiciones de pago y datos fiscales.",

@@ -225,9 +225,9 @@
       "enunciado": "¿Puede el origen de una mercancía modificar los derechos que se pagan en la importación?",
       "opciones": [
         "Sí: arancel normal, derecho preferencial, antidumping o ninguno",
-        "No, los derechos son iguales sea cual sea el origen",
-        "Solo en los productos alimenticios y en los vegetales",
-        "Solo en el transporte aéreo de mercancías de valor"
+        "No: los derechos son iguales sea cual sea el origen",
+        "Sí, pero únicamente en productos agrarios",
+        "Sí, pero únicamente cambia el IVA de importación"
       ],
       "respuesta": 0,
       "explicacion": "El origen es el punto de partida para aplicar medidas comerciales.",

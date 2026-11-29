@@ -45,9 +45,9 @@
       "enunciado": "¿Qué causas pueden provocar desviaciones en el presupuesto del almacén?",
       "opciones": [
         "Precios, consumos, productividad, actividad y errores de previsión",
-        "Solo errores de contabilidad en el registro de facturas",
-        "Solo el clima y la estacionalidad de la demanda",
-        "Solo el color de las cajas que se utilizan"
+        "Errores en el registro contable de las facturas",
+        "Cambios en la estacionalidad, sin otras causas",
+        "Variaciones del tipo de IVA aplicable al almacén"
       ],
       "respuesta": 0,
       "explicacion": "Se analizan por partidas.",

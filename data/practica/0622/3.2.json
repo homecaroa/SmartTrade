@@ -8,10 +8,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué normas regulan el contrato de transporte de mercancías por carretera en cada caso?",
       "opciones": [
-        "El CMR en el transporte nacional y la Ley 15/2009 en el internacional",
+        "CMR en el nacional y Ley 15/2009 en el internacional",
         "Ley 15/2009 en el nacional y CMR en el internacional",
-        "Solo el Convenio CMR, que se aplica también al transporte nacional",
-        "Solo el Convenio de Montreal, tanto en el nacional como en el internacional"
+        "Convenio CMR en ambos, por adhesión de España",
+        "Ley 15/2009 en ambos, salvo pacto en contrario"
       ],
       "respuesta": 1,
       "explicacion": "La Ley 15/2009 regula el contrato de transporte terrestre de mercancías (nacional), sujeta a los tratados internacionales vigentes (art. 2.2). El Convenio CMR se aplica cuando el lugar de carga y el de entrega están en dos países distintos, uno al menos contratante (art. 1.1). Ambas coinciden en puntos clave: tres ejemplares de la carta de porte, responsabilidad objetiva con causas de exoneración, plazos de reservas y prescripción.",
@@ -62,10 +62,10 @@
       "tipo": "opcion_unica",
       "enunciado": "En el transporte aéreo de carga, ¿cómo se acredita el contrato según el Convenio de Montreal?",
       "opciones": [
-        "Solo mediante un contrato escrito otorgado ante notario",
+        "Con un conocimiento de embarque aéreo negociable",
         "Con la carta de porte aéreo (AWB) o un medio equivalente",
-        "No hace falta ningún documento para acreditar el contrato",
-        "Con un conocimiento de embarque aéreo siempre negociable"
+        "Con un contrato escrito ante notario",
+        "Con la factura comercial firmada por el transportista"
       ],
       "respuesta": 1,
       "explicacion": "El art. 4 del Convenio de Montreal: en el transporte de carga se expedirá una carta de porte aéreo; cualquier otro medio que deje constancia del transporte puede sustituirla; si se usan otros medios, el transportista entrega un recibo de carga si el expedidor lo pide. Es la base del AWB electrónico (e-AWB). Los defectos del documento no afectan a la validez del contrato (art. 9).",
@@ -170,9 +170,9 @@
       "tipo": "opcion_unica",
       "enunciado": "Según la Ley 15/2009, ¿cuándo se revisa automáticamente el precio del transporte por carretera por la variación del combustible?",
       "opciones": [
-        "Cuando el precio del combustible varía un 1 % o más",
-        "Solo si el porteador lo solicita por escrito al cargador",
-        "Nunca, porque el precio del transporte es inamovible",
+        "Cuando el combustible varía un 1 % o más",
+        "Cuando varía un 10 % o más en el trimestre",
+        "Cuando el porteador lo solicita por escrito",
         "Cuando el combustible varía un 5 % o más"
       ],
       "respuesta": 3,
@@ -206,10 +206,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Un fletador por viaje o por tiempo subroga a un tercero en los derechos y obligaciones de la póliza de fletamento. Según la Ley de Navegación Marítima (subfletamento), ¿sigue siendo responsable ante el porteador?",
       "opciones": [
-        "No, queda liberado de responsabilidad en cuanto subroga",
-        "Solo si el tercero subrogado no paga el flete pactado",
+        "No, queda liberado en cuanto subroga al tercero",
+        "Sí, pero únicamente del flete que quede pendiente",
         "Sí, sigue siendo responsable ante el porteador",
-        "Solo durante la primera semana posterior a la subrogación"
+        "No, si el porteador acepta al nuevo fletador"
       ],
       "respuesta": 2,
       "explicacion": "Art. 206 LNM: salvo disposición expresa de la póliza en contrario, el fletador puede subrogar a un tercero en los derechos y obligaciones derivados de la póliza, sin perjuicio de seguir siendo responsable de su cumplimiento ante el porteador. Es el subfletamento. Además, si el fletador contrata a su vez el transporte de mercancías en régimen de conocimiento con terceros, responde solidariamente con el porteador frente a estos (art. 207).",

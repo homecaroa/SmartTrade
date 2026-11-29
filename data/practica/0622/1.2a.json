@@ -47,9 +47,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuándo es aplicable el Convenio CMR a un transporte de mercancías por carretera?",
       "opciones": [
-        "Todo transporte de mercancías por carretera dentro de la Unión Europea",
-        "Solo si expedidor y destinatario tienen nacionalidad de países contratantes",
-        "Solo a los transportes de empresas con licencia comunitaria",
+        "Todo transporte por carretera entre dos países de la UE",
+        "Si expedidor y destinatario son de países contratantes",
+        "Si el transportista tiene licencia comunitaria",
         "Contrato oneroso con carga y entrega en dos países, uno contratante"
       ],
       "respuesta": 3,
@@ -220,9 +220,9 @@
       "tipo": "opcion_unica",
       "enunciado": "Según la normativa de la UE sobre el acceso a la profesión de transportista por carretera, ¿qué requisitos debe cumplir la empresa?",
       "opciones": [
-        "Solo tener un vehículo matriculado y un seguro de responsabilidad civil",
-        "Solo contar con capacidad financiera y con la licencia comunitaria",
-        "Establecimiento, honorabilidad y competencia, sin capacidad financiera",
+        "Vehículo matriculado, seguro y capacidad financiera",
+        "Capacidad financiera, licencia comunitaria y seguro",
+        "Establecimiento, honorabilidad y competencia, sin capital",
         "Establecimiento, honorabilidad, capacidad financiera y competencia"
       ],
       "respuesta": 3,

@@ -224,10 +224,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuál es la diferencia entre cross-docking directo e indirecto?",
       "opciones": [
-        "No hay diferencia entre ambas modalidades de cross-docking",
-        "El directo usa siempre el almacén y el indirecto, no",
+        "Directo: se almacena antes; indirecto: sin almacén",
+        "Directo: se reetiqueta todo; indirecto: no",
         "Directo: sin pasar por almacén; indirecto: se clasifica antes",
-        "El indirecto solo se aplica al transporte aéreo"
+        "Directo: carga completa; indirecto: solo paquetería"
       ],
       "respuesta": 2,
       "explicacion": "El indirecto añade una fase de clasificación.",

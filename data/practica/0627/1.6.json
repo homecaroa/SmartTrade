@@ -174,10 +174,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué significa el principio de primacía del Derecho de la UE?",
       "opciones": [
-        "El Derecho nacional prevalece siempre sobre el de la Unión",
+        "En caso de conflicto, prevalece la norma posterior en el tiempo, sea de la UE o nacional",
         "En caso de conflicto, el Derecho de la UE prevalece sobre el nacional",
-        "Las directivas prevalecen sobre los Tratados constitutivos",
-        "Solo se aplica en materia aduanera y comercial"
+        "Las directivas prevalecen sobre los Tratados",
+        "El Derecho de la UE prevalece solo en materia aduanera"
       ],
       "respuesta": 1,
       "explicacion": "Lo estableció la jurisprudencia del Tribunal de Justicia (sentencia Costa/ENEL, 1964).",
@@ -264,9 +264,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué son «mercancías de la Unión»?",
       "opciones": [
-        "Cualquier mercancía que entre en el territorio de la UE",
-        "Solo las mercancías agrícolas producidas en la Unión",
-        "Solo las fabricadas por empresas de la UE en el extranjero",
+        "Cualquier mercancía que entre en el territorio aduanero de la UE, aunque no se despache",
+        "Las fabricadas por empresas de la UE, también fuera",
+        "Las que tienen origen preferencial en la Unión",
         "Las obtenidas en la Unión o importadas y despachadas a libre práctica"
       ],
       "respuesta": 3,

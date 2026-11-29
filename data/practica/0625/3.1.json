@@ -9,9 +9,9 @@
       "enunciado": "¿Qué es la logística empresarial?",
       "opciones": [
         "Planificar y controlar el flujo de materiales",
-        "Solo el transporte de mercancías entre dos puntos",
-        "Solo la gestión de las compras a los proveedores",
-        "Solo el almacenaje de los productos terminados"
+        "Transportar las mercancías entre dos puntos",
+        "Gestionar las compras a los proveedores",
+        "Almacenar los productos ya terminados"
       ],
       "respuesta": 0,
       "explicacion": "Abarca aprovisionamiento, producción, almacenaje, distribución e información.",
@@ -44,10 +44,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué es la cadena de suministro (supply chain)?",
       "opciones": [
-        "Solo los proveedores que suministran las materias primas",
-        "Solo el transporte que une los distintos eslabones",
+        "Los proveedores de materias primas de una empresa",
+        "El transporte que une la fábrica y el almacén",
         "Las empresas y procesos hasta el cliente final",
-        "Solo el almacén donde se guardan los productos terminados"
+        "Los almacenes de producto terminado de la red"
       ],
       "respuesta": 2,
       "explicacion": "Incluye flujos físicos, de información y financieros.",
@@ -116,10 +116,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuál es la definición de almacén?",
       "opciones": [
-        "Solo un espacio destinado a guardar el producto terminado",
-        "Solo una oficina con archivos de documentación comercial",
+        "Un espacio donde se fabrica y se guarda producto",
+        "Un espacio para guardar solo producto terminado",
         "Un espacio donde se recibe, guarda y despacha mercancía",
-        "Solo un muelle para la carga y descarga de camiones"
+        "Un muelle donde se carga y descarga mercancía"
       ],
       "respuesta": 2,
       "explicacion": "Cumple funciones de regulación de flujos, protección y servicio.",
@@ -153,9 +153,9 @@
       "enunciado": "¿Qué son los servicios de valor añadido en un almacén?",
       "opciones": [
         "Etiquetado, kitting, embalaje o personalización",
-        "Solo guardar la mercancía hasta que se venda",
-        "Solo transportar la mercancía hasta el cliente final",
-        "Solo cobrar las facturas a los clientes del depositante"
+        "Recepción, ubicación y custodia de la mercancía",
+        "Transporte de largo recorrido hasta el cliente",
+        "Gestión del cobro de las facturas del cliente"
       ],
       "respuesta": 0,
       "explicacion": "Diferencian al operador logístico.",
@@ -188,10 +188,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Dónde se sitúa habitualmente el almacén dentro de la empresa industrial?",
       "opciones": [
-        "Siempre dentro del departamento de marketing de la empresa",
-        "Siempre dentro del departamento de contabilidad",
+        "Entre marketing y el servicio de atención al cliente",
+        "Antes de compras, como paso previo al pedido",
         "Entre la producción y la distribución",
-        "Siempre dentro del departamento de recursos humanos"
+        "Dentro de contabilidad, junto a la tesorería"
       ],
       "respuesta": 2,
       "explicacion": "La ubicación de la función logística varía según el tamaño de la empresa.",
@@ -206,9 +206,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué actividades logísticas realiza una empresa de distribución comercial?",
       "opciones": [
-        "Solo fabricación de los productos que se venden",
-        "Solo investigación y desarrollo de nuevos productos",
-        "Solo exportación de los productos a otros países",
+        "Fabricación, almacenamiento, picking y entrega",
+        "Aprovisionamiento, I+D, almacenamiento y entrega",
+        "Aprovisionamiento, almacenamiento y fabricación",
         "Aprovisionamiento, almacenamiento, picking y entrega"
       ],
       "respuesta": 3,
@@ -242,10 +242,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué ventajas aporta externalizar el almacén?",
       "opciones": [
-        "Pérdida total de control sobre las existencias",
+        "Más control directo y menos costes variables",
         "Flexibilidad, menos inversión y tecnología especializada",
-        "Aumento de los costes fijos de la empresa siempre",
-        "Ninguna ventaja frente a gestionar el almacén en propiedad"
+        "Menos costes fijos, pero más inversión propia",
+        "Tecnología propia y plantilla más estable"
       ],
       "respuesta": 1,
       "explicacion": "A cambio, se pierde parte del control directo.",

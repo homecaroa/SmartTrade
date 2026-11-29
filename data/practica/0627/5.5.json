@@ -206,9 +206,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué requisito general tienen los regímenes especiales aduaneros (salvo el tránsito)?",
       "opciones": [
-        "No requieren autorización, basta una comunicación a la aduana",
-        "Solo una comunicación previa al banco que emite la garantía",
-        "Solo el pago de una tasa por cada operación que se realice",
+        "Basta una comunicación previa a la aduana",
+        "Una comunicación previa al banco que da la garantía",
+        "El pago de una tasa por cada operación",
         "Requieren autorización de las autoridades aduaneras"
       ],
       "respuesta": 3,
@@ -260,10 +260,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué documentos suelen exigirse para solicitar un régimen económico aduanero?",
       "opciones": [
-        "Solo el pasaporte del representante legal de la empresa",
-        "Solo la factura comercial de la operación que se pretende realizar",
+        "Pasaporte del representante legal y factura comercial de la operación prevista",
+        "Factura comercial y certificado de origen",
         "Solicitud, justificación económica, garantía y documentos del régimen",
-        "Solo el certificado de origen de la mercancía que se importa"
+        "Solicitud y garantía, sin justificación económica"
       ],
       "respuesta": 2,
       "explicacion": "El procedimiento y plazos dependen del régimen.",

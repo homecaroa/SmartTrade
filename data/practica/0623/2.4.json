@@ -98,10 +98,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Quién está legitimado para solicitar la declaración de concurso?",
       "opciones": [
-        "Solo el juez, de oficio y sin petición previa",
+        "El juez, de oficio, sin petición previa",
         "El deudor y cualquiera de sus acreedores",
-        "Solo el deudor, que es quien conoce su situación",
-        "Solo Hacienda, como principal acreedor del Estado"
+        "El deudor, pero no los acreedores",
+        "Hacienda y la Seguridad Social, únicamente"
       ],
       "respuesta": 1,
       "explicacion": "Art. 3.1 TRLC. En una persona jurídica, decide presentar la solicitud el órgano de administración o de liquidación.",
@@ -153,9 +153,9 @@
       "enunciado": "¿Existen hoy en la legislación española la «suspensión de pagos» y la «quiebra»?",
       "opciones": [
         "No, se unificaron en el concurso de acreedores",
-        "Sí, ambos procedimientos siguen vigentes",
-        "Solo sigue vigente la quiebra de los comerciantes",
-        "Solo sigue vigente la suspensión de pagos"
+        "Sí, siguen vigentes los dos procedimientos",
+        "Sí, la quiebra para comerciantes y la suspensión para sociedades",
+        "No, se sustituyeron por el embargo administrativo"
       ],
       "respuesta": 0,
       "explicacion": "El currículo las menciona por razones históricas; la Ley 22/2003 (en vigor desde 2004) las sustituyó por el concurso. Por eso conviene saber ambos nombres.",
@@ -170,10 +170,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuáles son las fases habituales del concurso?",
       "opciones": [
-        "Solo la fase de liquidación de los bienes",
+        "Fase común, embargo y subasta",
         "Fase común, convenio o liquidación y calificación",
-        "Solo la fase de convenio con los acreedores",
-        "Solo la sección de calificación del concurso"
+        "Convenio, calificación y suspensión de pagos",
+        "Fase común y liquidación, sin calificación"
       ],
       "respuesta": 1,
       "explicacion": "El TRLC estructura el concurso en una fase común, la de convenio o de liquidación, y la calificación (que valora si fue fortuito o culpable).",
@@ -314,10 +314,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué responsabilidad tiene un empresario individual en un concurso?",
       "opciones": [
-        "Solo con el capital que aportó a la actividad",
+        "Con el capital que aportó a la actividad",
         "Con todo su patrimonio, salvo exoneración",
-        "Con ninguno, porque responde la empresa",
-        "Solo con el local donde ejerce la actividad"
+        "Con los bienes afectos a la actividad",
+        "Con su patrimonio, excepto la vivienda en todo caso"
       ],
       "respuesta": 1,
       "explicacion": "Por eso es relevante la «segunda oportunidad» para autónomos de buena fe.",

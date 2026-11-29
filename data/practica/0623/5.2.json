@@ -63,9 +63,9 @@
       "enunciado": "¿Están exentas de IVA las exportaciones de bienes fuera de la Comunidad?",
       "opciones": [
         "Sí, con los requisitos reglamentarios",
-        "No, la exportación tributa siempre al 21 %",
-        "Solo si el comprador es una empresa",
-        "Solo si la mercancía sale por vía marítima"
+        "No: tributan al tipo general del 21 %",
+        "Sí, cuando el comprador es una empresa",
+        "Sí, cuando la mercancía sale por vía marítima"
       ],
       "respuesta": 0,
       "explicacion": "Art. 21 Ley 37/1992.",
@@ -80,10 +80,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Está exenta de IVA la entrega intracomunitaria a un empresario con NIF-IVA de otro Estado miembro?",
       "opciones": [
-        "No, porque la entrega tributa en origen",
+        "No: la entrega tributa en origen",
         "Sí, con NIF-IVA válido y declaración recapitulativa",
-        "Solo si el comprador es un particular",
-        "Solo si el Incoterm pactado es CIF"
+        "Sí, cuando el comprador es un particular",
+        "Sí, cuando el Incoterm pactado es CIF"
       ],
       "respuesta": 1,
       "explicacion": "Art. 25 Ley 37/1992.",
@@ -135,9 +135,9 @@
       "enunciado": "¿Cómo se calcula la base imponible del IVA en las importaciones?",
       "opciones": [
         "Valor en aduana más derechos y gastos hasta el primer destino",
-        "Solo el valor en aduana, sin otros conceptos",
-        "Solo el precio que figura en la factura",
-        "Solo el flete hasta la frontera de la UE"
+        "El valor en aduana, sin derechos ni gastos",
+        "El precio de factura más el IVA de origen",
+        "El valor en aduana menos los derechos"
       ],
       "respuesta": 0,
       "explicacion": "Art. 83 Ley 37/1992.",
@@ -152,10 +152,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué impuestos gravan los servicios de transporte?",
       "opciones": [
-        "Solo el IRPF de los trabajadores",
+        "El IVA, el IRPF de los clientes y el IBI",
         "El IVA, los hidrocarburos y los peajes",
-        "Solo el IBI de las instalaciones",
-        "Ningún impuesto específico"
+        "El impuesto sobre el valor del transporte",
+        "Solo el IVA, sin impuestos especiales"
       ],
       "respuesta": 1,
       "explicacion": "Se estudian con la fiscalidad del transporte.",
@@ -170,10 +170,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuándo está exenta la prestación de servicios de transporte internacional de mercancías?",
       "opciones": [
-        "Nunca, porque el transporte internacional siempre tributa",
-        "Siempre, sea cual sea la operación realizada",
+        "No está exenta: el transporte internacional tributa",
+        "Está exenta en todos los casos, sin requisitos",
         "Depende de la operación y de los arts. 21, 22 y 64",
-        "Solo si el transporte se hace por carretera"
+        "Está exenta cuando el transporte es por carretera"
       ],
       "respuesta": 2,
       "explicacion": "Debe analizarse cada caso.",

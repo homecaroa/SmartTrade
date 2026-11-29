@@ -224,10 +224,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué criterio influye al elegir un equipo de manutención?",
       "opciones": [
-        "Solo el color de la máquina y su aspecto exterior",
+        "Carga, altura y color, sin mirar la frecuencia",
         "Carga, altura, pasillo, frecuencia y coste",
-        "Solo la marca del fabricante del equipo",
-        "Solo el tamaño de la empresa que lo adquiere"
+        "Marca, precio y tamaño de la empresa compradora",
+        "Pasillo y frecuencia, sin tener en cuenta la carga"
       ],
       "respuesta": 1,
       "explicacion": "La elección condiciona el diseño del almacén.",
@@ -242,10 +242,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué ventaja tienen los pasillos estrechos?",
       "opciones": [
-        "Reducen siempre la seguridad de los operarios",
-        "Encarecen siempre la estantería por palé almacenado",
+        "Aprovechan superficie con carretillas convencionales",
+        "Facilitan cruzarse a dos carretillas a la vez",
         "Aprovechan superficie, pero exigen carretillas especiales",
-        "Disminuyen la capacidad total de almacenamiento"
+        "Reducen el coste de los equipos de manutención"
       ],
       "respuesta": 2,
       "explicacion": "Es una solución de alta densidad.",

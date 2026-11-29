@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuándo es aceptable un proyecto según el VAN?",
       "opciones": [
-        "Cuando el VAN es negativo para la empresa",
-        "Siempre, sea cual sea el resultado del VAN",
+        "Cuando el VAN es negativo",
+        "Cuando el VAN es menor que la inversión",
         "Cuando el VAN es positivo o cero",
-        "Nunca, porque el VAN no es un criterio"
+        "Cuando la TIR es menor que el coste del capital"
       ],
       "respuesta": 2,
       "explicacion": "Un VAN > 0 aumenta el valor de la empresa.",

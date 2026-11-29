@@ -134,10 +134,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué datos pueden mantenerse en una base de datos de proveedores?",
       "opciones": [
-        "Solo el nombre comercial del proveedor",
+        "Datos fiscales y contacto, sin condiciones de pago",
         "Datos fiscales, contacto, pago y plazos",
-        "Solo el teléfono de contacto del proveedor",
-        "Ningún dato, porque se consulta en cada compra"
+        "Contacto, precios de venta y clientes",
+        "Nombre comercial y teléfono únicamente"
       ],
       "respuesta": 1,
       "explicacion": "Es el fichero maestro de proveedores.",

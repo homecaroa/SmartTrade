@@ -8,10 +8,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué información debe incluir el documento de transporte ADR para cada materia peligrosa?",
       "opciones": [
-        "Solo el peso y el precio de la mercancía",
-        "Solo el nombre del conductor del vehículo",
+        "Peso, valor y precio de la mercancía",
+        "Clase y peso, sin número ONU",
         "Número ONU, designación, clase y grupo de embalaje",
-        "Únicamente el número de bultos transportados"
+        "Número ONU y peso, sin clase ni grupo"
       ],
       "respuesta": 2,
       "explicacion": "5.4.1.1.1 a)-d); además cantidad, número y descripción de bultos y datos del expedidor y destinatario.",
@@ -170,9 +170,9 @@
       "tipo": "opcion_unica",
       "enunciado": "Para transportar animales vivos por carretera, ¿qué debe acompañar a los animales según el Reglamento (CE) n.º 1/2005?",
       "opciones": [
-        "Solo una factura de la mercancía",
-        "Nada, si el transporte se realiza en el mismo país",
-        "Solo una póliza de seguro de los animales",
+        "La factura y una póliza de seguro de los animales",
+        "El certificado sanitario, solo si se cruza una frontera",
+        "Una carta de porte CMR con la raza de los animales",
         "Cuaderno de a bordo y documentación sanitaria"
       ],
       "respuesta": 3,
@@ -333,9 +333,9 @@
       "enunciado": "¿Por qué es importante archivar con un sistema de clasificación la documentación de transporte?",
       "opciones": [
         "Localizarlos en reclamaciones y auditorías",
-        "Guardarlos sin ningún orden en cajas",
-        "Porque el archivo no tiene ninguna utilidad",
-        "Evitar que se emitan las facturas"
+        "Para poder destruirlos al cerrar el ejercicio",
+        "Para emitir las facturas a final de mes",
+        "Para cumplir la normativa de protección de datos"
       ],
       "respuesta": 0,
       "explicacion": "Los plazos de prescripción obligan a conservar las pruebas (por ejemplo, un año en el transporte terrestre).",

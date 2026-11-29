@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué componentes tiene la cuota (anualidad) de un préstamo?",
       "opciones": [
-        "Solo los intereses devengados en el periodo",
+        "Los intereses y las comisiones del periodo",
         "Los intereses del periodo y el capital amortizado",
-        "Solo el capital que se devuelve en cada cuota",
-        "El IVA y los gastos de la notaría y del registro"
+        "El capital amortizado y el IVA del préstamo",
+        "El capital pendiente y los gastos de notaría"
       ],
       "respuesta": 1,
       "explicacion": "Anualidad = interés + cuota de amortización.",
@@ -332,10 +332,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué garantías puede exigir el banco para conceder un préstamo?",
       "opciones": [
-        "Ninguna garantía en ningún tipo de préstamo",
-        "Solo el DNI de los socios de la empresa",
+        "Reales, como el aval; personales, como la hipoteca",
+        "Solo personales, como la firma de los socios",
         "Reales, como hipoteca o prenda, o personales como el aval",
-        "Solo el IVA que se repercute en las ventas"
+        "Reales, como la hipoteca, pero no el aval"
       ],
       "respuesta": 2,
       "explicacion": "El RA3.c pide analizar procedimiento, requisitos, garantías y documentación.",
@@ -369,9 +369,9 @@
       "enunciado": "¿Qué documentación suele exigir un banco a una empresa para un préstamo?",
       "opciones": [
         "Cuentas anuales, impuestos, plan de inversión y datos de socios",
-        "Solo el nombre de la empresa y su dirección",
-        "Solo un certificado de nacimiento del administrador",
-        "Ninguna documentación, porque basta la solicitud"
+        "Datos de los socios, sin cuentas ni impuestos",
+        "Cuentas anuales, sin plan de inversión",
+        "Plan de inversión, sin cuentas anuales"
       ],
       "respuesta": 0,
       "explicacion": "Sirve para evaluar la solvencia y viabilidad.",

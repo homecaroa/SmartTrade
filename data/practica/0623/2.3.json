@@ -98,10 +98,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué deben recoger los estatutos de una sociedad de capital?",
       "opciones": [
-        "Solo el domicilio social de la empresa",
+        "Denominación, socios, domicilio y beneficios",
         "Denominación, objeto, domicilio y capital",
-        "Solo el nombre y apellidos de los socios",
-        "Solo el objeto social de la sociedad"
+        "Objeto, capital, plantilla y domicilio",
+        "Denominación, objeto y socios, sin el capital"
       ],
       "respuesta": 1,
       "explicacion": "Art. 23 LSC.",
@@ -225,9 +225,9 @@
       "enunciado": "¿Qué autorización administrativa necesita una empresa de transporte público de mercancías por carretera en España?",
       "opciones": [
         "Una autorización de transporte público",
-        "Ninguna, porque la actividad no está regulada",
-        "Solo la licencia municipal de apertura",
-        "Solo el modelo 303 de declaración del IVA"
+        "La licencia comunitaria, en cualquier caso",
+        "La autorización de operador de transporte",
+        "La licencia municipal de actividad, sin más"
       ],
       "respuesta": 0,
       "explicacion": "Ver LOTT y los Reglamentos 1071/2009 y 1072/2009 (módulo 0622).",
@@ -297,9 +297,9 @@
       "enunciado": "¿Qué obligaciones laborales tiene el empresario con sus trabajadores?",
       "opciones": [
         "Contrato, alta, salario, jornada y prevención",
-        "Solo pagar el salario mínimo interprofesional",
-        "Ninguna obligación si la plantilla es pequeña",
-        "Solo las que decida libremente el empresario"
+        "Contrato, salario y jornada, sin prevención",
+        "Alta, salario y prevención, sin contrato escrito",
+        "Salario y jornada, sin alta en la Seguridad Social"
       ],
       "respuesta": 0,
       "explicacion": "Se recogen en el Estatuto de los Trabajadores, los convenios y la normativa de prevención.",
@@ -314,10 +314,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué representación tienen los trabajadores en la empresa?",
       "opciones": [
-        "Un único gerente designado por la dirección",
+        "Delegados de prevención nombrados por la empresa",
         "Delegados de personal, comité y sindicatos",
-        "Solo el sindicato nacional de su sector",
-        "Ninguna representación en la empresa"
+        "Un consejo de trabajadores designado por la dirección",
+        "Comité de empresa, sin delegados ni sindicatos"
       ],
       "respuesta": 1,
       "explicacion": "El Estatuto de los Trabajadores prevé delegados de personal en empresas de 10 a 49 trabajadores y comité de empresa desde 50.",

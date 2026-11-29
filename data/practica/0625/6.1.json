@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué actividades abarca la logística inversa?",
       "opciones": [
-        "Solo ventas y atención posventa al cliente",
+        "Ventas, posventa, reparación y reciclaje",
         "Devoluciones, reparación, reciclaje y reutilización",
-        "Solo compras de materias primas a proveedores",
-        "Solo transporte de mercancías entre almacenes"
+        "Compras, devoluciones, transporte y almacenaje",
+        "Devoluciones, aprovisionamiento y producción"
       ],
       "respuesta": 1,
       "explicacion": "Cada actividad tiene su propio flujo.",
@@ -44,10 +44,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Por qué se producen las devoluciones de clientes?",
       "opciones": [
-        "Solo por el precio del producto en la tienda",
-        "Solo por la marca del producto que se compra",
+        "Por el precio, la marca o la publicidad del producto",
+        "Por cambios en el IVA o en el tipo de cambio",
         "Error de pedido, defecto, daños o desistimiento",
-        "Nunca se producen, porque el cliente siempre acepta"
+        "Por la estacionalidad de la demanda del producto"
       ],
       "respuesta": 2,
       "explicacion": "El comercio electrónico las aumenta.",
@@ -81,9 +81,9 @@
       "enunciado": "¿Qué se hace con una mercancía devuelta en buen estado?",
       "opciones": [
         "Se inspecciona y, si es vendible, vuelve al stock",
-        "Se destruye siempre para evitar su reventa",
-        "Se vende como nueva sin ninguna revisión previa",
-        "Se envía a otro país sin pasar por el almacén"
+        "Se destruye para evitar reclamaciones",
+        "Vuelve al stock sin ninguna revisión previa",
+        "Se vende como reacondicionado por precaución"
       ],
       "respuesta": 0,
       "explicacion": "Es la opción más rentable.",
@@ -170,10 +170,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué normativa aplica al tratamiento de residuos de envases?",
       "opciones": [
-        "Solo el CMR, que regula el transporte por carretera",
+        "El CMR, que regula el transporte de los envases",
         "La normativa de envases, con responsabilidad del productor",
-        "Solo la LOTT, que regula las actividades de transporte",
-        "Solo el Código Civil, en materia de depósito"
+        "La LOTT, como actividad auxiliar del transporte",
+        "El Código Civil, en las normas del depósito"
       ],
       "respuesta": 1,
       "explicacion": "Los productores deben hacerse cargo de los residuos de sus envases.",

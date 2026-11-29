@@ -44,10 +44,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuál es la diferencia principal entre leasing y renting?",
       "opciones": [
-        "El renting incluye la opción de compra y el leasing, no",
-        "No hay diferencia entre ambos contratos",
+        "El renting tiene opción de compra; el leasing, servicios",
+        "El leasing incluye mantenimiento; el renting, no",
         "El leasing tiene opción de compra; el renting, servicios",
-        "El leasing no tiene cuotas periódicas"
+        "El leasing es a corto plazo; el renting, a largo"
       ],
       "respuesta": 2,
       "explicacion": "Contablemente, el leasing se trata como financiero y el renting como un gasto operativo.",
@@ -62,9 +62,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué incluye normalmente la cuota de un renting de vehículos?",
       "opciones": [
-        "Solo el uso del vehículo sin ningún servicio",
-        "Solo el seguro obligatorio del vehículo",
-        "Solo el combustible que consume el vehículo",
+        "Uso y opción de compra al final del contrato",
+        "Uso y combustible, sin mantenimiento",
+        "Uso y seguro, sin mantenimiento ni asistencia",
         "Uso, mantenimiento, seguro y asistencia"
       ],
       "respuesta": 3,

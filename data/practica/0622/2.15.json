@@ -8,10 +8,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Según el currículo del módulo, ¿qué debe valorarse para seleccionar la ruta adecuada?",
       "opciones": [
-        "Solo la distancia en kilómetros entre origen y destino",
-        "Solo el precio del flete que ofrece cada transportista",
+        "Distancia, precio del flete y preferencia del cliente",
+        "Modo de transporte, flete y tiempo de carga",
         "Rutas, puntos de intercambio, producto, destino y contrato",
-        "Solo el modo de transporte que prefiera el cliente"
+        "Producto y destino, sin tener en cuenta el contrato"
       ],
       "respuesta": 2,
       "explicacion": "El criterio RA2.d pide valorar las rutas disponibles, los puntos de intercambio óptimos, las características del producto, el destino y las condiciones del contrato. El RA2.e añade analizar todos los componentes de coste, los plazos de recogida y entrega y los riesgos. Es una decisión multicriterio, no solo de precio o de distancia.",
@@ -27,9 +27,9 @@
       "enunciado": "¿En qué consiste el método de ponderación para comparar rutas alternativas?",
       "opciones": [
         "Dar peso a cada criterio, puntuar cada ruta y sumar",
-        "Elegir siempre la ruta más barata de las disponibles",
-        "Sortear la ruta entre las distintas alternativas posibles",
-        "Elegir siempre la ruta que tenga un mayor número de escalas"
+        "Elegir la ruta más barata y desempatar por plazo",
+        "Puntuar cada ruta por igual en todos los criterios",
+        "Elegir la ruta con menos escalas y transbordos"
       ],
       "respuesta": 0,
       "explicacion": "Es una técnica de decisión multicriterio: se fijan pesos que reflejan la importancia de cada criterio (suman 100 %), se puntúa cada ruta y se calcula la suma ponderada. La mejor puntuación indica la alternativa preferible, aunque conviene comprobar las restricciones obligatorias (por ejemplo, un plazo máximo), que no siempre se recogen en la puntuación.",
@@ -44,9 +44,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Por qué la ruta más corta en kilómetros no siempre es la óptima?",
       "opciones": [
-        "El número de kilómetros no influye nunca en el coste total",
-        "Las rutas más cortas son siempre las más peligrosas",
-        "Los kilómetros solo tienen importancia en el transporte aéreo",
+        "Porque los kilómetros no influyen en el coste total",
+        "Porque las rutas cortas pagan más peajes y tasas",
+        "Porque solo importa el número de transbordos",
         "Influyen también plazo, coste total, restricciones y fiabilidad"
       ],
       "respuesta": 3,
@@ -153,9 +153,9 @@
       "enunciado": "Al evaluar una alternativa de ruta con transbordo frente a otra directa, ¿qué ventaja e inconveniente típicos presenta el transbordo?",
       "opciones": [
         "Aprovecha un modo más barato, pero añade tiempo y riesgo",
-        "Reduce siempre el plazo y elimina por completo el riesgo",
-        "No tiene ningún coste adicional para la operación",
-        "Obliga a cambiar el contrato de compraventa internacional"
+        "Acorta el plazo, pero encarece el flete total",
+        "Reduce el riesgo, pero obliga a cambiar el Incoterm",
+        "Elimina trámites, pero exige un seguro especial"
       ],
       "respuesta": 0,
       "explicacion": "El transbordo permite combinar modos (tren o barco en el tramo largo), consolidar cargas y conectar redes, pero cada cambio de medio añade tiempo, costes de manipulación y probabilidad de daños o pérdidas. El RA2.f pide considerar las posibilidades de consolidación y de transbordo, junto con la fragilidad y peligrosidad de la mercancía.",
@@ -170,10 +170,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cómo se introduce la valoración medioambiental en la elección de la ruta?",
       "opciones": [
-        "No se puede valorar el impacto ambiental del transporte",
-        "Solo mediante el color de los vehículos que se utilizan",
+        "Eligiendo el modo de transporte más rápido",
+        "Comparando el número de kilómetros de cada ruta",
         "Comparar emisiones de CO₂ por tonelada-kilómetro",
-        "Eligiendo siempre el modo de transporte más rápido"
+        "Comparando el consumo del vehículo por hora"
       ],
       "respuesta": 2,
       "explicacion": "El RA2.i valora la apuesta por medios que contribuyan a políticas de conservación medioambientales: se comparan emisiones por tonelada-kilómetro (en general, menores en barco y tren que en camión y avión) y se puede incluir el cálculo de huella de carbono como criterio, además del coste y el plazo.",

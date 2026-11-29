@@ -9,9 +9,9 @@
       "enunciado": "Según la LOTT, ¿qué necesitan quienes pretendan intermediar en la contratación de transportes de mercancías por carretera (agencia de transporte, transitario, almacenista-distribuidor u operador logístico)?",
       "opciones": [
         "Una autorización de operador de transporte",
-        "Ninguna autorización, al ser una actividad plenamente libre",
-        "Solo estar inscritos en el Registro Mercantil de su provincia",
-        "Una licencia comunitaria de transporte de viajeros por carretera"
+        "La autorización de transporte público de mercancías",
+        "La inscripción en el Registro Mercantil, sin autorización",
+        "La licencia comunitaria de transporte"
       ],
       "respuesta": 0,
       "explicacion": "El art. 119.1 LOTT exige la autorización de operador de transporte a quienes intermedian en la contratación de transportes de mercancías por carretera, sea como agencia, transitario, almacenista-distribuidor, operador logístico u otra figura. Exceptúa a ciertos titulares de autorizaciones de transporte público y a las cooperativas de transportistas en los supuestos del precepto.",
@@ -134,9 +134,9 @@
       "tipo": "opcion_unica",
       "enunciado": "Según la Ley de Navegación Marítima, ¿responde el consignatario del buque ante los destinatarios de las indemnizaciones por daños o pérdidas de las mercancías?",
       "opciones": [
-        "Sí, siempre, solidariamente con el capitán del buque",
-        "Sí, aunque solo cuando el armador es de nacionalidad extranjera",
-        "Solo del retraso en la entrega, pero no de los daños",
+        "Sí, solidariamente con el capitán del buque",
+        "Sí, cuando el armador es extranjero",
+        "Sí, del retraso, pero no de los daños",
         "No ante los destinatarios, sí frente al armador por su culpa"
       ],
       "respuesta": 3,

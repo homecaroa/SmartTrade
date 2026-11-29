@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cómo debe formalizarse el contrato de seguro?",
       "opciones": [
-        "Basta con un acuerdo verbal sin ningún documento",
+        "Verbalmente, con confirmación por teléfono",
         "Por escrito; póliza o documento provisional",
-        "Solo es válido si se otorga ante notario",
-        "Solo es válido si se inscribe en el Registro Mercantil"
+        "En escritura pública ante notario",
+        "Con inscripción en el Registro Mercantil"
       ],
       "respuesta": 1,
       "explicacion": "El contrato y sus modificaciones se formalizan por escrito (art. 5).",
@@ -350,9 +350,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué cubre el seguro de transporte terrestre?",
       "opciones": [
-        "Solo la responsabilidad civil del transportista",
-        "Solo el retraso en la entrega de la mercancía",
-        "Solo el robo del vehículo que realiza el transporte",
+        "La responsabilidad civil del transportista",
+        "El retraso en la entrega de la mercancía",
+        "El robo del vehículo de transporte",
         "Daños materiales a mercancías o medio"
       ],
       "respuesta": 3,
@@ -386,10 +386,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Si un transporte combina varios medios y no puede determinarse dónde ocurrió el siniestro, ¿qué normas se aplican?",
       "opciones": [
-        "Siempre las del seguro aéreo",
+        "Las del seguro aéreo",
         "Las del terrestre, si es el tramo principal",
-        "Siempre las del seguro marítimo",
-        "Las propias del contrato con el transitario"
+        "Las del seguro marítimo",
+        "Las del tramo más largo en kilómetros"
       ],
       "respuesta": 1,
       "explicacion": "Art. 55. Si el tramo terrestre es accesorio de uno marítimo o aéreo, se aplican las del marítimo o aéreo a todo el transporte.",
@@ -404,10 +404,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué ley se aplica al seguro de los daños de la navegación marítima y qué rige en lo no previsto en ella?",
       "opciones": [
-        "Solo el Código Civil, sin ninguna ley especial",
-        "El Convenio CMR sobre transporte por carretera",
+        "La Ley de Contrato de Seguro; en lo no previsto, el Código Civil",
+        "El Convenio CMR y, en lo no previsto, los Incoterms",
         "La Ley 14/2014; en lo no previsto, la Ley de Contrato de Seguro",
-        "Solo los Incoterms de la Cámara de Comercio Internacional"
+        "La Ley 15/2009; en lo no previsto, la Ley 14/2014"
       ],
       "respuesta": 2,
       "explicacion": "Art. 406 de la Ley 14/2014.",

@@ -9,9 +9,9 @@
       "enunciado": "¿Qué es el coste de almacenamiento?",
       "opciones": [
         "Los gastos de mantener las mercancías almacenadas",
-        "Solo el alquiler de las instalaciones del almacén",
-        "Solo el precio de compra de las mercancías",
-        "Solo el transporte hasta el cliente final"
+        "El alquiler de las instalaciones del almacén",
+        "El precio de compra de las mercancías guardadas",
+        "El transporte de la mercancía hasta el cliente"
       ],
       "respuesta": 0,
       "explicacion": "Incluye costes fijos y variables.",
@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué partidas entran en el presupuesto del almacén?",
       "opciones": [
-        "Solo el personal fijo y las horas extraordinarias",
+        "Alquiler, personal, energía y compras de mercancía",
         "Alquiler, personal, energía, seguros y equipos",
-        "Solo la energía eléctrica que consume el almacén",
-        "Solo los impuestos locales que gravan la actividad"
+        "Personal, seguros, equipos y ventas del periodo",
+        "Alquiler, energía, equipos y beneficio esperado"
       ],
       "respuesta": 1,
       "explicacion": "El presupuesto estima los costes del periodo.",

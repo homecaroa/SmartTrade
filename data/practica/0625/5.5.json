@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué tipos de incidencias son frecuentes en la recepción?",
       "opciones": [
-        "Solo excesos de mercancía respecto al pedido",
-        "Solo daños en el embalaje de los bultos",
+        "Faltas, excesos y daños; las referencias, no",
+        "Errores de facturación y retrasos de cobro",
         "Faltas, excesos, daños y referencias erróneas",
-        "Ninguna, porque la recepción no genera incidencias"
+        "Excesos de mercancía y cambios de precio"
       ],
       "respuesta": 2,
       "explicacion": "Se anotan en el albarán y se comunican.",
@@ -44,9 +44,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué incidencias son frecuentes en la expedición?",
       "opciones": [
-        "Solo faltas de mercancía en el pedido servido",
-        "Ninguna, porque en la expedición no se producen errores",
-        "Solo errores en la factura del pedido servido",
+        "Errores de preparación y retrasos; daños, no",
+        "Errores de factura y de cobro al cliente",
+        "Faltas y daños; los retrasos no son incidencia",
         "Errores de preparación, faltas, daños y retrasos"
       ],
       "respuesta": 3,
@@ -63,9 +63,9 @@
       "enunciado": "¿Qué datos debe incluir el registro de una incidencia?",
       "opciones": [
         "Fecha, tipo, referencia, cantidad y causa",
-        "Solo la fecha en que se detectó la incidencia",
-        "Solo la referencia del artículo afectado",
-        "Solo el responsable que atendió la incidencia"
+        "Fecha, responsable y firma, sin causa",
+        "Referencia y cantidad, sin fecha ni causa",
+        "Fecha y tipo, sin referencia del artículo"
       ],
       "respuesta": 0,
       "explicacion": "Permite analizar y mejorar.",
@@ -80,10 +80,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué es el ciclo del pedido del cliente?",
       "opciones": [
-        "Solo la preparación de los pedidos en el almacén",
+        "De la preparación del pedido a su transporte",
         "Del pedido del cliente a su entrega y facturación",
-        "Solo el transporte hasta el domicilio del cliente",
-        "Solo la facturación del pedido servido"
+        "Del transporte del pedido a su entrega",
+        "De la facturación del pedido a su cobro"
       ],
       "respuesta": 1,
       "explicacion": "Incluye recepción, validación, picking, expedición y entrega.",
@@ -98,10 +98,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué fases tiene el ciclo del pedido?",
       "opciones": [
-        "Solo la expedición de los pedidos a los clientes",
-        "Solo el cobro de las facturas a los clientes",
+        "Recepción, producción, entrega y cobro",
+        "Stock, preparación, transporte y garantía",
         "Recepción, stock, preparación, entrega y facturación",
-        "Solo la producción de los artículos pedidos"
+        "Recepción, compra, fabricación y entrega"
       ],
       "respuesta": 2,
       "explicacion": "El tiempo total es el plazo de entrega.",
@@ -207,9 +207,9 @@
       "enunciado": "¿Qué datos se mantienen en el fichero maestro de artículos?",
       "opciones": [
         "Código, descripción, EAN, proveedor y ubicación",
-        "Solo el precio de venta de cada artículo",
-        "Solo el nombre comercial de cada artículo",
-        "Solo el proveedor que suministra cada artículo"
+        "Código, precio de venta y nombre comercial",
+        "Proveedor, cliente y precio de cada venta",
+        "EAN, ubicación y stock de cada cliente"
       ],
       "respuesta": 0,
       "explicacion": "Es la base del sistema de gestión.",

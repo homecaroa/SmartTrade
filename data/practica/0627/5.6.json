@@ -98,9 +98,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué está sujeto a vigilancia aduanera cuando va a salir de la Unión?",
       "opciones": [
-        "Solo las mercancías peligrosas y las de uso militar",
-        "Solo las de gran valor declarado a efectos del seguro",
-        "Ninguna, porque la vigilancia se limita a las entradas",
+        "Las mercancías peligrosas y las de uso militar",
+        "Las de gran valor declarado a efectos del seguro",
+        "Las que salieron con régimen suspensivo, no las demás",
         "Las que van a salir del territorio aduanero de la Unión"
       ],
       "respuesta": 3,
@@ -117,9 +117,9 @@
       "enunciado": "¿Qué trámites implica la exportación definitiva en la salida de la UE?",
       "opciones": [
         "Declaración, control, levante, salida y confirmación de salida",
-        "Solo la factura comercial y el albarán de entrega al transportista",
-        "Solo la contratación del seguro y el pago del flete convenido",
-        "Solo la carta de porte firmada por el transportista y el cargador"
+        "Factura comercial y albarán al transportista",
+        "Seguro y pago del flete convenido",
+        "Carta de porte firmada por el transportista y el cargador, y factura comercial"
       ],
       "respuesta": 0,
       "explicacion": "Art. 267 CAU: se sujeta, según proceda, a devolución de derechos, restituciones, etc.",

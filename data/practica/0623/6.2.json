@@ -116,9 +116,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué es el método de partida doble?",
       "opciones": [
-        "Cada operación se anota dos veces en una misma cuenta",
-        "Solo se anota el debe de cada operación",
-        "Solo se anota el haber de cada operación",
+        "Cada operación se anota dos veces en la misma cuenta",
+        "Cada operación se anota en el debe y luego en el mayor",
+        "Cada cuenta tiene dos saldos que se compensan",
         "Cada operación afecta a dos cuentas como mínimo"
       ],
       "respuesta": 3,

@@ -15,6 +15,12 @@ const media = (a) => a.reduce((s, x) => s + x, 0) / a.length;
 const MAX_CORRECTA_MAS_LARGA = 0.40;
 const MAX_RATIO_MEDIO = 1.6;
 const SIMILITUD_DUPLICADO = 0.95;
+// Distractores absolutos (29/11/2026): si dos o más opciones incorrectas son absolutas («solo…», «nunca…», «siempre…»,
+// «ninguna…») y la correcta no lo es, se acierta descartando lo absoluto sin saber la materia. Medido ese día: 13 % de
+// las preguntas en 0622 y 0623, 19 % en 0625 y 9 % en 0627. Tras reescribir sus distractores, 0 % en los cuatro. El 3 %
+// es una decisión documentada, no estimada: deja margen para algún caso en que la restricción ES el error típico.
+const MAX_ABSOLUTOS = 0.03;
+const ABSOLUTO = /^(solo|sólo|nunca|ninguna?|nada|no hay|siempre|todos? |cualquier)|\b(sin ning[uú]n[ao]?|nunca|siempre|en ning[uú]n caso|no (genera|tiene|necesita|requiere|existe)|ninguna diferencia)\b/i;
 
 const palabras = (s) => new Set((s.toLowerCase().match(/[a-záéíóúñü0-9]+/g) || []));
 const jaccard = (a, b) => { let i = 0; for (const x of a) if (b.has(x)) i++; return i / (a.size + b.size - i); };
@@ -48,6 +54,12 @@ for (const mod of catalogo.modulos) {
   if (rm > MAX_RATIO_MEDIO) ko(`${mod.codigo}: la correcta mide de media ${rm.toFixed(2)}× los distractores (umbral ${MAX_RATIO_MEDIO}×)`);
   const peores = Object.entries(porTest).filter(([, v]) => v.n >= 10 && v.larga / v.n > 0.6).map(([k, v]) => `${k} ${Math.round(100 * v.larga / v.n)} %`);
   if (peores.length) aviso(`${mod.codigo}: tests con la correcta más larga en más del 60 %: ${peores.join(', ')}`);
+
+  // 1 bis. Distractores absolutos que delatan la respuesta.
+  const delatoras = qs.filter(({ q }) => !ABSOLUTO.test(q.opciones[q.respuesta].trim()) && q.opciones.filter((o, i) => i !== q.respuesta && ABSOLUTO.test(o.trim())).length >= 2);
+  const pctAbs = delatoras.length / qs.length;
+  if (pctAbs > MAX_ABSOLUTOS) ko(`${mod.codigo}: ${delatoras.length} preguntas (${Math.round(pctAbs * 100)} %) se aciertan descartando distractores absolutos («solo», «nunca», «siempre»…); umbral ${MAX_ABSOLUTOS * 100} %. Ej.: ${delatoras.slice(0, 3).map(({ q }) => q.id).join(', ')}`);
+  else if (delatoras.length) aviso(`${mod.codigo}: con distractores absolutos: ${delatoras.map(({ q }) => q.id).join(', ')}`);
 
   // 2. Duplicados casi literales dentro del módulo.
   const W = qs.map(({ q }) => palabras(q.enunciado));

@@ -225,8 +225,8 @@
       "enunciado": "En teoría contable, ¿cuál debe ser el saldo total de la balanza de pagos?",
       "opciones": [
         "Cero",
-        "Siempre positivo",
-        "Siempre negativo",
+        "Positivo si hay superávit comercial",
+        "Igual al saldo por cuenta corriente",
         "Igual al saldo comercial"
       ],
       "respuesta": 0,

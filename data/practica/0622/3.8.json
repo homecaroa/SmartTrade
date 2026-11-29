@@ -8,10 +8,10 @@
       "tipo": "opcion_unica",
       "enunciado": "En una tarifa marítima de carga general expresada como «W/M», ¿cómo se calcula el flete?",
       "opciones": [
-        "Siempre por peso, expresado en toneladas",
+        "Por peso, en toneladas métricas",
         "Por peso o volumen, aplicando el mayor",
-        "Siempre por volumen, expresado en metros cúbicos",
-        "Por la distancia recorrida, expresada en millas"
+        "Por volumen, en metros cúbicos",
+        "Por peso o volumen, aplicando el menor"
       ],
       "respuesta": 1,
       "explicacion": "«W/M» (weight or measurement) indica que el flete se factura por la unidad que resulte mayor: tonelada de peso o metro cúbico de volumen (con la equivalencia habitual 1 t = 1 m³). Es la misma lógica que el peso tarifario en aéreo (el mayor entre peso real y volumétrico). El art. 233 LNM prevé que, si el flete se calcula por peso o volumen, se haga según el declarado en el conocimiento de embarque, salvo fraude o error.",

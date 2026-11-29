@@ -80,10 +80,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué debe permitir la anchura de las vías por las que circulan medios de transporte y peatones?",
       "opciones": [
-        "Solo el paso de los vehículos de carga del almacén",
+        "El paso de vehículos; los peatones usan otras vías",
         "El paso de ambos a la vez con separación suficiente",
-        "Solo el paso de los peatones y del personal de oficina",
-        "Nada especial, porque la anchura no está regulada"
+        "El paso por turnos, nunca de ambos a la vez",
+        "La anchura de un vehículo más un metro libre"
       ],
       "respuesta": 1,
       "explicacion": "Anexo I.5.4.º.",
@@ -98,10 +98,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué debe garantizar el empresario respecto a la formación en prevención?",
       "opciones": [
-        "Solo una charla anual de carácter general",
-        "Solo formación para el personal directivo",
+        "Formación al contratar, sin repetir al cambiar de puesto",
+        "Formación teórica anual, sin parte práctica",
         "Formación teórica y práctica al contratar y cambiar funciones",
-        "Ninguna formación si el trabajador ya tiene experiencia"
+        "Formación solo a quien no tenga experiencia previa"
       ],
       "respuesta": 2,
       "explicacion": "Art. 19 Ley 31/1995.",
@@ -116,9 +116,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué debe analizar el empresario respecto a las emergencias?",
       "opciones": [
-        "Nada, porque las emergencias las gestionan los bomberos",
-        "Solo la contratación de un seguro de incendios",
-        "Solo el aviso a la policía en caso de siniestro",
+        "Contratar un seguro de incendios y avisar a bomberos",
+        "Designar personal, sin analizar las emergencias",
+        "Delegar el análisis en el servicio de bomberos",
         "Analizar emergencias y designar personal"
       ],
       "respuesta": 3,
@@ -135,9 +135,9 @@
       "enunciado": "¿Es obligatoria la vigilancia de la salud para el trabajador?",
       "opciones": [
         "Voluntaria, salvo excepciones, con consentimiento",
-        "Es siempre obligatoria para todos los trabajadores",
-        "Nunca se realiza en el ámbito del almacén",
-        "Solo se ofrece al personal directivo de la empresa"
+        "Obligatoria para todos, sin consentimiento",
+        "Voluntaria, y la empresa no puede ofrecerla",
+        "Obligatoria solo para el personal de oficinas"
       ],
       "respuesta": 0,
       "explicacion": "Art. 22 Ley 31/1995.",
@@ -188,9 +188,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué debe incluir la información sobre equipos de trabajo, según el RD 1215/1997?",
       "opciones": [
-        "Solo el precio de adquisición del equipo de trabajo",
-        "Solo la marca y el modelo del fabricante",
-        "Nada, porque la información la da el fabricante en exclusiva",
+        "Precio, garantía y servicio técnico del equipo",
+        "Marca, modelo y fecha de compra del equipo",
+        "Uso correcto, sin incluir situaciones anormales",
         "Uso correcto, situaciones anormales y experiencia"
       ],
       "respuesta": 3,
@@ -207,9 +207,9 @@
       "enunciado": "¿Qué exige el RD 1215/1997 a las carretillas elevadoras ocupadas por trabajadores para limitar el riesgo de vuelco?",
       "opciones": [
         "Cabina, estructura antivuelco o retención del operador",
-        "Nada especial, porque no existe riesgo de vuelco",
-        "Solo un claxon que avise de su presencia a los peatones",
-        "Solo un cinturón de tela sin estructura de protección"
+        "Un claxon y luces que avisen a los peatones",
+        "Un cinturón de tela, sin estructura antivuelco",
+        "Una velocidad máxima, sin ninguna protección"
       ],
       "respuesta": 0,
       "explicacion": "Anexo I, 2.1.e RD 1215/1997.",
@@ -224,10 +224,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué EPI son habituales en un almacén?",
       "opciones": [
-        "Solo gafas de sol para el trabajo en el muelle",
+        "Calzado de seguridad, gafas de sol y bufanda",
         "Calzado de seguridad, guantes, chaleco y casco",
-        "Ninguno, porque en el almacén no existen riesgos",
-        "Solo una bufanda para el trabajo en cámaras de frío"
+        "Guantes, chaleco reflectante y tapones de oído siempre",
+        "Casco y arnés, solo en la zona de muelles"
       ],
       "respuesta": 1,
       "explicacion": "Se determinan en la evaluación de riesgos.",
@@ -260,9 +260,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué señalización es necesaria en un almacén?",
       "opciones": [
-        "Ninguna, porque el almacén no es un lugar público",
-        "Solo la señal de entrada al recinto del almacén",
-        "Solo la señalización comercial de la empresa",
+        "Salidas y extintores; los pasillos, no",
+        "Señalización comercial y de entrada al recinto",
+        "Prohibiciones y pasillos; las salidas, no",
         "Salidas, pasillos, extintores y prohibiciones"
       ],
       "respuesta": 3,

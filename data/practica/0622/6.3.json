@@ -98,10 +98,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuándo puede el transportista vender la mercancía sin esperar instrucciones, según el CMR?",
       "opciones": [
-        "Siempre que quiera, sin esperar instrucciones",
+        "Cuando lo pide el destinatario",
         "Si es perecedera o la custodia sale muy cara",
-        "Nunca, bajo ninguna circunstancia",
-        "Solo si el destinatario se lo pide expresamente"
+        "Cuando el remitente tarda en pagar el porte",
+        "Cuando la mercancía no cabe en el vehículo"
       ],
       "respuesta": 1,
       "explicacion": "Art. 16.3. El producto de la venta se pone a disposición del que tiene derecho, deducidos los gastos (art. 16.4).",
@@ -170,10 +170,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuántas veces por semana puede ampliarse el tiempo diario de conducción de nueve a diez horas?",
       "opciones": [
-        "Cuatro veces",
+        "Como máximo tres veces",
         "Como máximo dos veces",
-        "Ninguna",
-        "Todos los días"
+        "Como máximo una vez",
+        "Como máximo cuatro veces"
       ],
       "respuesta": 1,
       "explicacion": "Art. 6.1 Reglamento (CE) n.º 561/2006.",

@@ -9,9 +9,9 @@
       "enunciado": "¿Qué diferencia hay entre el interés simple y el interés compuesto?",
       "opciones": [
         "El simple se calcula sobre el capital inicial; el compuesto acumula intereses",
-        "No hay diferencia entre ambos tipos de interés",
-        "El simple capitaliza los intereses en cada periodo",
-        "El compuesto no se utiliza nunca en los préstamos"
+        "El simple capitaliza los intereses; el compuesto no",
+        "El compuesto se calcula sobre el capital inicial",
+        "El simple es anual y el compuesto, mensual"
       ],
       "respuesta": 0,
       "explicacion": "Por eso, a igual tipo y plazo largo, el compuesto produce más intereses.",
@@ -134,9 +134,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Por qué conviene comparar la TAE y no solo el tipo nominal al elegir un préstamo?",
       "opciones": [
-        "Porque la TAE siempre es menor que el tipo nominal",
-        "Porque el tipo nominal no existe en los contratos",
-        "Porque la TAE solo se aplica a los depósitos",
+        "Porque la TAE no incluye las comisiones",
+        "Porque el tipo nominal ya incluye las comisiones",
+        "Porque la TAE es menor que el tipo nominal",
         "Porque la TAE incorpora capitalización y comisiones"
       ],
       "respuesta": 3,

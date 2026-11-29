@@ -44,10 +44,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué zonas suele tener un almacén?",
       "opciones": [
-        "Solo la zona de almacenaje con estanterías y pasillos",
-        "Solo oficinas para la gestión administrativa del almacén",
+        "Muelles, almacenaje, fabricación y oficinas",
+        "Almacenaje, picking, aparcamiento y tienda",
         "Muelles, almacenaje, picking, oficinas y devoluciones",
-        "Solo muelles para la carga y descarga de camiones"
+        "Muelles, picking, oficinas y laboratorio de I+D"
       ],
       "respuesta": 2,
       "explicacion": "La organización depende de la actividad.",
@@ -62,9 +62,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué tipos de flujo de mercancías en planta existen?",
       "opciones": [
-        "Solo en espiral alrededor del muelle de entrada",
-        "Solo vertical, de una planta a otra del almacén",
-        "Solo aleatorio, según el hueco libre más próximo",
+        "En U, en espiral y en zigzag",
+        "En línea recta, radial y en estrella",
+        "En L, en cruz y en anillo",
         "En U, en línea recta y en L"
       ],
       "respuesta": 3,

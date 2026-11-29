@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué características se asocian a un emprendedor de éxito?",
       "opciones": [
-        "Evitar siempre cualquier riesgo empresarial",
+        "Experiencia previa, capital propio y contactos",
         "Iniciativa, creatividad, formación y colaboración",
-        "Trabajar siempre en solitario y sin colaborar",
-        "Esperar a que el mercado cambie por sí solo"
+        "Aversión al riesgo, rutina y control de costes",
+        "Formación técnica y trabajo en solitario"
       ],
       "respuesta": 1,
       "explicacion": "El RA1.b destaca la iniciativa individual, la creatividad, la formación y la colaboración.",
@@ -62,9 +62,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué son las funciones básicas de la empresa?",
       "opciones": [
-        "Solo la contable y la fiscal de la empresa",
-        "Solo la comercial, que vende los productos",
-        "Solo la de producción, que los fabrica",
+        "Producción, contable, fiscal y de marketing",
+        "Comercial, financiera, jurídica y de calidad",
+        "Producción, ventas, compras y logística",
         "Producción, comercial, financiera, personal y administrativa"
       ],
       "respuesta": 3,

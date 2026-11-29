@@ -9,9 +9,9 @@
       "enunciado": "¿Qué documentos forman las cuentas anuales?",
       "opciones": [
         "Balance, pérdidas y ganancias y memoria",
-        "Solo el balance de situación al cierre",
-        "Solo la memoria con las notas explicativas",
-        "Solo las facturas emitidas y recibidas"
+        "Balance, pérdidas y ganancias e inventario",
+        "Balance, diario y memoria",
+        "Pérdidas y ganancias, mayor y memoria"
       ],
       "respuesta": 0,
       "explicacion": "Las pymes pueden formular modelos abreviados.",
@@ -153,9 +153,9 @@
       "enunciado": "¿Qué empresas deben llevar contabilidad según el Código de Comercio?",
       "opciones": [
         "Los empresarios en general, de forma ordenada",
-        "Solo las sociedades anónimas de gran tamaño",
-        "Solo las empresas de grandes dimensiones",
-        "Ningún empresario, porque la contabilidad es voluntaria"
+        "Las sociedades mercantiles, no los individuales",
+        "Las empresas con trabajadores en plantilla",
+        "Las empresas que superan un millón de euros"
       ],
       "respuesta": 0,
       "explicacion": "Los empresarios individuales también.",
@@ -170,10 +170,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué libros contables son obligatorios para el empresario?",
       "opciones": [
-        "Solo el libro mayor de cuentas",
+        "El diario y el mayor",
         "El diario y el de inventarios y cuentas anuales",
-        "Solo el libro de actas de las juntas",
-        "Ninguno de ellos, porque no hay libros obligatorios"
+        "El mayor y el de inventarios",
+        "El de actas y el diario"
       ],
       "respuesta": 1,
       "explicacion": "Las sociedades también llevan libro de actas.",

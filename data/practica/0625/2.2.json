@@ -135,9 +135,9 @@
       "enunciado": "¿Qué diferencia hay entre un almacén propio y un almacén subcontratado (3PL)?",
       "opciones": [
         "El propio lo gestiona la empresa; el 3PL, un operador",
-        "No hay ninguna diferencia entre un almacén propio y uno 3PL",
-        "El almacén 3PL es siempre un almacén aduanero autorizado",
-        "El almacén propio no cuenta con personal contratado"
+        "El 3PL es propio y el propio lo gestiona un operador",
+        "El propio exige licencia de operador; el 3PL, no",
+        "El 3PL solo hace transporte, no almacenaje"
       ],
       "respuesta": 0,
       "explicacion": "3PL = third party logistics.",
@@ -152,10 +152,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Quién responde de las mercancías que el almacenista-distribuidor recibe en depósito?",
       "opciones": [
-        "Solo el depositante, que conserva el riesgo de las mercancías",
+        "El depositante, que conserva siempre el riesgo",
         "El almacenista, como depositario, según el contrato",
-        "El transportista que las llevó hasta el almacén",
-        "Nadie, porque el depósito no genera responsabilidad"
+        "El transportista que entregó la mercancía",
+        "La aseguradora, que sustituye al depositario"
       ],
       "respuesta": 1,
       "explicacion": "El depositario responde de conservación y devolución (art. 306).",
@@ -170,10 +170,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué registros o autorizaciones suele exigir la actividad de almacenaje de productos específicos (por ejemplo, alimentos)?",
       "opciones": [
-        "Ningún registro, porque el almacenaje no está regulado",
-        "Solo el alta fiscal en la Agencia Tributaria",
+        "Licencia de actividad; el registro sanitario, no",
+        "Registro sanitario; las licencias municipales, no",
         "Registro sanitario y licencias municipales",
-        "Solo el carnet de conducir de los operarios de carretilla"
+        "Alta como transportista y registro aduanero"
       ],
       "respuesta": 2,
       "explicacion": "Las exigencias dependen del tipo de producto.",
@@ -207,9 +207,9 @@
       "enunciado": "¿Qué obligaciones fiscales tiene normalmente una empresa de almacenaje?",
       "opciones": [
         "Alta en actividades, IVA, retenciones e impuestos",
-        "Ninguna, porque el almacenaje está exento de impuestos",
-        "Solo el IVA de importación de las mercancías depositadas",
-        "Solo los impuestos y derechos que cobra la aduana"
+        "IVA y Sociedades, sin alta en actividades",
+        "Alta en actividades e IVA, sin retenciones",
+        "Solo el IVA de importación de lo depositado"
       ],
       "respuesta": 0,
       "explicacion": "Son las obligaciones generales de cualquier empresa.",
@@ -260,9 +260,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué debe hacer una empresa de almacenaje que vaya a manipular mercancías peligrosas?",
       "opciones": [
-        "Nada especial, porque se almacena como cualquier mercancía",
-        "Solo avisar al cliente de que la mercancía es peligrosa",
-        "Solo rotular el almacén con el nombre de la empresa",
+        "Avisar al cliente y rotular la zona de carga",
+        "Contratar un seguro y almacenarlas como el resto",
+        "Tener un consejero ADR y nada más",
         "Cumplir la normativa química y tener autorizaciones"
       ],
       "respuesta": 3,
