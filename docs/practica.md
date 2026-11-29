@@ -53,6 +53,9 @@ Prioridades del dueño: integración total y estudio primero por unidad didácti
   - al terminar un test, se ofrece dónde aplicarlo (nivel de la Campaña, caso práctico).
 - **Test de la unidad didáctica completa** (`/practica/<módulo>/ud/<n>`): 30 preguntas de todos sus apartados, repartidas por peso y corregidas al entregar. La página del módulo sigue el orden de estudio: los tests de cada apartado, el test de la unidad y, al final, el test final del módulo.
 
+- **Registro de tests terminados** (petición del dueño, 29/11/2026). Cada intento terminado guarda fecha, test, tipo (estudio o con nota), aciertos, blancos y nota sobre 10: con penalización en los tests con nota y sin penalizar en estudio. Se ve en «Mi progreso» (con filtro por módulo y nota media) y, al terminar un test, se muestran los últimos intentos de ese mismo test. Se guarda en el navegador, como mucho los 500 últimos. La fecha la pone la interfaz; la lógica de los tests sigue sin usar la hora.
+- El test de la unidad completa se llama **«Test final de la UD»**, como lo llama el dueño. Si la unidad tiene menos de 30 preguntas, entran todas (la UD6 de 0625 tiene 27).
+
 **Tablas de correspondencia** (`lib/progress/links.ts`):
 - **Resultado → niveles de la Campaña:** sacada del código de cada nivel. `tests/progress.test.ts` falla si deja de coincidir.
 - **Resultado → casos:** solo enlaza lo que `docs/curriculo.md` marca como trabajado «Sí».

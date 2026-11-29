@@ -13,6 +13,7 @@ export default function PracticaIndex() {
         su fuente y <strong>cuánto se ha contrastado</strong>: «oficial» (texto oficial leído), «secundaria» o «general». No son preguntas de un
         examen real ni sustituyen al libro; si dudas de una respuesta, comprueba la fuente.
       </p>
+      <p className="text-sm"><Link href="/progreso" className="font-semibold text-indigo-800 underline">Mi progreso y tests terminados</Link></p>
       <ul className="grid gap-3 sm:grid-cols-2">
         {modulos.map((m) => (
           <li key={m.codigo} className="rounded border bg-white p-4">

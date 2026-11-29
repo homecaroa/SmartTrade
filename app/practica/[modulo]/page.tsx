@@ -40,7 +40,7 @@ export default async function ModuloPage({ params }: { params: Promise<{ modulo:
               </ul>
               {n > 0 && (
                 <Link href={`/practica/${m.codigo}/ud/${u.num}`} className="flex flex-wrap items-center justify-between gap-2 rounded border border-indigo-300 bg-indigo-50 p-3 text-sm hover:bg-indigo-100">
-                  <span className="font-semibold text-indigo-900">Test de la UD{u.num} completa</span>
+                  <span className="font-semibold text-indigo-900">Test final de la UD{u.num}</span>
                   <span className="text-indigo-800">{Math.min(TAM_UNIDAD, n)} preguntas de todos sus apartados · nota al entregar</span>
                 </Link>
               )}

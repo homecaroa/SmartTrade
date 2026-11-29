@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { modulosDisponibles, preguntasDe, preguntasDeUnidad, rasDe, TAM_UNIDAD, testsPorRA } from "@/lib/practica/catalog";
 import { muestraFinal, rng } from "@/lib/practica/engine";
-import { porRA, type Respuestas } from "@/lib/practica/progress";
+import { anotarIntento, HISTORIAL_KEY, HISTORIAL_MAX, leerHistorial, porRA, type Intento, type Respuestas } from "@/lib/practica/progress";
 import { applyLinks, CAMPAIGN_LEVELS_BY_RA, CASES_BY_RA, raCode } from "@/lib/progress/links";
 import { exportScenario } from "@/lib/learning/export/scenarios";
 import { COMPETENCE_LABELS } from "@/lib/sim/competences";
@@ -70,5 +70,24 @@ describe("estructura: primero por unidad didáctica y después el final", () => 
       if (porApartado.length <= TAM_UNIDAD) for (const g of porApartado) expect(muestra.some((q) => g.includes(q))).toBe(true);
       expect(rasDe(m.codigo, qs).length).toBeGreaterThan(0);
     }
+  });
+});
+
+describe("historial de tests terminados", () => {
+  it("guarda cada intento terminado en orden, como mucho los últimos 500, y descarta lo mal formado", () => {
+    const mem = new Map<string, string>();
+    const g = globalThis as unknown as { window?: unknown };
+    const before = g.window;
+    g.window = { localStorage: { getItem: (k: string) => mem.get(k) ?? null, setItem: (k: string, v: string) => void mem.set(k, v), removeItem: (k: string) => void mem.delete(k) } };
+    try {
+      const it = (n: number): Intento => ({ clave: "0622:1.1", titulo: "0622 · 1.1", href: "/practica/0622/1.1", modo: "examen", aciertos: n, fallos: 0, blancos: 0, total: 10, nota: n, fecha: `2026-11-29T10:00:${String(n % 60).padStart(2, "0")}Z` });
+      expect(leerHistorial()).toEqual([]);
+      anotarIntento(it(1)); anotarIntento(it(2));
+      expect(leerHistorial().map((x) => x.aciertos)).toEqual([1, 2]);
+      for (let i = 0; i < HISTORIAL_MAX + 5; i++) anotarIntento(it(3));
+      expect(leerHistorial()).toHaveLength(HISTORIAL_MAX);
+      mem.set(HISTORIAL_KEY, JSON.stringify([{ clave: 1 }]));
+      expect(leerHistorial()).toEqual([]);
+    } finally { g.window = before; }
   });
 });

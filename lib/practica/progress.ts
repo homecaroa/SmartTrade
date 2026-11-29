@@ -30,3 +30,32 @@ export function porRA(r: Respuestas): Record<string, { ok: number; n: number }> 
   for (const [ok, ra] of Object.values(r)) { const x = (out[ra] ??= { ok: 0, n: 0 }); x.n++; x.ok += ok; }
   return out;
 }
+
+/**
+ * Historial de tests terminados (petición del dueño, 29/11/2026): cada intento acabado con su fecha y su nota. Se guarda
+ * en este navegador (como mucho los 500 últimos). La fecha la pone la interfaz al terminar; la lógica de los tests sigue
+ * sin usar la hora.
+ */
+export const HISTORIAL_KEY = "smartrade:practica:v1:historial";
+export const HISTORIAL_MAX = 500;
+export interface Intento {
+  clave: string; titulo: string; href: string; modo: "estudio" | "examen";
+  aciertos: number; fallos: number; blancos: number; total: number;
+  /** Nota sobre 10: con penalización en examen, sin penalizar en estudio. */
+  nota: number;
+  fecha: string;
+}
+const esIntento = (x: unknown): x is Intento => {
+  if (typeof x !== "object" || x === null) return false;
+  const i = x as Intento;
+  return typeof i.clave === "string" && typeof i.titulo === "string" && typeof i.href === "string" && (i.modo === "estudio" || i.modo === "examen")
+    && [i.aciertos, i.fallos, i.blancos, i.total, i.nota].every(Number.isFinite) && typeof i.fecha === "string";
+};
+const esHistorial = (x: unknown): x is Intento[] => Array.isArray(x) && x.every(esIntento);
+
+export const leerHistorial = (): Intento[] => loadState(HISTORIAL_KEY, esHistorial) ?? [];
+
+/** Añade un intento terminado (el más reciente, al final). */
+export function anotarIntento(i: Intento) {
+  saveState(HISTORIAL_KEY, [...leerHistorial(), i].slice(-HISTORIAL_MAX));
+}

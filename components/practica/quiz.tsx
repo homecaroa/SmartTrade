@@ -5,7 +5,8 @@ import { useEffect, useMemo, useState } from "react";
 import { calificar, muestraFinal, prepararPregunta, rng, semillaDe, barajar, type PreguntaVista } from "@/lib/practica/engine";
 import { VERIFICACION_TEXTO, type Pregunta } from "@/lib/practica/schema";
 import { clearState, loadState, saveState } from "@/lib/learning/storage";
-import { registrar } from "@/lib/practica/progress";
+import { anotarIntento, leerHistorial, registrar, type Intento as IntentoHecho } from "@/lib/practica/progress";
+import { nowISO, shortDate } from "@/lib/progress/clock";
 
 /**
  * Test de estudio. Dos modos:
@@ -71,9 +72,15 @@ function Intento({ clave, titulo, modo, preguntas, porUnidad, tam, grupos, volve
   const nContestadas = contestadas.filter(Boolean).length;
   const terminado = modo === "estudio" ? nContestadas === total && pos >= total : entregado;
 
-  useEffect(() => { if (terminado) onTerminar(correctas.filter(Boolean).length, total); }, [terminado]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    if (!terminado) return;
+    onTerminar(correctas.filter(Boolean).length, total);
+    // Registro del intento terminado, con su nota y su fecha (la pone la interfaz, no la lógica del test).
+    const r = calificar(correctas, contestadas);
+    anotarIntento({ clave, titulo, href: window.location.pathname, modo, aciertos: r.aciertos, fallos: r.fallos, blancos: r.blancos, total: r.total, nota: Math.round((modo === "examen" ? r.sobre10 : r.sobre10SinPenalizar) * 100) / 100, fecha: nowISO() });
+  }, [terminado]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (terminado) return <Resultado {...{ titulo, modo, vistas, elegidas, correctas, contestadas, grupos, volver, aplicar, mejor: guardado.mejor, onRepetir, onBorrar }} />;
+  if (terminado) return <Resultado {...{ clave, titulo, modo, vistas, elegidas, correctas, contestadas, grupos, volver, aplicar, mejor: guardado.mejor, onRepetir, onBorrar }} />;
 
   const v = vistas[pos];
   const eleg = elegidas[pos];
@@ -139,11 +146,14 @@ interface ResultadoProps {
   titulo: string; modo: "estudio" | "examen"; vistas: PreguntaVista[]; elegidas: (number | null)[]; correctas: boolean[]; contestadas: boolean[];
   grupos?: Record<string, string>; volver: { href: string; texto: string }; mejor: Guardado["mejor"];
   aplicar?: { href: string; label: string }[];
+  clave: string;
   onRepetir: () => void; onBorrar: () => void;
 }
 const num = (n: number) => n.toLocaleString("es-ES", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
-function Resultado({ titulo, modo, vistas, elegidas, correctas, contestadas, grupos, volver, aplicar, mejor, onRepetir, onBorrar }: ResultadoProps) {
+function Resultado({ clave, titulo, modo, vistas, elegidas, correctas, contestadas, grupos, volver, aplicar, mejor, onRepetir, onBorrar }: ResultadoProps) {
+  const [previos, setPrevios] = useState<IntentoHecho[]>([]);
+  useEffect(() => { setPrevios(leerHistorial().filter((x) => x.clave === clave).reverse().slice(0, 5)); }, [clave]);
   const r = calificar(correctas, contestadas);
   const desglose = useMemo(() => {
     if (!grupos) return [];
@@ -162,6 +172,11 @@ function Resultado({ titulo, modo, vistas, elegidas, correctas, contestadas, gru
       {desglose.length > 0 && (
         <table className="w-full max-w-md text-sm"><caption className="text-left font-semibold">Por unidad</caption><tbody>
           {desglose.map(([g, x]) => <tr key={g} className="border-b"><td className="py-1">{g}</td><td className="text-right">{x.ok} / {x.n}</td></tr>)}
+        </tbody></table>
+      )}
+      {previos.length > 0 && (
+        <table className="w-full max-w-md text-sm"><caption className="text-left font-semibold">Tus últimos intentos de este test</caption><tbody>
+          {previos.map((x) => <tr key={x.fecha} className="border-b"><td className="py-1 text-slate-600">{shortDate(x.fecha)}</td><td className="text-right">{x.aciertos} / {x.total}</td><td className="text-right font-semibold">{num(x.nota)}</td></tr>)}
         </tbody></table>
       )}
       {aplicar && aplicar.length > 0 && (
