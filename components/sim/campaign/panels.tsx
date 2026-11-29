@@ -9,6 +9,7 @@ import { upgradeById } from "@/lib/sim/campaign/upgrades";
 import { COMPETENCE_LABELS } from "@/lib/sim/competences";
 import { GradeBadge } from "../../learning/grade-badge";
 import { eur } from "./campaign";
+import { PracticeLink } from "./ra-links";
 
 const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1);
 
@@ -101,7 +102,7 @@ export function LearningPanel({ s }: { s: CampaignState }) {
         <h2 id="dominio" className="text-base font-semibold">Dominio por competencia</h2>
         <p className="text-xs text-slate-600">Sale de la calidad de tus decisiones y de las preguntas del final de cada nivel, no del dinero: se puede ganar mucho y aprender poco, o al revés.</p>
         {m.length === 0 ? <p className="text-sm text-slate-600">Aún sin decisiones calificadas.</p> : (
-          <ul className="space-y-1 text-sm">{m.map((x) => <li key={x.competence}><div className="flex justify-between gap-2"><span>{COMPETENCE_LABELS[x.competence] ?? x.competence} ({x.competence})</span><b>{x.pct} %</b></div><div className="h-1.5 rounded bg-slate-200"><div className="h-1.5 rounded bg-violet-500" style={{ width: `${x.pct}%` }} /></div><span className="text-xs text-slate-500">{x.n} {x.n === 1 ? "decisión" : "decisiones"}</span></li>)}</ul>
+          <ul className="space-y-1 text-sm">{m.map((x) => <li key={x.competence}><div className="flex justify-between gap-2"><span>{COMPETENCE_LABELS[x.competence] ?? x.competence} ({x.competence})</span><b>{x.pct} %</b></div><div className="h-1.5 rounded bg-slate-200"><div className="h-1.5 rounded bg-violet-500" style={{ width: `${x.pct}%` }} /></div><span className="flex flex-wrap justify-between gap-2 text-xs text-slate-500"><span>{x.n} {x.n === 1 ? "decisión" : "decisiones"}</span><PracticeLink competences={[x.competence]} /></span></li>)}</ul>
         )}
       </section>
       <section className="space-y-2 rounded-lg bg-white p-4 shadow-sm" aria-labelledby="decisiones">

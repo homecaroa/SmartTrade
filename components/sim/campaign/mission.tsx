@@ -9,6 +9,7 @@ import { growthOn } from "@/lib/sim/campaign/growth/core";
 import { displayOrder } from "@/lib/learning/order";
 import { GradeBadge } from "../../learning/grade-badge";
 import { eur } from "./campaign";
+import { PracticeLink } from "./ra-links";
 import { Confetti, FlipIn, Gauge, Meter, Stamp, StarBurst, VanCrossing } from "./fx";
 
 type Props = { s: CampaignState; save: SaveRef; onAction: (a: Action) => void; onNext: () => void; onRepeat: () => void };
@@ -109,7 +110,7 @@ function Weeks({ s, onAction }: { s: CampaignState; onAction: (a: Action) => voi
       {recent.length > 0 && (
         <section className="space-y-2 rounded-lg bg-white p-4 shadow-sm" aria-labelledby="aprendido">
           <h2 id="aprendido" className="text-base font-semibold">Lo que han traído tus decisiones</h2>
-          {[...recent].reverse().map((l, i) => <div key={`${l.id}-${i}`} className="rounded border border-slate-200 p-2 text-sm"><p className="flex flex-wrap items-center gap-2"><b>{l.what}</b>{i === 0 ? <Stamp key={l.id} grade={l.grade} /> : <GradeBadge grade={l.grade} />}</p><p className="text-slate-700">{l.feedback}</p></div>)}
+          {[...recent].reverse().map((l, i) => <div key={`${l.id}-${i}`} className="rounded border border-slate-200 p-2 text-sm"><p className="flex flex-wrap items-center gap-2"><b>{l.what}</b>{i === 0 ? <Stamp key={l.id} grade={l.grade} /> : <GradeBadge grade={l.grade} />}</p><p className="text-slate-700">{l.feedback}</p><PracticeLink competences={l.competences} /></div>)}
         </section>
       )}
       <details className="rounded-lg bg-white p-4 text-sm shadow-sm"><summary className="cursor-pointer font-semibold">Objetivos del nivel</summary><div className="mt-2"><Objectives s={s} /></div></details>

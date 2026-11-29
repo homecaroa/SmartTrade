@@ -1,5 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { raCode, type RaTests } from "@/lib/progress/links";
 import { bancoSchema, catalogoSchema, ejerciciosSchema, type Catalogo, type ModuloCat, type Pregunta, type TestCat } from "./schema";
 
 /**
@@ -46,4 +47,29 @@ export function ejerciciosDe(test: TestCat) {
   if (!existsSync(f)) return null;
   try { return ejerciciosSchema.parse(JSON.parse(readFileSync(f, "utf8"))); }
   catch (e) { throw new Error(`Ejercicios no válidos (${test.archivo}): ${e instanceof Error ? e.message : String(e)}`); }
+}
+
+/** Tamaño del test de una unidad didáctica completa (entre los tests de apartado y el final del módulo). */
+export const TAM_UNIDAD = 30;
+
+/**
+ * Para cada RA (`0622-RA3`), los tests que más preguntas suyas tienen (hasta 3), con el test de la unidad cuando la
+ * unidad trabaja ese RA. Lo usan la Campaña y «Mi progreso» para enlazar «practicar este RA».
+ */
+export function testsPorRA(): RaTests {
+  const out: RaTests = {};
+  for (const m of modulosDisponibles()) for (const u of m.unidades) for (const t of u.tests) {
+    const n = new Map<string, number>();
+    for (const q of preguntasDe(t)) { const ra = raCode(m.codigo, q.criterio); if (ra) n.set(ra, (n.get(ra) ?? 0) + 1); }
+    for (const [ra, k] of n) (out[ra] ??= []).push({ href: `/practica/${m.codigo}/${t.id}`, label: `Test ${m.codigo} · ${t.id} ${t.titulo}`, n: k });
+  }
+  for (const ra of Object.keys(out)) out[ra] = out[ra].sort((a, b) => b.n - a.n || a.href.localeCompare(b.href)).slice(0, 3);
+  return out;
+}
+
+/** RA que trabaja un conjunto de preguntas, de más a menos preguntas. */
+export function rasDe(modulo: string, qs: Pregunta[]): string[] {
+  const n = new Map<string, number>();
+  for (const q of qs) { const ra = raCode(modulo, q.criterio); if (ra) n.set(ra, (n.get(ra) ?? 0) + 1); }
+  return [...n.entries()].sort((a, b) => b[1] - a[1]).map(([ra]) => ra);
 }

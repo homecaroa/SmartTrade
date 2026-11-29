@@ -36,6 +36,27 @@ y `npm test`. Las explicaciones y fuentes de cada pregunta son parte del dato: n
 - **Nota del test final** = (aciertos − 0,5 · fallos) / total · 10, mínimo 0; blancos no puntúan. Es una convención
   didáctica del proyecto, no la norma de ningún examen concreto, y la pantalla lo dice.
 
+## Integración con el resto de SmarTrade y orden de estudio (29/11/2026)
+
+Prioridades del dueño: integración total y estudio primero por unidad didáctica y después con el test final.
+
+**La llave común es el resultado de aprendizaje oficial** (RD 1574/2011), escrito como `0622-RA3`:
+- en las preguntas, el criterio (`RA3.b`) se traduce a ese código (`lib/progress/links.ts`, `raCode`);
+- las decisiones de la Campaña ya usaban ese código;
+- los casos prácticos tienen su correspondencia documentada en `docs/curriculo.md`.
+
+**Qué se ha añadido:**
+- **Progreso por resultado de aprendizaje** (`lib/practica/progress.ts`). El test guarda, en este navegador, la última respuesta a cada pregunta con su resultado. En modo estudio se guarda al contestar; en examen, al entregar.
+- **«Mi progreso»** (`/progreso`, en el menú). Muestra cada resultado de aprendizaje del módulo con su texto oficial y dos barras: el acierto en los tests y el dominio de tus decisiones en la Campaña, que se reconstruye con su propio motor. Cada uno trae sus enlaces: el test que más lo trabaja, los niveles de la Campaña que lo califican y el caso práctico. «Sin datos» cuando no hay respuestas, nunca 0 %.
+- **Enlaces cruzados:**
+  - en la Campaña, cada competencia del dominio y cada decisión explicada enlazan al test que la practica;
+  - al terminar un test, se ofrece dónde aplicarlo (nivel de la Campaña, caso práctico).
+- **Test de la unidad didáctica completa** (`/practica/<módulo>/ud/<n>`): 30 preguntas de todos sus apartados, repartidas por peso y corregidas al entregar. La página del módulo sigue el orden de estudio: los tests de cada apartado, el test de la unidad y, al final, el test final del módulo.
+
+**Tablas de correspondencia** (`lib/progress/links.ts`):
+- **Resultado → niveles de la Campaña:** sacada del código de cada nivel. `tests/progress.test.ts` falla si deja de coincidir.
+- **Resultado → casos:** solo enlaza lo que `docs/curriculo.md` marca como trabajado «Sí».
+
 ## Honestidad sobre la fiabilidad del contenido
 
 Cada pregunta lleva `verificacion`, que la interfaz muestra al corregir:
@@ -56,6 +77,7 @@ Madrid posterior a 2012 no se ha localizado: las horas y apartados de 0623, 0625
   tras reescribir distractores, 31 %, 21 %, 37 % y 37 %. El umbral sale de lo esperable con longitud independiente (~25 %).
 
 ## Pendiente (no hecho)
+- Revisar la fidelidad de las preguntas «general» de 0622, 0623 y 0625 (las asignaturas que cursa el dueño) contra la fuente oficial.
 - Ejercicios de cálculo para 0623, 0625 y 0627 (hoy solo 0622 tiene 10, con su comprobación en `scripts/practica/calculos.mjs`).
 - Módulos restantes de 1.º y 2.º (0825, 0826, 0824…) y el test final con ejercicios.
 - Enlazar cada test con el caso práctico del Modo Aprendizaje que trabaja el mismo RA (`docs/curriculo.md`).

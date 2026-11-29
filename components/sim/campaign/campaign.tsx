@@ -9,6 +9,8 @@ import type { Action, CampaignSave, CampaignState } from "@/lib/sim/campaign/mod
 import { SimulatedNotice } from "../../learning/simulated-notice";
 import { CompanySide, LearningPanel, ManualPanel } from "./panels";
 import { StrategyPanel } from "./strategy";
+import { RaTestsContext } from "./ra-links";
+import type { RaTests } from "@/lib/progress/links";
 import { growthOn } from "@/lib/sim/campaign/growth/core";
 import { Mission } from "./mission";
 import { AchievementToast, AnimatedEuro, DangerAlert, FlyingConcept, FxContext } from "./fx";
@@ -30,7 +32,7 @@ function stateAtLevelStart(seed: number, levels: Action[][], version: number): C
  * Campaña del Business Simulator (23/11/2026; docs/simulador-campana.md). Guardado propio: semilla y acciones de cada
  * nivel; la empresa se reconstruye nivel a nivel. No toca las partidas de la Temporada ni de la Carrera.
  */
-export function Campaign() {
+export function Campaign({ raTests = {} }: { raTests?: RaTests }) {
   const [game, setGame] = useState<Game | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [tab, setTab] = useState<Tab>("mision");
@@ -85,7 +87,7 @@ export function Campaign() {
     <button type="button" role="tab" aria-selected={tab === t} onClick={() => setTab(t)} className={`rounded-t border-b-2 px-3 py-1.5 text-sm font-semibold ${tab === t ? "border-indigo-600 text-indigo-700" : "border-transparent text-slate-600 hover:text-slate-900"}`}>{label}</button>
   );
   return (
-    <FxContext.Provider value={fx}>
+    <FxContext.Provider value={fx}><RaTestsContext.Provider value={raTests}>
     <div className={`space-y-4 ${fx ? "" : "fx-off"}`}>
       <Header s={s} />
       {message && <p role="status" className="rounded bg-amber-50 p-2 text-sm text-amber-900">{message}</p>}
@@ -112,7 +114,7 @@ export function Campaign() {
       </div>
       <AchievementToast item={toasts[0] ?? null} onDone={() => setToasts((q) => q.slice(1))} />
     </div>
-    </FxContext.Provider>
+    </RaTestsContext.Provider></FxContext.Provider>
   );
 }
 
