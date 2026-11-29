@@ -5,6 +5,8 @@ import { useEffect, useMemo, useState } from "react";
 import { calificar, muestraFinal, prepararPregunta, rng, semillaDe, barajar, type PreguntaVista } from "@/lib/practica/engine";
 import { VERIFICACION_TEXTO, type Pregunta } from "@/lib/practica/schema";
 import { clearState, loadState, saveState } from "@/lib/learning/storage";
+import { anotarIntento, leerHistorial, registrar, type Intento as IntentoHecho } from "@/lib/practica/progress";
+import { nowISO, shortDate } from "@/lib/progress/clock";
 
 /**
  * Test de estudio. Dos modos:
@@ -31,14 +33,18 @@ export interface QuizProps {
   grupos?: Record<string, string>;
   /** Test final: preguntas por unidad; en cada intento se toma una muestra repartida por peso (con la semilla del intento). */
   porUnidad?: Pregunta[][];
+  /** Tamaño de la muestra cuando hay `porUnidad` (test final: 60; test de unidad: 30). */
+  tam?: number;
   volver: { href: string; texto: string };
+  /** Dónde aplicar lo que trabaja este test (niveles de la Campaña, casos prácticos). */
+  aplicar?: { href: string; label: string }[];
 }
 
-export function Quiz({ clave, titulo, modo, preguntas, porUnidad, grupos, volver }: QuizProps) {
+export function Quiz({ clave, titulo, modo, preguntas, porUnidad, tam, grupos, volver, aplicar }: QuizProps) {
   const [guardado, setGuardado] = useState<Guardado | null>(null);
   useEffect(() => { setGuardado(loadState(claveStorage(clave), esGuardado) ?? { intento: 0, mejor: null }); }, [clave]);
   if (!guardado) return <p className="text-sm text-slate-600" role="status">Cargando…</p>;
-  return <Intento key={`${clave}:${guardado.intento}`} {...{ clave, titulo, modo, preguntas, porUnidad, grupos, volver }} guardado={guardado}
+  return <Intento key={`${clave}:${guardado.intento}`} {...{ clave, titulo, modo, preguntas, porUnidad, tam, grupos, volver, aplicar }} guardado={guardado}
     onTerminar={(aciertos, total) => {
       const mejor = !guardado.mejor || aciertos / total > guardado.mejor.aciertos / guardado.mejor.total ? { aciertos, total } : guardado.mejor;
       saveState(claveStorage(clave), { intento: guardado.intento, mejor });
@@ -50,12 +56,12 @@ export function Quiz({ clave, titulo, modo, preguntas, porUnidad, grupos, volver
 
 interface IntentoProps extends QuizProps { guardado: Guardado; onTerminar: (a: number, t: number) => void; onRepetir: () => void; onBorrar: () => void }
 
-function Intento({ clave, titulo, modo, preguntas, porUnidad, grupos, volver, guardado, onTerminar, onRepetir, onBorrar }: IntentoProps) {
+function Intento({ clave, titulo, modo, preguntas, porUnidad, tam, grupos, volver, aplicar, guardado, onTerminar, onRepetir, onBorrar }: IntentoProps) {
   const vistas: PreguntaVista[] = useMemo(() => {
     const azar = rng(semillaDe(clave, guardado.intento));
-    const base = porUnidad ? muestraFinal(porUnidad, azar) : preguntas;
+    const base = porUnidad ? muestraFinal(porUnidad, azar, tam) : preguntas;
     return barajar(base, azar).map((q) => prepararPregunta(q, azar));
-  }, [clave, guardado.intento, preguntas, porUnidad]);
+  }, [clave, guardado.intento, preguntas, porUnidad, tam]);
   const [pos, setPos] = useState(0);
   const [elegidas, setElegidas] = useState<(number | null)[]>(() => vistas.map(() => null));
   const [entregado, setEntregado] = useState(false);
@@ -66,9 +72,15 @@ function Intento({ clave, titulo, modo, preguntas, porUnidad, grupos, volver, gu
   const nContestadas = contestadas.filter(Boolean).length;
   const terminado = modo === "estudio" ? nContestadas === total && pos >= total : entregado;
 
-  useEffect(() => { if (terminado) onTerminar(correctas.filter(Boolean).length, total); }, [terminado]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    if (!terminado) return;
+    onTerminar(correctas.filter(Boolean).length, total);
+    // Registro del intento terminado, con su nota y su fecha (la pone la interfaz, no la lógica del test).
+    const r = calificar(correctas, contestadas);
+    anotarIntento({ clave, titulo, href: window.location.pathname, modo, aciertos: r.aciertos, fallos: r.fallos, blancos: r.blancos, total: r.total, nota: Math.round((modo === "examen" ? r.sobre10 : r.sobre10SinPenalizar) * 100) / 100, fecha: nowISO() });
+  }, [terminado]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (terminado) return <Resultado {...{ titulo, modo, vistas, elegidas, correctas, contestadas, grupos, volver, mejor: guardado.mejor, onRepetir, onBorrar }} />;
+  if (terminado) return <Resultado {...{ clave, titulo, modo, vistas, elegidas, correctas, contestadas, grupos, volver, aplicar, mejor: guardado.mejor, onRepetir, onBorrar }} />;
 
   const v = vistas[pos];
   const eleg = elegidas[pos];
@@ -76,6 +88,8 @@ function Intento({ clave, titulo, modo, preguntas, porUnidad, grupos, volver, gu
   const elegir = (idx: number) => {
     if (modo === "estudio" && eleg !== null) return;
     setElegidas((e) => e.map((x, i) => (i === pos ? (modo === "examen" && x === idx ? null : idx) : x)));
+    // Progreso por RA: en estudio cuenta cada respuesta al darla; en examen, al entregar.
+    if (modo === "estudio") registrar([{ q: v.q, ok: idx === v.q.respuesta }]);
   };
   return (
     <section className="space-y-4" aria-label={titulo}>
@@ -109,7 +123,7 @@ function Intento({ clave, titulo, modo, preguntas, porUnidad, grupos, volver, gu
         {modo === "examen" && confirmando && (
           <span className="flex items-center gap-2 text-sm">
             {total - nContestadas > 0 ? `Quedan ${total - nContestadas} en blanco.` : "Todas contestadas."} ¿Entregar?
-            <button type="button" onClick={() => setEntregado(true)} className="rounded bg-emerald-700 px-3 py-1 font-semibold text-white">Sí, entregar</button>
+            <button type="button" onClick={() => { registrar(vistas.flatMap((x, i) => (elegidas[i] === null ? [] : [{ q: x.q, ok: elegidas[i] === x.q.respuesta }]))); setEntregado(true); }} className="rounded bg-emerald-700 px-3 py-1 font-semibold text-white">Sí, entregar</button>
             <button type="button" onClick={() => setConfirmando(false)} className="rounded border px-3 py-1">Seguir</button>
           </span>
         )}
@@ -131,11 +145,15 @@ function Explicacion({ q }: { q: Pregunta }) {
 interface ResultadoProps {
   titulo: string; modo: "estudio" | "examen"; vistas: PreguntaVista[]; elegidas: (number | null)[]; correctas: boolean[]; contestadas: boolean[];
   grupos?: Record<string, string>; volver: { href: string; texto: string }; mejor: Guardado["mejor"];
+  aplicar?: { href: string; label: string }[];
+  clave: string;
   onRepetir: () => void; onBorrar: () => void;
 }
 const num = (n: number) => n.toLocaleString("es-ES", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
-function Resultado({ titulo, modo, vistas, elegidas, correctas, contestadas, grupos, volver, mejor, onRepetir, onBorrar }: ResultadoProps) {
+function Resultado({ clave, titulo, modo, vistas, elegidas, correctas, contestadas, grupos, volver, aplicar, mejor, onRepetir, onBorrar }: ResultadoProps) {
+  const [previos, setPrevios] = useState<IntentoHecho[]>([]);
+  useEffect(() => { setPrevios(leerHistorial().filter((x) => x.clave === clave).reverse().slice(0, 5)); }, [clave]);
   const r = calificar(correctas, contestadas);
   const desglose = useMemo(() => {
     if (!grupos) return [];
@@ -155,6 +173,18 @@ function Resultado({ titulo, modo, vistas, elegidas, correctas, contestadas, gru
         <table className="w-full max-w-md text-sm"><caption className="text-left font-semibold">Por unidad</caption><tbody>
           {desglose.map(([g, x]) => <tr key={g} className="border-b"><td className="py-1">{g}</td><td className="text-right">{x.ok} / {x.n}</td></tr>)}
         </tbody></table>
+      )}
+      {previos.length > 0 && (
+        <table className="w-full max-w-md text-sm"><caption className="text-left font-semibold">Tus últimos intentos de este test</caption><tbody>
+          {previos.map((x) => <tr key={x.fecha} className="border-b"><td className="py-1 text-slate-600">{shortDate(x.fecha)}</td><td className="text-right">{x.aciertos} / {x.total}</td><td className="text-right font-semibold">{num(x.nota)}</td></tr>)}
+        </tbody></table>
+      )}
+      {aplicar && aplicar.length > 0 && (
+        <div className="rounded border border-indigo-200 bg-indigo-50 p-3 text-sm">
+          <p className="font-semibold text-indigo-900">Aplica lo que has practicado</p>
+          <ul className="mt-1 flex flex-wrap gap-x-4 gap-y-1">{aplicar.map((x) => <li key={x.href + x.label}><Link href={x.href} className="text-indigo-800 underline">{x.label}</Link></li>)}</ul>
+          <p className="mt-1 text-xs text-slate-600">Tu progreso por resultado de aprendizaje, junto con el de la Campaña, está en <Link href="/progreso" className="underline">Mi progreso</Link>.</p>
+        </div>
       )}
       {falladas.length > 0 && (
         <div className="space-y-3"><h3 className="font-semibold">Repaso de fallos y blancos ({falladas.length})</h3>

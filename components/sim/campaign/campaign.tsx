@@ -2,17 +2,22 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import { parseCampaignSave } from "@/lib/sim/campaign/save";
 import { apply, CAMPAIGN_SAVE_KEY, levelDef, newCampaign, nextLevel, restore, toSave } from "@/lib/sim/campaign/engine";
 import { LEVELS } from "@/lib/sim/campaign/levels";
 import type { Action, CampaignSave, CampaignState } from "@/lib/sim/campaign/model";
 import { SimulatedNotice } from "../../learning/simulated-notice";
 import { CompanySide, LearningPanel, ManualPanel } from "./panels";
+import { StrategyPanel } from "./strategy";
+import { RaTestsContext } from "./ra-links";
+import type { RaTests } from "@/lib/progress/links";
+import { growthOn } from "@/lib/sim/campaign/growth/core";
 import { Mission } from "./mission";
 import { AchievementToast, AnimatedEuro, DangerAlert, FlyingConcept, FxContext } from "./fx";
 import { ACHIEVEMENTS, achieved } from "@/lib/sim/campaign/achievements";
 import { manualById } from "@/lib/sim/campaign/manual";
 
-type Tab = "mision" | "manual" | "aprendizaje";
+type Tab = "mision" | "estrategia" | "manual" | "aprendizaje";
 interface Game { seed: number; levels: Action[][]; state: CampaignState }
 
 const randomSeed = () => { try { return crypto.getRandomValues(new Uint32Array(1))[0] % 1_000_000; } catch { return Date.now() % 1_000_000; } };
@@ -27,7 +32,7 @@ function stateAtLevelStart(seed: number, levels: Action[][], version: number): C
  * Campaña del Business Simulator (23/11/2026; docs/simulador-campana.md). Guardado propio: semilla y acciones de cada
  * nivel; la empresa se reconstruye nivel a nivel. No toca las partidas de la Temporada ni de la Carrera.
  */
-export function Campaign() {
+export function Campaign({ raTests = {} }: { raTests?: RaTests }) {
   const [game, setGame] = useState<Game | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [tab, setTab] = useState<Tab>("mision");
@@ -41,7 +46,7 @@ export function Campaign() {
   useEffect(() => {
     try {
       const raw = window.localStorage.getItem(CAMPAIGN_SAVE_KEY);
-      if (raw) { const x = JSON.parse(raw) as CampaignSave; if (x.app === "smartrade-campana" && Array.isArray(x.levels)) { const r = restore(x); setGame({ seed: x.seed, levels: r.levels, state: r.state }); if (r.dropped) setMessage(`${r.dropped} acciones guardadas ya no son válidas y se han descartado.`); } }
+      if (raw) { const p = parseCampaignSave(JSON.parse(raw)); if (p.ok) { const r = restore(p.save); setGame({ seed: p.save.seed, levels: r.levels, state: r.state }); if (r.dropped || p.warning) setMessage([p.warning, r.dropped ? `${r.dropped} acciones guardadas ya no son válidas y se han descartado.` : ""].filter(Boolean).join(" ")); } }
     } catch { /* sin almacenamiento: se juega sin guardar */ }
     setLoaded(true);
   }, []);
@@ -71,7 +76,7 @@ export function Campaign() {
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `smartrade-campana-${game.seed}-nivel-${game.state.level + 1}.json`; a.click(); URL.revokeObjectURL(a.href);
   };
   const importFile = async (f: File) => {
-    try { const x = JSON.parse(await f.text()) as CampaignSave; if (x.app !== "smartrade-campana" || !Array.isArray(x.levels)) { setMessage("El archivo no es una campaña del simulador."); return; } const r = restore(x); setGame({ seed: x.seed, levels: r.levels, state: r.state }); setMessage(r.dropped ? `${r.dropped} acciones ya no son válidas y se han descartado.` : "Campaña importada."); }
+    try { const p = parseCampaignSave(JSON.parse(await f.text())); if (!p.ok) { setMessage(p.error); return; } const r = restore(p.save); setGame({ seed: p.save.seed, levels: r.levels, state: r.state }); setMessage([p.warning, r.dropped ? `${r.dropped} acciones ya no son válidas y se han descartado.` : "Campaña importada."].filter(Boolean).join(" ")); }
     catch { setMessage("No se ha podido leer el archivo."); }
   };
 
@@ -82,12 +87,12 @@ export function Campaign() {
     <button type="button" role="tab" aria-selected={tab === t} onClick={() => setTab(t)} className={`rounded-t border-b-2 px-3 py-1.5 text-sm font-semibold ${tab === t ? "border-indigo-600 text-indigo-700" : "border-transparent text-slate-600 hover:text-slate-900"}`}>{label}</button>
   );
   return (
-    <FxContext.Provider value={fx}>
+    <FxContext.Provider value={fx}><RaTestsContext.Provider value={raTests}>
     <div className={`space-y-4 ${fx ? "" : "fx-off"}`}>
       <Header s={s} />
       {message && <p role="status" className="rounded bg-amber-50 p-2 text-sm text-amber-900">{message}</p>}
       <div role="tablist" aria-label="Vistas de la campaña" className="flex flex-wrap gap-1 border-b border-slate-200">
-        {tabBtn("mision", "Misión")}<span className="relative" key={`m${s.manual.length}`} onAnimationEnd={() => setNewConcept(null)}>{tabBtn("manual", `Manual (${s.manual.length})`)}<FlyingConcept title={newConcept} /></span>{tabBtn("aprendizaje", "Aprendizaje")}
+        {tabBtn("mision", "Misión")}{growthOn(s) && tabBtn("estrategia", "Estrategia")}<span className="relative" key={`m${s.manual.length}`} onAnimationEnd={() => setNewConcept(null)}>{tabBtn("manual", `Manual (${s.manual.length})`)}<FlyingConcept title={newConcept} /></span>{tabBtn("aprendizaje", "Aprendizaje")}
       </div>
       <div role="tabpanel">
         {tab === "mision" && (
@@ -97,6 +102,7 @@ export function Campaign() {
             <div className="min-w-0 lg:order-1"><Mission s={s} save={{ seed: game.seed, levels: game.levels, version: game.state.version }} onAction={act} onNext={goNext} onRepeat={repeat} /></div>
           </div>
         )}
+        {tab === "estrategia" && growthOn(s) && <StrategyPanel s={s} onAction={act} />}
         {tab === "manual" && <ManualPanel s={s} />}
         {tab === "aprendizaje" && <LearningPanel s={s} />}
       </div>
@@ -108,7 +114,7 @@ export function Campaign() {
       </div>
       <AchievementToast item={toasts[0] ?? null} onDone={() => setToasts((q) => q.slice(1))} />
     </div>
-    </FxContext.Provider>
+    </RaTestsContext.Provider></FxContext.Provider>
   );
 }
 

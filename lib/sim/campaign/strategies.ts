@@ -1,6 +1,9 @@
 import { apply, capacityKm, nextLevel, newCampaign, rescueAvailable, transportKm } from "./engine";
 import type { Action, CampaignState, Decision } from "./model";
 import { QUIZ } from "./quiz";
+import { specBlocked, specById } from "./growth/specs";
+import { freeKmAt, LATER, segmentById } from "./growth/market";
+import { activeDeals } from "./helpers";
 import { OFFERS, storeRoom } from "./offers";
 
 /**
@@ -19,7 +22,22 @@ export const L8_STRATEGIES = ["renting", "leasing", "camion", "mala"] as const;
 export const L9_STRATEGIES = ["fijo", "variable", "socio", "mala"] as const;
 export type Plan = [(typeof L1_STRATEGIES)[number], (typeof L2_STRATEGIES)[number]?, (typeof L3_STRATEGIES)[number]?, (typeof L4_STRATEGIES)[number]?, (typeof L5_STRATEGIES)[number]?, (typeof L6_STRATEGIES)[number]?, (typeof L7_STRATEGIES)[number]?, (typeof L8_STRATEGIES)[number]?, (typeof L9_STRATEGIES)[number]?];
 
-const fits = (s: CampaignState, d: Decision) => transportKm(s.company, s.abs) + Number(s.data.spotKm ?? 0) + Number(d.data?.km ?? 0) <= capacityKm(s.company);
+/** Con marketing (reglas 3), la estrategia reserva sitio para los interesados que tiene en el embudo. */
+const reserved = (s: CampaignState) => (s.company.growth?.leads ?? []).filter((l) => l.stage === "interes" || l.stage === "negociacion").reduce((a, l) => a + l.km, 0);
+const fits = (s: CampaignState, d: Decision) => transportKm(s.company, s.abs) + Number(s.data.spotKm ?? 0) + Number(d.data?.km ?? 0) + (d.id.startsWith("cliente-") ? reserved(s) : 0) <= capacityKm(s.company);
+
+/**
+ * Reglas 3: política de crecimiento para las estrategias automáticas (calibrar el marketing, la especialización y las
+ * historias). Sin política, el bot no usa la estrategia comercial (y juega igual que con las reglas 2).
+ */
+export interface GrowthPolicy {
+  segment: string; study?: string; channels: string[]; specs: string[];
+  price: "ref" | "alto" | "bajo" | "estudio";
+  /** Dejar clientes poco rentables cuando sabes que el segmento paga claramente más. */
+  replace?: boolean;
+  /** Opción preferida en cada episodio de las historias (si no está disponible, la primera). */
+  story?: Record<string, string>;
+}
 
 /** Reglas 2: la estrategia buena acepta lo que cabe, subcontrata lo que deja margen y hace bien los trámites; la mala, al revés. */
 function offerChoice(s: CampaignState, d: Decision, bad: boolean): string {
@@ -32,7 +50,16 @@ function offerChoice(s: CampaignState, d: Decision, bad: boolean): string {
   return (bad ? wrong : good)[mode];
 }
 
-function choose(s: CampaignState, d: Decision, plan: Plan): string {
+function choose(s: CampaignState, d: Decision, plan: Plan, gp?: GrowthPolicy): string {
+  if (d.id.startsWith("mk-revision-")) return "orientacion";
+  if (d.id.startsWith("mk-prop-")) { const ok = (id: string) => d.options.some((o) => o.id === id); const free = capacityKm(s.company) - transportKm(s.company, s.abs) - Number(s.data.spotKm ?? 0); const lead = s.company.growth!.leads.find((l) => l.id === d.data?.lead)!; if (free < lead.km) return freeKmAt(s, s.abs + LATER.weeks + 1) >= lead.km && ok("tarde") ? "tarde" : "no"; const want = gp?.price ?? "ref"; return ok(want) ? want : "ref"; }
+  if (d.id.startsWith("mk-contra-")) return "aceptar";
+  if (d.id.startsWith("hist-")) {
+    const want = gp?.story?.[String(d.data?.episode)];
+    // «auto» en el primer episodio: lo que cabe de verdad (todo, por fases o nada).
+    if (want === "auto" && d.data?.episode === "volumen") { const st = s.company.growth!.stories.find((x) => x.id === d.data?.story)!; const free = capacityKm(s.company) - transportKm(s.company, s.abs); const ex = Number(st.data.extra); return free >= ex ? "todo" : free >= Math.round(ex / 20) * 10 ? (d.options.some((o) => o.id === "equilibrar") ? "equilibrar" : "fases") : "no"; }
+    return want && d.options.some((o) => o.id === want) ? want : d.options[0].id;
+  }
   const bad = plan[s.level] === "mala";
   if (d.id.startsWith("urgente-") || d.id.startsWith("cliente-")) return s.version >= 2 ? offerChoice(s, d, bad) : bad || fits(s, d) ? "aceptar" : "rechazar";
   if (d.id.startsWith("almacen-")) return bad ? "sin" : storeRoom(s) >= OFFERS.store.pallets ? "albaran" : "rechazar";
@@ -128,7 +155,7 @@ function choose(s: CampaignState, d: Decision, plan: Plan): string {
 
 /** Juega los niveles del plan con la misma empresa. Devuelve el estado y las acciones de cada nivel. */
 /** `rescue`: si al empezar un nivel hay poca caja, aceptar el socio (financiación con capital en vez de deuda). */
-export function playCampaign(seed: number, plan: Plan, rescue = false, version?: number): { state: CampaignState; levels: Action[][] } {
+export function playCampaign(seed: number, plan: Plan, rescue = false, version?: number, gp?: GrowthPolicy): { state: CampaignState; levels: Action[][] } {
   let s = newCampaign(seed, version);
   const levels: Action[][] = [];
   for (let lv = 0; lv < plan.length && plan[lv]; lv++) {
@@ -137,11 +164,42 @@ export function playCampaign(seed: number, plan: Plan, rescue = false, version?:
     const run = (a: Action) => { acts.push(a); s = apply(s, a); };
     if (rescue && rescueAvailable(s)) run({ t: "rescate" });
     run({ t: "empezar" });
+    if (gp && s.version >= 3 && lv >= 3) growthMoves(s, gp, run);
     for (let guard = 0; guard < 300 && s.status === "jugando"; guard++) {
-      if (s.pending.length) { const d = s.pending[0]; run({ t: "decidir", id: d.id, opcion: choose(s, d, plan) }); }
+      if (s.pending.length) { const d = s.pending[0]; if (gp?.replace && d.id.startsWith("mk-prop-")) makeRoom(s, d, run); run({ t: "decidir", id: d.id, opcion: choose(s, d, plan, gp) }); }
+      else if (gp && s.version >= 3 && lv >= 3 && s.week % 2 === 0) { growthMoves(s, gp, run); run({ t: "cerrar" }); }
       else run({ t: "cerrar" });
     }
     levels.push(acts);
   }
   return { state: s, levels };
+}
+
+/** Movimientos de crecimiento que el bot intenta cuando puede (si una acción no vale todavía, la salta). */
+function growthMoves(s: CampaignState, gp: GrowthPolicy, run: (a: Action) => void) {
+  const tryRun = (a: Action) => { try { run(a); } catch { /* aún no se puede: se intentará otra semana */ } };
+  const g = s.company.growth;
+  for (const id of gp.specs) if (!g?.specs.includes(id)) { const sp = specById(id); if (sp && !specBlocked(s, sp) && s.company.cash >= sp.cost + 1_500) tryRun({ t: "estrategia", accion: "especializar", id }); }
+  if (s.company.growth?.target !== gp.segment) tryRun({ t: "estrategia", accion: "segmento", id: gp.segment });
+  if (gp.study && s.status === "jugando" && !s.company.growth?.research[gp.segment] && !s.company.growth?.studies.length && s.company.cash > 2_000) tryRun({ t: "estrategia", accion: "investigar", id: gp.segment, opcion: "secundaria" });
+  else if (gp.study && gp.study !== "secundaria" && s.status === "jugando" && (s.company.growth?.research[gp.segment] ?? 0) < 2 && !s.company.growth?.studies.length && s.company.cash > 3_000) tryRun({ t: "estrategia", accion: "investigar", id: gp.segment, opcion: gp.study });
+  // Cartera: con datos del segmento, deja al cliente que menos margen deja si está muy por debajo de lo que paga el segmento.
+  const seg = segmentById(gp.segment);
+  if (gp.replace && seg && (s.company.growth?.research[gp.segment] ?? 0) >= 1 && s.status === "jugando" && !s.company.deals.some((d) => d.toAbs !== undefined && d.toAbs >= s.abs && !d.ended && d.kind === "transporte" && !d.sub && (d.lockedUntilAbs ?? 0) < s.abs && d.id.startsWith("l"))) {
+    const worst = activeDeals(s.company, s.abs).filter((d) => d.kind === "transporte" && !d.sub && d.toAbs === undefined && (d.lockedUntilAbs ?? 0) < s.abs && !d.id.startsWith("mk-")).sort((a, b) => a.rate! - b.rate!)[0];
+    if (worst && worst.rate! < seg.rate[0] - 0.15) tryRun({ t: "estrategia", accion: "cartera", id: worst.id });
+  }
+  // Captar solo tiene sentido si puedes servir lo que captas: con la capacidad llena, el canal se apaga.
+  const free = capacityKm(s.company) - transportKm(s.company, s.abs) - Number(s.data.spotKm ?? 0);
+  const open = (s.company.growth?.leads ?? []).filter((l) => l.stage !== "perdido" && l.stage !== "ganado").reduce((a, l) => a + l.km, 0);
+  const room = free - open >= 300;
+  for (const ch of gp.channels) { const on = !!s.company.growth?.channels.includes(ch); if (room && !on) tryRun({ t: "estrategia", accion: "canal", id: ch }); if (!room && on) tryRun({ t: "estrategia", accion: "canal", id: ch, opcion: "off" }); }
+}
+
+/** Para un interesado que no cabe: deja (con preaviso) al cliente propio que menos paga, si paga claramente menos. */
+function makeRoom(s: CampaignState, d: Decision, run: (a: Action) => void) {
+  const lead = s.company.growth?.leads.find((l) => l.id === d.data?.lead);
+  if (!lead || freeKmAt(s, s.abs + LATER.weeks + 1) >= lead.km) return;
+  const worst = activeDeals(s.company, s.abs).filter((x) => x.kind === "transporte" && !x.sub && x.toAbs === undefined && (x.lockedUntilAbs ?? 0) < s.abs && !x.id.startsWith("mk-")).sort((a, b) => a.rate! - b.rate!)[0];
+  if (worst && worst.rate! < lead.rate - 0.2 && freeKmAt(s, s.abs + LATER.weeks + 1) + worst.km! >= lead.km) { try { run({ t: "estrategia", accion: "cartera", id: worst.id }); } catch { /* no se puede dejar */ } }
 }

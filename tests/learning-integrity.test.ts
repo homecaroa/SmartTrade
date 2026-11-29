@@ -68,7 +68,14 @@ describe("separación y ausencia de servicios externos", () => {
       const imports = [...sinComentarios(readFileSync(f, "utf8")).matchAll(/from "([^"]+)"/g)].map((m) => m[1]).filter((x) => x.includes("learning"));
       expect(imports.every((x) => /learning\/(money|order)$/.test(x)), f).toBe(true);
     }
-    for (const f of [...files("lib").filter((p) => !p.startsWith(path.join("lib", "learning")) && !p.startsWith(simLib)), ...files("app").filter((p) => !p.startsWith(path.join("app", "aprendizaje")) && !p.endsWith("layout.tsx") && p !== home)]) {
+    // lib/practica (tests de estudio, 29/11/2026) tampoco es análisis de mercados: es material de estudio, como el
+    // simulador. Puede reutilizar SOLO el ayudante de almacenamiento del modo (progreso en el navegador); nada más.
+    const practicaLib = path.join("lib", "practica");
+    for (const f of files(practicaLib)) {
+      const imports = [...sinComentarios(readFileSync(f, "utf8")).matchAll(/from "([^"]+)"/g)].map((m) => m[1]).filter((x) => x.includes("learning"));
+      expect(imports.every((x) => /learning\/storage$/.test(x)), f).toBe(true);
+    }
+    for (const f of [...files("lib").filter((p) => !p.startsWith(path.join("lib", "learning")) && !p.startsWith(simLib) && !p.startsWith(practicaLib)), ...files("app").filter((p) => !p.startsWith(path.join("app", "aprendizaje")) && !p.endsWith("layout.tsx") && p !== home)]) {
       expect(sinComentarios(readFileSync(f, "utf8")), f).not.toMatch(/learning/);
     }
     const imports = [...sinComentarios(readFileSync(home, "utf8")).matchAll(/from "([^"]+)"/g)].map((m) => m[1]).sort();

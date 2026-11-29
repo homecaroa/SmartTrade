@@ -5,6 +5,7 @@ import { BANKRUPT_WEEKS, CAMPAIGN_VERSION, REPUTATION, START, SUB_RATE, VAN, WEE
 import { decideSpot } from "./spot";
 import { decideLead } from "./leads";
 import { decideQuiz, decideStore, quizDecision } from "./offers";
+import { applyStrategy, decideGrowth, growthCharges, growthDecisions, growthWeek, isGrowthCard } from "./growth";
 import { has, upgradeById, UPGRADES } from "./upgrades";
 import { activeDeals, capacityKm, charge, clientName, invest, learn, palletCapacity, relate, remember, staffWeekly, transportKm, unlock, variablePerKm, weeklyFixed } from "./helpers";
 export * from "./helpers";
@@ -52,6 +53,11 @@ export function apply(prev: CampaignState, a: Action): CampaignState {
     s.company.upgrades.push(u.id);
     return s;
   }
+  if (a.t === "estrategia") {
+    if (s.version < 3) throw new Error("Esta partida usa unas reglas sin estrategia comercial.");
+    applyStrategy(s, a);
+    return s;
+  }
   if (a.t === "rescate") {
     if (s.status !== "sede" || !rescueAvailable(s)) throw new Error("No hace falta un socio ahora.");
     s.company.cash = round2(s.company.cash + RESCUE.amount); s.company.capital = round2(s.company.capital + RESCUE.amount);
@@ -89,6 +95,7 @@ export function apply(prev: CampaignState, a: Action): CampaignState {
     else if (a.id.startsWith("cliente-")) decideLead(s, d, a.opcion);
     else if (s.version >= 2 && a.id.startsWith("almacen-")) decideStore(s, d, a.opcion);
     else if (s.version >= 2 && a.id.startsWith("pregunta-")) decideQuiz(s, d, a.opcion);
+    else if (s.version >= 3 && isGrowthCard(a.id)) decideGrowth(s, d, a.opcion);
     else def.decide(s, d, a.opcion);
     return s;
   }
@@ -105,6 +112,7 @@ export function apply(prev: CampaignState, a: Action): CampaignState {
 /** Decisiones de la semana: las del nivel y, con las reglas 2, una pregunta del oficio si la semana está tranquila. */
 function weekDecisions(s: CampaignState, def: LevelDef): Decision[] {
   const out = def.decisionsAt(s);
+  if (s.version >= 3) out.push(...growthDecisions(s));
   if (s.version >= 2) { const q = quizDecision(s, out); if (q) out.push(q); }
   return out;
 }
@@ -115,6 +123,7 @@ function resolveWeek(s: CampaignState, def: LevelDef) {
   const c = s.company, w = s.abs;
   const notes: string[] = [];
   def.beforeClose?.(s, notes);
+  if (s.version >= 3) growthCharges(s);
   const startCash = c.cash;
   // Transporte: primero los clientes fijos (por antigüedad), luego los km de ir a la nave, luego los urgentes.
   let left = capacityKm(c);
@@ -203,6 +212,7 @@ function resolveWeek(s: CampaignState, def: LevelDef) {
   c.cash = round2(c.cash + collections - payments - variable - fixed - staff - financial - cashCharges - loanPrincipal);
   for (const p of c.staff ?? []) if (!p.left && p.endAbs !== undefined && p.endAbs <= w) { p.left = true; notes.push(`${p.name} termina su contrato.`); }
   def.afterWeek?.(s, notes);
+  if (s.version >= 3) growthWeek(s, notes);
   // Reglas 2: lo que pasó de largo por falta de sitio, y los urgentes aplazados a la semana que viene.
   const passedN = Number(s.data.passedN ?? 0);
   if (passedN) {

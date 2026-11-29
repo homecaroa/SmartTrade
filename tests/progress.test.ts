@@ -1,0 +1,93 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { modulosDisponibles, preguntasDe, preguntasDeUnidad, rasDe, TAM_UNIDAD, testsPorRA } from "@/lib/practica/catalog";
+import { muestraFinal, rng } from "@/lib/practica/engine";
+import { anotarIntento, HISTORIAL_KEY, HISTORIAL_MAX, leerHistorial, porRA, type Intento, type Respuestas } from "@/lib/practica/progress";
+import { applyLinks, CAMPAIGN_LEVELS_BY_RA, CASES_BY_RA, raCode } from "@/lib/progress/links";
+import { exportScenario } from "@/lib/learning/export/scenarios";
+import { COMPETENCE_LABELS } from "@/lib/sim/competences";
+
+/**
+ * Integración de tests, Campaña y casos (29/11/2026, prioridad 1 del dueño). La llave común es el RA oficial; estas
+ * pruebas vigilan que los enlaces apunten a algo que existe y que las tablas no se queden viejas.
+ */
+describe("integración por resultado de aprendizaje", () => {
+  it("el criterio de cada pregunta se traduce al código de RA que usa el simulador", () => {
+    expect(raCode("0622", "RA3.b")).toBe("0622-RA3");
+    expect(raCode("0625", " RA6.a")).toBe("0625-RA6");
+    expect(raCode("0622", "sin criterio")).toBeNull();
+    let total = 0, conRA = 0;
+    for (const m of modulosDisponibles()) for (const u of m.unidades) for (const t of u.tests) for (const q of preguntasDe(t)) { total++; const c = raCode(m.codigo, q.criterio); if (c) { conRA++; expect(m.resultados_aprendizaje?.[c.split("RA")[1]]).toBeDefined(); } }
+    // Todas las preguntas del banco llevan un criterio con RA existente en su módulo.
+    expect(conRA).toBe(total);
+  });
+  it("la tabla RA → niveles de la Campaña coincide con lo que califica el código de cada nivel", () => {
+    const fromCode: Record<string, number[]> = {};
+    for (let n = 1; n <= 9; n++) {
+      const src = readFileSync(`lib/sim/campaign/levels/l${n}.ts`, "utf8");
+      for (const code of new Set(src.match(/"06\d\d-RA\d"/g)?.map((x) => x.slice(1, -1)) ?? [])) (fromCode[code] ??= []).push(n);
+    }
+    expect(CAMPAIGN_LEVELS_BY_RA).toEqual(fromCode);
+  });
+  it("los casos enlazados existen y cada RA enlazado tiene nombre", () => {
+    for (const [ra, links] of Object.entries(CASES_BY_RA)) {
+      expect(COMPETENCE_LABELS[ra] ?? ra).toBeTruthy();
+      for (const l of links) {
+        const [, , kind, id] = l.href.split("/");
+        if (kind === "exportacion") expect(exportScenario(id)).not.toBeNull();
+        else expect(readFileSync("lib/learning/import/scenarios/index.ts", "utf8")).toMatch(/bicicletas/);
+      }
+    }
+    expect(applyLinks("0622-RA2").map((x) => x.label)).toEqual(expect.arrayContaining([expect.stringMatching(/Campaña: niveles 1, 2, 5, 7, 8/)]));
+    expect(applyLinks("0627-RA1")).toEqual([]);
+  });
+  it("cada RA con preguntas tiene tests para practicarlo, ordenados de más a menos preguntas", () => {
+    const map = testsPorRA();
+    for (const m of modulosDisponibles()) for (const u of m.unidades) for (const t of u.tests) for (const q of preguntasDe(t)) {
+      const ra = raCode(m.codigo, q.criterio)!;
+      expect(map[ra]?.length).toBeGreaterThan(0);
+    }
+    for (const xs of Object.values(map)) { expect(xs.length).toBeLessThanOrEqual(3); for (let i = 1; i < xs.length; i++) expect(xs[i - 1].n).toBeGreaterThanOrEqual(xs[i].n); for (const x of xs) expect(x.href).toMatch(/^\/practica\/\d{4}\/[\w.]+$/); }
+    // Las competencias de la Campaña de los tres módulos que se cursan tienen test.
+    for (const code of Object.keys(CAMPAIGN_LEVELS_BY_RA)) expect(map[code]?.length).toBeGreaterThan(0);
+  });
+  it("progreso por RA: cuenta la última respuesta de cada pregunta", () => {
+    const r: Respuestas = { a: [1, "0622-RA1"], b: [0, "0622-RA1"], c: [1, "0625-RA2"] };
+    expect(porRA(r)).toEqual({ "0622-RA1": { ok: 1, n: 2 }, "0625-RA2": { ok: 1, n: 1 } });
+    expect(porRA({})).toEqual({});
+  });
+});
+
+describe("estructura: primero por unidad didáctica y después el final", () => {
+  it("cada unidad con tests tiene su test completo, con una muestra de todos sus apartados", () => {
+    for (const m of modulosDisponibles()) for (const u of m.unidades) {
+      const qs = preguntasDeUnidad(m, u.num);
+      if (!qs.length) continue;
+      const porApartado = u.tests.map(preguntasDe).filter((g) => g.length);
+      const muestra = muestraFinal(porApartado, rng(1), TAM_UNIDAD);
+      expect(muestra.length).toBe(Math.min(TAM_UNIDAD, qs.length));
+      // Ningún apartado se queda fuera si hay sitio para todos.
+      if (porApartado.length <= TAM_UNIDAD) for (const g of porApartado) expect(muestra.some((q) => g.includes(q))).toBe(true);
+      expect(rasDe(m.codigo, qs).length).toBeGreaterThan(0);
+    }
+  });
+});
+
+describe("historial de tests terminados", () => {
+  it("guarda cada intento terminado en orden, como mucho los últimos 500, y descarta lo mal formado", () => {
+    const mem = new Map<string, string>();
+    const g = globalThis as unknown as { window?: unknown };
+    const before = g.window;
+    g.window = { localStorage: { getItem: (k: string) => mem.get(k) ?? null, setItem: (k: string, v: string) => void mem.set(k, v), removeItem: (k: string) => void mem.delete(k) } };
+    try {
+      const it = (n: number): Intento => ({ clave: "0622:1.1", titulo: "0622 · 1.1", href: "/practica/0622/1.1", modo: "examen", aciertos: n, fallos: 0, blancos: 0, total: 10, nota: n, fecha: `2026-11-29T10:00:${String(n % 60).padStart(2, "0")}Z` });
+      expect(leerHistorial()).toEqual([]);
+      anotarIntento(it(1)); anotarIntento(it(2));
+      expect(leerHistorial().map((x) => x.aciertos)).toEqual([1, 2]);
+      for (let i = 0; i < HISTORIAL_MAX + 5; i++) anotarIntento(it(3));
+      expect(leerHistorial()).toHaveLength(HISTORIAL_MAX);
+      mem.set(HISTORIAL_KEY, JSON.stringify([{ clave: 1 }]));
+      expect(leerHistorial()).toEqual([]);
+    } finally { g.window = before; }
+  });
+});

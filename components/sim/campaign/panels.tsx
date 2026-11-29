@@ -9,6 +9,7 @@ import { upgradeById } from "@/lib/sim/campaign/upgrades";
 import { COMPETENCE_LABELS } from "@/lib/sim/competences";
 import { GradeBadge } from "../../learning/grade-badge";
 import { eur } from "./campaign";
+import { PracticeLink } from "./ra-links";
 
 const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1);
 
@@ -36,6 +37,7 @@ export function CompanySide({ s }: { s: CampaignState }) {
           <dt className="text-slate-500">Fijos</dt><dd className="font-semibold">{eur(weeklyFixed(c, s.abs))}/sem</dd>
           <dt className="text-slate-500">Contratos</dt><dd className="font-semibold">{deals.length}</dd>
           <dt className="text-slate-500">Te deben</dt><dd className="font-semibold">{eur(pending)}</dd>
+          {c.growth && <><dt className="text-slate-500">Embudo</dt><dd className="font-semibold">{c.growth.leads.filter((l) => l.stage !== "perdido" && l.stage !== "ganado").length} en curso</dd></>}
           <dt className="text-slate-500">Equipo</dt><dd className="font-semibold">{staff.length + 1} {staff.length ? "personas" : "(tú)"}</dd>
         </dl>
       </section>
@@ -43,7 +45,7 @@ export function CompanySide({ s }: { s: CampaignState }) {
         <summary className={sum}>Equipo</summary>
         <ul className="mt-1 space-y-1">
           <li><b>Tú</b>: dirección (tu sueldo: {eur(1_200)} al mes)</li>
-          {staff.map((p) => <li key={p.id}><b>{p.name}</b>: {p.role === "conductor" ? "conductor/a" : p.role === "mozo" ? "mozo/a" : "temporal"}, {p.contract}, {eur(p.salaryMonthly)} brutos al mes · te cuesta {eur(personWeekly(p))} a la semana con cotizaciones{p.endAbs ? ` · hasta la semana ${p.endAbs - s.abs + s.week} del nivel` : ""}{s.abs <= p.trialUntilAbs ? " · en periodo de prueba" : ""}</li>)}
+          {staff.map((p) => <li key={p.id}><b>{p.name}</b>: {({ conductor: "conductor/a", mozo: "mozo/a", temporal: "temporal", comercial: "comercial" } as const)[p.role]}, {p.contract}, {eur(p.salaryMonthly)} brutos al mes · te cuesta {eur(personWeekly(p))} a la semana con cotizaciones{p.endAbs ? ` · hasta la semana ${p.endAbs - s.abs + s.week} del nivel` : ""}{s.abs <= p.trialUntilAbs ? " · en periodo de prueba" : ""}</li>)}
         </ul>
       </details>
       <details className={box}>
@@ -100,7 +102,7 @@ export function LearningPanel({ s }: { s: CampaignState }) {
         <h2 id="dominio" className="text-base font-semibold">Dominio por competencia</h2>
         <p className="text-xs text-slate-600">Sale de la calidad de tus decisiones y de las preguntas del final de cada nivel, no del dinero: se puede ganar mucho y aprender poco, o al revés.</p>
         {m.length === 0 ? <p className="text-sm text-slate-600">Aún sin decisiones calificadas.</p> : (
-          <ul className="space-y-1 text-sm">{m.map((x) => <li key={x.competence}><div className="flex justify-between gap-2"><span>{COMPETENCE_LABELS[x.competence] ?? x.competence} ({x.competence})</span><b>{x.pct} %</b></div><div className="h-1.5 rounded bg-slate-200"><div className="h-1.5 rounded bg-violet-500" style={{ width: `${x.pct}%` }} /></div><span className="text-xs text-slate-500">{x.n} {x.n === 1 ? "decisión" : "decisiones"}</span></li>)}</ul>
+          <ul className="space-y-1 text-sm">{m.map((x) => <li key={x.competence}><div className="flex justify-between gap-2"><span>{COMPETENCE_LABELS[x.competence] ?? x.competence} ({x.competence})</span><b>{x.pct} %</b></div><div className="h-1.5 rounded bg-slate-200"><div className="h-1.5 rounded bg-violet-500" style={{ width: `${x.pct}%` }} /></div><span className="flex flex-wrap justify-between gap-2 text-xs text-slate-500"><span>{x.n} {x.n === 1 ? "decisión" : "decisiones"}</span><PracticeLink competences={[x.competence]} /></span></li>)}</ul>
         )}
       </section>
       <section className="space-y-2 rounded-lg bg-white p-4 shadow-sm" aria-labelledby="decisiones">

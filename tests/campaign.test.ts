@@ -393,8 +393,10 @@ describe("reglas 2 (24/11/2026): menos rechazos, más oficio", () => {
   }
   const closeWeek = (x: CampaignState) => { const w = x.abs; while (x.abs === w && x.status === "jugando") x = x.pending.length ? apply(x, { t: "decidir", id: x.pending[0].id, opcion: x.pending[0].options.find((o) => o.id === "rechazar")?.id ?? x.pending[0].options[0].id }) : apply(x, { t: "cerrar" }); return x; };
 
-  it("las campañas nuevas usan las reglas 2 y las guardadas con las 1 se reproducen con las 1", () => {
-    expect(newCampaign(1).version).toBe(2);
+  it("las campañas nuevas usan las reglas 2 (o posteriores) y las guardadas con las 1 se reproducen con las 1", () => {
+    // Hasta el 25/11/2026 las nuevas eran exactamente reglas 2; desde entonces son las 3 (crecimiento), que conservan
+    // todo lo de las 2. Lo que esta prueba protege sigue igual: que lo guardado con las 1 se reproduzca con las 1.
+    expect(newCampaign(1).version).toBeGreaterThanOrEqual(2);
     const v1 = playCampaign(SEEDS[0], ["equilibrio", "urbana"], false, 1);
     const save = JSON.parse(JSON.stringify(toSave(SEEDS[0], v1.levels, new Date(0), 1)));
     expect(save.version).toBe(1);

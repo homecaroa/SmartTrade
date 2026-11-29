@@ -44,7 +44,7 @@ export interface Loan {
 export interface Person {
   id: string;
   name: string;
-  role: "conductor" | "mozo" | "temporal";
+  role: "conductor" | "mozo" | "temporal" | "comercial";
   contract: "indefinido" | "temporal";
   /** Sueldo bruto al mes (el coste para la empresa es mayor: cotizaciones). */
   salaryMonthly: number;
@@ -125,6 +125,8 @@ export interface Company {
   credit: { limit: number; annualRate: number } | null;
   /** Préstamos y leasing (nivel 8 en adelante; ausente antes, para que las campañas guardadas no cambien). */
   loans?: Loan[];
+  /** Reglas 3: marketing, especialización e historias (ausente antes, para que las campañas guardadas no cambien). */
+  growth?: Growth;
   /** Forma jurídica (nivel 9): ausente = autónomo (persona física). */
   legal?: { form: "sl"; capital: number; avalPersonal?: boolean };
   /** Relación con cada cliente, 0-100. */
@@ -206,6 +208,60 @@ export interface CampaignState {
   history: { level: number; week: number; id: string; title: string; options: Option[]; chosen: string }[];
 }
 
+/**
+ * Crecimiento (reglas 3, 25/11/2026; docs/simulador-campana.md §4 quinquies): un único estado para los tres sistemas
+ * conectados (marketing, especialización e historias). Lo que ocurre en uno cambia lo que se puede hacer en los otros.
+ */
+export interface Growth {
+  /** Lo que sabes de cada segmento: 1 = fuentes secundarias; 2 = entrevistas (investigación primaria). */
+  research: Record<string, 1 | 2>;
+  /** Tamaño de la muestra de las entrevistas de cada segmento (si las hiciste). */
+  sample?: Record<string, number>;
+  /** Estudios en marcha: el resultado llega en `readyAbs`. */
+  studies: { segment: string; level: 1 | 2; sample?: number; readyAbs: number }[];
+  /** Segmento al que diriges la captación. */
+  target?: string;
+  /** Canales de captación activos. */
+  channels: string[];
+  leads: Lead[];
+  /** Especializaciones conseguidas. */
+  specs: string[];
+  stories: StoryState[];
+  /** Entrevistas terminadas cuyo resultado tienes que interpretar (una carta por segmento). */
+  review?: string[];
+  /** Contactos extra por semana en un segmento (recomendaciones de un cliente satisfecho, por ejemplo). */
+  boost?: Record<string, number>;
+}
+
+/** Oportunidad comercial en el embudo: contacto → interés → propuesta → negociación → contrato o rechazo. */
+export interface Lead {
+  id: string; name: string; segment: string; channel: string;
+  km: number;
+  /** Precio de referencia del segmento para este cliente (€/km) y el máximo que aceptaría (oculto: factor sobre la referencia). */
+  rate: number; limit: number;
+  stage: "contacto" | "interes" | "propuesta" | "negociacion" | "ganado" | "perdido";
+  /** Semana en que pasa algo (avanza de etapa o hay que decidir). */
+  nextAbs: number;
+  offered?: number;
+  /** Semanas de espera hasta empezar, si propusiste empezar más adelante. */
+  startIn?: number;
+  /** Contraoferta del cliente (su precio máximo) pendiente de tu respuesta. */
+  counter?: number;
+  why?: string;
+}
+
+export interface StoryState {
+  id: string;
+  /** Episodio pendiente (o el último, si ha terminado). */
+  episode: string;
+  status: "activa" | "terminada";
+  dueAbs: number;
+  choices: { episode: string; option: string; abs: number }[];
+  outcome?: string;
+  /** Datos propios de la historia (cliente, volúmenes…). */
+  data: Record<string, string | number>;
+}
+
 export interface LevelResult { level: number; stars: [boolean, boolean, boolean]; passed: boolean; resultLevel: number; cashEnd: number }
 
 export type Action =
@@ -214,6 +270,8 @@ export type Action =
   | { t: "mejora"; id: string }
   | { t: "empezar" }
   | { t: "rescate" }
-  | { t: "pregunta"; id: string; opcion: string };
+  | { t: "pregunta"; id: string; opcion: string }
+  /** Reglas 3: decisiones que toma el jugador por iniciativa propia (no esperan a una carta). */
+  | { t: "estrategia"; accion: "investigar" | "segmento" | "canal" | "especializar" | "cartera"; id: string; opcion?: string };
 
 export interface CampaignSave { app: "smartrade-campana"; version: number; seed: number; levels: Action[][]; savedAt: string }

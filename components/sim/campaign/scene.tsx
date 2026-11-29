@@ -10,7 +10,8 @@ import { Van } from "./fx";
  * vehículos y tu plantilla con nombre. Sin animación: es un retrato de la empresa.
  */
 const SHORT: Record<Facility["id"], string> = { urbana: "Nave urbana", poligono: "Nave del polígono", compartida: "Nave compartida" };
-const COLORS = { conductor: "#4f46e5", mozo: "#059669", temporal: "#64748b", owner: "#d97706" } as const;
+const COLORS = { conductor: "#4f46e5", mozo: "#059669", temporal: "#64748b", comercial: "#db2777", owner: "#d97706" } as const;
+const ROLE = { conductor: "conductor/a", mozo: "mozo/a", temporal: "temporal", comercial: "comercial" } as const;
 
 function Person({ x, name, role, color }: { x: number; name: string; role: string; color: string }) {
   return (
@@ -70,7 +71,7 @@ export function CompanyScene({ s, compact = false }: { s: CampaignState; compact
   const cap = palletCapacity(c, s.abs) || c.facility?.pallets || 1;
   const used = activeDeals(c, s.abs).filter((d) => d.kind === "almacen" && !d.external).reduce((a, d) => a + d.pallets!, 0);
   const staff = activeStaff(c);
-  const people = [{ name: "Tú", role: "dirección", color: COLORS.owner }, ...staff.map((p) => ({ name: p.name.split(" ")[0], role: p.role === "conductor" ? "conductor/a" : p.role === "mozo" ? "mozo/a" : "temporal", color: COLORS[p.role] }))];
+  const people = [{ name: "Tú", role: "dirección", color: COLORS.owner }, ...staff.map((p) => ({ name: p.name.split(" ")[0], role: ROLE[p.role], color: COLORS[p.role] }))];
   const bx = c.facility ? (c.facility.id === "poligono" ? 284 : 204) : 146;
   // Vehículos uno detrás de otro (el camión ocupa más) y la plantilla en lo que queda hasta el borde del dibujo.
   let cursor = bx;

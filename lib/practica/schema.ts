@@ -45,6 +45,8 @@ const unidadSchema = z.object({
 export const catalogoSchema = z.object({
   modulos: z.array(z.object({
     codigo: z.string(), nombre: z.string(), horas: z.number(), disponible: z.boolean(),
+    /** Texto oficial de cada RA (RD 1574/2011, anexo I), por número. */
+    resultados_aprendizaje: z.record(z.string(), z.string()).optional(),
     unidades: z.array(unidadSchema),
   })),
 });
