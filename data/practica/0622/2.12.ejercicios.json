@@ -1,0 +1,66 @@
+{
+  "modulo": "0622",
+  "tema": "2.12",
+  "nota": "Ejercicio original de plan de carga. Datos inventados; el cálculo sigue la lógica habitual de cargabilidad por superficie, peso y volumen.",
+  "ejercicios": [
+    {
+      "id": "0622-2.12-E1",
+      "titulo": "Plan de carga de palés en un semirremolque",
+      "criterios": ["RA2.f", "RA4.d"],
+      "puntos": 4,
+      "dificultad": 2,
+      "visto_en": [],
+      "enunciado": "Una empresa debe cargar palés europeos de mercancía en un semirremolque. Calcula cuántos palés puede llevar y cómo se aprovecha el vehículo.",
+      "datos": [
+        "Espacio de carga del semirremolque: 13,6 m de largo × 2,45 m de ancho × 2,70 m de alto.",
+        "Carga útil del vehículo: 24.000 kg.",
+        "Cada palé cargado mide 1,20 × 0,80 × 1,40 m (altura incluida la mercancía) y pesa 650 kg.",
+        "Los palés se colocan con el lado de 0,80 m a lo ancho, en una sola capa (no son apilables)."
+      ],
+      "partes": [
+        {
+          "id": "a",
+          "puntos": 1,
+          "texto": "¿Cuántos palés caben por superficie?",
+          "solucion": [
+            "A lo largo: 13,6 ÷ 1,2 = 11,33 → 11 filas.",
+            "A lo ancho: 2,45 ÷ 0,8 = 3,06 → 3 palés por fila.",
+            "Por superficie caben 11 × 3 = 33 palés."
+          ]
+        },
+        {
+          "id": "b",
+          "puntos": 1,
+          "texto": "¿Cuántos palés se pueden cargar por peso, según la carga útil?",
+          "solucion": [
+            "24.000 ÷ 650 = 36,92 → 36 palés como máximo por peso."
+          ]
+        },
+        {
+          "id": "c",
+          "puntos": 1,
+          "texto": "¿Cuántos palés se cargan realmente, cuántos kilos son y qué porcentaje de la carga útil se aprovecha? ¿Qué factor limita?",
+          "solucion": [
+            "Se cargan 33 palés (el menor de 33 por superficie y 36 por peso): el factor limitante es el espacio.",
+            "Peso cargado: 33 × 650 = 21.450 kg.",
+            "Aprovechamiento de la carga útil: 21.450 ÷ 24.000 = 89,38 %."
+          ]
+        },
+        {
+          "id": "d",
+          "puntos": 1,
+          "texto": "Calcula el volumen cargado, el porcentaje de ocupación del espacio de carga y el coeficiente de estiba de la mercancía.",
+          "solucion": [
+            "Volumen útil del semirremolque: 13,6 × 2,45 × 2,70 = 89,96 m³.",
+            "Volumen de un palé: 1,20 × 0,80 × 1,40 = 1,344 m³; 33 palés: 44,35 m³.",
+            "Ocupación del volumen: 44,35 ÷ 89,96 = 49,30 %.",
+            "Coeficiente de estiba: 1,344 m³ ÷ 0,650 t = 2,07 m³/t."
+          ]
+        }
+      ],
+      "resultado_final": "33 palés · 21.450 kg (89,38 % de la carga útil) · 44,35 m³ (49,30 % del volumen) · coeficiente de estiba 2,07 m³/t · limita el espacio",
+      "verificacion": "general",
+      "fuente": "Cálculo de cargabilidad con los datos del enunciado. Ejercicio original."
+    }
+  ]
+}

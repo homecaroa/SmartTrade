@@ -52,3 +52,12 @@ export type Catalogo = z.infer<typeof catalogoSchema>;
 export type ModuloCat = Catalogo["modulos"][number];
 export type UnidadCat = ModuloCat["unidades"][number];
 export type TestCat = UnidadCat["tests"][number];
+
+export const ejercicioSchema = z.object({
+  id: z.string(), titulo: z.string(), criterios: z.array(z.string()), puntos: z.number(), dificultad: z.number().int().min(1).max(3),
+  enunciado: z.string(), datos: z.array(z.string()),
+  partes: z.array(z.object({ id: z.string(), puntos: z.number(), texto: z.string(), solucion: z.array(z.string()).min(1) })).min(1),
+  resultado_final: z.string(), verificacion: z.enum(VERIFICACION), fuente: z.string(),
+}).refine((e) => Math.abs(e.partes.reduce((s, p) => s + p.puntos, 0) - e.puntos) < 1e-9, { message: "las partes no suman los puntos del ejercicio" });
+export type Ejercicio = z.infer<typeof ejercicioSchema>;
+export const ejerciciosSchema = z.object({ modulo: z.string(), tema: z.string(), nota: z.string(), ejercicios: z.array(ejercicioSchema).min(1) });

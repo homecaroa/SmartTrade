@@ -1,0 +1,66 @@
+{
+  "modulo": "0622",
+  "tema": "1.2b",
+  "nota": "Ejercicio original sobre indemnización y plazos en un transporte regido por el CMR. Empresas y datos inventados.",
+  "ejercicios": [
+    {
+      "id": "0622-1.2b-E1",
+      "titulo": "Pérdida parcial en un transporte CMR",
+      "criterios": ["RA3.g", "RA3.e", "RA6.e"],
+      "puntos": 4,
+      "dificultad": 3,
+      "visto_en": [],
+      "enunciado": "Una empresa de Valencia expide a Lyon (Francia) una partida de 1.000 kg brutos de repuestos con carta de porte CMR. No se declaró valor de la mercancía ni interés especial en la entrega. El precio del transporte fue de 800 €. En destino faltan 400 kg brutos de mercancía, cuyo valor real en el lugar y momento de la recepción era de 18 €/kg.",
+      "datos": [
+        "Límite del CMR: el que fija el art. 23.3 (unidades de cuenta = DEG).",
+        "Tipo de cambio supuesto: 1 DEG = 1,25 €.",
+        "El destinatario recibió el resto de la mercancía el lunes 1 de marzo de 2027, con una avería no manifiesta en una parte de la mercancía.",
+        "Considera que no hay festivos en el periodo y que los domingos no se cuentan."
+      ],
+      "partes": [
+        {
+          "id": "a",
+          "puntos": 1,
+          "texto": "Calcula el valor de la mercancía perdida y el límite máximo de indemnización del CMR, en DEG y en euros.",
+          "solucion": [
+            "Valor de la mercancía perdida: 400 kg × 18 €/kg = 7.200,00 €.",
+            "Límite: 400 kg × 8,33 DEG/kg = 3.332 DEG.",
+            "En euros: 3.332 × 1,25 = 4.165,00 €."
+          ]
+        },
+        {
+          "id": "b",
+          "puntos": 1.5,
+          "texto": "Determina la indemnización por la mercancía y la cantidad total que debe pagar el transportista, teniendo en cuenta el reembolso del precio del transporte.",
+          "solucion": [
+            "La indemnización no puede exceder el límite: como 7.200,00 € > 4.165,00 €, se paga el límite: 4.165,00 €.",
+            "Además se reembolsa el precio del transporte a prorrata en la pérdida parcial (art. 23.4): 400/1.000 × 800 = 320,00 €.",
+            "Total a pagar por el transportista: 4.165,00 + 320,00 = 4.485,00 €."
+          ]
+        },
+        {
+          "id": "c",
+          "puntos": 1,
+          "texto": "¿Hasta qué fecha puede el destinatario formular reservas por escrito por la avería no manifiesta?",
+          "solucion": [
+            "Plazo: siete días desde la fecha de entrega, descontando domingos y festivos (art. 30.1). No cuenta el día de la entrega (art. 30.4).",
+            "Días computables desde el 1 de marzo: martes 2, miércoles 3, jueves 4, viernes 5, sábado 6, (domingo 7 no cuenta), lunes 8 y martes 9.",
+            "Fecha límite: martes 9 de marzo de 2027."
+          ]
+        },
+        {
+          "id": "d",
+          "puntos": 0.5,
+          "texto": "¿En qué plazo prescribe la acción por esta pérdida parcial y desde cuándo corre?",
+          "solucion": [
+            "Un año (art. 32.1), salvo dolo o falta equivalente, que sería de tres años.",
+            "En pérdida parcial corre desde el día en que se entregó la mercancía (art. 32.1.a); ese día no está comprendido en el plazo. Vence el 1 de marzo de 2028."
+          ]
+        }
+      ],
+      "resultado_final": "Valor perdido 7.200,00 € · Límite 3.332 DEG = 4.165,00 € · Total a pagar 4.485,00 € · Reservas hasta el 9 de marzo de 2027 · Prescripción: 1 año",
+      "verificacion": "oficial",
+      "fuente": "Convenio CMR, arts. 23.1-23.4, 30.1, 30.4 y 32.1 (BOE-A-1974-753, texto consolidado). El tipo DEG/€ lo da el enunciado."
+    }
+  ]
+}

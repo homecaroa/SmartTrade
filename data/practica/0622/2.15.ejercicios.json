@@ -1,0 +1,63 @@
+{
+  "modulo": "0622",
+  "tema": "2.15",
+  "nota": "Ejercicio original de selección de ruta: método de ponderación y coste total con coste financiero de la mercancía en tránsito. Datos inventados.",
+  "ejercicios": [
+    {
+      "id": "0622-2.15-E1",
+      "titulo": "Elegir ruta: ponderación y coste total",
+      "criterios": ["RA2.d", "RA2.e", "RA3.e"],
+      "puntos": 4,
+      "dificultad": 3,
+      "visto_en": [],
+      "enunciado": "Una empresa debe enviar una partida de mercancía de 60.000 € de valor desde Madrid a un cliente europeo y tiene tres alternativas de ruta. Decide aplicando dos criterios.",
+      "datos": [
+        "Ruta A: carretera directa. Flete: 2.400 €. Tiempo de tránsito: 3 días.",
+        "Ruta B: marítimo (con acarreos). Flete: 1.300 €. Tiempo de tránsito: 12 días.",
+        "Ruta C: ferrocarril + carretera. Flete: 1.700 €. Tiempo de tránsito: 6 días.",
+        "Método de ponderación (puntuación de 1 a 10, mejor = más alta) y pesos: coste 40 %, tiempo 30 %, fiabilidad 20 %, riesgo 10 %.",
+        "Puntuaciones (coste, tiempo, fiabilidad, riesgo): A = 8, 9, 7, 6; B = 10, 4, 6, 7; C = 8, 6, 8, 8.",
+        "Coste financiero de la mercancía en tránsito: 10 % anual sobre su valor, calculado como valor × 10 % × días ÷ 365 (redondea cada importe a céntimos).",
+        "El cliente exige la entrega en un máximo de 7 días."
+      ],
+      "partes": [
+        {
+          "id": "a",
+          "puntos": 1.5,
+          "texto": "Calcula la puntuación ponderada de cada ruta e indica cuál sale mejor por este método.",
+          "solucion": [
+            "Ruta A: 0,40 × 8 + 0,30 × 9 + 0,20 × 7 + 0,10 × 6 = 3,2 + 2,7 + 1,4 + 0,6 = 7,90.",
+            "Ruta B: 0,40 × 10 + 0,30 × 4 + 0,20 × 6 + 0,10 × 7 = 4,0 + 1,2 + 1,2 + 0,7 = 7,10.",
+            "Ruta C: 0,40 × 8 + 0,30 × 6 + 0,20 × 8 + 0,10 × 8 = 3,2 + 1,8 + 1,6 + 0,8 = 7,40.",
+            "Mejor puntuación: ruta A (7,90)."
+          ]
+        },
+        {
+          "id": "b",
+          "puntos": 1.5,
+          "texto": "Calcula el coste total (flete + coste financiero de la mercancía en tránsito) de cada ruta e indica cuál es la más barata.",
+          "solucion": [
+            "Coste financiero diario: 60.000 × 10 % ÷ 365 = 16,44 €/día (importe exacto por ruta abajo).",
+            "Ruta A: 60.000 × 10 % × 3 ÷ 365 = 49,32 €; coste total: 2.400,00 + 49,32 = 2.449,32 €.",
+            "Ruta B: 60.000 × 10 % × 12 ÷ 365 = 197,26 €; coste total: 1.300,00 + 197,26 = 1.497,26 €.",
+            "Ruta C: 60.000 × 10 % × 6 ÷ 365 = 98,63 €; coste total: 1.700,00 + 98,63 = 1.798,63 €.",
+            "La más barata en coste total es la ruta B (1.497,26 €)."
+          ]
+        },
+        {
+          "id": "c",
+          "puntos": 1,
+          "texto": "Teniendo en cuenta la exigencia de entrega en 7 días como máximo, ¿qué ruta elegirías y por qué?",
+          "solucion": [
+            "La ruta B (12 días) incumple el plazo de 7 días, aunque sea la más barata: queda descartada.",
+            "Entre las rutas viables (A: 3 días y C: 6 días), la más barata en coste total es la C: 1.798,63 € frente a 2.449,32 €.",
+            "Elección: ruta C, que cumple el plazo y es 650,69 € más barata que A (aunque A tenga mayor puntuación ponderada, que no tiene en cuenta el límite de plazo como restricción)."
+          ]
+        }
+      ],
+      "resultado_final": "Ponderación: A 7,90 · B 7,10 · C 7,40 · Coste total: A 2.449,32 € · B 1.497,26 € · C 1.798,63 € · Elección: ruta C",
+      "verificacion": "general",
+      "fuente": "Aplicación de los criterios RA2.d y RA2.e del RD 1574/2011 (rutas disponibles, costes, plazos, riesgos). Método de ponderación: técnica de decisión multicriterio estándar. Datos inventados."
+    }
+  ]
+}

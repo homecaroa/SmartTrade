@@ -1,0 +1,180 @@
+{
+  "modulo": "0622",
+  "tema": "1.6",
+  "nota": "Ejercicios originales con el tipo de tarea que aparece en la parte práctica de los modelos de Madrid (peso tarifario, flete, recargos, cumplimentación del AWB). Los datos y empresas son inventados.",
+  "ejercicios": [
+    {
+      "id": "0622-1.6-E1",
+      "titulo": "Cotización y AWB de un envío a Bogotá",
+      "criterios": ["RA3.e", "RA3.c", "RA5.a"],
+      "puntos": 4,
+      "dificultad": 2,
+      "visto_en": ["2024-25", "2025-26"],
+      "enunciado": "Nuevas Rutas, S.L. (Madrid) envía por avión 4 cajas de repuestos a Repuestos Andinos S.A.S. (Bogotá, Colombia). Vuelo directo MAD → BOG. El AWB lo emite un agente de carga.",
+      "datos": [
+        "4 cajas iguales de 35 kg cada una. Dimensiones exteriores de cada caja: 80 × 60 × 50 cm.",
+        "Tarifas del transportista (Madrid–Bogotá): mínima (M) 85,00 € por envío; normal (N) 6,10 €/kg; cantidad desde 45 kg (Q45) 5,20 €/kg; desde 100 kg (Q100) 4,20 €/kg; desde 300 kg (Q300) 3,60 €/kg.",
+        "Recargos: combustible 0,45 € por kg tarifario; seguridad 0,12 € por kg tarifario.",
+        "Gastos de emisión del AWB, a favor del agente: 20,00 €.",
+        "Portes pagados en origen. No se declara valor para el transporte y no se solicita seguro.",
+        "Prefijo de la aerolínea: 020. Número de serie asignado: 4821907."
+      ],
+      "partes": [
+        {
+          "id": "a",
+          "puntos": 1,
+          "texto": "Calcula el peso bruto total, el peso volumétrico total y el peso tarifario del envío.",
+          "solucion": [
+            "Peso bruto: 4 × 35 = 140 kg.",
+            "Volumen por caja: 80 × 60 × 50 = 240.000 cm³ → 240.000 ÷ 6.000 = 40 kg. Total: 4 × 40 = 160 kg.",
+            "Peso tarifario = mayor de (140 kg; 160 kg) = 160 kg. Ya es un valor exacto, no hace falta redondear."
+          ]
+        },
+        {
+          "id": "b",
+          "puntos": 1.25,
+          "texto": "Determina la tarifa aplicable y el importe del flete. Justifica por qué no se aplica la tarifa mínima ni el escalón de 300 kg.",
+          "solucion": [
+            "Con 160 kg tarifarios se puede aplicar el escalón Q100 (≥ 100 kg).",
+            "Comparación: N → 160 × 6,10 = 976,00 €; Q45 → 160 × 5,20 = 832,00 €; Q100 → 160 × 4,20 = 672,00 €.",
+            "Escalón superior: 300 kg × 3,60 = 1.080,00 €, mayor que 672,00 €; no compensa facturar como 300 kg.",
+            "El mínimo (85,00 €) solo se aplicaría si el flete calculado fuese inferior; aquí 672,00 € es superior.",
+            "Flete aéreo = 672,00 € (clase de tarifa Q, 4,20 €/kg)."
+          ]
+        },
+        {
+          "id": "c",
+          "puntos": 0.75,
+          "texto": "Calcula el coste total del transporte incluyendo todos los recargos y gastos.",
+          "solucion": [
+            "Combustible: 160 × 0,45 = 72,00 €.",
+            "Seguridad: 160 × 0,12 = 19,20 €.",
+            "Gastos de emisión del AWB: 20,00 €.",
+            "Total: 672,00 + 72,00 + 19,20 + 20,00 = 783,20 €."
+          ]
+        },
+        {
+          "id": "d",
+          "puntos": 1,
+          "texto": "Cumplimenta la línea de tarifación del AWB, el número completo del AWB (con su dígito de control) y las casillas de valor declarado para el transporte y de importe a asegurar.",
+          "solucion": [
+            "Número de bultos: 4 · Peso bruto: 140 · K (kilogramos) · Clase de tarifa: Q · Peso tarifario: 160 · Tarifa: 4,20 · Total: 672,00.",
+            "Dígito de control: 4.821.907 ÷ 7 deja resto 6 → número del AWB: 020-48219076.",
+            "Valor declarado para el transporte: NVD (no se declara). Importe a asegurar: XXX (no se solicita seguro).",
+            "Portes pagados: el flete y los otros cargos van en la columna «prepaid»."
+          ]
+        }
+      ],
+      "resultado_final": "Peso tarifario 160 kg · Flete 672,00 € · Coste total 783,20 € · AWB 020-48219076",
+      "verificacion": "oficial",
+      "fuente": "Cálculo con la regla IATA 6.000 cm³/kg y códigos Q/N/M (Res. 600a, 2.18.5); NVD/XXX (2.14.2 y 2.16.2); dígito de control módulo 7 (IATA DG AutoCheck)."
+    },
+    {
+      "id": "0622-1.6-E2",
+      "titulo": "Escalones de peso y cargo mínimo",
+      "criterios": ["RA3.c", "RA3.e"],
+      "puntos": 4,
+      "dificultad": 3,
+      "visto_en": ["2024-25"],
+      "enunciado": "Un transitario de Madrid consulta la tarifa de un transportista aéreo para un destino. Regla que aplica este transportista: si el peso tarifario queda por debajo de un escalón superior, se factura el menor importe entre (peso tarifario × tarifa de su tramo) y (peso del escalón superior × tarifa del escalón superior).",
+      "datos": [
+        "Tarifas: mínima (M) 70,00 € por envío; normal (N, menos de 45 kg) 7,40 €/kg; Q45 5,60 €/kg; Q100 4,80 €/kg.",
+        "Envío A: peso bruto real 92 kg; peso volumétrico 71 kg.",
+        "Envío B: peso tarifario 70 kg.",
+        "Envío C: peso tarifario 6 kg."
+      ],
+      "partes": [
+        {
+          "id": "a",
+          "puntos": 1.5,
+          "texto": "Envío A: determina el peso tarifario y el flete que se factura.",
+          "solucion": [
+            "Peso tarifario = mayor de (92 kg; 71 kg) = 92 kg.",
+            "Por su tramo (Q45): 92 × 5,60 = 515,20 €.",
+            "Por el escalón superior (Q100): 100 × 4,80 = 480,00 €.",
+            "Se factura el menor: 480,00 € (conviene facturar como si pesara 100 kg)."
+          ]
+        },
+        {
+          "id": "b",
+          "puntos": 1.5,
+          "texto": "Envío B: calcula el flete y explica cuál de los dos importes se factura.",
+          "solucion": [
+            "Por su tramo (Q45): 70 × 5,60 = 392,00 €.",
+            "Por el escalón superior (Q100): 100 × 4,80 = 480,00 €.",
+            "Se factura el menor: 392,00 € (aquí el escalón superior sale más caro)."
+          ]
+        },
+        {
+          "id": "c",
+          "puntos": 1,
+          "texto": "Envío C: calcula el flete y señala qué importe se factura.",
+          "solucion": [
+            "Tarifa normal: 6 × 7,40 = 44,40 €.",
+            "Como 44,40 € es inferior al mínimo de 70,00 €, se factura el cargo mínimo: 70,00 € (clase M)."
+          ]
+        }
+      ],
+      "resultado_final": "A: 480,00 € · B: 392,00 € · C: 70,00 €",
+      "verificacion": "secundaria",
+      "fuente": "Códigos M/N/Q: IATA Res. 600a, 2.18.5. La regla de comparar con el escalón superior se da en el enunciado; su aplicación general en tarifas TACT no la he contrastado con fuente primaria."
+    },
+    {
+      "id": "0622-1.6-E3",
+      "titulo": "Pérdida y avería en carga aérea (Convenio de Montreal)",
+      "criterios": ["RA3.g", "RA6.e"],
+      "puntos": 4,
+      "dificultad": 3,
+      "visto_en": [],
+      "enunciado": "Un transitario entrega a una aerolínea 5 bultos amparados por un único AWB (peso bruto total 120 kg). Al llegar a destino, un bulto de 22,4 kg brutos se ha perdido. El expedidor no hizo declaración especial de valor. La mercancía perdida valía 1.500 €.",
+      "datos": [
+        "Límite de responsabilidad: el del Convenio de Montreal vigente (art. 22.3).",
+        "Tipo de cambio dado por el enunciado: 1 DEG = 1,25 €.",
+        "Otro bulto de 10 kg llega con una avería visible y se recibe el 10 de marzo."
+      ],
+      "partes": [
+        {
+          "id": "a",
+          "puntos": 1,
+          "texto": "Calcula el límite de responsabilidad del transportista por el bulto perdido, en DEG y en euros.",
+          "solucion": [
+            "Se aplica el peso total del bulto afectado: 22,4 kg (art. 22.4).",
+            "Límite: 22,4 × 26 DEG/kg = 582,4 DEG.",
+            "En euros: 582,4 × 1,25 = 728,00 €."
+          ]
+        },
+        {
+          "id": "b",
+          "puntos": 1,
+          "texto": "¿Cuánto puede reclamar el expedidor por el bulto perdido?",
+          "solucion": [
+            "El daño real es 1.500 €, pero el transportista solo responde hasta su límite.",
+            "Indemnización máxima: 728,00 €."
+          ]
+        },
+        {
+          "id": "c",
+          "puntos": 1,
+          "texto": "Si el expedidor hubiera declarado un valor especial de 1.500 € y pagado el suplemento, ¿cuál sería la indemnización?",
+          "solucion": [
+            "Con declaración especial de valor y suplemento, el transportista debe pagar hasta la suma declarada, salvo que pruebe que es superior al valor real de entrega (art. 22.3).",
+            "Aquí el valor real es 1.500 €, así que la indemnización sería de 1.500,00 €."
+          ]
+        },
+        {
+          "id": "d",
+          "puntos": 1,
+          "texto": "Para el bulto con avería recibido el 10 de marzo, ¿hasta qué fecha puede el destinatario presentar la protesta y en qué forma?",
+          "solucion": [
+            "Plazo para la carga con avería: 14 días desde la recepción (art. 31.2).",
+            "10 de marzo + 14 días = 24 de marzo como fecha límite.",
+            "La protesta debe hacerse por escrito (art. 31.3) y, además, inmediatamente después de notar la avería."
+          ]
+        }
+      ],
+      "resultado_final": "a) 582,4 DEG = 728,00 € · b) 728,00 € · c) 1.500,00 € · d) hasta el 24 de marzo, por escrito",
+      "verificacion": "oficial",
+      "fuente": "Convenio de Montreal, arts. 22.3, 22.4 y 31 (BOE-A-2004-9347, texto consolidado: 26 DEG/kg). El tipo DEG/€ varía a diario; aquí lo da el enunciado."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "modulo": "0622",
+  "tema": "3.4",
+  "nota": "Ejercicio original sobre indemnización en transporte terrestre nacional (Ley 15/2009). El valor del IPREM diario lo da el enunciado: cámbialo por el vigente cuando lo uses fuera del ejercicio.",
+  "ejercicios": [
+    {
+      "id": "0622-3.4-E1",
+      "titulo": "Pérdida parcial y paralización en transporte nacional",
+      "criterios": ["RA3.g", "RA3.e", "RA3.f"],
+      "puntos": 4,
+      "dificultad": 3,
+      "visto_en": [],
+      "enunciado": "Una empresa de Zaragoza expide a Sevilla, por carretera, 1.000 kg brutos de mercancía con carta de porte (Ley 15/2009). El precio del transporte es de 600 €. En destino faltan 300 kg brutos, cuyo valor real en el lugar y momento de la recepción por el porteador era de 4.000 €. No se declaró valor ni interés especial. Además, el vehículo tuvo que esperar 4 horas en el almacén del cargador para completar la carga, por causas no imputables al porteador.",
+      "datos": [
+        "Supón un IPREM diario de 20,00 € (dato del enunciado).",
+        "Indemnización legal por pérdida: la del art. 57.1 (un tercio del IPREM/día por kg bruto) cuando el valor real sea superior.",
+        "Paralización: art. 22.3 (2 × IPREM/día por cada hora o fracción, sin contar la primera hora ni más de 10 horas diarias; no hay paralización de más de un día)."
+      ],
+      "partes": [
+        {
+          "id": "a",
+          "puntos": 1.5,
+          "texto": "Calcula el límite legal de indemnización por la pérdida y la cantidad que debe pagar el porteador por la mercancía y por el reembolso del transporte.",
+          "solucion": [
+            "Límite: 1/3 × 20,00 €/día = 6,67 €/kg (6,6667…); 300 kg × 20/3 = 2.000,00 €.",
+            "Como el valor real (4.000,00 €) supera el límite, se paga el límite: 2.000,00 €.",
+            "Reembolso del precio del transporte a prorrata (art. 58.1): 300/1.000 × 600,00 = 180,00 €.",
+            "Total: 2.000,00 + 180,00 = 2.180,00 €."
+          ]
+        },
+        {
+          "id": "b",
+          "puntos": 1,
+          "texto": "¿Cuánto cobraría el cargador si hubiera declarado en la carta de porte un valor de 4.000 € y pagado el suplemento acordado?",
+          "solucion": [
+            "El valor declarado sustituye al límite cuando es superior (art. 61.1): 4.000,00 € > 2.000,00 €.",
+            "Indemnización por la mercancía: 4.000,00 €; reembolso del transporte a prorrata: 180,00 €.",
+            "Total: 4.000,00 + 180,00 = 4.180,00 €."
+          ]
+        },
+        {
+          "id": "c",
+          "puntos": 1,
+          "texto": "Calcula la indemnización que puede exigir el porteador por la paralización de 4 horas.",
+          "solucion": [
+            "Se excluye la primera hora (art. 22.3): horas indemnizables = 4 − 1 = 3.",
+            "Importe por hora: 2 × 20,00 = 40,00 €.",
+            "Indemnización: 3 × 40,00 = 120,00 €."
+          ]
+        },
+        {
+          "id": "d",
+          "puntos": 0.5,
+          "texto": "¿En qué plazo prescribe la acción por la pérdida parcial y desde cuándo corre?",
+          "solucion": [
+            "Un año (dos si hay actuación dolosa o infracción consciente y voluntaria del deber jurídico), art. 79.1.",
+            "En pérdida parcial corre desde la entrega al destinatario (art. 79.2.a)."
+          ]
+        }
+      ],
+      "resultado_final": "Límite 2.000,00 € · Total a pagar 2.180,00 € (4.180,00 € con valor declarado) · Paralización 120,00 € · Prescripción: 1 año",
+      "verificacion": "oficial",
+      "fuente": "Ley 15/2009, arts. 22.3, 57.1, 58.1, 61.1 y 79 (BOE-A-2009-18004). El IPREM del enunciado es un dato supuesto."
+    }
+  ]
+}

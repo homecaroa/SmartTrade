@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { modulo, modulosDisponibles, preguntasDe, totalPreguntas } from "@/lib/practica/catalog";
+import { ejerciciosDe, modulo, modulosDisponibles, preguntasDe, totalPreguntas } from "@/lib/practica/catalog";
 import { TAM_FINAL } from "@/lib/practica/engine";
 
 export const dynamicParams = false;
@@ -25,6 +25,7 @@ export default async function ModuloPage({ params }: { params: Promise<{ modulo:
               <li key={t.id} className="rounded border bg-white p-3 text-sm">
                 <Link href={`/practica/${m.codigo}/${t.id}`} className="font-semibold text-indigo-800 underline">{t.id} · {t.titulo}</Link>
                 <span className="block text-slate-600">{preguntasDe(t).length} preguntas</span>
+                {ejerciciosDe(t) && <Link href={`/practica/${m.codigo}/${t.id}/ejercicios`} className="block text-emerald-800 underline">Ejercicios de cálculo</Link>}
               </li>
             ))}
           </ul>

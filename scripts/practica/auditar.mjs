@@ -1,0 +1,70 @@
+// Auditoría de calidad del banco de preguntas. Uso: node scripts/practica/auditar.mjs
+// Complementa a validar.mjs (que comprueba esquema y cálculos): aquí se miran defectos que no rompen
+// nada pero invalidan un test como herramienta de estudio. Sale con código 1 si hay algún ❌.
+// Sin dependencias.
+import { cargarTodo } from './lib.mjs';
+
+const { catalogo, bancos } = cargarTodo();
+const fallos = [], avisos = [];
+const ko = (m) => fallos.push(m), aviso = (m) => avisos.push(m);
+const media = (a) => a.reduce((s, x) => s + x, 0) / a.length;
+
+// Umbrales sacados de lo medido el 27/11/2026 sobre el banco real (ver docs/AUDITORIA.md), no inventados:
+//  - Con 4 opciones de longitud independiente de la verdad, la correcta es la más larga en ~25 % de los casos.
+//  - Se tolera hasta el 40 %: por encima, «elegir la opción más larga» aprueba el test sin saber nada.
+const MAX_CORRECTA_MAS_LARGA = 0.40;
+const MAX_RATIO_MEDIO = 1.6;
+const SIMILITUD_DUPLICADO = 0.95;
+
+const palabras = (s) => new Set((s.toLowerCase().match(/[a-záéíóúñü0-9]+/g) || []));
+const jaccard = (a, b) => { let i = 0; for (const x of a) if (b.has(x)) i++; return i / (a.size + b.size - i); };
+
+for (const mod of catalogo.modulos) {
+  const qs = [];
+  for (const u of mod.unidades) for (const t of u.tests) {
+    const b = t.archivo && bancos[t.archivo];
+    if (b) for (const q of b.preguntas) qs.push({ q, test: `${mod.codigo}-${t.id}` });
+  }
+  if (!qs.length) continue;
+
+  // 1. Sesgo de longitud: la correcta es la más larga y mucho más larga que las demás.
+  let masLarga = 0, masCorta = 0; const ratios = []; const porTest = {};
+  for (const { q, test } of qs) {
+    const L = q.opciones.map((o) => o.length);
+    const max = Math.max(...L);
+    const esLarga = L[q.respuesta] === max && L.filter((x) => x === max).length === 1;
+    if (esLarga) masLarga++;
+    const min = Math.min(...L);
+    if (L[q.respuesta] === min && L.filter((x) => x === min).length === 1) masCorta++;
+    const dist = L.filter((_, i) => i !== q.respuesta);
+    ratios.push(L[q.respuesta] / media(dist));
+    (porTest[test] ||= { n: 0, larga: 0 }); porTest[test].n++; if (esLarga) porTest[test].larga++;
+  }
+  const pct = masLarga / qs.length;
+  if (pct > MAX_CORRECTA_MAS_LARGA) ko(`${mod.codigo}: la respuesta correcta es la opción más larga en el ${Math.round(pct * 100)} % de las preguntas (esperable ~25 %, umbral ${MAX_CORRECTA_MAS_LARGA * 100} %)`);
+  const pctCorta = masCorta / qs.length;
+  if (pctCorta > MAX_CORRECTA_MAS_LARGA) ko(`${mod.codigo}: la respuesta correcta es la opción más corta en el ${Math.round(pctCorta * 100)} % de las preguntas (sesgo inverso; umbral ${MAX_CORRECTA_MAS_LARGA * 100} %)`);
+  const rm = media(ratios);
+  if (rm > MAX_RATIO_MEDIO) ko(`${mod.codigo}: la correcta mide de media ${rm.toFixed(2)}× los distractores (umbral ${MAX_RATIO_MEDIO}×)`);
+  const peores = Object.entries(porTest).filter(([, v]) => v.n >= 10 && v.larga / v.n > 0.6).map(([k, v]) => `${k} ${Math.round(100 * v.larga / v.n)} %`);
+  if (peores.length) aviso(`${mod.codigo}: tests con la correcta más larga en más del 60 %: ${peores.join(', ')}`);
+
+  // 2. Duplicados casi literales dentro del módulo.
+  const W = qs.map(({ q }) => palabras(q.enunciado));
+  for (let i = 0; i < qs.length; i++) for (let j = i + 1; j < qs.length; j++) {
+    if (W[i].size > 4 && W[j].size > 4 && jaccard(W[i], W[j]) >= SIMILITUD_DUPLICADO) ko(`${mod.codigo}: casi duplicadas ${qs[i].q.id} y ${qs[j].q.id}`);
+  }
+
+  // 3. Coherencia entre nivel de verificación y texto de la fuente.
+  for (const { q } of qs) {
+    const f = q.fuente.toLowerCase();
+    const sinLeer = /no leíd|no contrastad|no verificad|conocimiento general|no he leído/.test(f);
+    if (q.verificacion === 'oficial' && sinLeer) ko(`${q.id}: marcada «oficial» pero su fuente dice que no se ha leído`);
+  }
+}
+
+console.log(`Módulos auditados: ${catalogo.modulos.filter((m) => m.disponible).map((m) => m.codigo).join(', ')}`);
+for (const a of avisos) console.log('⚠️  ' + a);
+for (const f of fallos) console.log('❌ ' + f);
+if (fallos.length) { console.error(`\n❌ ${fallos.length} defecto(s) de calidad`); process.exit(1); }
+console.log('\n✅ Auditoría de calidad superada');

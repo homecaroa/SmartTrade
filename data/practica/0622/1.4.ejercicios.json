@@ -1,0 +1,57 @@
+{
+  "modulo": "0622",
+  "tema": "1.4",
+  "nota": "Ejercicio original de cotización de flete marítimo, demoras y falso flete. Empresas y tarifas inventadas; las reglas de plancha, demoras y flete sobre vacío son las de la Ley de Navegación Marítima.",
+  "ejercicios": [
+    {
+      "id": "0622-1.4-E1",
+      "titulo": "Flete, recargos, demoras y falso flete (Valencia – Yeda)",
+      "criterios": ["RA3.e", "RA3.d", "RA3.g"],
+      "puntos": 4,
+      "dificultad": 3,
+      "visto_en": ["2022-23"],
+      "enunciado": "Una empresa de Valencia contrata el transporte marítimo de contenedores de 40 pies a Yeda (Arabia Saudí). Contrató 3 contenedores, pero solo cargó 2 porque el tercero no estuvo listo; el porteador no logró completar la capacidad con otra carga.",
+      "datos": [
+        "Flete básico: 1.850,00 € por contenedor de 40 pies (se paga sobre los 3 contratados, ver apartado c).",
+        "Recargo BAF: 12 % del flete básico de los contenedores efectivamente embarcados.",
+        "THC en origen: 180,00 € por contenedor embarcado. Gastos de documentación del B/L: 65,00 € por B/L (se emite 1).",
+        "Plancha para la descarga en destino: 4 días laborables. Las operaciones terminaron 3 días después de agotarse la plancha. Demoras pactadas: 900,00 € por día.",
+        "Para los apartados a y b, considera solo los 2 contenedores embarcados."
+      ],
+      "partes": [
+        {
+          "id": "a",
+          "puntos": 1.5,
+          "texto": "Calcula el flete básico, el recargo BAF y el total de flete y gastos en origen de los 2 contenedores embarcados.",
+          "solucion": [
+            "Flete básico: 2 × 1.850,00 = 3.700,00 €.",
+            "BAF: 12 % × 3.700,00 = 444,00 €.",
+            "THC en origen: 2 × 180,00 = 360,00 €. Documentación: 65,00 €.",
+            "Total: 3.700,00 + 444,00 + 360,00 + 65,00 = 4.569,00 €."
+          ]
+        },
+        {
+          "id": "b",
+          "puntos": 1.25,
+          "texto": "¿Qué importe debe pagar el fletador por demoras y por qué empiezan a contarse?",
+          "solucion": [
+            "Las demoras empiezan automáticamente al terminar el periodo de plancha sin haber finalizado la descarga (art. 241.1 LNM).",
+            "Demora producida: 3 días × 900,00 €/día = 2.700,00 €."
+          ]
+        },
+        {
+          "id": "c",
+          "puntos": 1.25,
+          "texto": "Calcula el falso flete (flete sobre vacío) que debe pagar el fletador y explica su fundamento.",
+          "solucion": [
+            "El fletador que no carga la totalidad de las mercancías contratadas debe pagar el flete de la cantidad que deje de embarcar, salvo que el porteador haya tomado otra carga para completar el buque (art. 230 LNM).",
+            "Aquí el porteador no completó la capacidad: se paga el flete del contenedor no embarcado: 1 × 1.850,00 = 1.850,00 €."
+          ]
+        }
+      ],
+      "resultado_final": "Flete y gastos en origen 4.569,00 € · Demoras 2.700,00 € · Falso flete 1.850,00 €",
+      "verificacion": "oficial",
+      "fuente": "Ley 14/2014 de Navegación Marítima, arts. 230, 239-242 (BOE-A-2014-7877, texto consolidado). Las tarifas son inventadas."
+    }
+  ]
+}
