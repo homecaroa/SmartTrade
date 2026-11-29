@@ -242,10 +242,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué sistemas de seguridad protegen a las personas en el almacén?",
       "opciones": [
-        "Solo cámaras de videovigilancia en los pasillos",
+        "Videovigilancia, alarmas y control de accesos",
         "Señalización, EPI, protecciones, extintores y emergencias",
-        "Solo vigilantes de seguridad en el acceso",
-        "Ningún sistema específico para las personas"
+        "Seguros de accidentes y cámaras en los pasillos",
+        "Vigilantes en el acceso y cerramientos"
       ],
       "respuesta": 1,
       "explicacion": "Se determinan en la evaluación de riesgos.",
@@ -260,10 +260,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué sistemas de seguridad protegen las mercancías?",
       "opciones": [
-        "Solo un candado en la puerta principal del almacén",
-        "Ningún sistema específico para las mercancías",
+        "Señalización, EPI, extintores y emergencias",
+        "Seguros de las existencias, sin medidas físicas",
         "Control de accesos, videovigilancia, alarmas y cerramientos",
-        "Solo seguros que cubran las pérdidas de existencias"
+        "Un candado en la puerta y un registro en papel"
       ],
       "respuesta": 2,
       "explicacion": "Reducen robos y pérdidas.",
@@ -278,9 +278,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué sistemas permiten seguir la mercancía en el almacén mediante radiofrecuencia?",
       "opciones": [
-        "Solo listados de papel que firma cada operario",
-        "Solo el teléfono fijo de la oficina del almacén",
-        "Solo cartas con las incidencias para cada cliente",
+        "Códigos de barras leídos a mano y listados en papel",
+        "Etiquetas de color y hojas de ruta impresas",
+        "GPS de los camiones y teléfono del almacén",
         "RFID y terminales de radiofrecuencia conectados al WMS"
       ],
       "respuesta": 3,

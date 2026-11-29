@@ -206,10 +206,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué se utiliza para calcular ratios y rentabilidad con una hoja de cálculo?",
       "opciones": [
-        "Solo papel",
+        "Tablas dinámicas sin datos contables",
         "Fórmulas y funciones sobre los datos contables",
-        "Solo calculadora",
-        "Solo memoria"
+        "Gráficos y formatos condicionales",
+        "Macros para dar formato al balance"
       ],
       "respuesta": 1,
       "explicacion": "Permite automatizar y comparar.",

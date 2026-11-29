@@ -189,9 +189,9 @@
       "enunciado": "¿Qué elementos debe tener un buen gráfico?",
       "opciones": [
         "Título, ejes rotulados, leyenda y unidades",
-        "Solo colores llamativos para cada serie de datos",
-        "Solo una imagen decorativa en el fondo del gráfico",
-        "Ningún texto, para que el gráfico se vea más limpio"
+        "Título, colores por serie y fondo con el logotipo",
+        "Ejes rotulados y leyenda; el título y las unidades sobran",
+        "Título, leyenda y tabla de datos completa encima"
       ],
       "respuesta": 0,
       "explicacion": "La claridad es más importante que la decoración.",

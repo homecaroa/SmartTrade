@@ -192,10 +192,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Al cargar mercancías en un mismo vehículo, ¿qué debe cuidarse respecto a la compatibilidad?",
       "opciones": [
-        "Nada, porque cualquier mercancía puede ir con cualquier otra",
+        "Que vayan juntas las mercancías del mismo cliente",
         "Que no vayan juntas mercancías incompatibles entre sí",
-        "Que se carguen siempre juntas las mercancías peligrosas de distintas clases",
-        "Que las mercancías más pesadas vayan siempre en la parte delantera"
+        "Que las peligrosas de distinta clase vayan juntas",
+        "Que las mercancías más ligeras vayan debajo"
       ],
       "respuesta": 1,
       "explicacion": "El plan de carga debe respetar la compatibilidad y las normas de segregación: alimentos, químicos, peligrosas y mercancías con olores o humedad no deben mezclarse sin criterio. El ADR fija prohibiciones de carga en común entre mercancías peligrosas. Es una de las condiciones de integridad que se estudian en la unidad 4.",

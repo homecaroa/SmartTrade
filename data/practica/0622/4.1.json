@@ -62,9 +62,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuál es la ventaja principal del contenedor frente al transporte de carga suelta?",
       "opciones": [
-        "Siempre es más barato por kilo",
-        "No necesita documentos",
-        "Elimina el riesgo de robo por completo",
+        "Es más barato por kilo en cualquier tráfico y no exige precintos",
+        "Evita los documentos de transporte y el despacho aduanero",
+        "Elimina el riesgo de robo y de daños por condensación",
         "Protege la mercancía, permite el transporte multimodal sin manipulación y facilita el precintado y la seguridad"
       ],
       "respuesta": 3,

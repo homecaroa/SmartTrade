@@ -8,10 +8,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué costes generan las devoluciones?",
       "opciones": [
-        "Solo el transporte de retorno de la mercancía",
+        "Transporte de retorno, sin inspección ni reparación",
         "Transporte de retorno, inspección y reparación",
-        "Solo la reparación del producto devuelto",
-        "Ninguno, porque la devolución no genera coste alguno"
+        "Reparación e inspección, sin transporte de retorno",
+        "Publicidad, impuestos y formación del personal"
       ],
       "respuesta": 1,
       "explicacion": "Se suman a la pérdida de venta.",
@@ -116,9 +116,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué dificultades tienen los envases retornables?",
       "opciones": [
-        "Ninguna, porque no requieren gestión específica",
-        "Solo el color y la imagen de los envases",
-        "Solo el peso que añaden al transporte de la mercancía",
+        "Su mayor coste de compra, sin más dificultades",
+        "El color y la imagen de marca de los envases",
+        "Solo el peso que añaden en el viaje de ida",
         "Recogida, limpieza, inventario y pérdida o deterioro"
       ],
       "respuesta": 3,

@@ -152,10 +152,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿En qué casos puede el asegurador impugnar el valor estimado de una póliza estimada?",
       "opciones": [
-        "Siempre que ocurra un siniestro cubierto por la póliza",
+        "Siempre que ocurra un siniestro cubierto",
         "Si hubo violencia, intimidación, dolo o error notable",
-        "Cuando la prima resulta muy alta para el riesgo",
-        "Nunca, en ningún caso, puede impugnarlo"
+        "Cuando la prima resulte alta para el riesgo",
+        "Cuando el asegurado cambie de transportista"
       ],
       "respuesta": 1,
       "explicacion": "Art. 28.",
@@ -188,9 +188,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué valor asegurable de las mercancías fija, salvo pacto, la Ley de Navegación Marítima?",
       "opciones": [
-        "Solo el valor de la mercancía en origen",
-        "Solo el precio de venta al cliente final",
-        "El valor que figuraba en la póliza anterior",
+        "El valor en origen, sin gastos ni beneficio",
+        "El precio de venta al cliente final",
+        "El valor que figure en la factura proforma",
         "Valor en origen, transporte, aduana y beneficio"
       ],
       "respuesta": 3,
@@ -260,9 +260,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cubre la póliza los transbordos y los cambios de ruta ajenos a la voluntad del asegurado?",
       "opciones": [
-        "No, el asegurador queda siempre liberado de su obligación",
+        "No, el asegurador queda liberado",
+        "Sí, sin comunicarlo ni pagar sobreprima",
         "Solo si el cambio de ruta dura menos de un día",
-        "Solo cuando se trata de transporte terrestre",
         "Sí, comunicándolo al asegurador y pagando sobreprima si procede"
       ],
       "respuesta": 3,
@@ -386,10 +386,10 @@
       "tipo": "opcion_unica",
       "enunciado": "En la avería gruesa, ¿quién soporta los daños o gastos ocasionados?",
       "opciones": [
-        "Solo el armador, que es el propietario del buque",
-        "Solo el propietario de la mercancía sacrificada",
+        "El armador, propietario del buque",
+        "El propietario de la mercancía sacrificada",
         "Los titulares de los intereses en riesgo, proporcionalmente",
-        "Solo el asegurador del buque que se salvó"
+        "El asegurador del buque que se salvó"
       ],
       "respuesta": 2,
       "explicacion": "Art. 349. El seguro de mercancías incluye la contribución a la avería gruesa a cargo del interés asegurado (art. 430.1.a).",

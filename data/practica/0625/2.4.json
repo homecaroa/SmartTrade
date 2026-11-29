@@ -63,9 +63,9 @@
       "enunciado": "¿Se pagan derechos de importación por las mercancías mientras están en depósito aduanero?",
       "opciones": [
         "No, mientras permanecen en el depósito",
-        "Sí, en todos los casos desde la entrada de la mercancía",
-        "Solo el IVA, porque el depósito no suspende ningún impuesto",
-        "Solo si la mercancía permanece más de 30 días almacenada"
+        "Sí, desde la entrada, y se devuelven al reexportar",
+        "Solo se suspende el IVA; los derechos se pagan",
+        "No, pero solo durante los primeros 30 días"
       ],
       "respuesta": 0,
       "explicacion": "Art. 240 CAU.",
@@ -80,10 +80,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué requisito es necesario para operar un depósito aduanero?",
       "opciones": [
-        "Ninguno, porque cualquier almacén puede funcionar como depósito",
+        "Una comunicación previa a la aduana, sin autorización",
         "Autorización de las autoridades aduaneras",
-        "Una simple comunicación previa al banco que da la garantía",
-        "Solo un seguro de responsabilidad civil del titular"
+        "La inscripción en el registro mercantil del almacén",
+        "Un seguro de responsabilidad civil, sin autorización"
       ],
       "respuesta": 1,
       "explicacion": "Art. 211 CAU: autorización para los regímenes especiales (salvo tránsito).",
@@ -152,10 +152,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Están exentas de IVA las entregas de bienes vinculados al régimen de depósito aduanero?",
       "opciones": [
-        "No, siempre tributan al tipo general del IVA",
+        "No, tributan al tipo general mientras estén allí",
         "Sí, en las condiciones que fije el reglamento",
-        "Solo las de productos alimenticios y perecederos",
-        "Solo las que tienen como destino la exportación"
+        "Sí, cuando son productos alimenticios o perecederos",
+        "Sí, cuando después salen hacia la exportación"
       ],
       "respuesta": 1,
       "explicacion": "Art. 24.uno.1.º.e Ley 37/1992.",
@@ -260,9 +260,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué suele obligar a constituir la aduana a quien explota un depósito aduanero?",
       "opciones": [
-        "Ninguna garantía, porque el depósito es gratuito",
-        "Solo un seguro de responsabilidad civil del titular",
-        "Solo un contrato con la aduana sin más requisitos",
+        "Un seguro de la mercancía, sin garantía ni registro",
+        "Una fianza al depositante, sin registro aduanero",
+        "Un registro de existencias, sin garantía alguna",
         "Una garantía y un registro de entradas y salidas"
       ],
       "respuesta": 3,
@@ -279,9 +279,9 @@
       "enunciado": "Si unas mercancías se destinan a un depósito aduanero pero salen al mercado de la UE, ¿qué ocurre?",
       "opciones": [
         "Se despachan a libre práctica, con derechos e IVA",
-        "No pagan nada, porque ya estaban en suspenso",
-        "Solo el IVA, porque los derechos quedan condonados",
-        "Solo el flete que se pagó hasta el depósito"
+        "Pagan solo el IVA: los derechos quedan condonados",
+        "Pagan derechos, pero el IVA ya estaba liquidado",
+        "Vuelven al régimen de tránsito antes de despacharse"
       ],
       "respuesta": 0,
       "explicacion": "El despacho a libre práctica pone fin al régimen.",

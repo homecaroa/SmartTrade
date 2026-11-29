@@ -62,9 +62,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Afecta a la validez del contrato de transporte la ausencia, irregularidad o pérdida de la carta de porte CMR?",
       "opciones": [
-        "Sí, el contrato es nulo",
-        "Solo si el transporte es nacional",
-        "Solo si el valor supera 150 €",
+        "Sí, el contrato es nulo sin carta de porte",
+        "Sí, deja de aplicarse el CMR y rige la ley nacional",
+        "Solo si falta la firma del destinatario",
         "No; el contrato sigue sometido al Convenio"
       ],
       "respuesta": 3,
@@ -134,9 +134,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿De qué responde el remitente en relación con las indicaciones de la carta de porte CMR?",
       "opciones": [
-        "De nada, porque todo es responsabilidad del transportista",
-        "Solo del precio que corresponde al transporte",
-        "Solo cuando ha actuado con mala fe",
+        "De nada: la carta de porte la revisa el transportista",
+        "Del precio del transporte, no de los datos",
+        "Solo si actuó con mala fe probada",
         "De los perjuicios del transportista por indicaciones inexactas"
       ],
       "respuesta": 3,
@@ -260,10 +260,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Según la Ley 15/2009, ¿de qué hace fe la carta de porte firmada por ambas partes?",
       "opciones": [
-        "Solo del precio que se ha pagado por el transporte",
-        "Solo de la entrega de la mercancía al destinatario",
+        "Del pago del precio del transporte",
+        "De la entrega de la mercancía al destinatario",
         "De la conclusión y contenido del contrato",
-        "De la solvencia económica del cargador"
+        "Del valor de la mercancía transportada"
       ],
       "respuesta": 2,
       "explicacion": "Art. 14.1. Sin reservas motivadas del porteador, se presume que la mercancía y su embalaje están en el estado descrito (art. 14.2).",
@@ -332,9 +332,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Quién debe firmar la carta de porte CIM?",
       "opciones": [
-        "Solo el destinatario",
-        "Solo el transportista",
-        "Nadie: es un documento sin firma",
+        "El destinatario y el transportista",
+        "El transportista, que la emite",
+        "El expedidor y el destinatario",
         "El expedidor y el transportista"
       ],
       "respuesta": 3,
@@ -351,9 +351,9 @@
       "enunciado": "¿Qué debe comprobarse sobre importes, fechas y plazos en la documentación de transporte?",
       "opciones": [
         "Que sean coherentes con el contrato y la factura",
-        "Nada, porque el transportista corrige cualquier error",
-        "Solo la firma de las partes en el documento",
-        "Solo el color del sello de la empresa"
+        "Que coincidan con el pedido inicial del cliente",
+        "Que estén firmados por el transportista",
+        "Que figuren en la moneda del país de destino"
       ],
       "respuesta": 0,
       "explicacion": "Una discrepancia puede dar lugar a retrasos, reclamaciones o impago.",

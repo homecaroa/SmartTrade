@@ -8,10 +8,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Según la Ley 15/2009, ¿de qué responde el porteador y durante qué periodo?",
       "opciones": [
-        "Solo de la pérdida total, desde que sale el vehículo hasta que llega",
+        "De pérdida total, desde la salida hasta la llegada",
         "De pérdida, avería y retraso, desde la recepción hasta la entrega",
-        "Solo de las averías, desde la carga hasta la descarga de la mercancía",
-        "De ningún daño, si la carta de porte ha sido firmada por las partes"
+        "De avería, desde la carga hasta la descarga",
+        "De pérdida, avería y retraso, solo en ruta"
       ],
       "respuesta": 1,
       "explicacion": "El art. 47.1 Ley 15/2009 hace responsable al porteador de la pérdida total o parcial y de las averías desde la recepción hasta la entrega, y de los daños por retraso. También responde de los actos y omisiones de sus auxiliares, dependientes o independientes (art. 47.3). El régimen es el mismo que el del CMR en el transporte internacional.",
@@ -134,10 +134,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Además de la indemnización por pérdida o avería, ¿qué otras cantidades reintegra el porteador según la Ley 15/2009?",
       "opciones": [
-        "Los beneficios que el cargador hubiera obtenido con la venta",
-        "Todos los daños y perjuicios indirectos, sin ningún límite",
+        "El beneficio que el cargador esperaba de la venta",
+        "Todos los daños indirectos, sin límite",
         "El precio del transporte, gastos devengados y salvamento",
-        "Solo los gastos de embalaje que haya soportado el cargador"
+        "El embalaje y el seguro de la mercancía"
       ],
       "respuesta": 2,
       "explicacion": "El art. 58: en pérdida o avería total, además de la indemnización se reintegran íntegramente el precio del transporte y los demás gastos devengados; en la parcial, a prorrata. También los gastos de salvamento razonables y proporcionados. El art. 58.3 añade que no se resarcirá ningún otro daño o perjuicio. Mismo criterio que el art. 23.4 CMR.",

@@ -26,9 +26,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué incluye el precio realmente pagado o por pagar?",
       "opciones": [
-        "Solo el anticipo que el comprador abona al formalizar el pedido",
-        "Solo el precio del transporte hasta el puerto de destino",
-        "Solo el IVA que grava la operación de importación",
+        "El anticipo que el comprador paga con el pedido",
+        "El precio de factura, excluidos los pagos indirectos al vendedor",
+        "El precio de la mercancía más el IVA que grava la importación",
         "El pago total del comprador al vendedor como condición de la venta"
       ],
       "respuesta": 3,
@@ -80,10 +80,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Se incluyen en el valor en aduana los derechos de importación y otros gravámenes pagaderos en la Unión por la importación?",
       "opciones": [
-        "Sí, siempre, como parte del precio pagado por la mercancía",
-        "Solo el IVA de la importación, no los derechos de aduana",
+        "Sí, como parte del precio pagado",
+        "Sí, el IVA de importación, pero no los derechos",
         "No",
-        "Solo si los paga el vendedor por cuenta del comprador"
+        "Sí, cuando los paga el vendedor por cuenta del comprador"
       ],
       "respuesta": 2,
       "explicacion": "Art. 72.f CAU.",

@@ -62,9 +62,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué apartados suele incluir un plan de empresa?",
       "opciones": [
-        "Solo el plan financiero con las previsiones",
-        "Solo el análisis del entorno general de la empresa",
-        "Solo la descripción del producto o servicio",
+        "Resumen, producto, precios, publicidad y ventas",
+        "Mercado, competencia, proveedores y clientes",
+        "Producto, inversión, préstamos y avales",
         "Resumen, mercado, marketing, operaciones, personal y finanzas"
       ],
       "respuesta": 3,
@@ -98,10 +98,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué incluye el estudio de viabilidad de una pyme?",
       "opciones": [
-        "Solo el análisis de la competencia del sector",
+        "Análisis comercial y financiero, sin el técnico",
         "Análisis comercial, técnico, jurídico y económico-financiero",
-        "Solo la forma jurídica de la empresa",
-        "Solo el logotipo y la imagen de marca"
+        "Análisis de la competencia y del entorno general",
+        "Análisis jurídico y fiscal, sin el comercial"
       ],
       "respuesta": 1,
       "explicacion": "El RA1.h pide un estudio de viabilidad económica y financiera.",
@@ -242,10 +242,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuál es una limitación del método del plazo de recuperación?",
       "opciones": [
-        "Es muy difícil de calcular con una hoja",
-        "Solo es útil para empresas de gran tamaño",
+        "No tiene en cuenta el desembolso inicial",
+        "Da más peso a los flujos más lejanos",
         "No considera el valor del dinero en el tiempo",
-        "Siempre da el mismo resultado que el VAN"
+        "Exige conocer la tasa interna de rentabilidad"
       ],
       "respuesta": 2,
       "explicacion": "Por eso se completa con el VAN y la TIR.",

@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué documentos justificativos suelen acompañar a la declaración en aduana?",
       "opciones": [
-        "Solo el contrato de seguro de la mercancía transportada",
-        "Solo el albarán de entrega firmado por el destinatario",
+        "Contrato de seguro y albarán de entrega",
+        "Factura comercial, letra de cambio y pedido firmado por el cliente",
         "Factura, documento de transporte, lista de bultos y certificados",
-        "Solo la letra de cambio con la que se paga la operación"
+        "Albarán, carta de porte y pedido del cliente"
       ],
       "respuesta": 2,
       "explicacion": "Art. 163 CAU: documentos justificativos necesarios.",
@@ -44,9 +44,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué contiene una declaración en aduana normal?",
       "opciones": [
-        "Solo el nombre del importador y su número de identificación",
-        "Solo el peso bruto de la mercancía que se presenta",
-        "Solo el valor de la factura y la divisa de la operación",
+        "El nombre y el NIF del importador",
+        "El peso bruto y el número de bultos",
+        "El valor de la factura y la divisa",
         "Los datos necesarios para aplicar el régimen declarado"
       ],
       "respuesta": 3,

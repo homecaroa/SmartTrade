@@ -98,10 +98,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué mercancías deben ser objeto de una declaración en aduana?",
       "opciones": [
-        "Solo las de valor superior a 1.000 euros por envío",
+        "Las de valor superior a 1.000 euros por envío",
         "Las que se incluyan en un régimen, salvo zona franca",
-        "Solo las mercancías peligrosas y las de uso militar",
-        "Solo las que tengan un origen preferencial acreditado"
+        "Las mercancías peligrosas y las de uso militar",
+        "Las que tienen un origen preferencial acreditado"
       ],
       "respuesta": 1,
       "explicacion": "Art. 158.1 CAU.",
@@ -134,9 +134,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué trámites básicos tiene una importación en aduana?",
       "opciones": [
-        "Solo el pago del flete al transportista que hizo el transporte",
-        "Solo la contratación del seguro de la mercancía en el viaje",
-        "Solo la entrega de la mercancía al destinatario final",
+        "Pago del flete, seguro y entrega al destinatario",
+        "Presentación, DUA y levante, sin pagar la deuda",
+        "Sumaria, pago del flete y certificado de origen",
         "Presentación, sumaria, DUA, pago de la deuda y levante"
       ],
       "respuesta": 3,
@@ -153,9 +153,9 @@
       "enunciado": "¿Qué trámites básicos tiene una exportación definitiva?",
       "opciones": [
         "Declaración, control, levante, salida y confirmación",
-        "Solo la emisión de la factura de venta al cliente extranjero",
-        "Solo el pago del IVA correspondiente a la exportación",
-        "Solo la contratación del seguro durante el transporte"
+        "Factura de venta, seguro y entrega al transportista",
+        "Pago del IVA de exportación y salida",
+        "Declaración y salida, sin control ni levante"
       ],
       "respuesta": 0,
       "explicacion": "La confirmación de salida acredita la exención del IVA de exportación.",
@@ -206,8 +206,8 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué ocurre si las mercancías llegan a la aduana sin la declaración sumaria?",
       "opciones": [
-        "Nada, porque la aduana la presenta de oficio",
-        "Se despachan automáticamente sin ningún control previo",
+        "La aduana la presenta de oficio por el transportista",
+        "Se despachan automáticamente sin control previo",
         "Se devuelven al origen sin pagar ningún derecho",
         "Pueden retenerse o no autorizarse su descarga"
       ],
@@ -278,9 +278,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué tipos de representación aduanera existen?",
       "opciones": [
-        "Solo directa, siempre en nombre y por cuenta de otro",
-        "Solo indirecta, siempre en nombre propio y por cuenta ajena",
-        "Ninguna, porque el declarante siempre actúa por sí solo",
+        "Directa, en nombre propio; indirecta, en nombre del representado",
+        "Directa e indirecta, ambas en nombre propio",
+        "Directa, por cuenta propia; indirecta, por cuenta ajena",
         "Directa, en nombre del representado; indirecta, en nombre propio"
       ],
       "respuesta": 3,

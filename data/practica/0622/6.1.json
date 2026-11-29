@@ -116,10 +116,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué ventaja tiene el RFID frente al código de barras?",
       "opciones": [
-        "Es siempre más barato que el código de barras",
-        "Solo funciona si hay luz suficiente",
+        "Es más barato y no necesita lector",
+        "Lee códigos impresos con mayor resolución",
         "Lee etiquetas a distancia y varias a la vez",
-        "No necesita ningún tipo de lector"
+        "Funciona sin energía en el lector ni en la etiqueta"
       ],
       "respuesta": 2,
       "explicacion": "Se usa en palés, contenedores y trazabilidad de activos.",
@@ -260,10 +260,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué debe valorarse al elegir el medio de comunicación para una operación de transporte?",
       "opciones": [
-        "Solo el precio del teléfono que se utilice",
-        "Solo la moda tecnológica del momento",
+        "El precio y la preferencia del conductor",
+        "La urgencia y el precio, sin la trazabilidad",
         "Urgencia, formalidad, trazabilidad y compatibilidad",
-        "Solo la preferencia personal del chófer"
+        "La formalidad y la moda tecnológica"
       ],
       "respuesta": 2,
       "explicacion": "Para instrucciones importantes se prefiere un medio que deje constancia escrita.",

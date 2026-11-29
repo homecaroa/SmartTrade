@@ -206,9 +206,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué ventaja tiene buscar información en Internet para una operación de comercio exterior?",
       "opciones": [
-        "Es siempre la fuente más fiable porque se actualiza a diario",
-        "Sustituye a la normativa oficial porque reproduce todas las leyes",
-        "No necesita contrastarse cuando la página es de una empresa conocida",
+        "Es la fuente más fiable porque se actualiza a diario",
+        "Sustituye a la normativa oficial publicada",
+        "Basta con la web de una empresa conocida, sin contrastar",
         "Rapidez y bajo coste, pero hay que contrastar las fuentes"
       ],
       "respuesta": 3,
@@ -242,10 +242,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Antes de exportar a un país, ¿qué información conviene recopilar?",
       "opciones": [
-        "Solo el idioma del país, el horario comercial y la moneda local",
+        "Idioma, horario comercial, moneda local y festivos del país",
         "Aranceles, normas técnicas, competencia, demanda y riesgos",
-        "Solo el precio del transporte, el seguro y el plazo de entrega",
-        "Solo el nombre del importador, su dirección y su número de teléfono"
+        "Precio del transporte, seguro y plazo de entrega",
+        "Nombre, dirección y teléfono del importador"
       ],
       "respuesta": 1,
       "explicacion": "El RA2.f exige aplicar la normativa legal y fiscal del país de destino.",

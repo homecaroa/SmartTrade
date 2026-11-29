@@ -8,10 +8,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cómo se clasifican los almacenes según su función?",
       "opciones": [
-        "Solo propios y ajenos, según la titularidad del inmueble",
+        "Propios, alquilados y subcontratados",
         "Central, regional, de tránsito, de consolidación y de distribución",
-        "Solo cubiertos y descubiertos, según el tipo de construcción",
-        "Solo industriales y comerciales, según el sector de actividad"
+        "Cubiertos, descubiertos y frigoríficos",
+        "De materias primas, en curso y de producto"
       ],
       "respuesta": 1,
       "explicacion": "También se clasifican por propiedad, por técnica y por tipo de mercancía.",
@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cómo se clasifican los almacenes según su propiedad?",
       "opciones": [
-        "Solo propios, porque el resto no son almacenes de la empresa",
-        "Solo públicos, gestionados por las administraciones",
+        "Central, regional, de tránsito y de distribución",
+        "Cubiertos, descubiertos y automatizados",
         "Propios, alquilados y subcontratados",
-        "Solo aduaneros, bajo supervisión de la aduana"
+        "Generales, frigoríficos y de mercancía peligrosa"
       ],
       "respuesta": 2,
       "explicacion": "Cada modelo tiene ventajas e inversión distinta.",

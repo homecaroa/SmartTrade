@@ -138,10 +138,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué caracteriza a un servicio marítimo de línea regular?",
       "opciones": [
-        "Se contrata buque por buque, sin rutas ni calendarios fijos",
+        "Se contrata buque por buque, según las cargas disponibles",
         "Buque con itinerario, escalas y calendario establecidos",
-        "Solo transporta graneles líquidos entre refinerías",
-        "Solo opera dentro de las aguas de un mismo país"
+        "Transporta graneles con escalas que fija el fletador",
+        "Opera con itinerario libre y fletes negociados por viaje"
       ],
       "respuesta": 1,
       "explicacion": "En la línea regular (liner) la naviera publica rutas, puertos de escala y frecuencias, y vende espacio a muchos cargadores (típico del contenedor y la carga general). El tráfico no regular o «tramp» se contrata por fletamento, por viaje o por tiempo, según las necesidades del fletador (arts. 203-204 LNM).",
@@ -174,10 +174,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Según el currículo del módulo, para seleccionar la ruta óptima hay que analizar:",
       "opciones": [
-        "Solo el coste del transporte, sin otras variables",
-        "Solo el plazo de entrega comprometido con el cliente",
+        "Costes y distancia, sin valorar los riesgos",
+        "Plazos de entrega y preferencia del cliente",
         "Costes, plazos de recogida y entrega, y riesgos",
-        "Únicamente la distancia en kilómetros entre los puntos"
+        "Riesgos y plazos, sin tener en cuenta el coste"
       ],
       "respuesta": 2,
       "explicacion": "El criterio de evaluación RA2.e exige analizar todos los componentes de costes, los plazos de recogida y entrega de la mercancía y los riesgos para seleccionar la ruta óptima. El criterio RA2.d añade las rutas disponibles, los puntos de intercambio, las características del producto, el destino y las condiciones de contrato.",

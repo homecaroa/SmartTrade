@@ -27,9 +27,9 @@
       "enunciado": "¿Qué datos suele pedir el asegurador para tarificar un seguro de mercancías?",
       "opciones": [
         "Mercancía, valor, embalaje, medio, ruta, Incoterm y fechas",
-        "Solo el nombre del comprador y su domicilio fiscal",
-        "Solo el número de cuenta bancaria del asegurado",
-        "Únicamente el peso total de la carga en kilos"
+        "Nombre del comprador y número de factura",
+        "Peso de la carga y cuenta bancaria del asegurado",
+        "Valor y ruta, sin embalaje ni medio de transporte"
       ],
       "respuesta": 0,
       "explicacion": "Cuanto mejor sea la información, más ajustada la prima y menor el riesgo de reticencia.",
@@ -44,10 +44,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué documentos suelen acompañar a una reclamación de siniestro de mercancías?",
       "opciones": [
-        "Solo la póliza o certificado de seguro contratado",
+        "Póliza y carta del comprador explicando lo ocurrido",
         "Póliza, factura, documento de transporte, packing list e informe",
-        "Solo el albarán de entrega firmado por el destinatario",
-        "Solo una carta del comprador explicando lo ocurrido"
+        "Albarán de entrega firmado y factura proforma",
+        "Factura y certificado de origen de la mercancía"
       ],
       "respuesta": 1,
       "explicacion": "El conjunto acredita la preexistencia, el valor y el daño.",
@@ -243,9 +243,9 @@
       "enunciado": "Si el asegurador incurre en mora (no cumple en tres meses desde el siniestro, ni paga el importe mínimo en cuarenta días), ¿qué interés de demora se aplica?",
       "opciones": [
         "Interés legal más un 50 %; tras dos años, al menos el 20 %",
-        "Siempre el 20 % anual desde el primer día de demora",
-        "El interés legal del dinero sin ningún tipo de recargo",
-        "Un interés fijo del 5 % mensual sobre la indemnización"
+        "El 20 % anual desde el primer día de demora",
+        "El interés legal del dinero, sin recargo",
+        "Un 5 % mensual sobre la indemnización"
       ],
       "respuesta": 0,
       "explicacion": "Art. 20 Ley 50/1980 (texto consolidado). La mora no se aplica si la falta de pago se debe a una causa justificada o no imputable al asegurador.",
@@ -387,9 +387,9 @@
       "enunciado": "Al comparar presupuestos de seguro de mercancías de varias compañías, ¿qué conviene examinar además de la prima?",
       "opciones": [
         "Coberturas, exclusiones, franquicia y solvencia",
-        "Solo el nombre comercial de la compañía aseguradora",
-        "Solo el color del logotipo de la compañía",
-        "Solo la antigüedad de la oficina que emite el presupuesto"
+        "Nombre de la compañía y antigüedad de la oficina",
+        "Prima y forma de pago, sin mirar exclusiones",
+        "Coberturas y prima, sin mirar la franquicia"
       ],
       "respuesta": 0,
       "explicacion": "La póliza más barata puede ser la peor si excluye riesgos relevantes o tiene franquicias altas.",

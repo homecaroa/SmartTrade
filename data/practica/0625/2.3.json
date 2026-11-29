@@ -9,9 +9,9 @@
       "enunciado": "¿Qué mercancías se consideran «especiales» en el almacenaje?",
       "opciones": [
         "Peligrosas, perecederas, medicamentos y de gran valor",
-        "Solo las de bajo precio unitario y escaso valor comercial",
-        "Solo las de mayor peso por bulto o por unidad de carga",
-        "Las que no necesitan ningún tipo de embalaje protector"
+        "Peligrosas, voluminosas, a granel y paletizadas",
+        "Perecederas, frágiles, de temporada y en oferta",
+        "De gran valor, en tránsito, devueltas y caducadas"
       ],
       "respuesta": 0,
       "explicacion": "Requieren condiciones y normas específicas de almacenamiento y manipulación.",
@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Según el ADR, ¿qué ocurre con los bultos con etiquetas de peligro distintas?",
       "opciones": [
-        "Pueden cargarse siempre juntos en el mismo vehículo",
+        "Pueden cargarse juntos si van en la misma unidad",
         "No se cargan juntos salvo que lo autorice la tabla del 7.5.2.1",
-        "Solo se separan si el conjunto pesa más de una tonelada",
-        "Se cargan sin restricción cuando el transporte es por carretera"
+        "Se separan cuando superan una tonelada en total",
+        "Se separan en todos los casos, sin tabla de excepciones"
       ],
       "respuesta": 1,
       "explicacion": "La segregación evita reacciones peligrosas; el almacén aplica criterios equivalentes.",
@@ -62,9 +62,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué normativa española regula el almacenamiento de productos químicos?",
       "opciones": [
-        "Solo el ADR, que regula también el almacenamiento fijo",
-        "Solo la LOTT, que regula las actividades auxiliares",
-        "Solo el Código Civil, en materia de depósito",
+        "El ADR, que regula también el almacenamiento fijo",
+        "La LOTT, como actividad auxiliar del transporte",
+        "El Código de Comercio, en el depósito mercantil",
         "El Reglamento de almacenamiento químico (RD 656/2017)"
       ],
       "respuesta": 3,
@@ -188,10 +188,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué exige la normativa alimentaria de la UE respecto a la trazabilidad?",
       "opciones": [
-        "Solo identificar a quién se vendieron los productos",
-        "Solo identificar a quién se compraron los productos",
+        "Identificar a quién se vendió, no a quién se compró",
+        "Identificar a quién se compró, no a quién se vendió",
         "Identificar a quién se compró y a quién se vendió",
-        "Nada, porque la trazabilidad es voluntaria"
+        "Registrar el lote solo en el envase al consumidor"
       ],
       "respuesta": 2,
       "explicacion": "Reglamento (CE) n.º 178/2002, art. 18: un paso atrás y un paso adelante.",
@@ -242,10 +242,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué ocurre si los animales vivos permanecen más de ocho horas en transporte?",
       "opciones": [
-        "No tiene ninguna consecuencia sobre las condiciones de transporte",
+        "Es «viaje corto»: sin requisitos especiales",
         "Es «viaje largo» y exige requisitos adicionales de bienestar",
-        "Se cancela el transporte hasta que se renueve la autorización",
-        "Solo se paga una tasa adicional por cada animal transportado"
+        "Es «viaje largo», pero sin requisitos adicionales",
+        "Solo cambia la tasa que se paga por cada animal"
       ],
       "respuesta": 1,
       "explicacion": "Reglamento (CE) n.º 1/2005, art. 2.m.",
@@ -278,9 +278,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué es una norma de almacenamiento para mercancías de gran valor?",
       "opciones": [
-        "No hay medidas especiales para estas mercancías",
-        "Solo un candado en la puerta principal del almacén",
-        "Almacenaje al aire libre con vigilancia ocasional",
+        "Mezclarlas con el resto para que pasen desapercibidas",
+        "Ubicarlas junto al muelle para agilizar su salida",
+        "Almacenarlas en altura sin control de accesos",
         "Zona restringida, vigilancia y control de accesos"
       ],
       "respuesta": 3,

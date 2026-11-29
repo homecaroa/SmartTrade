@@ -98,10 +98,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué métodos de formación existen?",
       "opciones": [
-        "Solo presencial, en aula y con formador",
-        "Solo online, mediante cursos grabados",
+        "Presencial, a distancia, por correo y por fax",
+        "En el puesto, por manuales y por reuniones anuales",
         "Presencial, en el puesto, online y mixta",
-        "Solo lectura de manuales de procedimientos"
+        "Presencial y online, sin formación en el puesto"
       ],
       "respuesta": 2,
       "explicacion": "La elección depende del objetivo y del colectivo.",
@@ -116,9 +116,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cómo se evalúa un plan de formación?",
       "opciones": [
-        "No se evalúa, porque la formación se da por buena",
-        "Solo con una encuesta de satisfacción al finalizar",
-        "Solo con el control de asistencia de los alumnos",
+        "Con la asistencia y una encuesta de satisfacción",
+        "Con el coste del curso y las horas impartidas",
+        "Con la nota del examen final, sin más medidas",
         "Midiendo reacción, aprendizaje y resultados"
       ],
       "respuesta": 3,

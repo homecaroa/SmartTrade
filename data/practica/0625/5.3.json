@@ -80,10 +80,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué fases componen el PMM económico en una empresa industrial?",
       "opciones": [
-        "Solo la compra de materias y su pago al proveedor",
-        "Solo la fabricación de los productos en planta",
+        "Compra, pago al proveedor, venta y entrega",
+        "Fabricación, almacenaje, transporte y factura",
         "Materias primas, fabricación, producto terminado y cobro",
-        "Solo la venta y la entrega al cliente final"
+        "Materias primas, venta, cobro y pago al proveedor"
       ],
       "respuesta": 2,
       "explicacion": "El PMM financiero resta el pago a proveedores.",

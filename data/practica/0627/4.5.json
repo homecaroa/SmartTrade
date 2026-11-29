@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué diferencia hay entre importación e introducción?",
       "opciones": [
-        "Ninguna: ambos términos designan el mismo tipo de operación",
+        "Son dos nombres de la misma operación",
         "Importación: de un país tercero; introducción: de otro Estado miembro",
-        "La importación se hace por mar y la introducción, por avión",
-        "La introducción paga siempre arancel y la importación no"
+        "Importación: por vía marítima; introducción: por vía aérea o terrestre",
+        "La introducción paga arancel y la importación no"
       ],
       "respuesta": 1,
       "explicacion": "Lo mismo ocurre con exportación (a terceros) y expedición (a otro Estado miembro).",
@@ -44,10 +44,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué diferencia hay entre exportación y expedición?",
       "opciones": [
-        "Ninguna: ambos términos designan el mismo tipo de operación",
-        "La expedición paga siempre IVA y la exportación está exenta",
+        "Son dos nombres de la misma operación",
+        "La expedición paga IVA en destino y la exportación tributa en origen",
         "Exportación: a un país tercero; expedición: a otro Estado miembro",
-        "La exportación se realiza solo por vía aérea y la expedición, por mar"
+        "Exportación: por avión; expedición: por mar"
       ],
       "respuesta": 2,
       "explicacion": "En expediciones intracomunitarias no hay trámite aduanero de salida.",

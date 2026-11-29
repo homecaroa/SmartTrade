@@ -80,10 +80,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Está sujeto al IVTM un remolque con carga útil inferior a 750 kg?",
       "opciones": [
-        "Sí, siempre que esté matriculado como remolque",
+        "Sí, si está matriculado como remolque",
         "No, si su carga útil no supera 750 kg",
-        "Solo si el remolque es nuevo",
-        "Solo si el remolque pertenece a una empresa"
+        "Sí, si pertenece a una empresa",
+        "Sí, si es nuevo y sin matricular"
       ],
       "respuesta": 1,
       "explicacion": "Art. 92.3.b TRLRHL.",

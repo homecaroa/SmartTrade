@@ -79,8 +79,23 @@ Madrid posterior a 2012 no se ha localizado: las horas y apartados de 0623, 0625
   27/11/2026: era 79 % en 0622, 81 % en 0625, 84 % en 0627 y 76 % en 0623 (bastaba elegir la más larga para aprobar);
   tras reescribir distractores, 31 %, 21 %, 37 % y 37 %. El umbral sale de lo esperable con longitud independiente (~25 %).
 
+## Distractores absolutos (29/11/2026, prioridad 2 del dueño: «fieles al temario y tipo test»)
+
+**Problema medido.** En muchas preguntas, dos o más opciones incorrectas eran absolutas («solo…», «nunca…», «siempre…», «ninguna…») y la correcta no. Se acertaban descartando lo absoluto, sin saber la materia. Muchas veces la correcta era además la única enumeración completa («alquiler, personal, energía y seguros») frente a versiones con «solo» de un elemento. Afectaba al 13 % de las preguntas de 0622 y 0623, al 19 % de 0625 y al 9 % de 0627: 255 en total.
+
+**Corrección.** Se reescribieron los distractores de esas 255 preguntas con errores **plausibles**:
+- enumeraciones de la misma forma con un elemento equivocado o uno clave que falta;
+- confusiones típicas entre convenios o figuras (CMR y Ley 15/2009, SL y colectiva, entrega intracomunitaria y exportación…);
+- plazos, límites o porcentajes equivocados.
+
+No se tocaron el enunciado, la respuesta correcta, la explicación ni la fuente. En las preguntas legales, cada distractor es incorrecto según la norma que cita la propia pregunta. En 0627 se reequilibraron longitudes: con distractores más cortos, la correcta pasaba a ser la más larga en el 41 %.
+
+**Resultado:** 0 preguntas delatoras en los cuatro módulos. La auditoría lo vigila desde ahora (`auditar.mjs`, apartado 1 bis): falla por encima del 3 % por módulo. Con el banco anterior falla (comprobado: 0625, 77 preguntas, 19 %).
+
+**Lo que esto NO cambia.** El nivel de verificación de cada pregunta sigue igual: una pregunta «general» sigue sin fuente oficial leída. Las explicaciones de muchas preguntas siguen siendo escuetas; mejorarlas es otro trabajo.
+
 ## Pendiente (no hecho)
-- Revisar la fidelidad de las preguntas «general» de 0622, 0623 y 0625 (las asignaturas que cursa el dueño) contra la fuente oficial.
+- Contrastar con la fuente oficial las preguntas «general» de 0622, 0623 y 0625 (las asignaturas que cursa el dueño) que tengan norma aplicable, y ampliar las explicaciones escuetas.
 - Ejercicios de cálculo para 0623, 0625 y 0627 (hoy solo 0622 tiene 10, con su comprobación en `scripts/practica/calculos.mjs`).
 - Módulos restantes de 1.º y 2.º (0825, 0826, 0824…) y el test final con ejercicios.
 - Enlazar cada test con el caso práctico del Modo Aprendizaje que trabaja el mismo RA (`docs/curriculo.md`).

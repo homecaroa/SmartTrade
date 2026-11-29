@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué tipos de existencias distingue habitualmente la empresa?",
       "opciones": [
-        "Solo mercaderías destinadas a la venta",
+        "Mercaderías, inmovilizado y productos",
         "Mercaderías, materias primas y productos",
-        "Solo materias primas utilizadas en la producción",
-        "Solo productos terminados listos para su entrega"
+        "Materias primas, maquinaria y productos",
+        "Mercaderías, envases y equipos de oficina"
       ],
       "respuesta": 1,
       "explicacion": "Según el tipo de actividad.",
@@ -134,9 +134,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué métodos de valoración de existencias admite el Plan General Contable?",
       "opciones": [
-        "Solo el método LIFO, de última entrada primera salida",
         "El LIFO y el FIFO, a elección de la empresa",
-        "Solo el precio de venta al público de las existencias",
+        "El LIFO, el FIFO y el PMP, indistintamente",
+        "El precio de venta al público de las existencias",
         "El precio medio ponderado (PMP) y el FIFO"
       ],
       "respuesta": 3,
@@ -170,10 +170,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuál es el coste de producción de un producto terminado?",
       "opciones": [
-        "Solo el precio de venta del producto terminado",
+        "Precio de venta menos el margen de la empresa",
         "Precio de compra, costes directos y parte de indirectos",
-        "Solo la mano de obra directa de la fabricación",
-        "Solo los gastos financieros de la producción"
+        "Mano de obra directa más los gastos financieros",
+        "Precio de compra, sin costes de fabricación"
       ],
       "respuesta": 1,
       "explicacion": "Es el valor al que se contabiliza.",
@@ -188,10 +188,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué objetivo persigue la gestión de stocks?",
       "opciones": [
-        "Maximizar el stock para no tener nunca roturas",
-        "Eliminar el stock para suprimir su coste de posesión",
+        "Tener el máximo stock para evitar cualquier rotura",
+        "Tener stock cero para eliminar su coste",
         "Minimizar costes garantizando el servicio",
-        "Almacenar siempre más de lo que se necesita"
+        "Comprar al menor precio sin mirar el servicio"
       ],
       "respuesta": 2,
       "explicacion": "Equilibrio entre coste de posesión y de ruptura.",
@@ -206,9 +206,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué factores influyen en la gestión de stocks?",
       "opciones": [
-        "Solo el precio de compra de las existencias",
-        "Solo el color de las cajas que se almacenan",
-        "Solo el tamaño del embalaje de los productos",
+        "Demanda, color del embalaje y marca del producto",
+        "Precio de compra, sin tener en cuenta los plazos",
+        "Plazos y costes, sin mirar el nivel de servicio",
         "Demanda, plazos, costes y nivel de servicio"
       ],
       "respuesta": 3,

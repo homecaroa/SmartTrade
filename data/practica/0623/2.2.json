@@ -64,9 +64,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Responden personalmente los socios de una SL de las deudas sociales?",
       "opciones": [
-        "Sí, solidariamente",
-        "Solo los fundadores",
-        "Solo si hay beneficios",
+        "Sí, de forma solidaria entre ellos",
+        "Sí, hasta el doble de su aportación",
+        "Solo los socios fundadores",
         "No, como regla general"
       ],
       "respuesta": 3,
@@ -155,9 +155,9 @@
       "enunciado": "¿Pueden aportarse trabajo o servicios como capital en una sociedad de capital?",
       "opciones": [
         "No: solo bienes o derechos valorables",
-        "Sí, siempre que se valore el trabajo prestado",
-        "Solo en las sociedades anónimas de gran tamaño",
-        "Solo en las sociedades limitadas unipersonales"
+        "Sí, si lo valora un experto independiente",
+        "Sí, en la SL, pero no en la SA",
+        "Sí, si lo aprueban todos los socios"
       ],
       "respuesta": 0,
       "explicacion": "Art. 58 LSC. En ningún caso pueden ser objeto de aportación el trabajo o los servicios.",
@@ -299,8 +299,8 @@
       "enunciado": "¿Cómo responden los socios de una sociedad colectiva de las deudas sociales?",
       "opciones": [
         "Personal y solidariamente, con todos sus bienes",
-        "Solo con el capital que cada uno aportó",
-        "Con el 50 % de su patrimonio personal",
+        "Con el capital que cada uno aportó",
+        "Mancomunadamente, cada uno por su parte",
         "Solo los socios que administran la sociedad"
       ],
       "respuesta": 0,
@@ -336,10 +336,10 @@
       "tipo": "opcion_unica",
       "enunciado": "En la sociedad colectiva, ¿puede un socio industrial dedicarse a otras negociaciones?",
       "opciones": [
-        "Sí, siempre y sin ninguna autorización",
-        "Solo con el visto bueno del 50 % de los socios",
+        "Sí, si la actividad no compite con la sociedad",
+        "Sí, con el acuerdo de la mayoría de socios",
         "No, salvo que la compañía lo permita",
-        "Solo si la otra actividad se hace en el extranjero"
+        "Sí, si renuncia a su parte en las ganancias"
       ],
       "respuesta": 2,
       "explicacion": "Art. 138 CCom: el socio industrial no podrá ocuparse en negociaciones de especie alguna, salvo permiso; si lo hace, los capitalistas pueden excluirlo.",

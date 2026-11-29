@@ -63,9 +63,9 @@
       "enunciado": "Según el ADR, los bultos con etiquetas de peligro distintas…",
       "opciones": [
         "No cargarse en común, salvo lo que autorice la tabla",
-        "Pueden cargarse siempre juntos en el mismo vehículo",
-        "Solo pueden ir juntos si son de la misma empresa",
-        "Nunca pueden transportarse por carretera"
+        "Pueden cargarse juntos si los separa un metro",
+        "Pueden ir juntos si son del mismo expedidor",
+        "No pueden ir nunca en el mismo vehículo, sin excepción"
       ],
       "respuesta": 0,
       "explicacion": "La tabla de cargamento en común establece qué combinaciones de etiquetas están permitidas.",
@@ -368,10 +368,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué instrucción es esencial dar al estibador o transitario para evitar daños?",
       "opciones": [
-        "Ninguna, porque el estibador conoce siempre la carga",
+        "El nombre del cliente y el valor de la mercancía",
         "Instrucciones escritas sobre apilado, posición y límites",
-        "Solo el nombre del cliente que contrata el servicio",
-        "Solo el precio del flete acordado"
+        "El precio del flete y el plazo de entrega",
+        "Instrucciones verbales al conductor al llegar"
       ],
       "respuesta": 1,
       "explicacion": "Las instrucciones claras delimitan las competencias de los agentes que intervienen y reducen siniestros.",

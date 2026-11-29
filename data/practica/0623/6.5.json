@@ -80,10 +80,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué entidades aplican una escala reducida en el IS?",
       "opciones": [
-        "Todas las sociedades mercantiles sin excepción",
-        "Solo las sociedades de mayor tamaño",
+        "Todas las sociedades, sin distinción",
+        "Las de cifra de negocios superior a diez millones",
         "Las de cifra de negocios inferior a un millón",
-        "Solo las sociedades cooperativas fiscalmente protegidas"
+        "Las de más de cincuenta trabajadores"
       ],
       "respuesta": 2,
       "explicacion": "Art. 29.1 LIS. Los tipos de la escala han variado por años: conviene consultar la norma vigente.",

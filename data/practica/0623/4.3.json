@@ -8,10 +8,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué suministros necesita una empresa de transporte?",
       "opciones": [
-        "Solo combustible para los vehículos de la flota",
-        "Solo papel y material de oficina",
+        "Combustible y material de oficina",
+        "Neumáticos y mobiliario de las instalaciones",
         "Combustible, neumáticos, repuestos y mantenimiento",
-        "Solo mobiliario para las instalaciones"
+        "Repuestos y publicidad de la empresa"
       ],
       "respuesta": 2,
       "explicacion": "Se planifican según consumos.",
@@ -80,10 +80,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué datos debe incluir una solicitud de oferta?",
       "opciones": [
-        "Solo el nombre del proveedor al que se pide",
-        "Solo el precio máximo que se está dispuesto a pagar",
+        "Nombre del proveedor y fecha de envío",
+        "Precio máximo y nombre del comercial",
         "Especificaciones, cantidades, plazo y pago",
-        "Solo la fecha en que se envía la solicitud"
+        "Cantidades, sin plazo ni condiciones de pago"
       ],
       "respuesta": 2,
       "explicacion": "Permite comparar ofertas homogéneas.",
@@ -98,9 +98,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué criterios se usan para elegir proveedor?",
       "opciones": [
-        "Solo el precio, sin otras consideraciones",
-        "Solo la cercanía geográfica del proveedor",
-        "Solo el logotipo y la imagen del proveedor",
+        "Precio y cercanía, sin otros criterios",
+        "Calidad e imagen de marca del proveedor",
+        "Precio, sin valorar plazo ni fiabilidad",
         "Precio, calidad, plazo, pago y fiabilidad"
       ],
       "respuesta": 3,

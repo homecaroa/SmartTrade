@@ -9,9 +9,9 @@
       "enunciado": "¿Cuándo se aplican las Reglas Uniformes CIM del Convenio COTIF al transporte de mercancías por ferrocarril?",
       "opciones": [
         "A todo contrato oneroso con carga y entrega en dos Estados miembros",
-        "Solo a los transportes realizados en trenes completos",
-        "Solo al transporte ferroviario de mercancías peligrosas",
-        "A cualquier transporte ferroviario, incluso nacional, sin excepción"
+        "A los transportes en trenes completos entre dos Estados",
+        "A todo transporte ferroviario, también el nacional",
+        "A los transportes gratuitos entre dos Estados miembros"
       ],
       "respuesta": 0,
       "explicacion": "El art. 1.1 CIM (Apéndice B de COTIF 1999) las aplica a todo contrato de transporte de mercancías por ferrocarril a título oneroso cuando el lugar de toma de carga y el de entrega están en dos Estados miembros distintos, con independencia del domicilio y la nacionalidad de las partes. Por acuerdo de las partes también pueden aplicarse si solo uno de los Estados es miembro (art. 1.2).",

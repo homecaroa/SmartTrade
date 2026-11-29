@@ -188,10 +188,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué comprende la unión aduanera de la UE según el art. 28 TFUE?",
       "opciones": [
-        "Solo la libre circulación de personas entre los Estados miembros",
-        "Solo una moneda común para todos los Estados miembros",
+        "Libre circulación de personas y una moneda común",
+        "Una moneda común y una política monetaria única",
         "Sin derechos entre Estados y con un arancel común frente a terceros",
-        "Solo el euro y una política monetaria única gestionada por el BCE"
+        "Sin derechos entre Estados, pero con un arancel propio de cada Estado frente a terceros"
       ],
       "respuesta": 2,
       "explicacion": "La unión aduanera abarca la totalidad de los intercambios de mercancías.",

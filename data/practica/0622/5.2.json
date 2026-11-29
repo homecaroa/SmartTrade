@@ -63,9 +63,9 @@
       "enunciado": "¿Cuándo puede emitirse más de un original del conocimiento de embarque?",
       "opciones": [
         "Si lo pide el cargador, con el número de ejemplares",
-        "Nunca, porque solo se puede emitir un original",
-        "Solo si el conocimiento es nominativo",
-        "Solo si la mercancía está asegurada"
+        "Nunca: solo se emite un original",
+        "Si el conocimiento es nominativo",
+        "Si la mercancía va asegurada"
       ],
       "respuesta": 0,
       "explicacion": "Art. 247. La entrega contra cualquiera de los originales libera al porteador, que amortiza los demás (art. 252.3).",
@@ -80,10 +80,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué debe incluir el conocimiento de embarque en el momento de su entrega al cargador?",
       "opciones": [
-        "Solo el precio de venta de la mercancía",
+        "Precio de venta, Incoterm y forma de pago",
         "Porteador, cargador, mercancías, puertos y fecha",
-        "Solo el número del contenedor utilizado",
-        "Solo el nombre del buque que la transporta"
+        "Número de contenedor y nombre del buque",
+        "Destinatario, factura y seguro de la carga"
       ],
       "respuesta": 1,
       "explicacion": "Art. 248.1 Ley 14/2014. Si las mercancías son peligrosas, debe constar de forma destacada.",
@@ -98,10 +98,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿De qué tres formas puede circular un conocimiento de embarque?",
       "opciones": [
-        "Solo a la orden del cargador",
-        "Solo nominativo a favor del destinatario",
+        "A la orden, nominativo o electrónico",
+        "Al portador, endosado o en blanco",
         "Al portador, a la orden o nominativo",
-        "Solo en formato electrónico"
+        "Nominativo, a la orden o en consignación"
       ],
       "respuesta": 2,
       "explicacion": "El portador se transmite por entrega; el emitido a la orden, por endoso; el nominativo, por cesión (art. 250).",
@@ -224,10 +224,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Puede sustituirse la carta de porte aérea por otros medios, como el electrónico?",
       "opciones": [
-        "No, porque el papel es obligatorio en todos los casos",
+        "No, la carta de porte aérea en papel es obligatoria",
         "Sí; el transportista da, si se pide, un recibo de carga",
-        "Solo en los vuelos nacionales dentro de España",
-        "Solo para las mercancías peligrosas"
+        "Sí, en los vuelos nacionales dentro de España",
+        "Sí, pero solo para las mercancías peligrosas"
       ],
       "respuesta": 1,
       "explicacion": "Art. 4.2 Montreal: base jurídica del e-AWB.",
@@ -260,9 +260,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Es negociable la carta de porte aérea (AWB)?",
       "opciones": [
-        "Sí, siempre es un título negociable",
-        "Solo si se emite a la orden del cargador",
-        "Solo si así lo exige el banco",
+        "Sí, es un título negociable como el B/L",
+        "Sí, si se emite a la orden del cargador",
+        "Sí, si lo exige el banco en el crédito",
         "No; no es negociable ni representa propiedad"
       ],
       "respuesta": 3,
@@ -279,9 +279,9 @@
       "enunciado": "Según el Convenio de Ginebra de 1980, ¿cómo puede emitirse el documento de transporte multimodal?",
       "opciones": [
         "Negociable o no, a elección del cargador",
-        "Solo negociable, siempre a la orden",
-        "Solo no negociable, siempre nominativo",
-        "Solo en formato electrónico"
+        "Negociable y a la orden, en todos los casos",
+        "No negociable y nominativo, en todos los casos",
+        "Negociable o no, a elección del operador"
       ],
       "respuesta": 0,
       "explicacion": "Art. 5 del Convenio de la ONU sobre transporte multimodal internacional de mercancías.",
@@ -368,10 +368,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué debe verificarse antes de presentar la documentación de un crédito documentario con B/L?",
       "opciones": [
-        "Nada, porque el banco corrige los errores",
+        "Que esté firmado por el cargador",
         "Que importes, fechas y descripción coincidan con el crédito",
-        "Solo la firma del cargador en el documento",
-        "Solo el peso total de la mercancía"
+        "Que figure el peso total de la mercancía",
+        "Que coincida con el pedido inicial del cliente"
       ],
       "respuesta": 1,
       "explicacion": "Las discrepancias en fecha de embarque, descripción o importes son la causa más frecuente de rechazo bancario.",

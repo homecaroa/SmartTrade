@@ -242,10 +242,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Con porcentajes acumulados P1 = 50 %, P1+P2 = 75 %, P1+P2+P3 = 85 %, ¿qué artículos son de zona A según el criterio del 80 %?",
       "opciones": [
-        "Solo P1, que ya suma el 50 % del valor",
+        "P1, que ya concentra la mitad del valor",
         "P1, P2 y P3, hasta superar el 80 % acumulado",
-        "P1 y P2 únicamente, que suman el 75 %",
-        "Todos los artículos, de P1 a P8, sin distinguir zonas"
+        "P1 y P2, que se quedan en el 75 %",
+        "P1, P2, P3 y P4, para pasar del 90 %"
       ],
       "respuesta": 1,
       "explicacion": "Se incluyen artículos hasta alcanzar o superar aproximadamente el 80 % del valor acumulado.",

@@ -82,8 +82,8 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué efecto produce la transmisión del conocimiento de embarque según la Ley de Navegación Marítima?",
       "opciones": [
-        "Ninguno: solo se transmite el papel, no los derechos sobre la carga",
-        "Solo permite cobrar el flete que quede pendiente de pago",
+        "Solo transmite el derecho a cobrar el flete pendiente",
+        "Transmite el papel, pero no la posesión de la carga",
         "Los de la entrega de las mercancías representadas",
         "Extingue el contrato de transporte entre las partes"
       ],
@@ -138,10 +138,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Salvo pacto en contrario, ¿devengan flete las mercancías perdidas durante el viaje?",
       "opciones": [
-        "Sí, siempre, porque el flete se paga por haber embarcado la carga",
-        "Sí, pero solo la mitad del flete pactado en el contrato",
+        "Sí, porque el flete se gana al embarcar la mercancía",
+        "Sí, la mitad del flete, salvo pacto en contrario",
         "No, salvo que se deba a su naturaleza o vicio propio",
-        "No, en ningún caso, ni siquiera por vicio propio de la carga"
+        "No, ni siquiera si la pérdida es por vicio propio"
       ],
       "respuesta": 2,
       "explicacion": "El art. 234.1 LNM: no devengan flete las mercancías perdidas durante el viaje, salvo que la pérdida se debiera a su naturaleza, vicio propio o defecto de embalaje; si la pérdida es parcial y el flete se calculó por peso o medida, no se paga la parte perdida. Las mercancías averiadas sí devengan flete y no pueden abandonarse al porteador como forma de pago (art. 234.2).",
@@ -176,10 +176,10 @@
       "tipo": "opcion_unica",
       "enunciado": "En un transporte marítimo en régimen de conocimiento de embarque, ¿qué normativa rige la responsabilidad del porteador según la Ley de Navegación Marítima?",
       "opciones": [
-        "Solo lo que pacten libremente las partes, que pueden excluirla",
-        "El Convenio CMR, aplicado por analogía con el transporte terrestre",
+        "Lo que pacten las partes, que pueden excluir la responsabilidad",
+        "El Convenio CMR, aplicado por analogía al transporte marítimo",
         "El Convenio de Bruselas de 1924 y la ley, con carácter imperativo",
-        "Solo el Código de Comercio de 1885, sin ninguna otra norma"
+        "Las Reglas de Hamburgo, con carácter dispositivo"
       ],
       "respuesta": 2,
       "explicacion": "Los arts. 277.1 y 277.2 LNM aplican imperativamente el régimen de responsabilidad al contrato de transporte marítimo; sin efecto las cláusulas que lo atenúen o anulen en perjuicio del titular de las mercancías. Los contratos en régimen de B/L, nacionales o internacionales, se rigen por el Convenio de Bruselas de 1924, sus protocolos vigentes para España y la ley.",
@@ -194,9 +194,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Durante qué periodo es responsable el porteador marítimo de la custodia y conservación de las mercancías según la Ley de Navegación Marítima?",
       "opciones": [
-        "Solo mientras el buque se encuentra navegando con la carga",
-        "Solo desde que están a bordo hasta que se desembarcan",
-        "Desde la firma de la compraventa hasta el pago del flete",
+        "Desde que están a bordo hasta que se desembarcan",
+        "Mientras el buque navega con la carga",
+        "Desde la llegada a puerto hasta la entrega al consignatario",
         "Desde que las recibe en origen hasta que las entrega"
       ],
       "respuesta": 3,

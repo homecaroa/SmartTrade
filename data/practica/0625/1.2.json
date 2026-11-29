@@ -170,10 +170,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué diferencia hay entre referencia relativa y absoluta?",
       "opciones": [
-        "No hay diferencia entre ambos tipos de referencia",
-        "La absoluta cambia siempre al copiar la fórmula",
+        "La absoluta cambia al copiarla; la relativa ($A$1) no",
+        "Las dos cambian al copiarlas, salvo en otra hoja",
         "La relativa cambia al copiarla; la absoluta ($A$1) no",
-        "La relativa solo funciona con celdas de texto"
+        "La relativa usa el símbolo $ y la absoluta no lo usa"
       ],
       "respuesta": 2,
       "explicacion": "Se alterna con la tecla F4.",

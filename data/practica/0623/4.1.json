@@ -9,9 +9,9 @@
       "enunciado": "¿Qué debe analizar una empresa antes de adquirir un vehículo o maquinaria?",
       "opciones": [
         "Sus necesidades, uso, coste, financiación y alternativas",
-        "Solo el color y el diseño del vehículo",
-        "Solo la marca y el prestigio del fabricante",
-        "Solo el precio de venta que figura en la oferta"
+        "Su precio y la marca del fabricante",
+        "Su diseño, su color y su consumo",
+        "Su coste, sin valorar alternativas ni financiación"
       ],
       "respuesta": 0,
       "explicacion": "La decisión debe basarse en datos de uso y coste.",
@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué diferencia fundamental hay entre comprar y alquilar un vehículo?",
       "opciones": [
-        "Ninguna, porque ambas figuras son equivalentes",
+        "Al alquilar se adquiere la propiedad; al comprar, el uso",
         "Al comprar se adquiere la propiedad; al alquilar, el uso",
-        "El alquiler incluye siempre la propiedad del vehículo",
-        "La compra nunca necesita financiación externa"
+        "Comprar no exige financiación y alquilar, sí",
+        "No hay diferencia en el balance de la empresa"
       ],
       "respuesta": 1,
       "explicacion": "El alquiler evita inmovilizar capital.",
@@ -153,9 +153,9 @@
       "enunciado": "¿Qué se debe determinar al planificar la flota?",
       "opciones": [
         "El número y tipo de vehículos según rutas y cargas",
-        "Solo el color y la rotulación de los vehículos",
-        "Solo el seguro obligatorio de cada vehículo",
-        "Solo el combustible que consumirá la flota"
+        "El color y la rotulación según la imagen de marca",
+        "La marca de los vehículos según su prestigio",
+        "El seguro de cada vehículo según su antigüedad"
       ],
       "respuesta": 0,
       "explicacion": "Se calcula a partir de la demanda.",
@@ -170,10 +170,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué instalaciones y activos necesita una empresa de transporte además de vehículos?",
       "opciones": [
-        "Solo vehículos, sin instalaciones fijas",
+        "Oficinas, sin naves ni muelles",
         "Naves, muelles, equipos de manutención y sistemas",
-        "Solo oficinas para la gestión administrativa",
-        "Ningún otro activo, porque se subcontrata todo"
+        "Naves y muelles, sin sistemas de información",
+        "Vehículos de sustitución, sin instalaciones"
       ],
       "respuesta": 1,
       "explicacion": "Todos forman parte de la inversión.",

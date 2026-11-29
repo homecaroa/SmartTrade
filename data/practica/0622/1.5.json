@@ -9,9 +9,9 @@
       "enunciado": "¿Cuándo se aplica el Convenio CMNI (Budapest, 2000) al contrato de transporte de mercancías por vías navegables interiores?",
       "opciones": [
         "Con puertos de carga y descarga en dos Estados, uno Parte",
-        "Solo cuando ambos Estados son miembros de la Unión Europea",
-        "Solo cuando el transporte se realiza por el río Rin",
-        "Únicamente en transportes nacionales por ríos navegables"
+        "Con carga y descarga en dos Estados de la Unión Europea",
+        "Cuando el transporte se realiza por el río Rin",
+        "Con carga y descarga en el mismo Estado Parte"
       ],
       "respuesta": 0,
       "explicacion": "El art. 2.1 CMNI lo aplica a todo contrato de transporte en el que el puerto de carga (o lugar de toma a cargo) y el de descarga (o de entrega) estén en dos Estados diferentes, de los que al menos uno sea Parte. También puede aplicarse a transportes mixtos por vías navegables interiores y marítimas, sin transbordo, en las condiciones del art. 2.2.",
@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Según el CMNI, ¿qué documento debe emitir el porteador en cada transporte regido por el Convenio?",
       "opciones": [
-        "Siempre un conocimiento de embarque, en todos los casos",
+        "Un conocimiento de embarque en todos los casos",
         "Una póliza de fletamento firmada por el destinatario",
         "Un documento de transporte; el B/L solo si se acuerda",
-        "Ningún documento, porque el contrato es siempre verbal"
+        "Una carta de porte CMR adaptada al transporte fluvial"
       ],
       "respuesta": 2,
       "explicacion": "El art. 11.1 CMNI obliga a emitir un documento de transporte por cada transporte, que puede tener forma de conocimiento de embarque o de carta de porte; el conocimiento de embarque solo se emite si el cargador lo solicita y se pactó antes de cargar o tomar las mercancías. La falta de documento o su incompletitud no afecta a la validez del contrato.",
@@ -62,10 +62,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Según el CMNI, ¿de qué responde el porteador fluvial y cómo se exonera?",
       "opciones": [
-        "Solo responde de la pérdida total y nunca del retraso",
+        "De pérdida y avería, pero no del retraso",
         "De pérdida, avería y retraso, salvo que pruebe que fue inevitable",
-        "Solo responde si el cargador prueba su negligencia",
-        "Solo responde de lo ocurrido durante la navegación, no en la carga"
+        "Solo si el cargador prueba la negligencia del porteador",
+        "De lo ocurrido en la navegación, no en la carga ni la descarga"
       ],
       "respuesta": 1,
       "explicacion": "El art. 16.1 CMNI hace responsable al porteador de la pérdida o avería causada entre la toma a cargo y la entrega y del retraso, salvo que pruebe que el daño se debió a circunstancias que un porteador diligente no pudo prevenir. Para el periodo anterior a la carga en el buque o posterior a la descarga se aplica la ley del Estado aplicable al contrato (art. 16.2).",
@@ -98,10 +98,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Si la mercancía va en un contenedor y el documento de transporte no menciona los bultos que contiene, ¿cómo calcula el CMNI el límite de responsabilidad?",
       "opciones": [
-        "Siempre 2 DEG por kilogramo, sin tener en cuenta el contenedor",
-        "No existe límite alguno para los contenedores",
+        "2 DEG por kilo de peso bruto, sin contar el contenedor",
+        "666,67 DEG por bulto, contando el contenedor como uno",
         "1.500 DEG por el contenedor y 25.000 por su contenido",
-        "666,67 DEG por contenedor y nada más por la carga"
+        "8,33 DEG por kilo, como en el Convenio CMR"
       ],
       "respuesta": 2,
       "explicacion": "Art. 20.1 CMNI: si la unidad es un contenedor y el documento no menciona ningún bulto o unidad agrupada en él, los 666,67 DEG se sustituyen por 1.500 DEG por el contenedor (sin las mercancías) y, además, 25.000 DEG por las mercancías contenidas. Si el documento enumera los bultos, cada uno cuenta como unidad (art. 20.2).",

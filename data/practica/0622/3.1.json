@@ -27,9 +27,9 @@
       "enunciado": "¿Qué normas regulan el contrato de transporte terrestre de mercancías según la Ley 15/2009?",
       "opciones": [
         "Tratados, normas de la UE y la propia ley; luego, el derecho mercantil",
-        "Solo la voluntad de las partes contratantes, sin otra norma",
-        "Solo el Código Civil, con exclusión de la normativa mercantil",
-        "Únicamente los convenios internacionales de transporte aéreo"
+        "La voluntad de las partes y, en su defecto, la ley",
+        "El Código Civil, con preferencia sobre la ley especial",
+        "La propia ley y después los tratados internacionales"
       ],
       "respuesta": 0,
       "explicacion": "El art. 2.2 establece una jerarquía: tratados internacionales vigentes en España (por ejemplo, el CMR en el transporte internacional por carretera), normas de la Unión Europea y la propia ley; en lo no previsto, se aplican las normas de la contratación mercantil. Por eso la Ley 15/2009 regula sobre todo el transporte nacional, y el internacional queda sujeto al convenio correspondiente.",
@@ -99,9 +99,9 @@
       "enunciado": "Un porteador contrata con el cargador el transporte y subcontrata una parte del recorrido con otro porteador. ¿De qué responde frente al cargador según la Ley 15/2009?",
       "opciones": [
         "Del transporte íntegro, aunque lo ejecute otro",
-        "Solo del tramo que ejecuta con sus propios vehículos",
-        "De nada, porque responde únicamente el porteador subcontratado",
-        "Solo si el cargador autoriza expresamente la subcontratación"
+        "Del tramo que ejecuta con sus propios vehículos",
+        "De nada: responde el porteador subcontratado",
+        "Del transporte íntegro, si el cargador autorizó la subcontratación"
       ],
       "respuesta": 0,
       "explicacion": "El porteador que contrata con el cargador responde frente a él de la realización íntegra del transporte conforme a la ley, aunque lo subcontrate (art. 6.1). Frente al porteador subcontratado actúa como cargador (art. 6.2). El art. 47.3 refuerza la idea: responde de los actos y omisiones de sus auxiliares, dependientes o independientes.",

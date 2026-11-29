@@ -49,9 +49,9 @@
       "enunciado": "¿Durante qué periodo es responsable el OTM de las mercancías según el Convenio de Ginebra?",
       "opciones": [
         "Desde que las toma a su cargo hasta su entrega",
-        "Solo durante el tramo marítimo del recorrido completo",
-        "Solo mientras están en poder de un transportista contratado directamente",
-        "Desde la firma del contrato de compraventa internacional"
+        "Durante el tramo principal del recorrido",
+        "Mientras las tiene un transportista que él contrató",
+        "Desde la carga en el primer medio hasta la frontera"
       ],
       "respuesta": 0,
       "explicacion": "El art. 14.1 extiende la responsabilidad del OTM desde que toma las mercancías a su cargo hasta su entrega. Esta es la ventaja práctica del multimodal: un único interlocutor responde por todo el recorrido, sin que el cliente tenga que saber en qué tramo se produjo el daño.",
@@ -68,10 +68,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Según el Convenio de Ginebra, ¿cuál es la base de la responsabilidad del OTM por pérdida, avería o retraso?",
       "opciones": [
-        "Solo responde si el cargador prueba su negligencia",
-        "Responde siempre, sin ninguna causa de exoneración posible",
+        "Responde si el cargador prueba su negligencia",
+        "Responde objetivamente, sin causas de exoneración",
         "Responde salvo que pruebe que tomó las medidas exigibles",
-        "Responde únicamente de la pérdida total de la mercancía"
+        "Responde de la pérdida total, no de la avería"
       ],
       "respuesta": 2,
       "explicacion": "El art. 16.1 establece una responsabilidad por culpa presunta: el OTM responde de la pérdida, avería o retraso ocurridos mientras las mercancías estaban a su cargo, a menos que pruebe que tomó todas las medidas razonables para evitarlos. La carga de la prueba la tiene el OTM. Hay retraso cuando no se entrega en el plazo expresamente convenido o, si no hay, en el que sería razonable exigir a un OTM diligente (art. 16.2).",
@@ -176,10 +176,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿En qué formas puede emitirse el documento de transporte multimodal según el Convenio de Ginebra?",
       "opciones": [
-        "Solo en forma nominativa e intransmisible",
+        "Nominativo e intransmisible, en todos los casos",
         "Negociable o no, a elección del cargador",
-        "Solo en forma negociable, siempre a la orden",
-        "Solo como recibo de carga sin valor probatorio"
+        "Negociable y a la orden, en todos los casos",
+        "Negociable o no, a elección del operador"
       ],
       "respuesta": 1,
       "explicacion": "El art. 5.1 obliga al OTM a emitir un documento de transporte multimodal al tomar las mercancías a su cargo, en forma negociable o no negociable a elección del cargador. El negociable se emite a la orden o al portador (art. 6) y sirve para disponer de la mercancía en tránsito; el FIATA FBL es un ejemplo de documento multimodal negociable.",

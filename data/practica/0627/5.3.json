@@ -62,9 +62,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿En qué momento se concede el levante, según el CAU?",
       "opciones": [
-        "Siempre transcurridos treinta días desde la presentación",
-        "Solo después de pagar la factura al vendedor extranjero",
-        "Cuando lo decida el transportista que entrega la mercancía",
+        "Transcurridos treinta días desde la presentación",
+        "Después de pagar la factura al vendedor extranjero",
+        "Cuando el transportista entrega la mercancía",
         "Al comprobarse la declaración, si no hay restricciones"
       ],
       "respuesta": 3,
@@ -116,10 +116,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué garantía puede exigirse para asegurar el pago de la deuda aduanera?",
       "opciones": [
-        "Ninguna, porque la deuda se cobra siempre en el acto",
-        "Solo un seguro de vida a favor de la aduana de entrada",
+        "Una póliza de crédito emitida por el vendedor extranjero a favor del importador",
+        "Un seguro de la mercancía a favor de la aduana",
         "Aval bancario, depósito en efectivo u otra garantía admitida",
-        "Solo una póliza de crédito emitida por el vendedor extranjero"
+        "La factura comercial firmada por el importador"
       ],
       "respuesta": 2,
       "explicacion": "Las garantías pueden ser globales o individuales.",
@@ -153,9 +153,9 @@
       "enunciado": "¿Puede la aduana verificar la declaración antes del levante?",
       "opciones": [
         "Sí, con comprobación documental o reconocimiento físico",
-        "No, la aduana debe aceptar siempre los datos que declara el importador",
-        "Solo si el importador lo solicita por escrito antes del levante",
-        "Únicamente en las exportaciones y nunca en las importaciones"
+        "No, la aduana acepta los datos declarados",
+        "Sí, si el importador lo solicita por escrito",
+        "Sí, en las exportaciones, pero no en las importaciones"
       ],
       "respuesta": 0,
       "explicacion": "Determina si hay discrepancias de clasificación, valor u origen.",
@@ -188,10 +188,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Si una mercancía importada incumple una obligación aduanera, ¿puede nacer una deuda aduanera?",
       "opciones": [
-        "No, la deuda solo nace al admitirse una declaración de importación",
-        "Solo en las exportaciones, nunca en las importaciones de mercancías",
+        "No, la deuda nace al admitirse la declaración",
+        "Sí, en las exportaciones, pero no en las importaciones",
         "Sí, por incumplimiento de las obligaciones del régimen",
-        "Solo cuando el valor de la mercancía supera los 5.000 euros"
+        "Sí, cuando el valor supera los 5.000 euros"
       ],
       "respuesta": 2,
       "explicacion": "Art. 79 CAU: deuda por incumplimiento.",

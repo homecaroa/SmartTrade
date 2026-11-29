@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué variables definen una inversión?",
       "opciones": [
-        "Solo el precio del bien que se adquiere",
-        "Solo el plazo en que se recupera el dinero",
+        "Precio del bien, plazo de recuperación y color",
+        "Desembolso y valor residual, sin los flujos",
         "Desembolso, flujos, duración, tasa y valor residual",
-        "Solo el color y el diseño del bien adquirido"
+        "Flujos y duración, sin el desembolso"
       ],
       "respuesta": 2,
       "explicacion": "Son la base de VAN y TIR.",

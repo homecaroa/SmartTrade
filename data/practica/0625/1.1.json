@@ -62,9 +62,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué tipo de datos puede introducirse en una celda?",
       "opciones": [
-        "Solo texto, sin ningún tipo de cálculo",
-        "Solo números, sin texto ni fechas",
-        "Solo imágenes y objetos incrustados",
+        "Texto y números; las fechas se guardan como texto",
+        "Números y fórmulas; el texto va en comentarios",
+        "Texto, números y fechas, pero no fórmulas",
         "Texto, números, fechas, fórmulas y funciones"
       ],
       "respuesta": 3,

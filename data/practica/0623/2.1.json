@@ -26,10 +26,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cómo responde el empresario individual de las deudas de su negocio?",
       "opciones": [
-        "Solo con el capital que aportó al iniciar el negocio",
+        "Con el capital que aportó al iniciar el negocio",
         "De forma ilimitada, con todos sus bienes",
-        "Solo con los bienes afectos a la actividad del negocio",
-        "No responde, porque lo hace el Estado como garante"
+        "Con los bienes afectos a la actividad, no con los personales",
+        "Con sus bienes, excepto la vivienda en todo caso"
       ],
       "respuesta": 1,
       "explicacion": "Por eso existe la figura del emprendedor de responsabilidad limitada, que protege la vivienda habitual en ciertos casos.",
@@ -44,10 +44,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Es obligatoria la inscripción en el Registro Mercantil del empresario individual?",
       "opciones": [
-        "Sí, siempre y desde el inicio de la actividad",
-        "Solo si factura más de un millón de euros",
+        "Sí, desde el inicio de la actividad",
+        "Sí, si tiene trabajadores en plantilla",
         "No: es potestativa, salvo para el naviero",
-        "Solo si tiene empleados contratados en plantilla"
+        "No, salvo si factura más de un millón de euros"
       ],
       "respuesta": 2,
       "explicacion": "El art. 19.1 del Código de Comercio la declara potestativa para los empresarios individuales, con excepción del naviero.",
@@ -83,9 +83,9 @@
       "enunciado": "¿Qué están obligadas a inscribirse en el Registro Mercantil según el art. 16 del Código de Comercio?",
       "opciones": [
         "Las sociedades mercantiles, entre otros sujetos",
-        "Solo los empresarios individuales con actividad mercantil",
-        "Solo las asociaciones sin ánimo de lucro",
-        "Solo las fundaciones de interés general"
+        "Los empresarios individuales, sin excepción",
+        "Las comunidades de bienes con actividad",
+        "Las asociaciones con actividad económica"
       ],
       "respuesta": 0,
       "explicacion": "El Registro tiene por objeto la inscripción de empresarios individuales, sociedades mercantiles y otras entidades; para las sociedades es obligatoria (art. 19.2).",
@@ -136,9 +136,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cómo responden los comuneros de las deudas de una comunidad de bienes?",
       "opciones": [
-        "Solo con la aportación que hizo cada comunero",
-        "No responden, porque la comunidad tiene personalidad propia",
-        "Solo hasta el límite de 3.000 euros cada uno",
+        "Con la aportación de cada comunero, sin más",
+        "Con el patrimonio de la comunidad, que tiene personalidad",
+        "Hasta 3.000 euros cada comunero",
         "Con su patrimonio personal, sin límite"
       ],
       "respuesta": 3,
@@ -316,10 +316,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué tipo de personas pueden ser socios de una sociedad civil o comunidad de bienes?",
       "opciones": [
-        "Solo personas físicas con nacionalidad española",
+        "Personas físicas, pero no jurídicas",
         "Personas físicas o jurídicas",
-        "Solo empresas con forma de sociedad mercantil",
-        "Solo personas extranjeras residentes en España"
+        "Personas jurídicas, pero no físicas",
+        "Personas físicas residentes en España"
       ],
       "respuesta": 1,
       "explicacion": "No hay capital mínimo ni forma especial exigida.",
@@ -334,10 +334,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué diferencia fundamental hay entre empresa individual y sociedad mercantil?",
       "opciones": [
-        "La sociedad nunca tributa por sus beneficios",
-        "La empresa individual no puede emplear trabajadores",
+        "La sociedad no tributa por sus beneficios",
+        "La empresa individual no puede tener trabajadores",
         "La sociedad tiene personalidad jurídica propia",
-        "No hay ninguna diferencia entre ambas figuras"
+        "El empresario individual tiene capital mínimo"
       ],
       "respuesta": 2,
       "explicacion": "Por eso en una sociedad de capital los socios no responden personalmente de las deudas sociales.",

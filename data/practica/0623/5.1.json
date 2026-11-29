@@ -44,10 +44,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué datos debe contener obligatoriamente una factura?",
       "opciones": [
-        "Solo el importe total de la operación",
-        "Solo el nombre del emisor de la factura",
+        "Número, fecha, importe total y firma",
+        "Fecha, NIF, importe y forma de pago",
         "Número, fecha, NIF, domicilio, operación, tipo y cuota",
-        "Solo el NIF del destinatario de la factura"
+        "Número, emisor, importe y fecha de vencimiento"
       ],
       "respuesta": 2,
       "explicacion": "Art. 6 RD 1619/2012.",
@@ -81,9 +81,9 @@
       "enunciado": "¿Cuándo debe consignarse el NIF del destinatario obligatoriamente?",
       "opciones": [
         "En entregas intracomunitarias exentas",
-        "Nunca, porque el NIF es un dato opcional",
-        "Solo en las facturas de importe elevado",
-        "Solo cuando el cliente lo solicita expresamente"
+        "Cuando la factura supera los 3.000 euros",
+        "Cuando el cliente lo pide expresamente",
+        "En las facturas simplificadas"
       ],
       "respuesta": 0,
       "explicacion": "Art. 6.1.d RD 1619/2012.",
@@ -116,10 +116,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Puede expresarse el importe de una factura en moneda distinta del euro?",
       "opciones": [
-        "No, la factura debe expresarse siempre en euros",
-        "Solo en dólares estadounidenses",
+        "No: debe expresarse en euros",
+        "Sí, con la cuota de IVA en esa misma moneda",
         "Sí, con la cuota de IVA expresada en euros",
-        "Solo en libras esterlinas"
+        "Sí, si la moneda es el dólar estadounidense"
       ],
       "respuesta": 2,
       "explicacion": "Art. 12.1 RD 1619/2012, con el tipo de cambio del art. 79 de la Ley del IVA.",
@@ -134,9 +134,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿En qué lengua pueden expedirse las facturas?",
       "opciones": [
-        "Solo en castellano en todo caso",
-        "Solo en inglés, por ser lengua de comercio",
-        "Solo en las lenguas oficiales del Estado",
+        "En castellano",
+        "En castellano o en inglés",
+        "En cualquiera de las lenguas oficiales del Estado",
         "En cualquier lengua, con posible traducción"
       ],
       "respuesta": 3,
@@ -242,10 +242,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Debe el empresario conservar copia de las facturas?",
       "opciones": [
-        "No, porque basta con el original del cliente",
+        "No: basta con el original que tiene el cliente",
         "Sí, debe conservar copia o matriz",
-        "Solo durante un año desde la expedición",
-        "Solo si la factura se expidió de forma electrónica"
+        "Sí, pero solo durante un año",
+        "Sí, solo si la factura es electrónica"
       ],
       "respuesta": 1,
       "explicacion": "Art. 1 y 2 RD 1619/2012; el plazo de conservación se rige por la normativa tributaria y mercantil.",

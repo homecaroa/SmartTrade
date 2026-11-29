@@ -44,10 +44,10 @@
       "tipo": "opcion_unica",
       "enunciado": "En una venta FOB, ¿tiene el vendedor obligación de contratar el seguro de transporte?",
       "opciones": [
-        "Sí, siempre, y con la cláusula (A) de todo riesgo",
+        "Sí, con la cláusula (A) de todo riesgo",
         "Sí, con la cláusula (C) de cobertura mínima",
         "No; ninguna parte está obligada a contratarlo",
-        "Solo si el transporte se realiza por vía aérea"
+        "No; debe contratarlo el comprador obligatoriamente"
       ],
       "respuesta": 2,
       "explicacion": "En FOB, el riesgo se transmite al comprador al cargar a bordo; es él quien suele asegurar.",
@@ -81,9 +81,9 @@
       "enunciado": "¿Qué es el interés asegurable de un exportador en una venta FCA?",
       "opciones": [
         "El que tiene mientras soporta el riesgo",
-        "Ninguno desde que se firma el contrato",
-        "El mismo durante todo el transporte hasta destino",
-        "Solo el valor del flete que se haya pagado"
+        "Ninguno desde la firma del contrato de venta",
+        "El mismo durante todo el trayecto hasta destino",
+        "El valor del flete que haya pagado"
       ],
       "respuesta": 0,
       "explicacion": "El seguro sigue el riesgo: debe asegurar quien lo soporta.",
@@ -225,9 +225,9 @@
       "enunciado": "¿Cubre normalmente el seguro de mercancías el retraso en la entrega y la pérdida de mercado?",
       "opciones": [
         "No, salvo pacto expreso",
-        "Sí, siempre y sin ninguna condición",
-        "Solo cuando el transporte se hace por vía aérea",
-        "Solo en la cláusula (A) y con prima extra obligatoria"
+        "Sí, en la cláusula (A) de todo riesgo",
+        "Sí, cuando el transporte es aéreo",
+        "Sí, si la mercancía es perecedera"
       ],
       "respuesta": 0,
       "explicacion": "Las cláusulas del Instituto excluyen la pérdida de mercado y el retraso.",

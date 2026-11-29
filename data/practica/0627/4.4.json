@@ -8,9 +8,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué impuestos principales gravan una importación desde un tercer país?",
       "opciones": [
-        "Solo el Impuesto sobre Sociedades de la empresa importadora",
-        "Solo el IRPF que paga el administrador de la empresa",
-        "Solo el flete y el seguro de la mercancía transportada",
+        "Derechos de aduana e Impuesto sobre Sociedades del importador",
+        "IVA de importación y flete hasta destino",
+        "Derechos de aduana, IVA de origen y peajes",
         "Derechos de aduana, IVA de importación e impuestos especiales"
       ],
       "respuesta": 3,
@@ -62,10 +62,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Cuál es la base imponible del IVA en las importaciones?",
       "opciones": [
-        "Solo el valor que figura en la factura del proveedor extranjero",
-        "Solo el precio FOB sin los costes de transporte y seguro",
+        "El valor que figura en la factura del proveedor",
+        "El precio FOB, sin transporte ni seguro",
         "Valor en aduana más derechos, gravámenes y gastos hasta destino",
-        "El valor en aduana sin sumar los derechos que se paguen"
+        "El valor en aduana, sin sumar los derechos ni los gastos hasta destino"
       ],
       "respuesta": 2,
       "explicacion": "Art. 83.uno Ley 37/1992.",
@@ -152,9 +152,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Está exenta de IVA la entrega de bienes expedidos fuera de la Comunidad por el vendedor (exportación)?",
       "opciones": [
-        "No, la exportación tributa siempre al tipo general del IVA",
-        "Solo si el cliente extranjero es un consumidor final",
-        "Solo si la mercancía sale de España por vía marítima",
+        "No, la exportación tributa al tipo general",
+        "Sí, cuando el cliente es un consumidor final",
+        "Sí, cuando la mercancía sale por vía marítima",
         "Sí, en las condiciones que se establezcan reglamentariamente"
       ],
       "respuesta": 3,
@@ -206,10 +206,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Se paga arancel de aduanas por una mercancía de la UE que se envía a otro Estado miembro?",
       "opciones": [
-        "Sí, siempre, por el hecho de cruzar la frontera interior",
-        "Solo si la mercancía es de lujo o de alto valor comercial",
+        "Sí, por cruzar la frontera interior",
+        "Sí, cuando es mercancía de lujo",
         "No: en la unión aduanera no hay derechos entre Estados",
-        "Solo si el valor de la mercancía supera los 1.000 euros"
+        "Sí, cuando el valor supera los 1.000 euros"
       ],
       "respuesta": 2,
       "explicacion": "La UE es una unión aduanera: libre circulación de mercancías en libre práctica.",
@@ -224,9 +224,9 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Es el IVA de importación un impuesto que se puede deducir?",
       "opciones": [
-        "Nunca, porque el IVA de importación no es deducible",
-        "Solo para los exportadores con exención de IVA",
-        "Solo si la mercancía se importa por vía marítima",
+        "No, el IVA de importación no es deducible",
+        "Sí, para los exportadores con exención de IVA",
+        "Sí, cuando la mercancía llega por vía marítima",
         "Sí, si el importador puede deducir el IVA soportado"
       ],
       "respuesta": 3,

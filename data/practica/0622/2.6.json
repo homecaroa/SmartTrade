@@ -26,9 +26,9 @@
       "tipo": "opcion_unica",
       "enunciado": "En la combinación carretera–aéreo, ¿qué función cumple el camión?",
       "opciones": [
-        "Ninguna, porque el avión recoge la mercancía en la propia fábrica",
-        "Solo transporta mercancías peligrosas dentro del aeropuerto",
-        "Solo opera dentro de las pistas y plataformas del aeropuerto",
+        "Lleva la carga entre las terminales del aeropuerto",
+        "Transporta las mercancías peligrosas que no vuelan",
+        "Sustituye al avión solo en vuelos intercontinentales",
         "Hace los acarreos hasta el aeropuerto y a veces sustituye al avión"
       ],
       "respuesta": 3,

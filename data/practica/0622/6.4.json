@@ -314,10 +314,10 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Con qué frecuencia deben medirse los indicadores de calidad para detectar problemas a tiempo?",
       "opciones": [
-        "Una vez al año si hay tiempo",
-        "Solo si el cliente reclama",
+        "Una vez al año, al cerrar el ejercicio",
+        "Cuando un cliente presenta una reclamación",
         "De forma periódica y sistemática, con objetivos definidos y responsables asignados",
-        "Nunca"
+        "Al terminar cada contrato de transporte"
       ],
       "respuesta": 2,
       "explicacion": "La medición periódica permite actuar a tiempo.",

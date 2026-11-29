@@ -82,10 +82,10 @@
       "tipo": "opcion_unica",
       "enunciado": "Según el Convenio CMR, ¿de qué responde el transportista y durante qué periodo?",
       "opciones": [
-        "Solo de la pérdida total, desde la salida hasta cruzar la frontera",
+        "De pérdida y avería, desde la salida hasta la frontera",
         "De pérdida, avería y retraso, desde la recepción hasta la entrega",
-        "Solo de las averías por negligencia probada, de la carga a la descarga",
-        "De cualquier daño, incluso el causado por culpa del remitente"
+        "De avería por negligencia probada, de la carga a la descarga",
+        "De pérdida, avería y retraso, incluso por culpa del remitente"
       ],
       "respuesta": 1,
       "explicacion": "El art. 17.1 CMR hace responsable al transportista de la pérdida total o parcial, de las averías producidas entre la recepción y la entrega, y del retraso en la entrega. Es una responsabilidad prácticamente objetiva: debe probar él una causa de exoneración (art. 18.1), no el reclamante su culpa.",
