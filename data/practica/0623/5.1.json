@@ -272,6 +272,78 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0623-5.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Al emitir una factura con una aplicación, ¿qué datos se toman del fichero de clientes?",
+      "opciones": [
+        "El precio de coste de cada servicio prestado",
+        "El saldo de la cuenta bancaria del emisor",
+        "La nómina del conductor que hizo el servicio",
+        "Su nombre o razón social, NIF y domicilio"
+      ],
+      "respuesta": 3,
+      "explicacion": "El fichero maestro de clientes evita teclear de nuevo los datos identificativos del destinatario en cada factura.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Una factura ya enviada al cliente tiene un error en el importe. ¿Qué se hace?",
+      "opciones": [
+        "Emitir una factura rectificativa que la corrija",
+        "Anularla y reutilizar su número para otra",
+        "Corregir el importe a mano en la copia enviada",
+        "Esperar al cierre del ejercicio para ajustarla"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las facturas no se borran ni se tachan: el error se corrige con una rectificativa, con su propia serie y referencia a la original.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Una factura lleva 3 servicios de 400 € y un descuento comercial del 5 %. ¿Cuál es la base imponible?",
+      "opciones": [
+        "1.200,00 €",
+        "1.140,00 €",
+        "1.260,00 €",
+        "1.379,40 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "3 × 400 = 1.200 €; descuento 5 % = 60 €; base = 1.140,00 €. El descuento en factura reduce la base.",
+      "criterio": "RA5.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Con esa base de 1.140,00 € y un IVA del 21 %, ¿cuál es el total de la factura?",
+      "opciones": [
+        "1.140,00 €",
+        "1.452,00 €",
+        "1.379,40 €",
+        "239,40 €"
+      ],
+      "respuesta": 2,
+      "explicacion": "Cuota = 1.140 × 21 % = 239,40 €; total = 1.140 + 239,40 = 1.379,40 €.",
+      "criterio": "RA5.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 Añadido el 28/11/2026. Banco de preguntas tipo test de los cuatro módulos de 1.º cuyo libro de texto tiene índice propio:
 0622 Transporte internacional, 0623 Gestión económica y financiera, 0625 Logística de almacenamiento y 0627 Gestión
-administrativa. 117 tests, 1.887 preguntas.
+administrativa. 117 tests, 2.022 preguntas (1.887 hasta el 30/11/2026; ver «Ampliación de las unidades flojas»).
 
 ## Origen y dónde vive todo (cambio del 29/11/2026)
 
@@ -93,6 +93,46 @@ No se tocaron el enunciado, la respuesta correcta, la explicación ni la fuente.
 **Resultado:** 0 preguntas delatoras en los cuatro módulos. La auditoría lo vigila desde ahora (`auditar.mjs`, apartado 1 bis): falla por encima del 3 % por módulo. Con el banco anterior falla (comprobado: 0625, 77 preguntas, 19 %).
 
 **Lo que esto NO cambia.** El nivel de verificación de cada pregunta sigue igual: una pregunta «general» sigue sin fuente oficial leída. Las explicaciones de muchas preguntas siguen siendo escuetas; mejorarlas es otro trabajo.
+
+## Ampliación de las unidades flojas (30/11/2026, prioridad 3 del dueño: «batería extensa»)
+
+**Problema.** El test final de cada UD saca 30 preguntas (`TAM_UNIDAD`). Siete unidades de las asignaturas que se cursan tenían
+menos de 60, y 0625 UD6 tenía solo 27, menos que el propio test: repetirlo daba casi siempre las mismas preguntas.
+
+**Criterio.** Al menos 60 preguntas por unidad: el doble del tamaño del test, para que dos intentos seguidos no coincidan en su
+mayor parte. Es una decisión documentada, no estimada. Las 7 unidades de 0622 ya lo cumplían.
+
+**Qué se añadió: 135 preguntas** en los apartados existentes, con los ids correlativos.
+
+| Unidad | Antes | Después |
+|---|---|---|
+| 0623 UD1 | 58 | 61 |
+| 0623 UD4 | 38 | 60 |
+| 0623 UD5 | 46 | 60 |
+| 0623 UD7 | 49 | 60 |
+| 0625 UD1 | 55 | 61 |
+| 0625 UD4 | 43 | 60 |
+| 0625 UD6 | 27 | 60 |
+| 0625 UD7 | 31 | 60 |
+
+- **Cálculos.** Algo más de un tercio son de cálculo con los datos del enunciado: payback, VAN, amortización, periodo de
+  maduración, coste por hora y por pedido, presupuesto flexible, tasas de devolución o indicadores de calidad. Son comprobables
+  sin fuente externa y sus cifras se recalcularon aparte.
+- **Normativa leída en el BOE el 30/11/2026** (12 preguntas «oficial»):
+  - Ley 7/2022: jerarquía de residuos del art. 8.1, y las definiciones de reutilización, preparación para la reutilización,
+    reciclado, valorización y responsabilidad ampliada del productor del art. 2.
+  - RD 1055/2022: envase reutilizable y envase industrial (art. 2), y el sistema de depósito, devolución y retorno y la
+    obligación del productor (art. 17.1 f y h).
+  - La exención de las exportaciones (art. 21 de la Ley del IVA), ya leída antes.
+- **Cuando no se leyó la norma**, la pregunta queda como «general» y lo dice su fuente: PGC, art. 19 de la LPRL y proceso
+  monitorio de la LEC.
+- **Calidad.**
+  - Los distractores se alargaron donde hacía falta: entre las nuevas, la correcta es la opción más larga en el 21 % (por azar
+    sería ~25 %).
+  - No hay distractores absolutos en pareja.
+  - Tres preguntas de cobros que repetían otras de 0623 3.5 (factoring, confirming y descuento de efectos) se sustituyeron
+    antes de entrar.
+- **Resultado.** El banco pasa de 1.887 a 2.022 preguntas: oficial 604, secundaria 249, general 1.169.
 
 ## Pendiente (no hecho)
 - Contrastar con la fuente oficial las preguntas «general» de 0622, 0623 y 0625 (las asignaturas que cursa el dueño) que tengan norma aplicable, y ampliar las explicaciones escuetas.

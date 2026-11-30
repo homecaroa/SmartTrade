@@ -362,6 +362,24 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0623-1.3-021",
+      "tipo": "opcion_unica",
+      "enunciado": "Una transportista forma a sus conductores en conducción eficiente para gastar menos y emitir menos. ¿Qué es?",
+      "opciones": [
+        "Una práctica de responsabilidad social ambiental",
+        "Una obligación fiscal del impuesto de circulación",
+        "Una acción de marketing sin efecto en el entorno",
+        "Un requisito para obtener la licencia de transporte"
+      ],
+      "respuesta": 0,
+      "explicacion": "Reducir consumo y emisiones de forma voluntaria es responsabilidad social en su dimensión ambiental, y además ahorra costes.",
+      "criterio": "RA1.g",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

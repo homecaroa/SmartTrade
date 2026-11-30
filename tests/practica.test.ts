@@ -12,7 +12,7 @@ describe("banco de tests (data/practica)", () => {
   it("carga y valida los 4 módulos con todas sus preguntas", () => {
     expect(modulosDisponibles().map((m) => m.codigo)).toEqual(["0622", "0627", "0623", "0625"]);
     expect(todas.length).toBe(117);
-    expect(todas.reduce((s, x) => s + x.qs.length, 0)).toBe(1887);
+    expect(todas.reduce((s, x) => s + x.qs.length, 0)).toBe(2022);
   });
 
   it("ids y enunciados únicos en todo el banco; cada id empieza por su módulo y su test", () => {
@@ -99,7 +99,7 @@ describe("motor de los tests", () => {
 describe("auditorías del banco (scripts/practica)", () => {
   const ejecutar = (f: string) => execFileSync("node", [`scripts/practica/${f}`], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
   it("validar.mjs: esquema, criterios, ids únicos y comprobación de cálculo de cada ejercicio", () => {
-    expect(ejecutar("validar.mjs")).toMatch(/✅ 1887 preguntas y 10 ejercicios válidos/);
+    expect(ejecutar("validar.mjs")).toMatch(/✅ 2022 preguntas y 10 ejercicios válidos/);
   });
   it("auditar.mjs: sesgo de longitud, duplicados casi literales y coherencia verificación/fuente", () => {
     expect(ejecutar("auditar.mjs")).toMatch(/✅ Auditoría de calidad superada/);

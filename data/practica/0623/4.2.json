@@ -236,6 +236,132 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0623-4.2-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál de estas es una inversión a largo plazo en una empresa de transporte?",
+      "opciones": [
+        "La compra de gasóleo para las rutas del mes que viene",
+        "El pago de las nóminas del trimestre",
+        "La compra de un camión que se usará varios años",
+        "La compra de repuestos para esta semana"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las inversiones a largo plazo son activos no corrientes, que se usan durante varios ejercicios.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué fuente de financiación es ajena y a corto plazo?",
+      "opciones": [
+        "Una ampliación de capital de los socios",
+        "Un préstamo hipotecario a 15 años",
+        "Los beneficios no repartidos de otros años",
+        "Una póliza de crédito bancaria a 12 meses"
+      ],
+      "respuesta": 3,
+      "explicacion": "Es ajena (se devuelve a un tercero) y vence en un año o menos. La ampliación y las reservas son propias; la hipoteca, ajena a largo plazo.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Con qué recursos se recomienda financiar la compra de un camión?",
+      "opciones": [
+        "Con recursos a largo plazo, acordes a su vida útil",
+        "Con el crédito de los proveedores a 30 días",
+        "Con el descubierto autorizado de la cuenta corriente del banco",
+        "Con los cobros pendientes de los clientes"
+      ],
+      "respuesta": 0,
+      "explicacion": "El activo no corriente se financia con recursos permanentes (patrimonio neto y pasivo no corriente) para no tener que devolver la deuda antes de que el activo la haya generado.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Un camión de 75.000 € genera un flujo neto de 15.000 € al año. ¿Cuál es su plazo de recuperación?",
+      "opciones": [
+        "4 años",
+        "5 años",
+        "7,5 años",
+        "6 años"
+      ],
+      "respuesta": 1,
+      "explicacion": "75.000 / 15.000 = 5 años.",
+      "criterio": "RA4.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Plan A: 60.000 € con flujos de 20.000 € al año. Plan B: 90.000 € con flujos de 25.000 € al año. ¿Cuál se recupera antes?",
+      "opciones": [
+        "El B, en 3,6 años frente a 3",
+        "El A, en 3 años frente a 4,5",
+        "El A, en 3 años frente a 3,6",
+        "Los dos se recuperan en 3 años"
+      ],
+      "respuesta": 2,
+      "explicacion": "A: 60.000 / 20.000 = 3 años. B: 90.000 / 25.000 = 3,6 años. El plazo no mide la rentabilidad total: hay que completarlo con el VAN.",
+      "criterio": "RA4.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un préstamo de 40.000 € se devuelve en 4 años con la misma cantidad de capital cada año. ¿Cuánto capital se devuelve al año?",
+      "opciones": [
+        "4.000 €",
+        "40.000 €",
+        "8.000 €",
+        "10.000 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "Amortización constante de capital: 40.000 / 4 = 10.000 € al año, más los intereses.",
+      "criterio": "RA4.c",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Con ese préstamo de 40.000 € al 5 % anual y amortización constante de capital, ¿qué intereses se pagan el primer año?",
+      "opciones": [
+        "2.000 €",
+        "1.500 €",
+        "500 €",
+        "2.500 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "Primer año: 40.000 × 5 % = 2.000 €. El segundo, sobre 30.000 € pendientes, 1.500 €.",
+      "criterio": "RA4.c",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }
