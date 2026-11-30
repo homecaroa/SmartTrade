@@ -14,7 +14,7 @@
         "La tasa de descuento aplicada a los flujos"
       ],
       "respuesta": 1,
-      "explicacion": "Mide la creación de valor del proyecto.",
+      "explicacion": "VAN = suma de los flujos de caja actualizados a la tasa de descuento − desembolso inicial. Mide cuánto valor crea el proyecto en euros de hoy. Sumar los flujos sin actualizar ignora el valor del dinero en el tiempo.",
       "criterio": "RA7.c",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Cuando la TIR es menor que el coste del capital"
       ],
       "respuesta": 2,
-      "explicacion": "Un VAN > 0 aumenta el valor de la empresa.",
+      "explicacion": "Con VAN positivo, el proyecto devuelve la inversión, la rentabilidad exigida y un excedente; con VAN cero, justo la rentabilidad exigida. Por eso se acepta si es positivo o cero, y se rechaza si es negativo.",
       "criterio": "RA7.c",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "La tasa que hace el VAN igual a cero"
       ],
       "respuesta": 3,
-      "explicacion": "Es la rentabilidad intrínseca de la inversión.",
+      "explicacion": "La TIR es la tasa de descuento que hace que el VAN valga cero: la rentabilidad propia del proyecto. Se compara con la rentabilidad exigida para decidir. No es la inflación ni el tipo del préstamo.",
       "criterio": "RA7.c",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Cuando es igual a cero por ciento"
       ],
       "respuesta": 0,
-      "explicacion": "Se compara con la tasa de descuento.",
+      "explicacion": "Se acepta si la TIR supera la rentabilidad mínima exigida (coste de capital o tasa de descuento): el proyecto rinde más de lo que cuesta financiarlo. Si es inferior, destruye valor.",
       "criterio": "RA7.c",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Se duplica"
       ],
       "respuesta": 1,
-      "explicacion": "Los flujos futuros valen menos.",
+      "explicacion": "Con una tasa más alta, los flujos futuros se dividen por un número mayor y valen menos hoy, así que el VAN disminuye. Por eso un proyecto puede ser aceptable con una tasa baja y no con una alta.",
       "criterio": "RA7.c",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "El valor residual del bien al final"
       ],
       "respuesta": 2,
-      "explicacion": "Se compara con la rentabilidad exigida.",
+      "explicacion": "La tasa de retorno es la rentabilidad que se obtiene sobre el capital invertido (por ejemplo, beneficio medio / inversión). Se compara con la rentabilidad exigida. El plazo de recuperación es otro criterio.",
       "criterio": "RA7.c",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Porque un euro de hoy vale más que uno futuro"
       ],
       "respuesta": 3,
-      "explicacion": "La actualización permite comparar flujos de años distintos.",
+      "explicacion": "Un euro hoy vale más que un euro dentro de unos años, porque podría invertirse y rendir intereses. Al actualizar, todos los flujos se expresan en euros de hoy y se pueden sumar y comparar.",
       "criterio": "RA7.c",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "La amortización anual del proyecto"
       ],
       "respuesta": 0,
-      "explicacion": "El VAN es absoluto.",
+      "explicacion": "El VAN da un importe absoluto: un proyecto grande puede tener más VAN que uno pequeño aunque rinda menos por euro. Para comparar tamaños distintos se usan medidas relativas, como la TIR o el índice de rentabilidad (VAN / inversión).",
       "criterio": "RA7.c",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "25.263,97 €"
       ],
       "respuesta": 1,
-      "explicacion": "VAN = −100.000 + Σ flujos/(1,08)^t = 15.263,97 €.",
+      "explicacion": "VAN = −100.000 + 30.000/1,08 + 35.000/1,08² + 40.000/1,08³ + 35.000/1,08⁴ = 15.263,97 €. 40.000 € es la suma sin actualizar menos el desembolso, que ignora el valor del dinero en el tiempo.",
       "criterio": "RA7.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "7,2 %"
       ],
       "respuesta": 2,
-      "explicacion": "La TIR es la tasa que anula el VAN: ≈ 14,5 %.",
+      "explicacion": "La TIR es la tasa que anula el VAN; probando tasas se obtiene ≈ 14,5 %. Con el 8 % el VAN era positivo (15.263,97 €), así que la TIR tenía que ser mayor que el 8 %.",
       "criterio": "RA7.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Aceptar el proyecto"
       ],
       "respuesta": 3,
-      "explicacion": "Ambos criterios coinciden en aceptar.",
+      "explicacion": "Si el VAN es positivo y la TIR supera la tasa exigida del 8 %, el proyecto crea valor por los dos criterios: se acepta. Los dos criterios coinciden en proyectos convencionales como este.",
       "criterio": "RA7.c",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "120,00 %"
       ],
       "respuesta": 1,
-      "explicacion": "TIR = 60.000/50.000 − 1 = 20 %.",
+      "explicacion": "Con un único flujo a un año, la TIR cumple 50.000 = 60.000 / (1 + TIR); TIR = 60.000 / 50.000 − 1 = 20 %. 120 % es la relación entre cobro y pago, no la rentabilidad.",
       "criterio": "RA7.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "−1.000 €"
       ],
       "respuesta": 2,
-      "explicacion": "VAN = 11.000 / 1,10 − 10.000 = 10.000 − 10.000 = 0 €.",
+      "explicacion": "VAN = 11.000 / 1,10 − 10.000 = 10.000 − 10.000 = 0 €: el proyecto rinde justo el 10 % exigido. 1.000 € es la ganancia sin actualizar.",
       "criterio": "RA7.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

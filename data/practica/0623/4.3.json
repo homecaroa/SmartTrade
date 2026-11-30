@@ -14,7 +14,7 @@
         "Repuestos y publicidad de la empresa"
       ],
       "respuesta": 2,
-      "explicacion": "Se planifican según consumos.",
+      "explicacion": "Una transportista consume combustible, neumáticos, repuestos, lubricantes y servicios de mantenimiento, que se planifican según el uso de la flota. El material de oficina o el mobiliario son gastos menores, no los suministros principales.",
       "criterio": "RA4.d",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "La forma de obtener y gestionar los suministros"
       ],
       "respuesta": 3,
-      "explicacion": "Condiciona los costes y el stock.",
+      "explicacion": "Es la forma en que la empresa obtiene y gestiona sus suministros: a quién compra, cuánto, cada cuánto y con qué stock. Condiciona los costes de pedido, de posesión y de ruptura.",
       "criterio": "RA4.d",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "No necesita ninguna planificación previa"
       ],
       "respuesta": 0,
-      "explicacion": "Depende de la coordinación con proveedores.",
+      "explicacion": "El JIT pide justo lo necesario cuando se necesita, así que reduce el stock y sus costes. A cambio depende de proveedores muy fiables y de una buena coordinación: un retraso para la actividad.",
       "criterio": "RA4.d",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "El pedido firme que ya compromete la compra"
       ],
       "respuesta": 1,
-      "explicacion": "Debe indicar especificaciones, cantidades y plazos.",
+      "explicacion": "Es el documento con que se pide a un proveedor el precio y las condiciones de lo que se quiere comprar, con las especificaciones, cantidades y plazos. No compromete la compra, a diferencia del pedido.",
       "criterio": "RA4.g",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Cantidades, sin plazo ni condiciones de pago"
       ],
       "respuesta": 2,
-      "explicacion": "Permite comparar ofertas homogéneas.",
+      "explicacion": "Debe concretar qué se quiere (especificaciones técnicas), cuánto, en qué plazo y las condiciones de pago, para que todas las ofertas respondan a lo mismo y puedan compararse.",
       "criterio": "RA4.g",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Precio, calidad, plazo, pago y fiabilidad"
       ],
       "respuesta": 3,
-      "explicacion": "Se ponderan según importancia.",
+      "explicacion": "Se valora el precio, pero también la calidad, el plazo de entrega, las condiciones de pago y la fiabilidad (cumplimiento, servicio), ponderados según lo que importe a la empresa. Elegir solo por precio sale caro si el proveedor falla.",
       "criterio": "RA4.h",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Un contrato marco de suministro"
       ],
       "respuesta": 0,
-      "explicacion": "Se mantiene actualizado con altas y bajas.",
+      "explicacion": "Es la base de datos con la información fija de cada proveedor: datos fiscales y de contacto, productos que suministra, condiciones de pago y plazos. Se mantiene actualizada con altas y bajas.",
       "criterio": "RA4.g",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Es el contrato firmado con el proveedor"
       ],
       "respuesta": 1,
-      "explicacion": "Permite controlar recepciones.",
+      "explicacion": "El albarán acompaña a la mercancía y acredita lo que se entrega; firmado por quien recibe, prueba la entrega. Se compara con el pedido y luego con la factura. No es la factura ni el presupuesto.",
       "criterio": "RA4.d",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Un gasto financiero por pago aplazado"
       ],
       "respuesta": 2,
-      "explicacion": "Reduce el precio neto.",
+      "explicacion": "Es una rebaja del precio por comprar mucha cantidad o por ser cliente habitual. Reduce el precio neto. No es un gasto financiero ni un impuesto.",
       "criterio": "RA4.h",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "No se puede comparar"
       ],
       "respuesta": 0,
-      "explicacion": "9.600 € < 9.803,92 €: la oferta al contado es más barata.",
+      "explicacion": "Comparando en el mismo momento, A vale hoy 9.803,92 € y B, 9.600 € al contado: B es más barata. Comparar 10.000 € con 9.600 € sin actualizar exagera la diferencia.",
       "criterio": "RA4.h",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "11.500,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "12.400 − 11.500 = 900 €.",
+      "explicacion": "Diferencia = más caro − más barato = 12.400 − 11.500 = 900 €. 500 € es la diferencia entre 12.000 y 11.500, que no son los extremos.",
       "criterio": "RA4.h",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "8.550,00 €"
       ],
       "respuesta": 2,
-      "explicacion": "7.600 + 150 = 7.750 €.",
+      "explicacion": "Precio con descuento = 8.000 × (1 − 0,05) = 7.600 €; más transporte = 7.600 + 150 = 7.750 €. 8.150 € olvida el descuento.",
       "criterio": "RA4.h",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "144 €"
       ],
       "respuesta": 1,
-      "explicacion": "120 × 24 = 2.880 €.",
+      "explicacion": "Coste anual de emisión = coste por pedido × número de pedidos = 120 × 24 = 2.880 €. Pedir menos veces lotes mayores lo reduciría, a cambio de más stock.",
       "criterio": "RA4.d",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

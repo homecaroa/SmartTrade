@@ -14,7 +14,7 @@
         "El registro de la marca ante la oficina de patentes"
       ],
       "respuesta": 0,
-      "explicacion": "Es el punto de partida del plan de empresa.",
+      "explicacion": "Una idea de negocio define qué se va a ofrecer, a qué clientes y qué ventaja tiene frente a la competencia. Es el punto de partida del plan de empresa, que después comprueba si es viable.",
       "criterio": "RA1.h",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "El contrato de alquiler del local comercial"
       ],
       "respuesta": 0,
-      "explicacion": "Debe captar el interés del lector en pocas páginas.",
+      "explicacion": "Es una síntesis de pocas páginas que abre el plan y resume el proyecto: qué se ofrece, el mercado, el equipo, la inversión y los resultados esperados. Debe convencer al lector (un inversor, un banco) de que siga leyendo.",
       "criterio": "RA1.h",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Las debilidades y las fortalezas"
       ],
       "respuesta": 3,
-      "explicacion": "Las amenazas y oportunidades vienen del entorno (externas).",
+      "explicacion": "Las debilidades y las fortalezas son internas: dependen de la propia empresa (sus recursos, su flota, su equipo). Las amenazas y las oportunidades vienen del entorno, como los competidores, los clientes o la normativa.",
       "criterio": "RA1.d",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Una oportunidad, por ser un cambio del mercado"
       ],
       "respuesta": 1,
-      "explicacion": "No depende de la empresa y puede perjudicarla.",
+      "explicacion": "El precio del combustible no depende de la empresa (es externo) y la perjudica, porque sube sus costes: es una amenaza. Las debilidades son internas, y una oportunidad sería un factor externo favorable.",
       "criterio": "RA1.d",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "Exige conocer la tasa interna de rentabilidad"
       ],
       "respuesta": 2,
-      "explicacion": "Por eso se completa con el VAN y la TIR.",
+      "explicacion": "El plazo de recuperación suma los flujos sin actualizarlos, como si un euro dentro de cinco años valiera lo mismo que hoy, e ignora lo que se cobra después de recuperar la inversión. Por eso se completa con el VAN y la TIR.",
       "criterio": "RA1.h",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",

@@ -8,15 +8,15 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué documentos forman las cuentas anuales?",
       "opciones": [
-        "Balance, pérdidas y ganancias y memoria",
+        "Balance, pérdidas y ganancias, cambios en el PN, flujos de efectivo y memoria",
         "Balance, pérdidas y ganancias e inventario",
         "Balance, diario y memoria",
         "Pérdidas y ganancias, mayor y memoria"
       ],
       "respuesta": 0,
-      "explicacion": "Las pymes pueden formular modelos abreviados.",
+      "explicacion": "Según el art. 34.1 del Código de Comercio, las cuentas anuales comprenden el balance, la cuenta de pérdidas y ganancias, el estado de cambios en el patrimonio neto, el estado de flujos de efectivo y la memoria; en los modelos abreviados de las pymes el estado de flujos no es obligatorio. El inventario, el diario y el mayor son libros, no cuentas anuales.",
       "criterio": "RA6.e",
-      "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
+      "fuente": "Código de Comercio, art. 34.1, y PGC (RD 1514/2007); contenido conocido, no leído en el texto oficial el 30/11/2026.",
       "verificacion": "secundaria",
       "dificultad": 1,
       "visto_en": []
@@ -32,7 +32,7 @@
         "Los cobros pendientes de los clientes"
       ],
       "respuesta": 1,
-      "explicacion": "Es un estado de flujo, no de situación.",
+      "explicacion": "La cuenta de pérdidas y ganancias recoge los ingresos y gastos del ejercicio y su diferencia, el resultado. Es un estado de flujos de un periodo; el balance, en cambio, es una foto en una fecha.",
       "criterio": "RA6.e",
       "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -50,7 +50,7 @@
         "El capital social más las reservas"
       ],
       "respuesta": 2,
-      "explicacion": "Puede ser beneficio o pérdida.",
+      "explicacion": "El resultado es ingresos menos gastos del ejercicio: beneficio si es positivo y pérdida si es negativo. Cobros menos pagos es la tesorería, y activo menos pasivo es el patrimonio neto.",
       "criterio": "RA6.e",
       "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -68,7 +68,7 @@
         "El documento que amplía y comenta las demás cuentas"
       ],
       "respuesta": 3,
-      "explicacion": "Incluye criterios y notas explicativas.",
+      "explicacion": "La memoria completa, amplía y comenta la información de las demás cuentas anuales: criterios de valoración, detalle de partidas y hechos relevantes. Así las cuentas reflejan la imagen fiel de la empresa.",
       "criterio": "RA6.e",
       "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -86,7 +86,7 @@
         "En un año desde el cierre del ejercicio"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 253 LSC.",
+      "explicacion": "Art. 253 LSC: los administradores deben formular las cuentas anuales en el plazo máximo de tres meses desde el cierre del ejercicio. Después la junta las aprueba (seis meses) y se depositan en el registro (un mes).",
       "criterio": "RA6.e",
       "fuente": "Ley de Sociedades de Capital (RDLeg 1/2010), art. 253, leída.",
       "verificacion": "oficial",
@@ -104,7 +104,7 @@
         "En los últimos días del año natural"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 164 LSC.",
+      "explicacion": "Art. 164 LSC: la junta general ordinaria se reúne en los seis primeros meses de cada ejercicio para aprobar, entre otras cosas, las cuentas del ejercicio anterior. Primero los administradores las formulan, en tres meses.",
       "criterio": "RA6.e",
       "fuente": "Ley de Sociedades de Capital (RDLeg 1/2010), art. 164, leída.",
       "verificacion": "oficial",
@@ -122,7 +122,7 @@
         "En el plazo de diez días desde su aprobación"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 279 LSC.",
+      "explicacion": "Art. 279 LSC: las cuentas aprobadas se presentan para su depósito en el Registro Mercantil dentro del mes siguiente a su aprobación. Formulación (3 meses), aprobación (6 meses) y depósito (1 mes) son plazos distintos.",
       "criterio": "RA6.e",
       "fuente": "Ley de Sociedades de Capital (RDLeg 1/2010), art. 279, leída.",
       "verificacion": "oficial",
@@ -194,7 +194,7 @@
         "Un inventario físico de las existencias"
       ],
       "respuesta": 2,
-      "explicacion": "Incluye regularizaciones y amortizaciones.",
+      "explicacion": "El cierre agrupa las operaciones de final de ejercicio: regularizaciones, amortizaciones y periodificaciones, cálculo del resultado y cierre de las cuentas. La apertura de las cuentas nuevas es el paso siguiente, no el cierre.",
       "criterio": "RA6.c",
       "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "55.000,00 €"
       ],
       "respuesta": 3,
-      "explicacion": "Resultado = 420.000 − 365.000 = 55.000,00 € (beneficio).",
+      "explicacion": "Resultado = ingresos − gastos = 420.000 − 365.000 = 55.000 € de beneficio. 785.000 € sale al sumar ingresos y gastos.",
       "criterio": "RA6.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "0,00 €"
       ],
       "respuesta": 0,
-      "explicacion": "90.000 − 105.000 = −15.000 € (pérdida).",
+      "explicacion": "Resultado = ingresos − gastos = 90.000 − 105.000 = −15.000 €: los gastos superan a los ingresos, así que hay pérdida.",
       "criterio": "RA6.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

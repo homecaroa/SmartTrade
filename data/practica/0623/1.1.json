@@ -50,7 +50,7 @@
         "El funcionario que concede las licencias de actividad"
       ],
       "respuesta": 2,
-      "explicacion": "Puede ser individual (persona física) o social (sociedad).",
+      "explicacion": "El empresario organiza los factores de producción (trabajo, capital, recursos) para producir bienes o servicios y asume el riesgo de la actividad. Puede ser una persona física (individual) o una sociedad. Ser propietario del edificio o el empleado más antiguo no lo convierte en empresario.",
       "criterio": "RA1.c",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "La que lleva la contabilidad de la empresa"
       ],
       "respuesta": 1,
-      "explicacion": "Incluye marketing, ventas y relación con clientes.",
+      "explicacion": "La función comercial conecta la empresa con el mercado: estudia qué quieren los clientes, fija precios, promociona y vende. Fabricar es la función productiva, y pagar nóminas o llevar la contabilidad, la financiera o la administrativa.",
       "criterio": "RA1.c",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Los contratos que tiene firmados con sus clientes"
       ],
       "respuesta": 0,
-      "explicacion": "Deben ser concretos, medibles y alcanzables.",
+      "explicacion": "Son los fines que la empresa quiere alcanzar: beneficio, crecimiento, cuota de mercado, servicio. Para que guíen la gestión deben ser concretos, medibles, alcanzables y con plazo. Las obligaciones fiscales son deberes, no objetivos.",
       "criterio": "RA1.e",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "La forma jurídica con la que se ha constituido"
       ],
       "respuesta": 1,
-      "explicacion": "Influye en cómo se trabaja y se toman decisiones.",
+      "explicacion": "La cultura empresarial es el conjunto de valores, creencias y normas de conducta que comparten las personas de la empresa e influyen en cómo trabajan y deciden. El logotipo es parte de la imagen corporativa, no de la cultura.",
       "criterio": "RA1.e",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "Al sector terciario, de servicios"
       ],
       "respuesta": 3,
-      "explicacion": "El transporte, el comercio y las finanzas son servicios.",
+      "explicacion": "El transporte es un servicio: pertenece al sector terciario, como el comercio o las finanzas. El primario obtiene recursos naturales y el secundario los transforma. Que preste servicios a otras empresas no lo saca del terciario.",
       "criterio": "RA1.c",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -320,7 +320,7 @@
         "Comprar una empresa competidora del sector"
       ],
       "respuesta": 1,
-      "explicacion": "Aprovecha la iniciativa de los empleados para innovar.",
+      "explicacion": "El intraemprendimiento es emprender dentro de una empresa que ya existe: los empleados proponen y desarrollan nuevos productos o negocios con los recursos de la empresa. Fundar una empresa nueva es emprendimiento a secas.",
       "criterio": "RA1.b",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",

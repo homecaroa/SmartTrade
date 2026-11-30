@@ -32,7 +32,7 @@
         "Generales, frigoríficos y de mercancía peligrosa"
       ],
       "respuesta": 2,
-      "explicacion": "Cada modelo tiene ventajas e inversión distinta.",
+      "explicacion": "Por su propiedad, los almacenes son propios, alquilados o subcontratados a un operador. Las otras opciones clasifican por función (central, regional), por construcción o por tipo de mercancía.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Apilar palés o cajas directamente en el suelo"
       ],
       "respuesta": 3,
-      "explicacion": "Es barato y flexible, pero reduce la selectividad.",
+      "explicacion": "Se apilan palés o cajas en el suelo, sin estanterías. Es barato y flexible, pero solo se alcanza la unidad de arriba o de delante (baja selectividad) y la altura depende de lo que aguante la carga.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "El menor coste de pasillos por palé almacenado"
       ],
       "respuesta": 0,
-      "explicacion": "Requiere más pasillos que los sistemas compactos.",
+      "explicacion": "En la convencional cada palé tiene su hueco y se coge sin mover ningún otro: selectividad del 100 %. A cambio necesita muchos pasillos, así que no es la de mayor densidad.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Palés que avanzan por gravedad sobre rodillos inclinados"
       ],
       "respuesta": 1,
-      "explicacion": "Pierde selectividad a cambio de densidad.",
+      "explicacion": "En el drive-in las carretillas entran en los canales y dejan los palés unos detrás de otros: mucha densidad, pero el último en entrar es el primero en salir (LIFO) y se pierde selectividad. El FIFO con rodillos es la dinámica.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Los palés se cargan y descargan solo de forma manual"
       ],
       "respuesta": 2,
-      "explicacion": "Se carga por un lado y se descarga por el otro.",
+      "explicacion": "En la dinámica los palés se cargan por un extremo, avanzan por rodillos inclinados y se sacan por el otro, así que el primero que entra es el primero que sale (FIFO). Va bien con productos perecederos.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Carros sobre raíles que empujan los palés, con rotación LIFO"
       ],
       "respuesta": 3,
-      "explicacion": "Permite varios palés por canal con acceso por un solo lado.",
+      "explicacion": "En el push-back cada palé nuevo empuja hacia atrás a los anteriores sobre carros con raíles; se carga y descarga por el mismo lado, así que funciona en LIFO. La de carga por un lado y descarga por otro es la dinámica.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Archivar documentos y carpetas en la zona de oficinas"
       ],
       "respuesta": 0,
-      "explicacion": "Los brazos salen de las columnas.",
+      "explicacion": "La cantilever tiene brazos en voladizo que salen de columnas, sin montantes delanteros, para cargas largas como perfiles, tubos o tablones. Las cajas pequeñas van en estanterías de picking.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Estanterías de picking manual con acceso a cada caja"
       ],
       "respuesta": 1,
-      "explicacion": "Reduce el espacio de pasillos.",
+      "explicacion": "Las estanterías se montan sobre bases que se desplazan por raíles y solo se abre un pasillo donde se necesita. Se ahorra el espacio de los demás pasillos, a costa de esperar a que se abra el que toca.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Un contenedor normalizado para el transporte intermodal"
       ],
       "respuesta": 2,
-      "explicacion": "Es típico de almacenes automáticos.",
+      "explicacion": "Un transelevador es una máquina automática que recorre el pasillo y sube hasta niveles muy altos para ubicar y extraer palés, sin conductor. Es la base de los almacenes automáticos (AS/RS).",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Acceder a cualquier unidad de carga sin mover otras"
       ],
       "respuesta": 3,
-      "explicacion": "Se opone a la densidad.",
+      "explicacion": "La selectividad es la capacidad de acceder a cualquier unidad de carga sin mover otras. Va en sentido contrario a la densidad: cuanto más compacto es el sistema, menos selectivo.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Estantería de cajas con acceso por ambos lados"
       ],
       "respuesta": 0,
-      "explicacion": "Adecuado para pocas referencias con muchos palés.",
+      "explicacion": "El drive-in y el bloque juntan los palés sin pasillos entre ellos: mucha densidad, pero para coger uno hay que sacar los de delante. Encajan con pocas referencias y muchos palés de cada una.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "Estantería push-back con carros sobre raíles inclinados"
       ],
       "respuesta": 1,
-      "explicacion": "Cada palé debe ser accesible.",
+      "explicacion": "Con muchas referencias distintas y pocos palés de cada una, cada palé debe ser accesible por sí solo: estantería convencional. En drive-in o en bloque, los palés de una referencia taparían a los de otra.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "10"
       ],
       "respuesta": 2,
-      "explicacion": "Palés = 20 × 5 × 2 = 200.",
+      "explicacion": "Capacidad = módulos × niveles × palés por hueco = 20 × 5 × 2 = 200 palés. Multiplicar solo dos de los factores (100 o 10) olvida una dimensión.",
       "criterio": "RA2.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "80,00 %"
       ],
       "respuesta": 3,
-      "explicacion": "Ocupación = 160 / 200 × 100 = 80,00 %.",
+      "explicacion": "Ocupación = huecos ocupados / huecos totales × 100 = 160 / 200 × 100 = 80 %. El 20 % son los huecos libres; 125 % saldría al dividir al revés.",
       "criterio": "RA2.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "Aumenta el coste de los pasillos y de la manutención"
       ],
       "respuesta": 0,
-      "explicacion": "Requiere equipos de manutención adecuados.",
+      "explicacion": "Subir en altura aprovecha el volumen de la nave y reduce la superficie necesaria para la misma capacidad. Exige equipos de manutención capaces de llegar a esa altura y más medidas de seguridad.",
       "criterio": "RA2.e",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",

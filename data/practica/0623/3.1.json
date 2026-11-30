@@ -32,7 +32,7 @@
         "Los derechos de cobro frente a los clientes"
       ],
       "respuesta": 1,
-      "explicacion": "Muestra de dónde procede el dinero que financia el activo.",
+      "explicacion": "La estructura financiera son las fuentes con que se financia la empresa: recursos propios (capital, reservas) y ajenos (préstamos, proveedores), a corto y largo plazo. Es el lado del pasivo y el patrimonio neto; las máquinas y existencias son el activo.",
       "criterio": "RA3.b",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Deudas con terceros que hay que devolver con intereses"
       ],
       "respuesta": 3,
-      "explicacion": "Se clasifican en corto y largo plazo según su vencimiento.",
+      "explicacion": "Los recursos ajenos son deudas con terceros (bancos, proveedores, acreedores) que hay que devolver, normalmente con intereses. Se clasifican en corto y largo plazo según su vencimiento. El capital y las reservas son recursos propios.",
       "criterio": "RA3.b",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Obtener un crédito comercial de los proveedores"
       ],
       "respuesta": 0,
-      "explicacion": "Se llama también financiación interna.",
+      "explicacion": "La autofinanciación es financiarse con lo que genera la propia empresa: los beneficios que no se reparten (reservas) y las amortizaciones, que recuperan el desgaste de los activos. Un préstamo o una subvención vienen de fuera.",
       "criterio": "RA3.b",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
       "verificacion": "general",
@@ -124,7 +124,7 @@
         "Una subvención pública de explotación"
       ],
       "respuesta": 2,
-      "explicacion": "Forman parte del patrimonio neto; no son un recurso ajeno.",
+      "explicacion": "Las reservas son beneficios que no se reparten entre los socios y se quedan en la empresa: autofinanciación de enriquecimiento, porque hacen crecer el patrimonio neto. No son deuda ni hay que devolverlas.",
       "criterio": "RA3.b",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
       "verificacion": "general",
@@ -162,7 +162,7 @@
         "La procedente solo de los proveedores"
       ],
       "respuesta": 0,
-      "explicacion": "Se destina a financiar el activo no corriente.",
+      "explicacion": "Es la financiación que vence en más de un año: préstamos a largo, leasing, capital y reservas. Se usa para el activo no corriente (vehículos, naves), que también se recupera en varios años.",
       "criterio": "RA3.b",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
       "verificacion": "general",
@@ -180,7 +180,7 @@
         "Las reservas constituidas con beneficios"
       ],
       "respuesta": 1,
-      "explicacion": "Se destina a financiar necesidades de circulante.",
+      "explicacion": "Es la que vence en un año o menos: proveedores, pólizas de crédito, descuento de efectos. Se usa para el circulante (existencias, clientes). El capital y las reservas son permanentes.",
       "criterio": "RA3.b",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
       "verificacion": "general",
@@ -252,7 +252,7 @@
         "Una deuda pendiente con un proveedor"
       ],
       "respuesta": 1,
-      "explicacion": "Se registra en el patrimonio neto y se imputa a resultados.",
+      "explicacion": "Una subvención es una ayuda pública que, si se cumplen sus condiciones, normalmente no se devuelve. Contablemente se registra en el patrimonio neto y se lleva a resultados a medida que se cumple su finalidad. No es un préstamo.",
       "criterio": "RA3.a",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
       "verificacion": "general",
@@ -306,7 +306,7 @@
         "Una cooperativa de consumo de bienes de uso diario"
       ],
       "respuesta": 0,
-      "explicacion": "El aval de la SGR sirve como garantía ante el banco.",
+      "explicacion": "Una SGR es una entidad que avala a las pymes (sus socios partícipes) ante bancos y otros acreedores, para que puedan obtener financiación con mejores condiciones. No es una aseguradora ni un fondo de inversión.",
       "criterio": "RA3.a",
       "fuente": "Conocimiento general; no contrastado.",
       "verificacion": "secundaria",

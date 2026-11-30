@@ -14,7 +14,7 @@
         "Una factura emitida a un cliente de la empresa"
       ],
       "respuesta": 1,
-      "explicacion": "Se sigue el método de partida doble.",
+      "explicacion": "Un asiento registra una operación en el libro diario: las cuentas que se cargan (debe) y las que se abonan (haber), por el mismo importe total. Es la aplicación de la partida doble.",
       "criterio": "RA6.c",
       "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -32,7 +32,7 @@
         "Ventas e ingresos del ejercicio"
       ],
       "respuesta": 2,
-      "explicacion": "El grupo 2 es el activo no corriente.",
+      "explicacion": "El grupo 1 del PGC es la financiación básica: capital, reservas, subvenciones y deudas a largo plazo. Financia el activo no corriente, que está en el grupo 2.",
       "criterio": "RA6.c",
       "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -50,7 +50,7 @@
         "Activo no corriente"
       ],
       "respuesta": 3,
-      "explicacion": "Incluye inmovilizado material, como vehículos.",
+      "explicacion": "El grupo 2 recoge el activo no corriente: inmovilizado intangible, material (vehículos, maquinaria, naves) e inversiones a largo plazo, con sus amortizaciones. Las existencias van en el grupo 3.",
       "criterio": "RA6.c",
       "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -68,7 +68,7 @@
         "Cuentas financieras de tesorería"
       ],
       "respuesta": 0,
-      "explicacion": "El grupo 7 recoge ventas e ingresos.",
+      "explicacion": "El grupo 6 recoge las compras y los gastos (sueldos, suministros, amortizaciones, intereses). Su contrapartida en la cuenta de resultados es el grupo 7, que recoge ventas e ingresos.",
       "criterio": "RA6.c",
       "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -86,7 +86,7 @@
         "Activo no corriente de la empresa"
       ],
       "respuesta": 1,
-      "explicacion": "El grupo 6 recoge los gastos.",
+      "explicacion": "El grupo 7 recoge las ventas e ingresos del ejercicio (ventas de mercaderías, prestación de servicios, ingresos financieros). Las compras y gastos están en el grupo 6.",
       "criterio": "RA6.c",
       "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -104,7 +104,7 @@
         "Ventas de mercaderías y servicios"
       ],
       "respuesta": 2,
-      "explicacion": "Por ejemplo, bancos e instituciones de crédito.",
+      "explicacion": "El grupo 5 recoge las cuentas financieras: tesorería (caja, bancos) y deudas y créditos financieros a corto plazo, como un préstamo bancario a menos de un año. Las existencias son el grupo 3 y el capital, el 1.",
       "criterio": "RA6.c",
       "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -122,7 +122,7 @@
         "Cada operación afecta a dos cuentas como mínimo"
       ],
       "respuesta": 3,
-      "explicacion": "Permite el cuadre del balance.",
+      "explicacion": "Por la partida doble, cada operación se registra en dos cuentas como mínimo, una en el debe y otra en el haber, por el mismo importe. Por eso la suma del debe siempre iguala a la del haber y el balance cuadra.",
       "criterio": "RA6.c",
       "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "El libro registro del IVA repercutido"
       ],
       "respuesta": 0,
-      "explicacion": "Es obligatorio para el empresario.",
+      "explicacion": "El libro diario registra todas las operaciones día a día, por orden cronológico, en forma de asientos. Es obligatorio según el art. 25.1 del Código de Comercio. El libro de actas recoge los acuerdos de las juntas.",
       "criterio": "RA6.c",
       "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "El libro de inventarios de cierre"
       ],
       "respuesta": 1,
-      "explicacion": "Muestra el saldo de cada cuenta.",
+      "explicacion": "El mayor agrupa por cuentas los movimientos anotados en el diario y muestra el saldo de cada una (cuánto hay en bancos, cuánto se debe a proveedores). El diario los ordena por fechas.",
       "criterio": "RA6.c",
       "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Un reparto constante del valor en cada año"
       ],
       "respuesta": 3,
-      "explicacion": "Cuota = (valor − residual) / vida útil.",
+      "explicacion": "En la amortización lineal se reparte el valor amortizable a partes iguales cada año: cuota = (valor de adquisición − valor residual) / vida útil. Las cuotas crecientes o decrecientes corresponden a otros métodos.",
       "criterio": "RA6.d",
       "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "Una cuenta de ingresos financieros"
       ],
       "respuesta": 1,
-      "explicacion": "Reduce el valor contable del activo.",
+      "explicacion": "La cuenta 281 acumula las amortizaciones dotadas y se resta del valor del inmovilizado en el balance: es una cuenta correctora. Valor contable = valor de adquisición − amortización acumulada.",
       "criterio": "RA6.d",
       "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "13.500,00 €"
       ],
       "respuesta": 2,
-      "explicacion": "(60.000 − 6.000) / 8 = 6.750,00 €.",
+      "explicacion": "Amortización lineal = (precio − valor residual) / vida útil = (60.000 − 6.000) / 8 = 6.750 € al año. 7.500 € olvida restar el valor residual.",
       "criterio": "RA6.d",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "39.750,00 €"
       ],
       "respuesta": 3,
-      "explicacion": "60.000 − 3 × 6.750,00 = 39.750,00 €.",
+      "explicacion": "Valor contable neto = valor de adquisición − amortización acumulada = 60.000 − 3 × 6.750 = 60.000 − 20.250 = 39.750 €. 20.250 € es la amortización acumulada, no el valor que queda.",
       "criterio": "RA6.d",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "640,00 €"
       ],
       "respuesta": 0,
-      "explicacion": "40.000 × 16 % = 6.400 €.",
+      "explicacion": "Cuota = valor de compra × coeficiente = 40.000 × 16 % = 6.400 € al año. 640 € sale al poner un 1,6 % y 16.000 €, un 40 %.",
       "criterio": "RA6.d",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -302,7 +302,7 @@
         "71.000,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "50.000 + 10.500 = 60.500 €.",
+      "explicacion": "Desembolso = precio + IVA = 50.000 + 50.000 × 21 % = 50.000 + 10.500 = 60.500 €. El IVA se paga al banco aunque luego se deduzca; el camión se registra por 50.000 €.",
       "criterio": "RA6.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

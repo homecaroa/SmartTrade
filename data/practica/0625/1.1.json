@@ -14,7 +14,7 @@
         "Un archivo de datos que se guarda en disco"
       ],
       "respuesta": 0,
-      "explicacion": "Las celdas contienen datos, fórmulas o formatos.",
+      "explicacion": "La celda es la unidad básica de la hoja: el cruce de una columna (letra) y una fila (número), como B3. Puede contener un dato, una fórmula o solo un formato. El conjunto de hojas es el libro, y el archivo guardado también es el libro.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Un formato de número aplicado a un rango"
       ],
       "respuesta": 1,
-      "explicacion": "Cada libro puede incluir varias hojas.",
+      "explicacion": "El libro es el archivo: contiene una o varias hojas, cada una con sus celdas. No hay que confundirlo con una celda (lo mínimo) ni con un gráfico o un formato, que son elementos dentro de una hoja.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "R7C"
       ],
       "respuesta": 2,
-      "explicacion": "Primero la columna (letra) y luego la fila (número).",
+      "explicacion": "Las referencias se escriben con la letra de la columna y después el número de la fila, sin separadores: C7. «7C» invierte el orden y «C-7» lo convierte en una resta; R7C recuerda al estilo de referencia F1C1, que no es el habitual.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Con ?"
       ],
       "respuesta": 0,
-      "explicacion": "Sin el signo igual, el programa lo interpreta como texto.",
+      "explicacion": "Con «=» el programa sabe que tiene que calcular. Sin él, «A1+B1» se guarda como texto y no da ningún resultado. #, @ y ? no inician fórmulas.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Protege la hoja frente a cambios no deseados"
       ],
       "respuesta": 1,
-      "explicacion": "Detecta series numéricas, fechas y listas personalizadas.",
+      "explicacion": "Al arrastrar el controlador de relleno (la esquina inferior derecha de la selección), la hoja copia el contenido o continúa la serie que detecta: números, fechas, meses… En las fórmulas, además, ajusta las referencias relativas.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Ctrl + P"
       ],
       "respuesta": 2,
-      "explicacion": "Ctrl+V pega; Ctrl+X corta; Ctrl+Z deshace.",
+      "explicacion": "Ctrl+C copia y deja el original en su sitio; Ctrl+X corta (lo quita del origen al pegar); Ctrl+V pega; Ctrl+Z deshace la última acción. Ctrl+P es imprimir.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Ctrl + Z"
       ],
       "respuesta": 3,
-      "explicacion": "Ctrl+Y rehace.",
+      "explicacion": "Ctrl+Z deshace la última acción y puede repetirse para ir más atrás; Ctrl+Y rehace lo deshecho. Ctrl+C copia y Ctrl+B suele abrir la búsqueda (en la versión en español).",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "El formato de texto sin cálculo posible"
       ],
       "respuesta": 0,
-      "explicacion": "El valor sigue siendo 0,25; solo cambia la presentación.",
+      "explicacion": "El formato de porcentaje multiplica por 100 solo al mostrar: la celda sigue valiendo 0,25 y las fórmulas que la usen calculan con 0,25. Por eso no hay que escribir 25 si se quiere que valga un 25 %.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Insertar gráficos con los importes de la hoja"
       ],
       "respuesta": 1,
-      "explicacion": "No cambia el valor, solo su presentación.",
+      "explicacion": "Añade el símbolo de la divisa y fija los decimales, pero el valor de la celda no cambia: sigue siendo un número con el que se puede calcular. Ordenar o representar los importes son tareas distintas.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "El valor de la celda es igual a cero"
       ],
       "respuesta": 2,
-      "explicacion": "Se soluciona ensanchando la columna.",
+      "explicacion": "Las almohadillas indican que el número o la fecha no caben en el ancho de la columna; el dato está bien. Se arregla ensanchando la columna (doble clic en el borde del encabezado). Los errores de fórmula se ven como #¡DIV/0!, #¡REF!…",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Muestra el texto en varias líneas dentro de la celda"
       ],
       "respuesta": 3,
-      "explicacion": "Es útil para títulos o descripciones largas.",
+      "explicacion": "Ajustar texto hace que el contenido continúe en varias líneas dentro de la misma celda, aumentando el alto de la fila. No recorta el texto ni une celdas: eso sería «Combinar y centrar».",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "Proteger las fórmulas frente a cambios accidentales"
       ],
       "respuesta": 1,
-      "explicacion": "Útil en listados largos.",
+      "explicacion": "Inmovilizar paneles deja fijas las filas o columnas elegidas (por ejemplo, los encabezados) mientras se desplaza el resto, muy útil en listados largos de existencias. No protege ni oculta nada.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "Imprimir solo las celdas con datos"
       ],
       "respuesta": 2,
-      "explicacion": "Por ejemplo, resaltar existencias por debajo del mínimo.",
+      "explicacion": "Aplica un formato (color, icono, barra) automáticamente cuando el valor cumple una condición, por ejemplo, poner en rojo las referencias por debajo del stock mínimo. No ordena ni calcula: solo cambia el aspecto.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "Limitar lo que se puede introducir en una celda"
       ],
       "respuesta": 3,
-      "explicacion": "Reduce errores de entrada.",
+      "explicacion": "La validación restringe lo que se admite en una celda (una lista desplegable, números entre un mínimo y un máximo, fechas…) y avisa si se teclea otra cosa. Así se evitan errores de entrada que luego falsean los cálculos.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -302,7 +302,7 @@
         "Protegiendo la hoja con contraseña"
       ],
       "respuesta": 0,
-      "explicacion": "Las fórmulas se ajustan automáticamente.",
+      "explicacion": "Se hace con clic derecho sobre el encabezado de fila o columna, «Insertar», o desde Inicio > Insertar. Las fórmulas que abarcan la zona se ajustan solas. Copiar y pegar en otra hoja no inserta filas.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -320,7 +320,7 @@
         "La fórmula se convierte en texto plano"
       ],
       "respuesta": 1,
-      "explicacion": "La referencia deja de ser válida.",
+      "explicacion": "Al borrar la columna, la referencia ya no apunta a ninguna celda y la fórmula muestra #¡REF!. No calcula con cero ni se mantiene: hay que corregir la fórmula o deshacer el borrado.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -338,7 +338,7 @@
         "Borrar los formatos de las celdas de la hoja"
       ],
       "respuesta": 2,
-      "explicacion": "Se puede proteger con contraseña.",
+      "explicacion": "Proteger la hoja impide modificar las celdas bloqueadas (por defecto, todas); antes se desbloquean las que el usuario sí debe rellenar. Puede llevar contraseña. No acelera cálculos ni oculta el libro.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",

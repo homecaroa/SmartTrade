@@ -68,7 +68,7 @@
         "El valor residual al final de la vida útil"
       ],
       "respuesta": 1,
-      "explicacion": "Es el valor en libros.",
+      "explicacion": "El valor contable neto (valor en libros) es el valor de adquisición menos la amortización acumulada. No es el precio de mercado del activo usado ni su valor residual.",
       "criterio": "RA7.d",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "El valor contable tras amortizaciones"
       ],
       "respuesta": 2,
-      "explicacion": "Se usa para decidir la renovación.",
+      "explicacion": "El valor de reposición es lo que costaría hoy comprar un elemento equivalente. Sirve para decidir la renovación y para valorar el seguro. El valor histórico es el que figura en el balance.",
       "criterio": "RA7.d",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Beneficio más amortizaciones y gastos no monetarios"
       ],
       "respuesta": 3,
-      "explicacion": "Es una medida de autofinanciación.",
+      "explicacion": "Cash-flow = beneficio neto + amortizaciones (y otros gastos que no suponen salida de dinero, como las provisiones). Mide los recursos que genera la empresa y su capacidad de autofinanciarse.",
       "criterio": "RA7.e",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "El plazo de pago a los acreedores"
       ],
       "respuesta": 0,
-      "explicacion": "Se estudia con la gestión de stocks.",
+      "explicacion": "El periodo medio de maduración es el tiempo que tarda el ciclo de explotación: desde que se compra (o se paga) hasta que se cobra de la venta. Cuanto más largo, más financiación necesita el circulante.",
       "criterio": "RA7.e",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "El nivel de existencias en el almacén"
       ],
       "respuesta": 1,
-      "explicacion": "A partir de él hay beneficio.",
+      "explicacion": "El punto muerto es el nivel de ventas en que los ingresos igualan a los costes totales: no hay beneficio ni pérdida. Por encima de él hay beneficio y por debajo, pérdida.",
       "criterio": "RA7.f",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Ingresos menos costes totales del ejercicio"
       ],
       "respuesta": 2,
-      "explicacion": "El denominador es el margen de contribución unitario.",
+      "explicacion": "Punto muerto (unidades) = costes fijos / (precio − coste variable unitario). El denominador es el margen de contribución: lo que deja cada unidad para cubrir los fijos.",
       "criterio": "RA7.f",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Precio de venta menos coste variable unitario"
       ],
       "respuesta": 3,
-      "explicacion": "Cubre costes fijos y genera beneficio.",
+      "explicacion": "Margen de contribución unitario = precio de venta − coste variable unitario. Es lo que aporta cada unidad vendida para cubrir los costes fijos y, una vez cubiertos, para el beneficio.",
       "criterio": "RA7.f",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Se anula"
       ],
       "respuesta": 0,
-      "explicacion": "Es una relación directa.",
+      "explicacion": "Punto muerto = fijos / margen unitario: si suben los costes fijos con el mismo margen, hay que vender más unidades para cubrirlos, así que el punto muerto aumenta.",
       "criterio": "RA7.f",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Macros para dar formato al balance"
       ],
       "respuesta": 1,
-      "explicacion": "Permite automatizar y comparar.",
+      "explicacion": "Con fórmulas y funciones sobre los datos del balance y la cuenta de resultados se calculan los ratios y la rentabilidad, y al cambiar un dato se recalcula todo. Las tablas dinámicas o los formatos no calculan ratios por sí solos.",
       "criterio": "RA7.h",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "33.000,00 €"
       ],
       "respuesta": 2,
-      "explicacion": "Cash-flow = 45.000 + 12.000 = 57.000,00 €.",
+      "explicacion": "Cash-flow = beneficio neto + amortizaciones = 45.000 + 12.000 = 57.000 €. La amortización se suma porque es un gasto que no supone salida de dinero.",
       "criterio": "RA7.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "32.000,00 €"
       ],
       "respuesta": 3,
-      "explicacion": "50.000 − 18.000 = 32.000 €.",
+      "explicacion": "Valor contable neto = valor de adquisición − amortización acumulada = 50.000 − 18.000 = 32.000 €. El valor residual no se resta aquí: solo sirve para calcular cuánto se amortiza.",
       "criterio": "RA7.d",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "1.800.000 uds"
       ],
       "respuesta": 0,
-      "explicacion": "Punto muerto = 90.000 / (50 − 30) = 4.500 uds.",
+      "explicacion": "Punto muerto = fijos / (precio − variable unitario) = 90.000 / (50 − 30) = 90.000 / 20 = 4.500 unidades. 1.800 uds sale al dividir entre el precio (90.000 / 50).",
       "criterio": "RA7.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "112.500,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "Ventas = 4.500 × 50 = 225.000,00 €.",
+      "explicacion": "Ventas en el umbral = unidades del punto muerto × precio = 4.500 × 50 = 225.000 €. 135.000 € sale al multiplicar por el coste variable (30 €).",
       "criterio": "RA7.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -302,7 +302,7 @@
         "210.000,00 €"
       ],
       "respuesta": 2,
-      "explicacion": "Beneficio = 6.000 × 20 − 90.000 = 30.000,00 €.",
+      "explicacion": "Beneficio = unidades × margen unitario − fijos = 6.000 × (50 − 30) − 90.000 = 120.000 − 90.000 = 30.000 €. 120.000 € es el margen de contribución total, antes de restar los costes fijos.",
       "criterio": "RA7.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

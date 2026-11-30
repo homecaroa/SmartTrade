@@ -14,7 +14,7 @@
         "5 metros desde el suelo hasta las vigas de cubierta"
       ],
       "respuesta": 1,
-      "explicacion": "Anexo I del RD 486/1997.",
+      "explicacion": "Anexo I del RD 486/1997: los locales de trabajo deben tener al menos 3 m de altura desde el suelo hasta el techo; en locales comerciales, de servicios, oficinas y despachos puede reducirse a 2,5 m.",
       "criterio": "RA2.h",
       "fuente": "Real Decreto 486/1997 (lugares de trabajo), anexo I, 2 (BOE-A-1997-8669, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -32,7 +32,7 @@
         "10 metros cuadrados"
       ],
       "respuesta": 2,
-      "explicacion": "Además, 10 m³ no ocupados por trabajador.",
+      "explicacion": "Anexo I del RD 486/1997: 2 m² de superficie libre por trabajador, además de 10 m³ de volumen no ocupado por trabajador. Son mínimos para evitar el hacinamiento en el puesto.",
       "criterio": "RA2.h",
       "fuente": "Real Decreto 486/1997 (lugares de trabajo), anexo I, 2 (BOE-A-1997-8669, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -50,7 +50,7 @@
         "10 metros cúbicos"
       ],
       "respuesta": 3,
-      "explicacion": "Anexo I.2.",
+      "explicacion": "Anexo I.2 del RD 486/1997: 10 m³ de volumen no ocupado por cada trabajador, además de los 2 m² de superficie libre. No hay que confundir ambas cifras.",
       "criterio": "RA2.h",
       "fuente": "Real Decreto 486/1997 (lugares de trabajo), anexo I, 2 (BOE-A-1997-8669, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -68,7 +68,7 @@
         "30 cm los pasillos y 50 cm las puertas exteriores"
       ],
       "respuesta": 0,
-      "explicacion": "Anexo I.5 RD 486/1997.",
+      "explicacion": "Anexo I.5 del RD 486/1997: los pasillos deben tener al menos 1 m de anchura y las puertas exteriores, al menos 80 cm. Son mínimos; las vías por las que circulan vehículos necesitan más.",
       "criterio": "RA2.h",
       "fuente": "Real Decreto 486/1997 (lugares de trabajo), anexo I, 5.3.º (BOE-A-1997-8669, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -86,7 +86,7 @@
         "La anchura de un vehículo más un metro libre"
       ],
       "respuesta": 1,
-      "explicacion": "Anexo I.5.4.º.",
+      "explicacion": "Anexo I.5.4.º del RD 486/1997: si por una vía circulan vehículos y peatones, su anchura debe permitir el paso simultáneo de ambos con una separación de seguridad suficiente. No basta con turnarse.",
       "criterio": "RA2.h",
       "fuente": "Real Decreto 486/1997 (lugares de trabajo), anexo I, 5.4.º (BOE-A-1997-8669, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -104,7 +104,7 @@
         "Formación solo a quien no tenga experiencia previa"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 19 Ley 31/1995.",
+      "explicacion": "Art. 19 de la Ley 31/1995: formación teórica y práctica, suficiente y adecuada, al contratar y cuando cambian las funciones o los equipos. Que el trabajador tenga experiencia no exime de darla.",
       "criterio": "RA6.g",
       "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales, art. 19 (BOE-A-1995-24292, texto consolidado), leída.",
       "verificacion": "oficial",
@@ -122,7 +122,7 @@
         "Analizar emergencias y designar personal"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 20 Ley 31/1995.",
+      "explicacion": "Art. 20 de la Ley 31/1995: el empresario debe analizar las posibles situaciones de emergencia y adoptar las medidas necesarias (primeros auxilios, lucha contra incendios, evacuación), designando al personal encargado de aplicarlas. Un seguro no cumple esta obligación.",
       "criterio": "RA2.h",
       "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales, art. 20 (BOE-A-1995-24292, texto consolidado), leída.",
       "verificacion": "oficial",
@@ -140,7 +140,7 @@
         "Obligatoria solo para el personal de oficinas"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 22 Ley 31/1995.",
+      "explicacion": "Art. 22 de la Ley 31/1995: la vigilancia de la salud solo puede hacerse con el consentimiento del trabajador, salvo las excepciones que prevé la propia ley. La empresa debe garantizarla y ofrecerla.",
       "criterio": "RA2.h",
       "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales, art. 22 (BOE-A-1995-24292, texto consolidado), leída.",
       "verificacion": "oficial",
@@ -158,7 +158,7 @@
         "4"
       ],
       "respuesta": 1,
-      "explicacion": "Escala del art. 35: 50-100 trabajadores, 2 delegados.",
+      "explicacion": "Art. 35 de la Ley 31/1995: la escala asigna 2 delegados de prevención a las empresas de 50 a 100 trabajadores. Con 80 trabajadores corresponden 2.",
       "criterio": "RA2.h",
       "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales, art. 35 (BOE-A-1995-24292, texto consolidado), leída.",
       "verificacion": "oficial",
@@ -176,7 +176,7 @@
         "Un técnico externo contratado por el servicio de prevención"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 35 Ley 31/1995.",
+      "explicacion": "Art. 35 de la Ley 31/1995: en las empresas de hasta treinta trabajadores el delegado de prevención es el delegado de personal. No lo designa la dirección ni puede ser un técnico externo.",
       "criterio": "RA2.h",
       "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales, art. 35 (BOE-A-1995-24292, texto consolidado), leída.",
       "verificacion": "oficial",
@@ -212,7 +212,7 @@
         "Una velocidad máxima, sin ninguna protección"
       ],
       "respuesta": 0,
-      "explicacion": "Anexo I, 2.1.e RD 1215/1997.",
+      "explicacion": "Anexo I, 2.1.e del RD 1215/1997: las carretillas elevadoras con trabajadores a bordo deben limitar el riesgo de vuelco con una cabina, una estructura antivuelco o un sistema que retenga al operador en su asiento. Un claxon o un límite de velocidad no lo cubren.",
       "criterio": "RA2.h",
       "fuente": "Real Decreto 1215/1997 (equipos de trabajo), anexo I (BOE-A-1997-17824, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -230,7 +230,7 @@
         "Casco y arnés, solo en la zona de muelles"
       ],
       "respuesta": 1,
-      "explicacion": "Se determinan en la evaluación de riesgos.",
+      "explicacion": "Los habituales son el calzado de seguridad, los guantes, el chaleco de alta visibilidad y el casco donde puede caer carga. Qué EPI hacen falta en cada puesto lo decide la evaluación de riesgos, no una lista fija.",
       "criterio": "RA2.h",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "Salidas, pasillos, extintores y prohibiciones"
       ],
       "respuesta": 3,
-      "explicacion": "La señalización de seguridad la regula el RD 485/1997.",
+      "explicacion": "Hay que señalizar las salidas y vías de evacuación, los pasillos y las zonas de circulación, los equipos contra incendios y las prohibiciones u obligaciones. La señalización de seguridad la regula el RD 485/1997.",
       "criterio": "RA2.h",
       "fuente": "Real Decreto 485/1997 (señalización); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -284,7 +284,7 @@
         "El exceso de ventilación en las zonas de trabajo"
       ],
       "respuesta": 0,
-      "explicacion": "La evaluación de riesgos identifica y prioriza.",
+      "explicacion": "Los accidentes más frecuentes vienen de la manipulación manual de cargas, los atropellos por carretillas y las caídas de objetos desde las estanterías. La evaluación de riesgos los identifica para priorizar las medidas.",
       "criterio": "RA2.h",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -302,7 +302,7 @@
         "Un certificado de aptitud de los operarios"
       ],
       "respuesta": 1,
-      "explicacion": "Es la base del sistema de prevención.",
+      "explicacion": "Consiste en identificar los peligros de cada puesto, estimar la probabilidad y la gravedad de cada riesgo y valorarlo para decidir qué medidas preventivas adoptar y con qué prioridad. Es la base de toda la prevención en la empresa.",
       "criterio": "RA2.h",
       "fuente": "Ley 31/1995, arts. 15-16 (leída parcialmente).",
       "verificacion": "oficial",

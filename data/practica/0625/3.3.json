@@ -14,7 +14,7 @@
         "Transporte, seguro, aduana y entrega en destino"
       ],
       "respuesta": 0,
-      "explicacion": "Cada fase tiene procedimientos y documentos.",
+      "explicacion": "La mercancía entra (recepción), se guarda en su ubicación (almacenaje), se extrae y agrupa por pedido (preparación) y sale hacia el cliente (expedición). Comprar, vender, cobrar y pagar son flujos comerciales y financieros, no físicos del almacén.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "El inventario valorado de las existencias al cierre"
       ],
       "respuesta": 1,
-      "explicacion": "Debe minimizar recorridos y cruces de flujos.",
+      "explicacion": "El layout es la distribución en planta: dónde van los muelles, las zonas de almacenaje y picking, los pasillos y las oficinas. Un buen layout acorta recorridos y evita que se crucen los flujos de entrada y salida.",
       "criterio": "RA2.c",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Muelles, picking, oficinas y laboratorio de I+D"
       ],
       "respuesta": 2,
-      "explicacion": "La organización depende de la actividad.",
+      "explicacion": "Lo habitual es tener muelles de carga y descarga, zona de almacenaje, zona de picking, oficinas y una zona de devoluciones. Fabricación, tienda o laboratorio no son zonas de un almacén, aunque algunas empresas las tengan al lado.",
       "criterio": "RA2.c",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "El envasado de los productos para su venta al detalle"
       ],
       "respuesta": 0,
-      "explicacion": "Es el primer paso del flujo.",
+      "explicacion": "La recepción comprende descargar el vehículo, controlar la mercancía (cantidad y estado) y darla de alta en el sistema antes de ubicarla. Preparar y expedir pedidos son fases de salida.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "El albarán de entrega con la nómina del operario"
       ],
       "respuesta": 1,
-      "explicacion": "Se comprueban cantidades, referencias y estado.",
+      "explicacion": "Se compara lo que llega con lo pedido y con lo que dice el albarán del proveedor: referencias, cantidades y estado. La factura se cuadra después, con el pedido y el albarán (conciliación de tres vías).",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Que la fecha del pedido coincida con la de recepción"
       ],
       "respuesta": 2,
-      "explicacion": "El cualitativo comprueba el estado y la calidad.",
+      "explicacion": "El control cuantitativo comprueba que el número de bultos y unidades coincide con el albarán (y con el pedido). El estado y la calidad los mira el control cualitativo; el precio se revisa al recibir la factura.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Comprobar estado y calidad de la mercancía"
       ],
       "respuesta": 3,
-      "explicacion": "Puede hacerse por muestreo.",
+      "explicacion": "El control cualitativo comprueba el estado y la calidad de lo recibido: daños, caducidad, especificaciones. Con mucho volumen puede hacerse por muestreo. Contar bultos es el control cuantitativo.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Esperar al inventario anual para comunicar el daño"
       ],
       "respuesta": 0,
-      "explicacion": "Las reservas protegen la reclamación.",
+      "explicacion": "Se anotan las reservas en el albarán o la carta de porte, describiendo el daño, y se avisa al proveedor y al transportista. Firmar sin reservas hace presumir que todo llegó bien, y esperar deja pasar los plazos de reclamación.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Una nota de abono por una devolución de mercancía"
       ],
       "respuesta": 1,
-      "explicacion": "Permite preparar la recepción.",
+      "explicacion": "El ASN (advance shipping notice) es un aviso electrónico que el proveedor envía antes de que llegue el camión, con lo que contiene. Permite reservar muelle, personal y ubicaciones. El albarán, en cambio, viaja con la mercancía.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Comparar los precios de tres ofertas de proveedores"
       ],
       "respuesta": 2,
-      "explicacion": "Evita pagar mercancía no recibida.",
+      "explicacion": "Antes de pagar se comprueba que coinciden el pedido (lo que se compró), el albarán o nota de recepción (lo que llegó) y la factura (lo que se cobra). Así no se paga mercancía que no llegó o a un precio distinto.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Zona de carga y descarga de camiones"
       ],
       "respuesta": 3,
-      "explicacion": "Los muelles deben dimensionarse según los camiones.",
+      "explicacion": "Es la zona donde los camiones atracan para cargar o descargar, a menudo con rampas niveladoras. Su número y tamaño se calculan según los vehículos y el volumen de entradas y salidas.",
       "criterio": "RA2.c",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "Vaciar el almacén para dejar sitio a la nueva carga"
       ],
       "respuesta": 0,
-      "explicacion": "Puede ser fija o aleatoria.",
+      "explicacion": "Ubicar es asignar a cada unidad de carga su hueco en el almacén y registrarlo, para poder encontrarla. La ubicación puede ser fija (cada referencia en su sitio) o aleatoria (en el primer hueco libre adecuado).",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "El contrato de depósito firmado con el depositante"
       ],
       "respuesta": 1,
-      "explicacion": "Se compara con el pedido y se archiva.",
+      "explicacion": "El albarán de entrega del proveedor, firmado, o la nota de recepción interna justifican la entrada; se cotejan con el pedido y se archivan. El pedido de venta del cliente justifica una salida, no una entrada.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "Un sistema de inventario permanente por ubicaciones"
       ],
       "respuesta": 2,
-      "explicacion": "Reduce los tiempos y el almacenaje.",
+      "explicacion": "En el cross-docking la mercancía que llega se clasifica y sale hacia su destino casi enseguida, sin pasar a almacenaje. Reduce el stock y el tiempo de permanencia, pero exige coordinar bien entradas y salidas.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",

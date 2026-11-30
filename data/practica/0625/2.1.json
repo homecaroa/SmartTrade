@@ -32,7 +32,7 @@
         "Que se pacte una retribución superior al precio de mercado"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 303 Código de Comercio.",
+      "explicacion": "Art. 303 del Código de Comercio: el depósito es mercantil si el depositario es comerciante, las cosas depositadas son objeto de comercio y el depósito constituye por sí mismo una operación mercantil o se hace como causa o consecuencia de una. No exige notario ni que el depositante sea comerciante.",
       "criterio": "RA1.b",
       "fuente": "Código de Comercio, art. 303, leído.",
       "verificacion": "oficial",
@@ -50,7 +50,7 @@
         "Sí, pero solo por los gastos de conservación"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 304 Código de Comercio.",
+      "explicacion": "Art. 304 del Código de Comercio: el depositario puede exigir una retribución salvo pacto en contrario. Es la diferencia con el depósito civil, que se presume gratuito; por eso los almacenes cobran por guardar mercancía ajena.",
       "criterio": "RA1.b",
       "fuente": "Código de Comercio, art. 304, leído.",
       "verificacion": "oficial",
@@ -86,7 +86,7 @@
         "Asegurarla siempre por el 150 % de su valor de reposición"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 306.",
+      "explicacion": "Art. 306: el depositario debe conservar la cosa y devolverla cuando el depositante la pida. No puede venderla ni usarla en su negocio; si la usa con permiso, el contrato deja de ser depósito (art. 309).",
       "criterio": "RA1.b",
       "fuente": "Código de Comercio, art. 306, leído.",
       "verificacion": "oficial",
@@ -104,7 +104,7 @@
         "Solo de los daños que figuren en el resguardo"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 306, párrafo segundo.",
+      "explicacion": "Art. 306, párrafo segundo, del Código de Comercio: el depositario responde de los daños causados por su malicia o negligencia. Las otras opciones le hacen responder siempre o solo de lo anotado en el resguardo, y no es lo que dice el artículo.",
       "criterio": "RA1.b",
       "fuente": "Código de Comercio, art. 306, leído.",
       "verificacion": "oficial",
@@ -122,7 +122,7 @@
         "El depositante pierde la propiedad de las cosas sin compensación"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 309.",
+      "explicacion": "Art. 309 del Código de Comercio: si el depositario dispone de las cosas con permiso del depositante, el depósito deja de serlo y pasan a regir las reglas del préstamo. Las partes no pierden sus derechos: cambia el contrato que los regula.",
       "criterio": "RA1.b",
       "fuente": "Código de Comercio, art. 309, leído.",
       "verificacion": "oficial",
@@ -140,7 +140,7 @@
         "Estatutos, Código de Comercio y Derecho común"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 310 Código de Comercio.",
+      "explicacion": "Art. 310 del Código de Comercio: los depósitos en almacenes generales, bancos y sociedades de crédito se rigen primero por sus estatutos, después por el propio Código y, en lo que falte, por el Derecho común.",
       "criterio": "RA1.b",
       "fuente": "Código de Comercio, art. 310, leído.",
       "verificacion": "oficial",
@@ -176,7 +176,7 @@
         "El comprador final que recibirá la mercancía depositada"
       ],
       "respuesta": 1,
-      "explicacion": "El depositario es quien la guarda.",
+      "explicacion": "El depositante es quien entrega la mercancía para que se la guarden y conserva la propiedad; el depositario es quien la recibe y se obliga a custodiarla y devolverla. El transportista solo la lleva hasta el almacén.",
       "criterio": "RA1.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Quien transporta la mercancía hasta las instalaciones"
       ],
       "respuesta": 2,
-      "explicacion": "En logística, es el almacén o almacenista.",
+      "explicacion": "El depositario recibe la mercancía y se obliga a custodiarla y devolverla; en logística, suele ser el almacén o almacenista. Quien la entrega es el depositante, que sigue siendo el propietario.",
       "criterio": "RA1.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Un depósito mercantil retribuido"
       ],
       "respuesta": 3,
-      "explicacion": "Con tarifa por espacio, tiempo y servicios añadidos.",
+      "explicacion": "Guardar mercancías ajenas a cambio de un precio es un depósito mercantil retribuido: se suele cobrar por espacio ocupado, tiempo y servicios añadidos. No es compraventa, porque la propiedad no cambia de manos.",
       "criterio": "RA1.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "Un contrato de transporte entre almacén y destinatario"
       ],
       "respuesta": 2,
-      "explicacion": "Permite detectar diferencias y reclamar.",
+      "explicacion": "Es la relación periódica de las mercancías depositadas y de su estado, que se compara con los registros. Sirve para detectar faltas, daños o diferencias, y para respaldar una reclamación al depositario.",
       "criterio": "RA1.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",

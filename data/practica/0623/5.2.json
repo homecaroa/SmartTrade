@@ -14,7 +14,7 @@
         "25 %"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 90 Ley 37/1992.",
+      "explicacion": "Art. 90 de la Ley 37/1992: el tipo general del IVA es el 21 %. Se aplica salvo que la operación tenga un tipo reducido (10 %) o superreducido (4 %).",
       "criterio": "RA5.c",
       "fuente": "Ley 37/1992 del IVA, art. 90 (texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -32,7 +32,7 @@
         "5 %"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 91.uno Ley 37/1992 (según el caso).",
+      "explicacion": "Art. 91.uno de la Ley 37/1992: el tipo reducido es el 10 % y se aplica, según los casos, a determinados alimentos y al transporte de viajeros, entre otros. El 4 % es el superreducido.",
       "criterio": "RA5.b",
       "fuente": "Ley 37/1992 del IVA, art. 91 (texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -50,7 +50,7 @@
         "El tipo general del 21 %"
       ],
       "respuesta": 3,
-      "explicacion": "Salvo exenciones específicas.",
+      "explicacion": "El transporte de mercancías por carretera dentro de España no tiene un tipo reducido: tributa al tipo general del 21 %, salvo los casos de exención o no sujeción. El 10 % es para el transporte de viajeros.",
       "criterio": "RA5.b",
       "fuente": "Ley 37/1992 del IVA, arts. 90 y 91 (texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -68,7 +68,7 @@
         "Sí, cuando la mercancía sale por vía marítima"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 21 Ley 37/1992.",
+      "explicacion": "Art. 21 de la Ley 37/1992: las entregas de bienes expedidos fuera de la Comunidad están exentas, con los requisitos reglamentarios (justificar la salida). En el país de destino, el importador paga sus impuestos.",
       "criterio": "RA5.c",
       "fuente": "Ley 37/1992 del IVA, art. 21 (texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -86,7 +86,7 @@
         "Sí, cuando el Incoterm pactado es CIF"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 25 Ley 37/1992.",
+      "explicacion": "Art. 25 de la Ley 37/1992: la entrega a un empresario de otro Estado miembro está exenta si tiene NIF-IVA válido y el vendedor la incluye en la declaración recapitulativa. El IVA lo liquida el comprador en su país.",
       "criterio": "RA5.c",
       "fuente": "Ley 37/1992 del IVA, art. 25 (texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -104,7 +104,7 @@
         "El transportista lo ingresa en la aduana"
       ],
       "respuesta": 2,
-      "explicacion": "Es la inversión del sujeto pasivo.",
+      "explicacion": "En una adquisición intracomunitaria, el comprador español se autorrepercute el IVA (lo declara como devengado) y, si tiene derecho, lo deduce en la misma liquidación: es la inversión del sujeto pasivo. El proveedor no lo cobra en su factura.",
       "criterio": "RA5.c",
       "fuente": "Ley 37/1992, art. 84 (leída parcialmente).",
       "verificacion": "secundaria",
@@ -122,7 +122,7 @@
         "Entrada de un bien procedente de un territorio tercero"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 18 Ley 37/1992.",
+      "explicacion": "Art. 18 de la Ley 37/1992: es importación la entrada en el interior del país de un bien que procede de un territorio tercero (fuera de la UE o de su ámbito fiscal). Comprar a una empresa española o vender a otro Estado miembro no lo es.",
       "criterio": "RA5.c",
       "fuente": "Ley 37/1992 del IVA, art. 18 (texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -140,7 +140,7 @@
         "El valor en aduana menos los derechos"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 83 Ley 37/1992.",
+      "explicacion": "Art. 83 de la Ley 37/1992: la base es el valor en aduana, más los derechos de importación y otros impuestos que se devenguen con ella, más los gastos accesorios hasta el primer destino en el interior. No se resta el arancel: se suma.",
       "criterio": "RA5.c",
       "fuente": "Ley 37/1992 del IVA, art. 83 (texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -176,7 +176,7 @@
         "Está exenta cuando el transporte es por carretera"
       ],
       "respuesta": 2,
-      "explicacion": "Debe analizarse cada caso.",
+      "explicacion": "Que el transporte internacional esté exento depende de la operación: de si está vinculado a una exportación (arts. 21 y 64) o a una importación (art. 22), y de sus requisitos. No está exento siempre ni nunca.",
       "criterio": "RA5.b",
       "fuente": "Ley 37/1992, arts. 21, 22 y 64 (leídos parcialmente).",
       "verificacion": "secundaria",
@@ -194,7 +194,7 @@
         "1.050,00 €"
       ],
       "respuesta": 3,
-      "explicacion": "Cuota = 5.000,00 × 21 % = 1.050,00 €.",
+      "explicacion": "Cuota de IVA = base × tipo = 5.000 × 21 % = 1.050 €. 6.050 € es el total de la factura, no la cuota.",
       "criterio": "RA5.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "5.500,00 €"
       ],
       "respuesta": 0,
-      "explicacion": "Total = 5.000,00 + 1.050,00 = 6.050,00 €.",
+      "explicacion": "Total = base + cuota = 5.000 + 5.000 × 21 % = 5.000 + 1.050 = 6.050 €. 1.050 € es solo la cuota del IVA.",
       "criterio": "RA5.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "3.630,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "Base = 6.050 / 1,21 = 5.000 €.",
+      "explicacion": "Base = total / (1 + tipo) = 6.050 / 1,21 = 5.000 €. Restar el 21 % al total (6.050 × 0,79 = 4.779,50 €) es el error típico: el 21 % se aplica sobre la base, no sobre el total.",
       "criterio": "RA5.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

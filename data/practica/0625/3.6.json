@@ -14,7 +14,7 @@
         "Un vehículo destinado al reparto de los pedidos"
       ],
       "respuesta": 0,
-      "explicacion": "Facilita la manipulación, estiba y control.",
+      "explicacion": "La unidad de carga agrupa varias mercancías en un solo bulto (un palé, una caja grande, un contenedor) que se manipula, estiba y controla de una vez. Una caja con una sola unidad no agrupa nada.",
       "criterio": "RA2.g",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Evita tener que hacer inventarios de las existencias"
       ],
       "respuesta": 1,
-      "explicacion": "Es la base del transporte moderno.",
+      "explicacion": "Mover una unidad de carga en lugar de muchas cajas sueltas reduce el tiempo, el coste y los daños de manipulación, y permite mecanizarla. No elimina el embalaje ni los inventarios.",
       "criterio": "RA2.g",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "800 × 600 mm"
       ],
       "respuesta": 2,
-      "explicacion": "Su altura es de 144 mm.",
+      "explicacion": "El europalé (EUR/EPAL) mide 1.200 × 800 mm en planta. El de 1.200 × 1.000 mm es el palé «americano» o industrial, más habitual en otros mercados.",
       "criterio": "RA2.g",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Una base submúltiplo del palé de 1.200 × 800 mm"
       ],
       "respuesta": 3,
-      "explicacion": "Permite aprovechar el palé al máximo.",
+      "explicacion": "Es un módulo de embalaje: cajas de 600 × 400 mm (y sus submúltiplos) encajan exactamente en el europalé de 1.200 × 800 mm, sin huecos ni vuelos, de modo que se aprovecha toda la superficie.",
       "criterio": "RA2.g",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "8"
       ],
       "respuesta": 0,
-      "explicacion": "1.200 × 800 / (600 × 400) = 4.",
+      "explicacion": "Superficie del palé / superficie de la caja = (1.200 × 800) / (600 × 400) = 960.000 / 240.000 = 4 cajas por capa: dos a lo largo y dos a lo ancho.",
       "criterio": "RA2.g",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Una estantería metálica para el almacenaje de palés"
       ],
       "respuesta": 1,
-      "explicacion": "Los más comunes son de 20 y 40 pies.",
+      "explicacion": "Es una caja metálica de medidas normalizadas (las más comunes, de 20 y 40 pies) que pasa del barco al tren o al camión sin abrirse: transporte intermodal. No es un palé ni una estantería.",
       "criterio": "RA2.g",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Un embalaje de cartón para la venta al detalle"
       ],
       "respuesta": 2,
-      "explicacion": "Se usa en logística de distribución.",
+      "explicacion": "El roll container es una jaula con ruedas y paredes de rejilla que se carga en el almacén y se lleva rodando hasta el punto de venta. Es típico de la distribución a tiendas.",
       "criterio": "RA2.g",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Identificar productos y ubicaciones"
       ],
       "respuesta": 3,
-      "explicacion": "Se leen con lectores láser o cámaras.",
+      "explicacion": "El código de barras identifica cada producto, unidad de carga o ubicación, y con un lector se registran entradas, movimientos y salidas sin teclear, con menos errores. No sirve para calcular impuestos ni para firmar.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Son siempre más caros de imprimir que los lineales"
       ],
       "respuesta": 0,
-      "explicacion": "Útiles para trazabilidad.",
+      "explicacion": "Los códigos 2D (QR, DataMatrix) guardan mucha más información en poco espacio (lote, caducidad, número de serie) y se leen con cámaras, incluso la de un móvil. Por eso son útiles para la trazabilidad.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Un sistema de impresión de etiquetas térmicas"
       ],
       "respuesta": 1,
-      "explicacion": "Permite inventarios muy rápidos.",
+      "explicacion": "La RFID lee por radiofrecuencia etiquetas con un chip, a distancia, sin verlas y varias a la vez. Permite inventariar muy rápido. El código de barras, en cambio, se lee de uno en uno y necesita visión directa.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Una cinta transportadora que clasifica los bultos por destino"
       ],
       "respuesta": 2,
-      "explicacion": "Se integran con el WMS.",
+      "explicacion": "Son lectores portátiles conectados por radio al sistema de gestión del almacén: el operario recibe las tareas en pantalla y confirma cada movimiento escaneando, con el stock actualizado al momento.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -204,7 +204,7 @@
     {
       "id": "0625-3.6-012",
       "tipo": "opcion_unica",
-      "enunciado": "En un almacén, ¿qué gestiona un WMS?",
+      "enunciado": "¿Qué es un WMS en un almacén?",
       "opciones": [
         "Un sistema de gestión del transporte de las rutas",
         "Un sistema de contabilidad general de la empresa",
@@ -212,7 +212,7 @@
         "Un sistema de gestión de almacenes (WMS)"
       ],
       "respuesta": 3,
-      "explicacion": "Controla ubicaciones, stock y tareas.",
+      "explicacion": "El WMS (warehouse management system), o SGA en español, es el programa que gestiona el almacén: ubicaciones, existencias y tareas de recepción, ubicación, picking y expedición. La contabilidad y las nóminas van en otros sistemas.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "No exige ninguna formación previa del operario"
       ],
       "respuesta": 0,
-      "explicacion": "Es típico del picking por voz.",
+      "explicacion": "El operario recibe las órdenes por voz y responde hablando, así que tiene manos y vista libres y no tiene que leer listados, lo que reduce errores. Requiere una formación inicial para trabajar con el sistema.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "Sustituir al seguro de las mercancías almacenadas"
       ],
       "respuesta": 1,
-      "explicacion": "El embalaje condiciona la estiba y el transporte.",
+      "explicacion": "El embalaje protege el producto de golpes, humedad o robo y facilita manipularlo, apilarlo e identificarlo. Su tamaño y resistencia condicionan la estiba y el transporte. No sustituye al seguro.",
       "criterio": "RA2.g",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "Un embalaje sin función protectora para la mercancía"
       ],
       "respuesta": 2,
-      "explicacion": "Contribuye a la sostenibilidad.",
+      "explicacion": "Está diseñado para usarse muchas veces (cajas de plástico, palés, contenedores plegables) y volver al origen tras cada entrega. Requiere organizar su retorno, pero genera menos residuos que el de un solo uso.",
       "criterio": "RA2.g",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "Menos material, más reutilización y reciclaje"
       ],
       "respuesta": 3,
-      "explicacion": "Es un principio de gestión de residuos.",
+      "explicacion": "Reducir el material que se usa, reutilizar los embalajes que lo permiten y reciclar el resto, por ese orden de preferencia. Es una forma de aplicar la jerarquía de residuos al embalaje.",
       "criterio": "RA2.g",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -302,7 +302,7 @@
         "Una estantería para almacenar bobinas de film"
       ],
       "respuesta": 0,
-      "explicacion": "Evita desplazamientos de la carga.",
+      "explicacion": "Es una película de plástico que se enrolla estirada alrededor del palé y fija la carga para que no se desplace ni se caiga durante la manipulación y el transporte. No es un palé ni un código.",
       "criterio": "RA2.g",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",

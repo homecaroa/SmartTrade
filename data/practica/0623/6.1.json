@@ -32,7 +32,7 @@
         "Los ingresos obtenidos por la actividad"
       ],
       "respuesta": 1,
-      "explicacion": "También llamado inmovilizado.",
+      "explicacion": "El activo no corriente lo forman los bienes y derechos que permanecen en la empresa más de un año, como vehículos, maquinaria o naves (inmovilizado). Los que se venden en pocos meses son activo corriente y las deudas, pasivo.",
       "criterio": "RA6.a",
       "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -86,7 +86,7 @@
         "Los derechos de cobro frente a clientes"
       ],
       "respuesta": 0,
-      "explicacion": "Por ejemplo, un préstamo a largo plazo.",
+      "explicacion": "El pasivo no corriente son las deudas que vencen en más de un año, como un préstamo a largo plazo o un leasing. El capital de los socios es patrimonio neto, no pasivo.",
       "criterio": "RA6.a",
       "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -104,7 +104,7 @@
         "Las existencias que se mantienen en el almacén"
       ],
       "respuesta": 1,
-      "explicacion": "Debe cubrirse con el activo corriente.",
+      "explicacion": "El pasivo corriente son las deudas que vencen en un año o menos: proveedores, préstamos a corto, Hacienda. Se pagan con el activo corriente, por eso se comparan en el fondo de maniobra.",
       "criterio": "RA6.a",
       "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -140,7 +140,7 @@
         "Un desembolso para adquirir un activo duradero"
       ],
       "respuesta": 3,
-      "explicacion": "No se imputa a pérdidas y ganancias de golpe.",
+      "explicacion": "Una inversión es un desembolso para adquirir un activo que se usará varios años (un camión, una nave). No va a pérdidas y ganancias de golpe: se reparte como gasto a lo largo de su vida mediante la amortización.",
       "criterio": "RA6.b",
       "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "El gasto es la salida de dinero y el pago es el consumo"
       ],
       "respuesta": 1,
-      "explicacion": "Principio del devengo.",
+      "explicacion": "El gasto es el consumo de un bien o servicio (se registra cuando se produce, por devengo) y el pago es la salida de dinero. Pueden no coincidir: un servicio de diciembre pagado en enero es gasto de diciembre.",
       "criterio": "RA6.b",
       "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "El ingreso es la entrada de dinero y el cobro es la venta"
       ],
       "respuesta": 2,
-      "explicacion": "Pueden producirse en momentos distintos.",
+      "explicacion": "El ingreso es la venta o el servicio prestado (se registra cuando se produce) y el cobro es la entrada de dinero. Una venta a 60 días es ingreso hoy y cobro dentro de dos meses.",
       "criterio": "RA6.b",
       "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "180.000,00 €"
       ],
       "respuesta": 0,
-      "explicacion": "PC = 250.000 − 100.000 − 80.000 = 70.000,00 €.",
+      "explicacion": "Activo = patrimonio neto + pasivo no corriente + pasivo corriente, así que PC = 250.000 − 100.000 − 80.000 = 70.000 €. 150.000 € sería el pasivo total (no corriente + corriente).",
       "criterio": "RA6.a",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "70.000,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "160.000 + 90.000 = 250.000 €.",
+      "explicacion": "Activo total = no corriente + corriente = 160.000 + 90.000 = 250.000 €. Cada opción incorrecta toma solo una de las partes o su diferencia.",
       "criterio": "RA6.a",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

@@ -14,7 +14,7 @@
         "Un inventario realizado sin diferencias de stock"
       ],
       "respuesta": 1,
-      "explicacion": "Debe registrarse y resolverse.",
+      "explicacion": "Una incidencia es cualquier anomalía en la mercancía o en el pedido: faltas, daños, errores de referencia, retrasos. Hay que registrarla, comunicarla y resolverla, y analizarla para que no se repita.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Excesos de mercancía y cambios de precio"
       ],
       "respuesta": 2,
-      "explicacion": "Se anotan en el albarán y se comunican.",
+      "explicacion": "En recepción lo habitual es que falte o sobre mercancía, que llegue dañada o que la referencia no sea la pedida. Se anota en el albarán y se comunica al proveedor y al transportista. Los cobros no son incidencias de recepción.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Errores de preparación, faltas, daños y retrasos"
       ],
       "respuesta": 3,
-      "explicacion": "Impactan en el nivel de servicio.",
+      "explicacion": "En expedición son frecuentes los errores de preparación (referencia o cantidad equivocada), las faltas, los daños por mal embalaje y los retrasos. Todas afectan al nivel de servicio, incluidos los retrasos.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Fecha y tipo, sin referencia del artículo"
       ],
       "respuesta": 0,
-      "explicacion": "Permite analizar y mejorar.",
+      "explicacion": "Para poder analizarla hay que registrar cuándo ocurrió, de qué tipo es, qué referencia y cantidad afecta y cuál fue la causa. Sin la causa no se puede corregir; sin la fecha y la referencia no se puede rastrear.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Recepción, compra, fabricación y entrega"
       ],
       "respuesta": 2,
-      "explicacion": "El tiempo total es el plazo de entrega.",
+      "explicacion": "El pedido se recibe, se comprueba el stock, se prepara, se entrega y se factura. La suma de esos tiempos es el plazo de entrega. Fabricar o comprar no forman parte del ciclo de un pedido servido desde stock.",
       "criterio": "RA4.f",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "El tiempo entre recibir el pedido y entregarlo"
       ],
       "respuesta": 3,
-      "explicacion": "Es un indicador clave de servicio.",
+      "explicacion": "El lead time es el tiempo desde que se recibe el pedido hasta que se entrega al cliente. Es un indicador clave del servicio. Lo que se tarda en cobrar o en hacer inventario son otros indicadores.",
       "criterio": "RA4.f",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Es el contrato marco de suministro firmado con el cliente"
       ],
       "respuesta": 0,
-      "explicacion": "Se firma en la recepción.",
+      "explicacion": "El albarán acompaña a la mercancía, detalla lo que se entrega y, firmado por el cliente, acredita la entrega. No es la factura (que reclama el pago) ni el pedido (que lo emite el cliente).",
       "criterio": "RA4.f",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "El tiempo medio de preparación de cada pedido"
       ],
       "respuesta": 1,
-      "explicacion": "OTIF = on time in full.",
+      "explicacion": "Es el porcentaje de pedidos entregados completos y dentro del plazo, por ejemplo el OTIF (on time, in full). El número total de pedidos o su coste medio miden otras cosas.",
       "criterio": "RA4.f",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Cobrarlos igualmente sin servir la mercancía"
       ],
       "respuesta": 2,
-      "explicacion": "Debe informarse al cliente.",
+      "explicacion": "Se sirve lo disponible y el resto queda pendiente, o se espera a tenerlo todo, según lo acordado con el cliente, a quien hay que informar. Anular sin consultar o cobrar sin servir perjudica la relación.",
       "criterio": "RA4.f",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "El código de barras que identifica el producto"
       ],
       "respuesta": 3,
-      "explicacion": "Se asocia al artículo en la base de datos.",
+      "explicacion": "El EAN es el código de barras normalizado que identifica cada artículo. En el sistema se asocia a su ficha (descripción, precio, ubicación), de modo que al escanearlo se sabe qué producto es.",
       "criterio": "RA4.g",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "EAN, ubicación y stock de cada cliente"
       ],
       "respuesta": 0,
-      "explicacion": "Es la base del sistema de gestión.",
+      "explicacion": "El maestro de artículos guarda los datos fijos de cada producto: código, descripción, EAN, proveedor, unidad de medida y ubicación. Es la base de todo el sistema; las ventas y el stock por cliente van en otros registros.",
       "criterio": "RA4.g",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "370 min"
       ],
       "respuesta": 1,
-      "explicacion": "95 + 60 + 30 = 185 min.",
+      "explicacion": "Tiempo interno = validación + preparación + expedición = 95 + 60 + 30 = 185 min. 155 min olvida la expedición.",
       "criterio": "RA4.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "100,00 %"
       ],
       "respuesta": 2,
-      "explicacion": "940 / 1.000 = 94 %.",
+      "explicacion": "OTIF = pedidos completos y a tiempo / pedidos totales × 100 = 940 / 1.000 × 100 = 94 %. El 6 % son los pedidos que fallaron.",
       "criterio": "RA4.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

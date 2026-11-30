@@ -14,7 +14,7 @@
         "Ordenar los artículos por el proveedor que los suministra"
       ],
       "respuesta": 0,
-      "explicacion": "Se basa en el principio de Pareto.",
+      "explicacion": "Ordena los artículos según su valor de consumo anual (unidades × precio) y los agrupa en A, B y C. Se basa en el principio de Pareto: pocos artículos concentran la mayor parte del valor.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Los artículos que no han tenido rotación en el año"
       ],
       "respuesta": 2,
-      "explicacion": "Requieren control estricto.",
+      "explicacion": "La zona A la forman pocos artículos (en torno al 20 %) que suman la mayor parte del valor de consumo (en torno al 80 %). Por eso requieren el control más estricto.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Muchos artículos con una pequeña parte del valor"
       ],
       "respuesta": 3,
-      "explicacion": "Se controlan de forma sencilla.",
+      "explicacion": "La zona C reúne muchos artículos que, juntos, suponen una parte pequeña del valor. Se controlan con métodos sencillos, porque su impacto económico es bajo.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Pedidos aleatorios sin previsión de la demanda"
       ],
       "respuesta": 0,
-      "explicacion": "Son los de mayor impacto económico.",
+      "explicacion": "Los artículos A concentran casi todo el valor: un error en ellos cuesta mucho. Se controlan con inventarios frecuentes, previsión detallada y seguimiento cercano. El control anual y sencillo es para los C.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Sin ningún criterio, en cualquier hueco disponible"
       ],
       "respuesta": 1,
-      "explicacion": "Reduce recorridos de picking.",
+      "explicacion": "Las referencias que más se mueven se colocan cerca de los muelles y a una altura cómoda (entre la cintura y los hombros), para que el picking recorra menos y sea más rápido. Alejarlas o subirlas multiplica los recorridos.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Un inventario sin control de las existencias"
       ],
       "respuesta": 2,
-      "explicacion": "Se complementa con recuentos físicos.",
+      "explicacion": "En el inventario permanente cada entrada y salida se registra al momento, así que el sistema da siempre el stock actualizado. Aun así se hacen recuentos físicos para detectar diferencias.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Recontar por partes sin parar la actividad"
       ],
       "respuesta": 3,
-      "explicacion": "Detecta y corrige diferencias de forma continua.",
+      "explicacion": "Se recuenta el almacén por partes (por zonas o referencias) a lo largo del año, sin parar la actividad. Así se detectan y corrigen las diferencias de forma continua, en lugar de cerrar una vez al año.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Duplicar el stock para cubrir las diferencias"
       ],
       "respuesta": 0,
-      "explicacion": "Pueden deberse a errores, mermas o robos.",
+      "explicacion": "Se investiga la causa (error de registro, merma, robo, ubicación equivocada) y se regulariza el stock teórico para que coincida con el físico. Ocultarlas o ignorarlas falsea los indicadores y los pedidos.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Los costes de transporte hasta el almacén"
       ],
       "respuesta": 1,
-      "explicacion": "Se registran como pérdidas de existencias.",
+      "explicacion": "Las mermas son pérdidas de existencias por manipulación, evaporación, deterioro o robo. Se registran como pérdida de existencias. Los descuentos y las devoluciones de clientes son operaciones comerciales.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "75.000,00 €"
       ],
       "respuesta": 2,
-      "explicacion": "Total = 100.000 €.",
+      "explicacion": "Valor total = 50.000 + 25.000 + 10.000 + 6.000 + 4.000 + 3.000 + 1.500 + 500 = 100.000 €. Es la base para calcular el porcentaje de cada artículo en el ABC.",
       "criterio": "RA4.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "50,00 %"
       ],
       "respuesta": 3,
-      "explicacion": "P1 = 50.000 / 100.000 × 100 = 50,00 %.",
+      "explicacion": "Porcentaje de P1 = 50.000 / 100.000 × 100 = 50 %. Un solo artículo concentra la mitad del valor: claramente es de la zona A.",
       "criterio": "RA4.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "25,00 %"
       ],
       "respuesta": 0,
-      "explicacion": "(50.000 + 25.000) / 100.000 × 100 = 75,00 %.",
+      "explicacion": "Acumulado = (50.000 + 25.000) / 100.000 × 100 = 75 %. Dos de ocho artículos (25 %) suman el 75 % del valor: es el patrón de Pareto en que se basa la clasificación ABC.",
       "criterio": "RA4.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

@@ -32,7 +32,7 @@
         "Vender solo productos de lujo con alto margen comercial"
       ],
       "respuesta": 1,
-      "explicacion": "Se resumen en servicio al cliente al mínimo coste.",
+      "explicacion": "La logística busca poner el producto correcto, en la cantidad, el lugar y el momento adecuados, con el menor coste posible para el nivel de servicio pactado. Acumular stock sin medida o recortar siempre el servicio no son objetivos.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Los almacenes de producto terminado de la red"
       ],
       "respuesta": 2,
-      "explicacion": "Incluye flujos físicos, de información y financieros.",
+      "explicacion": "La cadena de suministro es el conjunto de empresas y procesos que llevan el producto desde las materias primas hasta el cliente final: proveedores, fabricantes, almacenes, transportistas y distribuidores, con flujos físicos, de información y financieros.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Compras, recepción y almacenamiento de materias primas"
       ],
       "respuesta": 3,
-      "explicacion": "Es la entrada de materiales a la empresa.",
+      "explicacion": "La logística de aprovisionamiento gestiona la entrada de materiales: compras, recepción y almacenamiento de materias primas y componentes. La distribución se ocupa de la salida del producto terminado y la inversa, de las devoluciones.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "La contabilidad de los costes de producción y venta"
       ],
       "respuesta": 0,
-      "explicacion": "Es la salida de productos de la empresa.",
+      "explicacion": "La logística de distribución se ocupa de la salida del producto terminado: almacenarlo, preparar los pedidos y transportarlos al cliente. Comprar materias primas es aprovisionamiento y fabricar, producción.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "La logística de aprovisionamiento de materias primas"
       ],
       "respuesta": 1,
-      "explicacion": "Se estudia en la unidad 6.",
+      "explicacion": "La logística inversa gestiona el flujo de vuelta: devoluciones, envases, productos para reparar o reciclar, desde el cliente hacia el origen. No tiene que ver con el sentido de un transporte marítimo.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Gestión del cobro de las facturas del cliente"
       ],
       "respuesta": 0,
-      "explicacion": "Diferencian al operador logístico.",
+      "explicacion": "Son tareas que añaden valor más allá de guardar: etiquetado, montaje de kits (kitting), embalaje, personalización o co-packing. Recibir y custodiar es el servicio básico de cualquier almacén.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Fija los precios de venta según las existencias"
       ],
       "respuesta": 1,
-      "explicacion": "Evita roturas de stock y excesos.",
+      "explicacion": "La producción y la demanda no van al mismo ritmo: el almacén absorbe la diferencia, acumulando cuando se fabrica más de lo que se vende y suministrando cuando la demanda sube. Así evita roturas de stock y paradas.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Aprovisionamiento, almacenamiento, picking y entrega"
       ],
       "respuesta": 3,
-      "explicacion": "Es el núcleo del negocio mayorista y minorista.",
+      "explicacion": "Un distribuidor compra, almacena, prepara pedidos (picking) y entrega, pero no fabrica ni investiga. Las opciones con «fabricación» o «I+D» describen a una empresa industrial.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "Ninguna, porque la logística no puede externalizarse"
       ],
       "respuesta": 0,
-      "explicacion": "Se denomina outsourcing logístico (3PL).",
+      "explicacion": "Puede hacerlo cualquier empresa que contrate el servicio a un operador logístico (outsourcing o 3PL), grande o pequeña, industrial o comercial. Que la logística se pueda externalizar es justo lo que hace posible ese sector.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "Tecnología propia y plantilla más estable"
       ],
       "respuesta": 1,
-      "explicacion": "A cambio, se pierde parte del control directo.",
+      "explicacion": "Se gana flexibilidad, se evita invertir en instalaciones y equipos y se accede a la tecnología del operador. A cambio se pierde parte del control directo y se depende del proveedor.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "El coste de alquiler de las instalaciones logísticas"
       ],
       "respuesta": 2,
-      "explicacion": "Se mide con indicadores como OTIF.",
+      "explicacion": "El nivel de servicio mide cuántos pedidos llegan completos y en el plazo pactado, por ejemplo con el indicador OTIF (on time, in full). El tamaño o el coste del almacén no miden el servicio.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "A más servicio, más coste; hay que buscar el equilibrio"
       ],
       "respuesta": 3,
-      "explicacion": "El nivel óptimo depende de la estrategia y del cliente.",
+      "explicacion": "Subir el nivel de servicio (más stock, entregas más rápidas) cuesta más. Por eso se busca el equilibrio que encaje con la estrategia y el cliente, no el máximo servicio a cualquier precio.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",

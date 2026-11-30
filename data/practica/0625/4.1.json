@@ -14,7 +14,7 @@
         "El transporte de la mercancía hasta el cliente"
       ],
       "respuesta": 0,
-      "explicacion": "Incluye costes fijos y variables.",
+      "explicacion": "Es todo lo que cuesta tener la mercancía guardada: espacio, personal, equipos, energía, seguros y el capital inmovilizado. Unos costes son fijos y otros variables. El alquiler es solo una parte, y el precio de compra no es coste de almacenar.",
       "criterio": "RA3.a",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Alquiler, energía, equipos y beneficio esperado"
       ],
       "respuesta": 1,
-      "explicacion": "El presupuesto estima los costes del periodo.",
+      "explicacion": "El presupuesto del almacén recoge sus costes de funcionamiento: alquiler o amortización de la nave, personal, energía, seguros, equipos y mantenimiento. Las compras de mercancía, las ventas o el beneficio no son costes del almacén.",
       "criterio": "RA3.a",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "El material de embalaje que se consume por pedido"
       ],
       "respuesta": 3,
-      "explicacion": "Varía con el nivel de actividad.",
+      "explicacion": "El material de embalaje se gasta en cada pedido, así que crece con la actividad: es variable. El alquiler, la amortización de las estanterías y el seguro del edificio se pagan igual se mueva mucho o poco: son fijos.",
       "criterio": "RA3.b",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "El coste administrativo de cada pedido de reposición"
       ],
       "respuesta": 0,
-      "explicacion": "Suele expresarse como porcentaje anual del valor del stock.",
+      "explicacion": "Es lo que cuesta tener el stock parado: el dinero inmovilizado (financiación), los seguros, la obsolescencia, las mermas y el espacio. Se suele expresar como un porcentaje anual del valor medio del stock.",
       "criterio": "RA3.b",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "El coste del personal fijo del departamento de compras"
       ],
       "respuesta": 1,
-      "explicacion": "Es independiente del tamaño del pedido.",
+      "explicacion": "Es lo que cuesta cada pedido de reposición: gestionarlo, emitirlo, recibirlo y controlarlo. Se paga por pedido, sea grande o pequeño; por eso pedir más veces sube este coste, aunque baje el de posesión.",
       "criterio": "RA3.b",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "El coste de embalar los pedidos antes de expedirlos"
       ],
       "respuesta": 2,
-      "explicacion": "Se compara con el coste de mantener más stock.",
+      "explicacion": "Es lo que se pierde por no tener producto cuando se necesita: ventas perdidas, penalizaciones, pedidos urgentes, clientes descontentos. Se compara con el coste de mantener más stock de seguridad.",
       "criterio": "RA3.b",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Los que se asignan a una actividad concreta"
       ],
       "respuesta": 3,
-      "explicacion": "Los indirectos se reparten con criterios.",
+      "explicacion": "Los costes directos se asignan sin reparto a una actividad concreta, por ejemplo, el embalaje a la expedición. Los que hay que repartir con un criterio entre varias actividades son los indirectos.",
       "criterio": "RA3.d",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Los que son extraordinarios y no se repiten cada año"
       ],
       "respuesta": 0,
-      "explicacion": "Ejemplo: alquiler repartido por superficie.",
+      "explicacion": "Los indirectos afectan a varias actividades a la vez y se reparten con un criterio. Por ejemplo, el alquiler se reparte entre recepción, almacenaje y picking según la superficie que ocupa cada una.",
       "criterio": "RA3.d",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "El coste de energía dividido entre los kilovatios"
       ],
       "respuesta": 1,
-      "explicacion": "Sirve para medir productividad.",
+      "explicacion": "Coste por hora = coste de personal / horas trabajadas. Sirve para valorar cuánto cuesta cada tarea según las horas que consume y para comparar productividades. Dividir el coste total entre unidades da el coste por unidad, que es otro indicador.",
       "criterio": "RA3.c",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "El precio de venta que se cobra al cliente final"
       ],
       "respuesta": 2,
-      "explicacion": "Permite fijar tarifas y comparar.",
+      "explicacion": "Es el coste medio de una operación concreta (recibir un palé, preparar un pedido, ubicar una carga): el coste de esa actividad entre el número de operaciones. Sirve para fijar tarifas y comparar con el mercado.",
       "criterio": "RA3.c",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Lo aumenta por recursos o transporte extra"
       ],
       "respuesta": 3,
-      "explicacion": "Se repercute a veces con un recargo.",
+      "explicacion": "Un pedido urgente rompe la planificación: obliga a horas extra, a interrumpir otras tareas o a usar un transporte exprés, y eso cuesta más. Por eso suele llevar un recargo. No afecta al IVA.",
       "criterio": "RA3.d",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "El coste que supone elaborar el presupuesto del almacén"
       ],
       "respuesta": 0,
-      "explicacion": "Se analiza para detectar causas y corregir.",
+      "explicacion": "Es la diferencia entre lo que se ha gastado de verdad y lo que se había presupuestado. Se analiza partida por partida para encontrar la causa y corregirla. Comparar dos años o dos clientes es otro análisis.",
       "criterio": "RA3.e",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "1,03 €"
       ],
       "respuesta": 2,
-      "explicacion": "Coste unitario = 61.800 / 50.000 = 1,24 €.",
+      "explicacion": "Coste medio = coste total / unidades = 61.800 / 50.000 = 1,236 ≈ 1,24 € por unidad. 0,81 € sale al dividir al revés (50.000 / 61.800).",
       "criterio": "RA3.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "8,00 €"
       ],
       "respuesta": 3,
-      "explicacion": "12.000 / 1.500 = 8,00 € por m² y año.",
+      "explicacion": "Coste por m² = alquiler / superficie = 12.000 / 1.500 = 8 € por m² y año. 0,12 € sale al dividir al revés y 18.000.000 €, al multiplicar.",
       "criterio": "RA3.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -320,7 +320,7 @@
         "200,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "3,20 × 1,25 = 4,00 € por pedido; × 40 = 160,00 €.",
+      "explicacion": "Pedido urgente = 3,20 × 1,25 = 4,00 € (el recargo del 25 % se suma al precio base); 40 pedidos × 4,00 € = 160 €. 128 € sería el precio sin recargo y 4 €, el de un solo pedido.",
       "criterio": "RA3.d",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -338,7 +338,7 @@
         "2,40 €"
       ],
       "respuesta": 2,
-      "explicacion": "(1,80 + 0,60) × 250 = 600,00 €.",
+      "explicacion": "Coste por palé = 1,80 + 0,60 = 2,40 €; para 250 palés, 2,40 × 250 = 600 €. 450 € solo cuenta la mano de obra y 150 €, solo el film.",
       "criterio": "RA3.d",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -356,7 +356,7 @@
         "15,00 €/h"
       ],
       "respuesta": 3,
-      "explicacion": "Horas = 12 × 1.760 = 21.120; 316.800 / 21.120 = 15,00 €/h.",
+      "explicacion": "Horas totales = 12 × 1.760 = 21.120 h; coste por hora = 316.800 / 21.120 = 15 €/h. 180 €/h sale si se divide entre las horas de un solo operario.",
       "criterio": "RA3.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -392,7 +392,7 @@
         "36.000 €"
       ],
       "respuesta": 1,
-      "explicacion": "12.000 + 0,40 × 30.000 = 12.000 + 12.000 = 24.000 €.",
+      "explicacion": "Coste total = fijo + variable × unidades = 12.000 + 0,40 × 30.000 = 12.000 + 12.000 = 24.000 €. Olvidar el fijo (12.000 €) o la multiplicación (12.400 €) son los errores típicos.",
       "criterio": "RA3.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

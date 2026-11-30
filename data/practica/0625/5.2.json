@@ -14,7 +14,7 @@
         "El stock que está en camino desde el proveedor"
       ],
       "respuesta": 1,
-      "explicacion": "Se calcula según variabilidad de demanda y plazo.",
+      "explicacion": "Es el nivel por debajo del cual no conviene que baje el stock, porque cubre los imprevistos. Se calcula según la variabilidad de la demanda y del plazo de reposición. El nivel más alto es el stock máximo.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "El stock con el que se inicia el ejercicio"
       ],
       "respuesta": 2,
-      "explicacion": "Stock máximo = stock de seguridad + lote de pedido.",
+      "explicacion": "El stock máximo es el nivel al que se llega justo después de recibir un pedido: stock de seguridad + lote de pedido. No es el de seguridad ni el medio.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "El nivel promedio de existencias en un periodo"
       ],
       "respuesta": 3,
-      "explicacion": "Con consumo uniforme: (máximo + mínimo) / 2.",
+      "explicacion": "Es el nivel promedio de existencias en el periodo. Con un consumo uniforme se calcula como (stock máximo + stock mínimo) / 2. Se usa para calcular la rotación y el coste de posesión.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "El nivel del stock que ha quedado obsoleto"
       ],
       "respuesta": 0,
-      "explicacion": "Punto de pedido = consumo en el plazo + stock de seguridad.",
+      "explicacion": "Es el nivel de existencias en el que hay que lanzar el pedido para que llegue antes de agotarse el stock de seguridad: consumo durante el plazo de reposición + stock de seguridad. No es un día fijo de la semana.",
       "criterio": "RA4.c",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "El modelo PERT de planificación de proyectos"
       ],
       "respuesta": 1,
-      "explicacion": "Minimiza coste de pedido + coste de posesión.",
+      "explicacion": "El modelo de Wilson (EOQ) calcula el lote que minimiza la suma del coste de pedir y el coste de mantener el stock: Q = √(2 × D × Cp / Cm). El ABC clasifica, el FIFO valora y el PERT planifica proyectos.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Aumenta, porque interesa pedir lotes mayores"
       ],
       "respuesta": 3,
-      "explicacion": "A mayor coste de pedido, interesa pedir lotes mayores.",
+      "explicacion": "En Q = √(2 × D × Cp / Cm), el coste de pedido (Cp) está en el numerador: si sube, el lote óptimo aumenta, porque conviene pedir menos veces cantidades mayores.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Se duplica, porque se almacena el doble de unidades"
       ],
       "respuesta": 0,
-      "explicacion": "A mayor coste de posesión, interesa pedir menos cantidad.",
+      "explicacion": "En Q = √(2 × D × Cp / Cm), el coste de mantener (Cm) está en el denominador: si sube, el lote óptimo baja, porque sale caro tener mucho stock y conviene pedir menos cantidad cada vez.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "240"
       ],
       "respuesta": 1,
-      "explicacion": "Q = √(2 × 12.000 × 50 / 2,40) = 707,1 ≈ 707 uds.",
+      "explicacion": "Q = √(2 × D × Cp / Cm) = √(2 × 12.000 × 50 / 2,40) = √500.000 ≈ 707 uds. 354 sale si se olvida el 2 dentro de la raíz (√125.000) y 1.414, si se duplica el resultado.",
       "criterio": "RA4.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "1,7"
       ],
       "respuesta": 2,
-      "explicacion": "Pedidos = 12.000 / 707 = 17,0.",
+      "explicacion": "Número de pedidos = demanda anual / lote = 12.000 / 707 ≈ 17 pedidos al año. 0,06 sale al dividir al revés (707 / 12.000).",
       "criterio": "RA4.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "90 uds"
       ],
       "respuesta": 3,
-      "explicacion": "SS = (55 − 40) × 6 = 90 uds.",
+      "explicacion": "Stock de seguridad = (consumo máximo − consumo medio) × plazo = (55 − 40) × 6 = 90 uds. 240 es el consumo medio durante el plazo y 330, el punto de pedido.",
       "criterio": "RA4.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "240 uds"
       ],
       "respuesta": 0,
-      "explicacion": "Punto de pedido = 40 × 6 + 90 = 330 uds.",
+      "explicacion": "Punto de pedido = consumo medio × plazo + stock de seguridad = 40 × 6 + (55 − 40) × 6 = 240 + 90 = 330 uds. 420 sale al sumar el consumo máximo durante el plazo (330) más el SS, que lo cuenta dos veces.",
       "criterio": "RA4.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "1.000 uds"
       ],
       "respuesta": 1,
-      "explicacion": "Stock máximo = 90 + 500 = 590 uds.",
+      "explicacion": "Stock máximo = stock de seguridad + lote de pedido = 90 + 500 = 590 uds. 410 sale al restar en vez de sumar.",
       "criterio": "RA4.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "500 uds"
       ],
       "respuesta": 2,
-      "explicacion": "Stock medio = (590 + 90) / 2 = 340 uds.",
+      "explicacion": "Con consumo uniforme, stock medio = (máximo + mínimo) / 2 = (590 + 90) / 2 = 340 uds. Equivale a SS + lote / 2 = 90 + 250.",
       "criterio": "RA4.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

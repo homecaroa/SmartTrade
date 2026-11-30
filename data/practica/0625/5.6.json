@@ -14,7 +14,7 @@
         "Un tipo de embalaje reutilizable para la mercancía"
       ],
       "respuesta": 2,
-      "explicacion": "Unifica la información de todas las áreas.",
+      "explicacion": "El ERP es un software de gestión que integra en una sola base de datos las áreas de la empresa: compras, ventas, almacén, contabilidad, producción. Así la información se introduce una vez y la ven todos los departamentos.",
       "criterio": "RA4.h",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Controla ubicaciones, stock y tareas del almacén"
       ],
       "respuesta": 3,
-      "explicacion": "Se integra con el ERP.",
+      "explicacion": "El WMS controla las ubicaciones, el stock y las tareas del almacén: recepción, ubicación, picking y expedición. Se integra con el ERP. Las rutas las planifica el TMS y la contabilidad, el ERP.",
       "criterio": "RA4.h",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Gestiona los recursos humanos de la plantilla"
       ],
       "respuesta": 0,
-      "explicacion": "Planifica rutas y costes.",
+      "explicacion": "El TMS (transport management system) gestiona y planifica el transporte: rutas, cargas, flota, transportistas y costes. Las ubicaciones del almacén son cosa del WMS.",
       "criterio": "RA4.h",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Un sistema de gestión del transporte por carretera"
       ],
       "respuesta": 1,
-      "explicacion": "Gestiona recepciones, ubicaciones y picking.",
+      "explicacion": "SGA (sistema de gestión de almacenes) es el nombre en español del WMS: gestiona recepciones, ubicaciones, existencias, picking y expediciones. No gestiona ventas, nóminas ni transporte.",
       "criterio": "RA4.h",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Una aplicación de recursos humanos para los turnos"
       ],
       "respuesta": 2,
-      "explicacion": "Evita esperas y congestión.",
+      "explicacion": "Un gestor de muelles (YMS/DMS) asigna citas y muelles a los camiones que llegan y salen. Evita colas, esperas y congestión en el patio. No tiene que ver con la contabilidad ni con las ventas.",
       "criterio": "RA4.h",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Calcular necesidades y generar pedidos"
       ],
       "respuesta": 3,
-      "explicacion": "Se apoya en previsión y puntos de pedido.",
+      "explicacion": "A partir de la previsión de demanda, el stock y los puntos de pedido, calcula qué hay que comprar y cuándo, y genera los pedidos a los proveedores. No fabrica ni vende.",
       "criterio": "RA4.h",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Menos control sobre las existencias disponibles"
       ],
       "respuesta": 0,
-      "explicacion": "Facilita la toma de decisiones.",
+      "explicacion": "Da el stock en tiempo real, permite seguir cada lote (trazabilidad) y avisa cuando una referencia llega al punto de pedido o se acerca su caducidad. Reduce el trabajo manual y los errores.",
       "criterio": "RA4.h",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Nombre comercial y teléfono únicamente"
       ],
       "respuesta": 1,
-      "explicacion": "Es el fichero maestro de proveedores.",
+      "explicacion": "El maestro de proveedores guarda sus datos fiscales y de contacto, las condiciones de pago y los plazos de entrega, que se usan al pedir y al pagar. Los precios de venta y los clientes van en otros ficheros.",
       "criterio": "RA4.g",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Se duplica en el sistema con un nuevo código"
       ],
       "respuesta": 2,
-      "explicacion": "Evita perder trazabilidad.",
+      "explicacion": "El artículo se marca como inactivo para que no se pueda comprar ni vender, pero se conserva su historial de movimientos. Borrarlo eliminaría la trazabilidad y descuadraría los datos pasados.",
       "criterio": "RA4.g",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Se comparte la información sin duplicidades"
       ],
       "respuesta": 3,
-      "explicacion": "Es la idea del ERP.",
+      "explicacion": "Con un único programa, cada dato se introduce una vez y lo comparten compras, almacén y ventas, sin duplicidades ni versiones distintas. Es la idea de un ERP.",
       "criterio": "RA4.h",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Sellos manuales con el nombre del producto"
       ],
       "respuesta": 0,
-      "explicacion": "Se generan desde el programa.",
+      "explicacion": "Las etiquetas de ubicación y de producto se imprimen con impresoras de etiquetas (normalmente térmicas) que generan los códigos de barras desde el programa de gestión. Así el lector las identifica sin teclear.",
       "criterio": "RA4.h",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",

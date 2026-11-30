@@ -14,7 +14,7 @@
         "Un plan de personal con las contrataciones previstas"
       ],
       "respuesta": 1,
-      "explicacion": "Incluye desembolso inicial, flujos y plazos.",
+      "explicacion": "El plan de inversión estudia qué recursos hacen falta, cuánto cuestan, cómo se financian (propios o ajenos) y qué flujos generarán y cuándo. Con él se decide si la inversión es viable y rentable.",
       "criterio": "RA4.c",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Flujos y duración, sin el desembolso"
       ],
       "respuesta": 2,
-      "explicacion": "Son la base de VAN y TIR.",
+      "explicacion": "Una inversión se define por el desembolso inicial, los flujos de caja que genera, su duración, la tasa de descuento con que se valoran esos flujos y el valor residual al final. Son los datos para calcular el VAN y la TIR.",
       "criterio": "RA4.c",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Recursos de los socios o generados por la empresa"
       ],
       "respuesta": 3,
-      "explicacion": "No genera obligación de devolución.",
+      "explicacion": "La financiación propia procede de los socios (capital) o la genera la empresa (reservas, amortizaciones). No hay que devolverla en un plazo ni paga intereses, aunque los socios esperen una rentabilidad.",
       "criterio": "RA4.c",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Los beneficios que se retienen en la empresa"
       ],
       "respuesta": 0,
-      "explicacion": "Aumenta el endeudamiento.",
+      "explicacion": "La financiación ajena procede de terceros (bancos, proveedores, leasing) y hay que devolverla, normalmente con intereses. Aumenta el endeudamiento de la empresa.",
       "criterio": "RA4.c",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Pagar el impuesto que grava la inversión"
       ],
       "respuesta": 1,
-      "explicacion": "Se mide con el plazo de recuperación (payback).",
+      "explicacion": "Es recuperar el desembolso en poco tiempo gracias a los flujos que genera la inversión. Se mide con el plazo de recuperación (payback). Vender el activo o amortizarlo contablemente son otra cosa.",
       "criterio": "RA4.c",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "El plazo de entrega que fija el proveedor"
       ],
       "respuesta": 2,
-      "explicacion": "No considera el valor del dinero en el tiempo si es simple.",
+      "explicacion": "El payback es el tiempo que tardan los flujos de caja en igualar el desembolso inicial. En su versión simple no actualiza los flujos, así que no considera el valor del dinero en el tiempo.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "No considera el valor del dinero en el tiempo"
       ],
       "respuesta": 3,
-      "explicacion": "Por eso se complementa con VAN y TIR.",
+      "explicacion": "Suma los flujos como si un euro futuro valiera lo mismo que uno de hoy y no tiene en cuenta lo que se cobra después de recuperar la inversión. Por eso se complementa con el VAN y la TIR.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "La amortización anual del bien de inversión"
       ],
       "respuesta": 0,
-      "explicacion": "Es la base de la valoración.",
+      "explicacion": "Es la diferencia entre los cobros y los pagos que genera el proyecto en cada periodo. Es la base para calcular el VAN y la TIR. No coincide con el beneficio contable, que incluye gastos sin salida de dinero como la amortización.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Rechazar ambas inversiones por falta de datos"
       ],
       "respuesta": 1,
-      "explicacion": "El criterio único puede inducir a error.",
+      "explicacion": "Recuperar antes es una ventaja de liquidez, pero no dice cuál crea más valor: una inversión puede recuperarse antes y generar menos después. Hay que completar el análisis con el VAN o la TIR y con el riesgo.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "20.250,00 €"
       ],
       "respuesta": 3,
-      "explicacion": "Media = 81.000 / 4 = 20.250,00 €.",
+      "explicacion": "Flujo medio = suma de flujos / años = (15.000 + 20.000 + 22.000 + 24.000) / 4 = 81.000 / 4 = 20.250 €. 81.000 € es la suma total, sin dividir.",
       "criterio": "RA4.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "150,00 %"
       ],
       "respuesta": 0,
-      "explicacion": "12.000 / 80.000 × 100 = 15 %.",
+      "explicacion": "Rentabilidad media = beneficio medio / desembolso × 100 = 12.000 / 80.000 × 100 = 15 %. 6,67 % sale al dividir al revés (80.000 / 12.000 = 6,67).",
       "criterio": "RA4.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "40.000,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "Ajena = 90.000 × 60 % = 54.000 €.",
+      "explicacion": "Si el 40 % es propio, el 60 % es ajeno: 90.000 × 60 % = 54.000 €. 36.000 € es la parte propia.",
       "criterio": "RA4.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -302,7 +302,7 @@
         "6 años"
       ],
       "respuesta": 1,
-      "explicacion": "75.000 / 15.000 = 5 años.",
+      "explicacion": "Plazo de recuperación = desembolso / flujo anual = 75.000 / 15.000 = 5 años. Solo vale dividir así cuando los flujos son iguales cada año.",
       "criterio": "RA4.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

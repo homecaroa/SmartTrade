@@ -68,7 +68,7 @@
         "El 5 % que se aplica a las empresas sociales"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 29.1 LIS, con las condiciones del propio artículo.",
+      "explicacion": "Las entidades de nueva creación que realizan actividades económicas tributan al 15 % en el primer periodo con base imponible positiva y en el siguiente, en lugar del tipo general del 25 %. Es un incentivo a empezar.",
       "criterio": "RA6.i",
       "fuente": "Ley 27/2014 del Impuesto sobre Sociedades, art. 29.1 (BOE-A-2014-12328, texto consolidado), leída.",
       "verificacion": "oficial",
@@ -122,7 +122,7 @@
         "Pagos de las nóminas de los trabajadores"
       ],
       "respuesta": 0,
-      "explicacion": "Modelo 130 o 131 según el régimen.",
+      "explicacion": "Son ingresos a cuenta del IRPF anual que el empresario hace cada trimestre: modelo 130 en estimación directa y 131 en estimación objetiva. Lo pagado se descuenta en la declaración anual. No tienen que ver con el IVA ni con las nóminas.",
       "criterio": "RA6.i",
       "fuente": "Reglamento del IRPF (RD 439/2007), arts. 109.1 y 111.1 (BOE-A-2007-6820), leídos el 30/11/2026 en la redacción que el BOE da como vigente desde el 01/01/2027; la de 2026 no se comparó.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Un método de liquidación del IVA trimestral"
       ],
       "respuesta": 1,
-      "explicacion": "Está sujeto a límites y requisitos.",
+      "explicacion": "La estimación objetiva calcula el rendimiento con parámetros fijados por Hacienda (signos, índices o módulos, como el número de vehículos o la potencia), no con los ingresos y gastos reales. Solo pueden aplicarla ciertas actividades y por debajo de unos límites.",
       "criterio": "RA6.i",
       "fuente": "Ley 35/2006 del IRPF, art. 31 (BOE-A-2006-20764): leído el arranque del art. 31.1, que regula el método; la expresión «signos, índices o módulos» no se ha comprobado en el texto.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Un programa de correo electrónico corporativo"
       ],
       "respuesta": 2,
-      "explicacion": "Ejemplos: ContaPlus, A3, Sage.",
+      "explicacion": "Es un programa que registra los asientos, lleva el diario y el mayor y genera el balance, la cuenta de resultados y los modelos fiscales. Ejemplos: ContaPlus, A3, Sage. No es un programa de ventas ni de diseño.",
       "criterio": "RA6.j",
       "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Reduce errores y agiliza el cierre contable"
       ],
       "respuesta": 3,
-      "explicacion": "Requiere criterio profesional.",
+      "explicacion": "Automatiza el mayor, los saldos y las cuentas anuales, lo que reduce errores de cálculo y agiliza el cierre. No sustituye al criterio del contable: si el asiento está mal planteado, el programa lo registra igual.",
       "criterio": "RA6.j",
       "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "16.000,00 €"
       ],
       "respuesta": 0,
-      "explicacion": "80.000 × 25 % = 20.000,00 €.",
+      "explicacion": "Cuota íntegra = base imponible × tipo = 80.000 × 25 % = 20.000 €. 12.000 € sería al 15 % de las entidades de nueva creación.",
       "criterio": "RA6.i",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "8.000,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "40.000 × 15 % = 6.000 €.",
+      "explicacion": "Cuota = base × tipo reducido = 40.000 × 15 % = 6.000 €. Con el tipo general del 25 % serían 10.000 €.",
       "criterio": "RA6.i",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "8.000,00 €"
       ],
       "respuesta": 2,
-      "explicacion": "Base = 100.000 + 8.000 = 108.000 €.",
+      "explicacion": "Un gasto no deducible fiscalmente se suma al resultado contable (ajuste positivo): base = 100.000 + 8.000 = 108.000 €. Restarlo (92.000 €) reduciría la base, al revés de lo que corresponde.",
       "criterio": "RA6.i",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

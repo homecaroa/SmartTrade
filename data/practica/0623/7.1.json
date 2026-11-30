@@ -14,7 +14,7 @@
         "El saldo de la tesorería de la empresa"
       ],
       "respuesta": 0,
-      "explicacion": "Mide la capacidad de pagar deudas a corto plazo.",
+      "explicacion": "Fondo de maniobra = activo corriente − pasivo corriente. Indica si lo que se convertirá en dinero a corto plazo alcanza para pagar las deudas a corto. No es el capital social ni el saldo de la tesorería.",
       "criterio": "RA7.b",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Que hay un exceso de capital en todos los casos"
       ],
       "respuesta": 1,
-      "explicacion": "Es la situación de solvencia normal.",
+      "explicacion": "Con fondo de maniobra positivo, el activo corriente supera al pasivo corriente: hay margen para pagar las deudas a corto plazo y parte del circulante se financia con recursos permanentes. Es la situación normal.",
       "criterio": "RA7.b",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Ausencia de deudas a corto plazo"
       ],
       "respuesta": 2,
-      "explicacion": "Puede indicar tensión de tesorería.",
+      "explicacion": "Si es negativo, el activo corriente no alcanza para cubrir las deudas a corto plazo: hay riesgo de tensiones de tesorería e impagos, salvo que la empresa cobre muy deprisa y pague muy tarde (como algunos supermercados).",
       "criterio": "RA7.b",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Activo corriente entre pasivo corriente"
       ],
       "respuesta": 3,
-      "explicacion": "Valor óptimo en torno a 1,5-2.",
+      "explicacion": "Liquidez general = activo corriente / pasivo corriente. Mide cuántos euros de activo a corto hay por cada euro de deuda a corto. Se suele considerar adecuado un valor en torno a 1,5-2.",
       "criterio": "RA7.g",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Pasivo total entre patrimonio neto"
       ],
       "respuesta": 0,
-      "explicacion": "Mide la capacidad de pagar sin vender existencias.",
+      "explicacion": "Tesorería = (realizable + disponible) / pasivo corriente. Deja fuera las existencias, que tardan más en convertirse en dinero, así que mide si se pueden pagar las deudas a corto sin vender stock.",
       "criterio": "RA7.g",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Las ventas del ejercicio entre el activo total"
       ],
       "respuesta": 1,
-      "explicacion": "Indica la proporción de financiación ajena.",
+      "explicacion": "Endeudamiento = pasivo exigible / activo total (o sobre el patrimonio neto, según la versión). Indica qué parte del activo se financia con deuda. Cuanto más alto, más depende la empresa de terceros.",
       "criterio": "RA7.g",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Ventas del ejercicio entre activo total"
       ],
       "respuesta": 2,
-      "explicacion": "Un valor superior a 1,5 se considera adecuado.",
+      "explicacion": "Solvencia (garantía) = activo total / pasivo exigible. Indica con cuántos euros de activo responde la empresa por cada euro de deuda. Por debajo de 1, el activo no cubriría las deudas.",
       "criterio": "RA7.g",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "BAII entre activo total"
       ],
       "respuesta": 3,
-      "explicacion": "Mide la rentabilidad de las inversiones.",
+      "explicacion": "Rentabilidad económica (ROA) = BAII / activo total. Mide lo que rinden los activos de la empresa antes de intereses e impuestos, sea cual sea su financiación.",
       "criterio": "RA7.g",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Activo total entre pasivo exigible"
       ],
       "respuesta": 0,
-      "explicacion": "Mide la rentabilidad para los socios.",
+      "explicacion": "Rentabilidad financiera (ROE) = beneficio neto / patrimonio neto. Mide lo que obtienen los socios por cada euro que han aportado o dejado en la empresa.",
       "criterio": "RA7.g",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Un impuesto que grava el endeudamiento"
       ],
       "respuesta": 1,
-      "explicacion": "También aumenta el riesgo.",
+      "explicacion": "Es el efecto de la deuda sobre la rentabilidad de los socios: si los activos rinden más de lo que cuesta la deuda, endeudarse sube la rentabilidad financiera. Si rinden menos, la baja. Por eso también aumenta el riesgo.",
       "criterio": "RA7.b",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Que todos los activos sean corrientes"
       ],
       "respuesta": 2,
-      "explicacion": "La financiación básica debe cubrir el inmovilizado.",
+      "explicacion": "El activo no corriente (vehículos, naves) se recupera en muchos años, así que debe financiarse con fuentes permanentes: patrimonio neto y deudas a largo. Hacerlo con deudas a corto obliga a pagar antes de que el activo haya generado el dinero.",
       "criterio": "RA7.b",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "La básica es permanente y la del circulante, a corto"
       ],
       "respuesta": 3,
-      "explicacion": "Se asignan a inversiones de distinta duración.",
+      "explicacion": "La financiación básica es permanente (patrimonio neto y deudas a largo) y cubre el inmovilizado y la parte fija del circulante. La del circulante es a corto (proveedores, pólizas) y cubre necesidades que se renuevan.",
       "criterio": "RA7.b",
       "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "300.000,00 €"
       ],
       "respuesta": 0,
-      "explicacion": "FM = 120.000 − 60.000 = 60.000,00 €.",
+      "explicacion": "Fondo de maniobra = activo corriente − pasivo corriente = 120.000 − 60.000 = 60.000 €. 180.000 € sale al sumar.",
       "criterio": "RA7.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "3,00"
       ],
       "respuesta": 1,
-      "explicacion": "120.000 / 60.000 = 2,00.",
+      "explicacion": "Liquidez general = activo corriente / pasivo corriente = 120.000 / 60.000 = 2. 0,50 sale al dividir al revés.",
       "criterio": "RA7.g",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "0,67"
       ],
       "respuesta": 2,
-      "explicacion": "(50.000 + 30.000) / 60.000 = 1,33.",
+      "explicacion": "Ratio de tesorería = (realizable + disponible) / pasivo corriente = (50.000 + 30.000) / 60.000 = 1,33. Incluir las existencias daría 2,00, que es la liquidez general, no el acid test.",
       "criterio": "RA7.g",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "0,53"
       ],
       "respuesta": 3,
-      "explicacion": "(100.000 + 60.000) / 300.000 = 0,53.",
+      "explicacion": "Pasivo exigible = no corriente + corriente = 100.000 + 60.000 = 160.000 €; endeudamiento = 160.000 / 300.000 = 0,53. 1,88 es el ratio de solvencia, la división inversa.",
       "criterio": "RA7.g",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -302,7 +302,7 @@
         "2,00"
       ],
       "respuesta": 0,
-      "explicacion": "300.000 / 160.000 = 1,88.",
+      "explicacion": "Solvencia = activo total / pasivo exigible = 300.000 / 160.000 = 1,875 ≈ 1,88. 0,53 es el ratio de endeudamiento, la división inversa.",
       "criterio": "RA7.g",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -320,7 +320,7 @@
         "36,00 %"
       ],
       "respuesta": 1,
-      "explicacion": "36.000 / 300.000 × 100 = 12 %.",
+      "explicacion": "ROA = BAII / activo total × 100 = 36.000 / 300.000 × 100 = 12 %. 8,33 % sale al dividir el activo entre el BAII y sacar el inverso mal.",
       "criterio": "RA7.g",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -338,7 +338,7 @@
         "6,67 %"
       ],
       "respuesta": 2,
-      "explicacion": "21.000 / 140.000 × 100 = 15 %.",
+      "explicacion": "ROE = beneficio neto / patrimonio neto × 100 = 21.000 / 140.000 × 100 = 15 %. 6,67 % sale al dividir el patrimonio entre el beneficio.",
       "criterio": "RA7.g",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

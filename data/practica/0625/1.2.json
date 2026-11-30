@@ -14,7 +14,7 @@
         "El número de celdas con datos de A1 a A5"
       ],
       "respuesta": 1,
-      "explicacion": "Los dos puntos indican un rango.",
+      "explicacion": "SUMA suma los números del rango indicado; «A1:A5» significa de A1 a A5, ambas incluidas. Para la media se usa PROMEDIO, para el mayor MAX y para contar CONTAR.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Devuelve el mayor de los valores del rango"
       ],
       "respuesta": 2,
-      "explicacion": "Ignora las celdas vacías y el texto.",
+      "explicacion": "PROMEDIO suma los números del rango y los divide entre cuántos hay. Ignora las celdas vacías y el texto, pero sí cuenta los ceros: un cero baja la media y una celda vacía no.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "El valor máximo del rango"
       ],
       "respuesta": 3,
-      "explicacion": "MIN devuelve el mínimo.",
+      "explicacion": "MAX devuelve el valor más alto del rango; MIN, el más bajo. No suma ni devuelve el primer valor: busca el mayor entre todos.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Cuenta únicamente las celdas que contienen texto"
       ],
       "respuesta": 0,
-      "explicacion": "CONTARA cuenta celdas no vacías.",
+      "explicacion": "CONTAR solo cuenta las celdas que tienen números (o fechas). Para contar todas las que no están vacías, incluido el texto, se usa CONTARA; para contar con una condición, CONTAR.SI.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Elimina las celdas del rango que contienen Madrid"
       ],
       "respuesta": 1,
-      "explicacion": "Cuenta con un criterio.",
+      "explicacion": "CONTAR.SI cuenta cuántas celdas del rango cumplen el criterio, aquí ser igual a «Madrid». No suma ni devuelve posiciones: para sumar con criterio está SUMAR.SI y para la posición, COINCIDIR.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Devuelve el valor máximo de las filas con palés"
       ],
       "respuesta": 2,
-      "explicacion": "SUMAR.SI(rango criterio; criterio; rango suma).",
+      "explicacion": "SUMAR.SI(rango con el criterio; criterio; rango a sumar): suma los importes de B solo en las filas en que A dice «Palé». Si se omite el tercer argumento, suma el propio rango del criterio.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "La relativa usa el símbolo $ y la absoluta no lo usa"
       ],
       "respuesta": 2,
-      "explicacion": "Se alterna con la tecla F4.",
+      "explicacion": "Al copiar una fórmula, la referencia relativa (A1) se desplaza con ella y la absoluta ($A$1) sigue apuntando a la misma celda, por ejemplo, a un tipo de IVA fijo. F4 alterna entre los tipos de referencia.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "$B$2"
       ],
       "respuesta": 3,
-      "explicacion": "B$2 fija la fila y $B2 fija la columna.",
+      "explicacion": "El $ fija lo que tiene delante: $B$2 fija columna y fila. B$2 solo fija la fila y $B2 solo la columna (referencias mixtas); B2 no fija nada.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "#N/A"
       ],
       "respuesta": 0,
-      "explicacion": "Se evita con SI o SI.ERROR.",
+      "explicacion": "#¡DIV/0! aparece al dividir entre cero o entre una celda vacía. Se evita comprobando el divisor con SI o envolviendo la fórmula en SI.ERROR. #¡REF! es una referencia rota y #¿NOMBRE?, una función mal escrita.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "#N/A"
       ],
       "respuesta": 1,
-      "explicacion": "Por ejemplo, =SUMAA(A1:A3).",
+      "explicacion": "#¿NOMBRE? indica que la hoja no reconoce un nombre: una función mal escrita (=SUMAA(A1:A3)) o un texto sin comillas. #N/A es «valor no disponible», típico de BUSCARV.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "#¡NUM!"
       ],
       "respuesta": 2,
-      "explicacion": "Se puede controlar con SI.ERROR.",
+      "explicacion": "BUSCARV devuelve #N/A cuando el valor buscado no está en la primera columna de la tabla. Se puede sustituir por un mensaje con SI.ERROR. #¡REF! aparecería si el número de columna excede la tabla.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "Devolver un valor alternativo si hay un error"
       ],
       "respuesta": 3,
-      "explicacion": "Por ejemplo, =SI.ERROR(A1/B1;0).",
+      "explicacion": "SI.ERROR(fórmula; valor si hay error) devuelve el resultado normal y, si la fórmula falla, el valor alternativo: =SI.ERROR(A1/B1;0) da 0 en lugar de #¡DIV/0!. Conviene no usarla para tapar errores que hay que corregir.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "Devuelve 3,15 al redondear hacia arriba"
       ],
       "respuesta": 0,
-      "explicacion": "El segundo argumento son los decimales.",
+      "explicacion": "REDONDEAR redondea al número de decimales del segundo argumento: con 2, 3,14159 pasa a 3,14, porque el tercer decimal (1) es menor que 5. Con 1 decimal daría 3,1; nunca 3,2 ni 3,15.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -302,7 +302,7 @@
         "La fecha en que se guardó el archivo"
       ],
       "respuesta": 1,
-      "explicacion": "AHORA() devuelve fecha y hora.",
+      "explicacion": "HOY() devuelve la fecha actual y se actualiza cada vez que se abre o recalcula el libro. AHORA() devuelve la fecha y la hora. Ninguna guarda la fecha en que se creó o guardó el archivo.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -320,7 +320,7 @@
         "SI, que evalúa una condición lógica"
       ],
       "respuesta": 2,
-      "explicacion": "Por ejemplo, =A1&\" \"&B1.",
+      "explicacion": "Para unir textos se usa CONCATENAR, UNIRCADENAS (que permite un separador) o el operador &: =A1&\" \"&B1 junta nombre y apellido con un espacio. SUMAR, BUSCAR y SI hacen otras cosas.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -356,7 +356,7 @@
         "0"
       ],
       "respuesta": 0,
-      "explicacion": "CONTARA cuenta las celdas no vacías, sean números o texto.",
+      "explicacion": "CONTARA cuenta las celdas que no están vacías, tengan números o texto: 7. Las 3 vacías no cuentan. CONTAR solo contaría las que tienen números.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",
@@ -374,7 +374,7 @@
         "8"
       ],
       "respuesta": 1,
-      "explicacion": "MIN devuelve el valor más pequeño del rango.",
+      "explicacion": "MIN devuelve el valor más pequeño del rango: de 12, 4, 9 y 7, el 4. 32 sería la suma y 8 la media; 12 es el máximo.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
       "verificacion": "general",

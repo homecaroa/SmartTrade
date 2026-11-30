@@ -14,7 +14,7 @@
         "El transporte de los pedidos hasta el domicilio del cliente"
       ],
       "respuesta": 2,
-      "explicacion": "Es la actividad que más costes concentra en el almacén.",
+      "explicacion": "El picking consiste en sacar de sus ubicaciones las unidades que pide cada cliente y agruparlas para expedirlas. Es la tarea que más mano de obra y coste concentra en la mayoría de los almacenes.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "El operario prepara un pedido completo cada vez"
       ],
       "respuesta": 3,
-      "explicacion": "Es simple, pero genera muchos desplazamientos.",
+      "explicacion": "En el picking orden a orden el operario prepara un pedido completo en cada recorrido. Es sencillo y con pocos errores de asignación, pero genera muchos desplazamientos si los pedidos tienen pocas líneas.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Preparar los pedidos mediante instrucciones por voz"
       ],
       "respuesta": 0,
-      "explicacion": "Reduce desplazamientos, pero exige un reparto posterior.",
+      "explicacion": "Se agrupan varios pedidos y el operario recoge de una vez la cantidad total de cada referencia; después hay que repartirla entre los pedidos. Ahorra recorridos a cambio de esa fase de clasificación.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "El almacén no se divide en zonas de preparación"
       ],
       "respuesta": 1,
-      "explicacion": "Reduce recorridos pero exige consolidar.",
+      "explicacion": "El almacén se divide en zonas y cada operario prepara las líneas de su zona; después se juntan las partes de cada pedido (consolidación). Se recorre menos, pero hay que coordinar las zonas.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Preparar los pedidos únicamente en el turno de noche"
       ],
       "respuesta": 2,
-      "explicacion": "Se sincroniza con las salidas de transporte.",
+      "explicacion": "Los pedidos se lanzan en oleadas por franjas horarias o por la salida de cada ruta de transporte, para que cada grupo esté listo cuando sale su camión. No es preparar sin planificar.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Instrucciones por auriculares, con las manos libres"
       ],
       "respuesta": 3,
-      "explicacion": "Reduce errores y aumenta la productividad.",
+      "explicacion": "El sistema da las instrucciones por auriculares y el operario confirma hablando: tiene manos y vista libres para coger la mercancía. Las luces en las ubicaciones son el pick-to-light.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Un sistema de camiones que reparten a los clientes"
       ],
       "respuesta": 0,
-      "explicacion": "Es muy rápido en picking de piezas pequeñas.",
+      "explicacion": "Cada ubicación tiene un indicador luminoso que se enciende con la cantidad a coger; el operario la toma y confirma pulsando un botón. Es muy rápido con piezas pequeñas y muchas líneas por pedido.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "El proveedor entrega el producto en la zona de picking"
       ],
       "respuesta": 1,
-      "explicacion": "Aumenta la productividad en almacenes automáticos.",
+      "explicacion": "En lugar de que el operario recorra el almacén, un sistema automático (transelevadores, robots, cintas) le lleva la ubicación o la caja a su puesto. Elimina desplazamientos y sube la productividad.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Un sistema de alquiler de espacio por palé y mes"
       ],
       "respuesta": 2,
-      "explicacion": "Reduce stocks y tiempos de permanencia.",
+      "explicacion": "La mercancía recibida se clasifica y se expide hacia su destino sin pasar a almacenaje, en pocas horas. Lo contrario es un almacén de stock, donde la mercancía espera días o semanas.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Reduce stocks, costes de almacenaje y plazos"
       ],
       "respuesta": 3,
-      "explicacion": "Requiere buena sincronización entre entradas y salidas.",
+      "explicacion": "Al no almacenar, baja el stock, se ahorra espacio y manipulación y la mercancía llega antes. No elimina el transporte: lo reorganiza, juntando envíos de varios proveedores por destino.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Un tiempo de permanencia largo de la mercancía"
       ],
       "respuesta": 0,
-      "explicacion": "Si falla la sincronización, se acumula mercancía.",
+      "explicacion": "Hay que saber de antemano qué llega (aviso anticipado), coordinar las entradas con las salidas y tener muelles suficientes. No necesita stock de seguridad ni automatización; si falla la sincronización, la mercancía se acumula.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Productos sin demanda previsible en el corto plazo"
       ],
       "respuesta": 1,
-      "explicacion": "Por ejemplo, alimentación y distribución comercial.",
+      "explicacion": "Encaja con productos de alta rotación o perecederos cuya demanda ya se conoce, como la alimentación de la distribución comercial, porque salen enseguida. Lo de baja rotación o demanda incierta necesita almacenaje.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "Directo: carga completa; indirecto: solo paquetería"
       ],
       "respuesta": 2,
-      "explicacion": "El indirecto añade una fase de clasificación.",
+      "explicacion": "En el directo la mercancía pasa del muelle de entrada al de salida tal como llega, ya preparada por destino. En el indirecto se desconsolida y se clasifica por destino antes de expedirla.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "10,0 líneas/h"
       ],
       "respuesta": 3,
-      "explicacion": "Productividad = 480 / (6 × 8) = 10,0 líneas/h.",
+      "explicacion": "Productividad = líneas / (operarios × horas) = 480 / (6 × 8) = 480 / 48 = 10 líneas por operario y hora. 80 sería por operario y jornada, y 60 por hora para todo el equipo.",
       "criterio": "RA2.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "98,00 %"
       ],
       "respuesta": 0,
-      "explicacion": "Error = 24 / 1.200 × 100 = 2,00 %.",
+      "explicacion": "Porcentaje de error = errores / pedidos × 100 = 24 / 1.200 × 100 = 2 %. Los pedidos correctos serían el 98 %.",
       "criterio": "RA2.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
