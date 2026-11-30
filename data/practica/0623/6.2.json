@@ -176,10 +176,10 @@
         "Un impuesto que grava la propiedad del activo"
       ],
       "respuesta": 2,
-      "explicacion": "Es un gasto no monetario.",
+      "explicacion": "NRV 2.ª: las amortizaciones se establecen «de manera sistemática y racional en función de la vida útil de los bienes y de su valor residual». Es un gasto que no supone salida de dinero.",
       "criterio": "RA6.d",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), NRV 2.ª (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },

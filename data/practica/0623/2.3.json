@@ -14,10 +14,10 @@
         "Una comunidad de bienes sin personalidad jurídica"
       ],
       "respuesta": 0,
-      "explicacion": "Se rige por el principio de «una persona, un voto» y los socios suelen tener responsabilidad limitada a sus aportaciones.",
+      "explicacion": "Art. 80.1: tienen por objeto proporcionar a sus socios puestos de trabajo, mediante su esfuerzo personal y directo, organizando en común la producción de bienes o servicios para terceros.",
       "criterio": "RA2.a",
-      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Establecimiento de la forma jurídica de la empresa»).",
-      "verificacion": "general",
+      "fuente": "Ley 27/1999 de Cooperativas, art. 80.1 (BOE-A-1999-15681, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -32,10 +32,10 @@
         "El administrador desempata siempre las votaciones"
       ],
       "respuesta": 1,
-      "explicacion": "Es el principio democrático de las cooperativas.",
+      "explicacion": "Art. 26.1: «En la Asamblea General cada socio tendrá un voto». Es la regla general: el art. 26.2 permite que los estatutos de algunas cooperativas establezcan un voto plural ponderado.",
       "criterio": "RA2.a",
-      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Establecimiento de la forma jurídica de la empresa»).",
-      "verificacion": "general",
+      "fuente": "Ley 27/1999 de Cooperativas, art. 26.1 y 26.2 (BOE-A-1999-15681, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -266,10 +266,10 @@
         "El IBI, que grava la propiedad de inmuebles"
       ],
       "respuesta": 2,
-      "explicacion": "El empresario repercute el IVA y deduce el soportado, ingresando la diferencia.",
+      "explicacion": "El IVA es «un tributo de naturaleza indirecta que recae sobre el consumo» (art. 1) y el empresario debe repercutirlo íntegramente a su cliente (art. 88).",
       "criterio": "RA2.g",
-      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Establecimiento de la forma jurídica de la empresa»).",
-      "verificacion": "general",
+      "fuente": "Ley 37/1992 del IVA, art. 1 y 88 (BOE-A-1992-28740, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },

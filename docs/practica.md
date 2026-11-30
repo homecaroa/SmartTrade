@@ -145,8 +145,55 @@ mayor parte. Es una decisión documentada, no estimada. Las 7 unidades de 0622 y
     antes de entrar.
 - **Resultado.** El banco pasa de 1.887 a 2.022 preguntas: oficial 604, secundaria 249, general 1.169.
 
+## Contraste de preguntas «general» con la fuente oficial (30/11/2026, prioridad 2 del dueño)
+
+**Qué se hizo.** Se seleccionaron a mano las preguntas «general» de 0622, 0623 y 0625 que dependen de una norma localizable
+(la búsqueda por palabras clave daba unas 300, en su mayoría falsas: «factura», «riesgo» o «lote» no implican norma) y se
+leyó el artículo en el texto consolidado del BOE. Resultado: **oficial 604 → 651** (51 preguntas cotejadas); 4 más siguen «general» con la fuente
+corregida para decir exactamente qué se leyó y qué no.
+
+**Normas leídas:**
+- Código Civil (arts. 392, 1665, 1669, 1911) y Código de Comercio (art. 25.1).
+- LETA (art. 1.1), LGSS (art. 305) y Ley de Cooperativas (arts. 1, 26, 80).
+- Ley del IVA (arts. 1, 88, 92, 99), Reglamento de facturación (art. 15), Ley de Impuestos Especiales (arts. 1 y 46) y
+  TRLRHL (art. 97).
+- IRPF (arts. 27, 28, 31), Reglamento del IRPF (arts. 109-111) e Impuesto sobre Sociedades (arts. 1, 4, 10.3).
+- Ley Cambiaria (arts. 1, 51, 52, 94).
+- PGC: Marco Conceptual 3.º, 4.º y 6.º; NRV 2.ª, 10.ª y 12.ª; norma 6.ª de elaboración de las cuentas anuales.
+- Ley 15/2009 (art. 60), Convenio de Montreal (arts. 4-16), LPRL (art. 19) y RD 1215/1997 (anexo II).
+- La web oficial de la ICC sobre los Incoterms.
+
+**Defectos de contenido encontrados al leer** (además de lo que solo cambió de etiqueta):
+
+| Pregunta | Defecto | Arreglo |
+|---|---|---|
+| 0623-6.4-002 | Un distractor («el IVA que se paga en una importación») también es IVA soportado según el art. 92. | Distractor sustituido. |
+| 0623-6.1-004 | La respuesta igualaba patrimonio neto a fondos propios. | Respuesta con la definición del PGC: parte residual del activo una vez deducido el pasivo. |
+| 0623-5.2-009 | Daba los peajes como impuesto. | Reescrita: IVA, hidrocarburos e IVTM. |
+| 0623-3.5-021 | La correcta medía 110 caracteres y los distractores dos palabras. | Opciones equilibradas; el pagaré como distractor. |
+| 0623-2.3-002 | Faltaba la excepción al voto único. | Explicación con el voto plural ponderado del art. 26.2. |
+| 0622-1.9-007 | «Con sede en París» no consta en la web de la ICC. | Quitado de la respuesta. |
+
+**Lo que sigue «general» y por qué.**
+- Se queda así cuando la norma no lo dice:
+  - la factura proforma no aparece en el Reglamento de facturación;
+  - el Convenio de Montreal no dice que la carta de porte aérea sea no negociable.
+- También cuando el texto leído no lo confirma:
+  - «signos, índices o módulos» del art. 31 del IRPF;
+  - los pagos fraccionados, cuyo texto en el BOE es el que entra en vigor el 01/01/2027.
+- **No leído aún:** lo aduanero (el Código Aduanero de la Unión está en EUR-Lex, que rechaza las descargas automáticas) y el
+  tacógrafo (Reglamento UE 165/2014, mismo motivo).
+- La mayoría de las 1.126 «general» restantes son conceptos de gestión (DAFO, tipos de estantería, KPI…) que no tienen norma
+  contra la que contrastar.
+
+**Cómo leer el BOE sin que se corte.** La página `act.php` de una ley larga se trunca. Funciona la API de datos abiertos:
+- `https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/<BOE-A-…>/texto/indice` da el índice de bloques;
+- `…/texto/bloque/<id>` da el artículo literal;
+- para encontrar el identificador: `…/legislacion-consolidada?query=…` (la Ley Cambiaria es BOE-A-1985-14880, no el que sale
+  en algunas búsquedas).
+
 ## Pendiente (no hecho)
-- Contrastar con la fuente oficial las preguntas «general» de 0622, 0623 y 0625 (las asignaturas que cursa el dueño) que tengan norma aplicable, y ampliar las explicaciones escuetas.
+- Contrastar lo aduanero y el tacógrafo cuando haya acceso a EUR-Lex; ampliar las explicaciones escuetas.
 - Ejercicios de cálculo para 0623, 0625 y 0627 (hoy solo 0622 tiene 10, con su comprobación en `scripts/practica/calculos.mjs`).
 - Módulos restantes de 1.º y 2.º (0825, 0826, 0824…) y el test final con ejercicios.
 - Enlazar cada test con el caso práctico del Modo Aprendizaje que trabaja el mismo RA (`docs/curriculo.md`).

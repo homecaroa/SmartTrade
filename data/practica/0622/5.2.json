@@ -266,9 +266,9 @@
         "No; no es negociable ni representa propiedad"
       ],
       "respuesta": 3,
-      "explicacion": "Esto difiere del conocimiento de embarque marítimo.",
+      "explicacion": "A diferencia del conocimiento de embarque marítimo, la carta de porte aérea prueba el contrato y la recepción de la carga (art. 11 del Convenio de Montreal), pero no sirve para transmitir la mercancía.",
       "criterio": "RA5.a",
-      "fuente": "Conocimiento general de documentación del transporte; no contrastado con fuente primaria.",
+      "fuente": "Convenio de Montreal de 1999 (BOE-A-2004-9347), arts. 4 a 16 leídos el 30/11/2026: da a la carta de porte aéreo valor de prueba del contrato (art. 11) y no la regula como título negociable. Que no lo sea es la práctica de los formularios del sector, no comprobada en fuente primaria.",
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []

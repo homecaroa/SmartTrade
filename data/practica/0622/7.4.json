@@ -68,10 +68,10 @@
         "Esperar a que sea el seguro quien se ponga en contacto"
       ],
       "respuesta": 2,
-      "explicacion": "La firma limpia crea la presunción de que se recibió en buen estado; las reservas protegen la reclamación contra el transportista y el asegurador.",
+      "explicacion": "Art. 60.1: el destinatario debe manifestar por escrito sus reservas en el momento de la entrega (siete días naturales si los daños no son manifiestos). Sin reservas se presume, salvo prueba en contrario, que la mercancía llegó como describe la carta de porte. Las fotos ayudan a probarlo.",
       "criterio": "RA7.g",
-      "fuente": "Conocimiento general; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 15/2009 del contrato de transporte terrestre de mercancías, art. 60.1 (BOE-A-2009-18004, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },

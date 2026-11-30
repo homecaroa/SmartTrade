@@ -158,10 +158,10 @@
         "Las empresas que superan un millón de euros"
       ],
       "respuesta": 0,
-      "explicacion": "Los empresarios individuales también.",
+      "explicacion": "Art. 25.1: «Todo empresario deberá llevar una contabilidad ordenada, adecuada a la actividad de su empresa». Incluye al empresario individual.",
       "criterio": "RA6.e",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Código de Comercio, art. 25.1 (BOE-A-1885-6627, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -176,10 +176,10 @@
         "El de actas y el diario"
       ],
       "respuesta": 1,
-      "explicacion": "Las sociedades también llevan libro de actas.",
+      "explicacion": "El art. 25.1 exige «un libro de Inventarios y Cuentas anuales y otro Diario». El mayor se lleva en la práctica, pero ese artículo no lo impone.",
       "criterio": "RA6.e",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Código de Comercio, art. 25.1 (BOE-A-1885-6627, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
     },

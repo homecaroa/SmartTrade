@@ -150,18 +150,18 @@
     {
       "id": "0623-5.2-009",
       "tipo": "opcion_unica",
-      "enunciado": "¿Qué impuestos gravan los servicios de transporte?",
+      "enunciado": "¿Qué impuestos soporta habitualmente una empresa de transporte por carretera?",
       "opciones": [
-        "El IVA, el IRPF de los clientes y el IBI",
-        "El IVA, los hidrocarburos y los peajes",
-        "El impuesto sobre el valor del transporte",
-        "Solo el IVA, sin impuestos especiales"
+        "El IVA, el IRPF de sus clientes y el IBI de estos",
+        "El IVA, el impuesto sobre hidrocarburos y el IVTM",
+        "Un impuesto especial sobre el valor de cada porte",
+        "El IVA y los peajes, que son impuestos estatales"
       ],
       "respuesta": 1,
-      "explicacion": "Se estudian con la fiscalidad del transporte.",
+      "explicacion": "Soporta el IVA de sus compras, el impuesto sobre hidrocarburos incluido en el gasóleo y el IVTM de sus vehículos, que gestiona el ayuntamiento. Los peajes son un precio por usar la vía, no un impuesto.",
       "criterio": "RA5.b",
-      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 37/1992 del IVA, art. 1 (BOE-A-1992-28740, texto consolidado), leída el 30/11/2026. Ley 38/1992 de Impuestos Especiales, arts. 1 y 46 (BOE-A-1992-28741, texto consolidado), leída el 30/11/2026. RDL 2/2004 (TRLRHL), art. 97 (BOE-A-2004-4214, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
     },
@@ -304,8 +304,8 @@
       "respuesta": 1,
       "explicacion": "El gasóleo soporta el impuesto especial sobre hidrocarburos, además del IVA.",
       "criterio": "RA5.b",
-      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 38/1992 de Impuestos Especiales, arts. 1 y 46 (BOE-A-1992-28741, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
     },

@@ -14,10 +14,10 @@
         "Los ingresos obtenidos en el ejercicio"
       ],
       "respuesta": 0,
-      "explicacion": "Se divide en no corriente y corriente.",
+      "explicacion": "Activos: «bienes, derechos y otros recursos controlados económicamente por la empresa», de los que espera obtener rendimientos en el futuro. Se dividen en no corriente y corriente.",
       "criterio": "RA6.a",
-      "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
-      "verificacion": "secundaria",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), Marco Conceptual, 4.º (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -50,10 +50,10 @@
         "Las reservas constituidas por la empresa"
       ],
       "respuesta": 2,
-      "explicacion": "Antes llamado circulante.",
+      "explicacion": "Comprende, sobre todo, los activos del ciclo normal de explotación, que con carácter general no excede de un año, y los que se esperan realizar en el plazo de un año. Antes se llamaba circulante.",
       "criterio": "RA6.a",
-      "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
-      "verificacion": "secundaria",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), normas de elaboración de las cuentas anuales, 6.ª (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -65,13 +65,13 @@
         "Las deudas contraídas con las entidades bancarias",
         "Los créditos que se tienen frente a los clientes",
         "Los ingresos obtenidos por las ventas del ejercicio",
-        "Los fondos propios: capital, reservas y resultados"
+        "La parte residual del activo tras deducir el pasivo"
       ],
       "respuesta": 3,
-      "explicacion": "Es la parte de financiación propia.",
+      "explicacion": "Marco Conceptual: «la parte residual de los activos de la empresa, una vez deducidos todos sus pasivos»; incluye las aportaciones de los socios y los resultados acumulados.",
       "criterio": "RA6.a",
-      "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
-      "verificacion": "secundaria",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), Marco Conceptual, 4.º (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -122,10 +122,10 @@
         "Patrimonio neto = Pasivo + Activo"
       ],
       "respuesta": 2,
-      "explicacion": "El balance siempre cuadra.",
+      "explicacion": "Si el patrimonio neto es el activo menos el pasivo (Marco Conceptual), el activo es igual al patrimonio neto más el pasivo: el balance cuadra.",
       "criterio": "RA6.a",
-      "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
-      "verificacion": "secundaria",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), Marco Conceptual, 4.º (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -158,10 +158,10 @@
         "Una inversión en un activo duradero"
       ],
       "respuesta": 0,
-      "explicacion": "Se devenga con independencia del pago.",
+      "explicacion": "Gastos: «decrementos en el patrimonio neto de la empresa durante el ejercicio», salvo los repartos a los socios. Se registran por devengo, con independencia del pago.",
       "criterio": "RA6.b",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), Marco Conceptual, 4.º (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -212,10 +212,10 @@
         "El principio del devengo"
       ],
       "respuesta": 3,
-      "explicacion": "Es la base del PGC.",
+      "explicacion": "Devengo: se imputan al ejercicio los gastos e ingresos que le afectan «con independencia de la fecha de su pago o de su cobro».",
       "criterio": "RA6.b",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), Marco Conceptual, 3.º (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
     },

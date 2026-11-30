@@ -368,16 +368,16 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué es una letra de cambio?",
       "opciones": [
-        "Un documento mercantil por el que el librador ordena al librado pagar una cantidad en una fecha a favor del tomador",
-        "Un tipo de préstamo hipotecario",
-        "Un seguro",
-        "Una factura electrónica"
+        "Un título en que el librador ordena al librado pagar en una fecha",
+        "Un título en que el firmante promete pagar él mismo en una fecha",
+        "Un préstamo con garantía hipotecaria sobre un local",
+        "Una orden de pago a la vista contra una cuenta bancaria"
       ],
       "respuesta": 0,
-      "explicacion": "Se puede descontar en un banco para anticipar su importe.",
+      "explicacion": "Art. 1: contiene el «mandato puro y simple de pagar», el nombre del que ha de pagar (librado), el vencimiento y la firma del que la emite (librador). La promesa de pagar uno mismo es el pagaré; la orden a la vista contra una cuenta, el cheque.",
       "criterio": "RA3.b",
-      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Leasing y renting» y «Financiación a corto plazo»).",
-      "verificacion": "general",
+      "fuente": "Ley 19/1985 Cambiaria y del Cheque, art. 1 (BOE-A-1985-14880, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },

@@ -14,10 +14,10 @@
         "Una empresa pública de titularidad estatal"
       ],
       "respuesta": 0,
-      "explicacion": "No tiene personalidad jurídica propia: la persona y la empresa son lo mismo a efectos de responsabilidad.",
+      "explicacion": "No tiene personalidad jurídica propia: responde de las deudas la persona, y el art. 1911 del Código Civil dice que «del cumplimiento de las obligaciones responde el deudor con todos sus bienes, presentes y futuros».",
       "criterio": "RA2.a",
-      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Establecimiento de la forma jurídica de la empresa»).",
-      "verificacion": "general",
+      "fuente": "Código Civil, art. 1911 (BOE-A-1889-4763, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -32,10 +32,10 @@
         "Con sus bienes, excepto la vivienda en todo caso"
       ],
       "respuesta": 1,
-      "explicacion": "Por eso existe la figura del emprendedor de responsabilidad limitada, que protege la vivienda habitual en ciertos casos.",
+      "explicacion": "Art. 1911 del Código Civil: «del cumplimiento de las obligaciones responde el deudor con todos sus bienes, presentes y futuros». La figura del emprendedor de responsabilidad limitada permite proteger la vivienda habitual en ciertos casos.",
       "criterio": "RA2.a",
-      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Establecimiento de la forma jurídica de la empresa»).",
-      "verificacion": "general",
+      "fuente": "Código Civil, art. 1911 (BOE-A-1889-4763, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -106,10 +106,10 @@
         "Una sociedad con capital mínimo de 60.000 euros"
       ],
       "respuesta": 1,
-      "explicacion": "Se rige por el Código Civil; los socios suelen responder personalmente con sus bienes.",
+      "explicacion": "Art. 1665 del Código Civil: contrato por el que dos o más personas «se obligan a poner en común dinero, bienes o industria, con ánimo de partir entre sí las ganancias».",
       "criterio": "RA2.a",
-      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Establecimiento de la forma jurídica de la empresa»).",
-      "verificacion": "general",
+      "fuente": "Código Civil, art. 1665 (BOE-A-1889-4763, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -124,10 +124,10 @@
         "Una empresa pública con capital estatal"
       ],
       "respuesta": 2,
-      "explicacion": "No tiene personalidad jurídica propia ni capital mínimo; los comuneros responden personalmente.",
+      "explicacion": "Art. 392 del Código Civil: «Hay comunidad cuando la propiedad de una cosa o un derecho pertenece pro indiviso a varias personas». No tiene personalidad jurídica propia.",
       "criterio": "RA2.a",
-      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Establecimiento de la forma jurídica de la empresa»).",
-      "verificacion": "general",
+      "fuente": "Código Civil, art. 392 (BOE-A-1889-4763, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -178,10 +178,10 @@
         "Un tipo de contrato mercantil de agencia"
       ],
       "respuesta": 1,
-      "explicacion": "En él cotizan los autónomos y los socios de sociedades que realizan funciones de dirección y control, según el caso.",
+      "explicacion": "Régimen Especial de Trabajadores por Cuenta Propia o Autónomos (art. 305.1 LGSS). También incluye, entre otros, a administradores y consejeros que tengan el control efectivo de una sociedad de capital (art. 305.2 b).",
       "criterio": "RA2.g",
-      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Establecimiento de la forma jurídica de la empresa»).",
-      "verificacion": "general",
+      "fuente": "LGSS (RDL 8/2015), art. 305 (BOE-A-2015-11724, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -232,10 +232,10 @@
         "El cliente que paga los servicios prestados"
       ],
       "respuesta": 0,
-      "explicacion": "Al no tener personalidad jurídica, el beneficio se integra en su renta personal.",
+      "explicacion": "Sin personalidad jurídica propia, el beneficio es un rendimiento de actividades económicas del propio empresario (art. 27.1 LIRPF) y tributa en su IRPF.",
       "criterio": "RA2.g",
-      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Establecimiento de la forma jurídica de la empresa»).",
-      "verificacion": "general",
+      "fuente": "Ley 35/2006 del IRPF, arts. 27.1 y 28.1 (BOE-A-2006-20764, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -250,10 +250,10 @@
         "El administrador, por el IRPF de sus retribuciones"
       ],
       "respuesta": 1,
-      "explicacion": "Los socios tributan después por los dividendos que reciben.",
+      "explicacion": "La sociedad tiene personalidad jurídica propia: su renta tributa en el Impuesto sobre Sociedades (art. 1 LIS).",
       "criterio": "RA2.g",
-      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Establecimiento de la forma jurídica de la empresa»).",
-      "verificacion": "general",
+      "fuente": "Ley 27/2014 del Impuesto sobre Sociedades, art. 1 (BOE-A-2014-12328, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },

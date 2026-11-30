@@ -14,10 +14,10 @@
         "El IRPF que retiene a los trabajadores"
       ],
       "respuesta": 1,
-      "explicacion": "Se ingresa en Hacienda neto del soportado.",
+      "explicacion": "Art. 88: el sujeto pasivo debe repercutir íntegramente el impuesto sobre aquel para quien realiza la operación. Se ingresa en Hacienda neto del soportado deducible.",
       "criterio": "RA6.f",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 37/1992 del IVA, art. 88.Uno (BOE-A-1992-28740, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -27,15 +27,15 @@
       "enunciado": "¿Qué es el IVA soportado?",
       "opciones": [
         "El IVA que cobra a los clientes en las ventas",
-        "El IVA que se paga en una importación",
+        "El IVA que deja de cobrarse a un cliente moroso",
         "El IVA que paga a sus proveedores en las compras",
         "El IRPF que retiene a los trabajadores"
       ],
       "respuesta": 2,
-      "explicacion": "Es deducible si cumple los requisitos.",
+      "explicacion": "Art. 92: se deducen las cuotas soportadas por repercusión directa de otros empresarios y también las de las importaciones. Es deducible si se cumplen los requisitos.",
       "criterio": "RA6.f",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 37/1992 del IVA, art. 92.Uno (BOE-A-1992-28740, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -50,10 +50,10 @@
         "IVA repercutido menos IVA soportado"
       ],
       "respuesta": 3,
-      "explicacion": "Si es negativa, se compensa o se devuelve.",
+      "explicacion": "Art. 99: de las cuotas devengadas en el periodo se deducen las soportadas deducibles. Si estas son mayores, el exceso se compensa en las siguientes liquidaciones (cuatro años) o se pide la devolución cuando proceda.",
       "criterio": "RA6.f",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 37/1992 del IVA, art. 99.Uno y 99.Cinco (BOE-A-1992-28740, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -140,10 +140,10 @@
         "La comunidad autónoma de residencia del titular"
       ],
       "respuesta": 0,
-      "explicacion": "El pago es anual.",
+      "explicacion": "Art. 97: su gestión, liquidación, inspección y recaudación corresponden «al ayuntamiento del domicilio que conste en el permiso de circulación del vehículo».",
       "criterio": "RA6.g",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "RDL 2/2004 (TRLRHL), art. 97 (BOE-A-2004-4214, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
     },
@@ -176,10 +176,10 @@
         "Una tasa que se cobra en las aduanas"
       ],
       "respuesta": 2,
-      "explicacion": "Parte del precio del combustible.",
+      "explicacion": "Los impuestos especiales son tributos indirectos sobre «consumos específicos» (art. 1). El de hidrocarburos grava, entre otros, los carburantes y combustibles del art. 46.",
       "criterio": "RA6.h",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 38/1992 de Impuestos Especiales, arts. 1 y 46 (BOE-A-1992-28741, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
