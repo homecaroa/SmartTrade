@@ -168,7 +168,7 @@
     {
       "id": "0625-4.2-010",
       "tipo": "opcion_unica",
-      "enunciado": "Con ese neto, más 350,00 € de transporte y 90,00 € de seguro, ¿cuál es el coste de adquisición total?",
+      "enunciado": "Una compra tiene un importe neto de 24.000,00 €. Si se suman 350,00 € de transporte y 90,00 € de seguro, ¿cuál es el coste de adquisición total?",
       "opciones": [
         "24.000,00 €",
         "24.350,00 €",
@@ -186,7 +186,7 @@
     {
       "id": "0625-4.2-011",
       "tipo": "opcion_unica",
-      "enunciado": "¿Cuál es el coste de adquisición por unidad con los datos anteriores?",
+      "enunciado": "Se compran 2.000 unidades con un coste de adquisición total de 24.440,00 €. ¿Cuál es el coste de adquisición por unidad?",
       "opciones": [
         "12,00 €",
         "12,50 €",
@@ -222,7 +222,7 @@
     {
       "id": "0625-4.2-013",
       "tipo": "opcion_unica",
-      "enunciado": "Con el coste anterior por palé (150 €/año), ¿cuál es el coste mensual por palé?",
+      "enunciado": "Mantener un palé en el almacén cuesta 150 € al año. ¿Cuál es el coste mensual por palé?",
       "opciones": [
         "1.800,00 €",
         "12,50 €",

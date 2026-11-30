@@ -258,7 +258,7 @@
     {
       "id": "0625-4.1-015",
       "tipo": "opcion_unica",
-      "enunciado": "Con ese coste total y 50.000 unidades movidas al año, ¿cuál es el coste medio por unidad?",
+      "enunciado": "Un almacén tiene un coste total anual de 61.800 € y mueve 50.000 unidades al año. ¿Cuál es el coste medio por unidad?",
       "opciones": [
         "12,36 €",
         "0,81 €",

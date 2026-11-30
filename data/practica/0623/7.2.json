@@ -168,7 +168,7 @@
     {
       "id": "0623-7.2-010",
       "tipo": "opcion_unica",
-      "enunciado": "Con los mismos datos, ¿cuál es la TIR aproximada?",
+      "enunciado": "Un proyecto exige un desembolso de 100.000 € y genera flujos de 30.000, 35.000, 40.000 y 35.000 € en 4 años. ¿Cuál es su TIR aproximada?",
       "opciones": [
         "8,0 %",
         "24,5 %",
@@ -204,7 +204,7 @@
     {
       "id": "0623-7.2-012",
       "tipo": "opcion_unica",
-      "enunciado": "¿Cuál es el plazo de recuperación simple con los datos anteriores?",
+      "enunciado": "Un proyecto de 100.000 € genera flujos de 30.000, 35.000, 40.000 y 35.000 € en los años 1 a 4. ¿Cuál es su plazo de recuperación simple?",
       "opciones": [
         "2,88 años",
         "4,00 años",

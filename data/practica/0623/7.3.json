@@ -276,7 +276,7 @@
     {
       "id": "0623-7.3-016",
       "tipo": "opcion_unica",
-      "enunciado": "Con ese punto muerto de 4.500 uds, ¿cuál es el importe de ventas en el umbral?",
+      "enunciado": "Con un punto muerto de 4.500 unidades y un precio de venta de 50 € por unidad, ¿cuál es el importe de ventas en el umbral de rentabilidad?",
       "opciones": [
         "135.000,00 €",
         "225.000,00 €",
@@ -294,7 +294,7 @@
     {
       "id": "0623-7.3-017",
       "tipo": "opcion_unica",
-      "enunciado": "Si se venden 6.000 uds con los datos anteriores, ¿cuál es el beneficio?",
+      "enunciado": "Costes fijos de 90.000 €, precio de venta de 50 €/unidad y coste variable de 30 €/unidad. Si se venden 6.000 unidades, ¿cuál es el beneficio?",
       "opciones": [
         "300.000,00 €",
         "120.000,00 €",

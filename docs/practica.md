@@ -78,6 +78,9 @@ Madrid posterior a 2012 no se ha localizado: las horas y apartados de 0623, 0625
 - **sesgo de longitud**: la correcta no puede ser la opción más larga ni la más corta en más del 40 % de un módulo. Medido el
   27/11/2026: era 79 % en 0622, 81 % en 0625, 84 % en 0627 y 76 % en 0623 (bastaba elegir la más larga para aprobar);
   tras reescribir distractores, 31 %, 21 %, 37 % y 37 %. El umbral sale de lo esperable con longitud independiente (~25 %).
+- **ninguna pregunta remite a otra** (30/11/2026). El dueño vio «Con los datos de la pregunta anterior…» detrás de una pregunta
+  ajena: el orden se baraja y los tests de UD y de módulo sacan muestras sueltas. Se reescribieron 36 enunciados de 0623, 0625
+  y 0627 con sus datos dentro (cifras recalculadas) y la auditoría rechaza las fórmulas de encadenamiento (mutación: rojo).
 
 ## Distractores absolutos (29/11/2026, prioridad 2 del dueño: «fieles al temario y tipo test»)
 

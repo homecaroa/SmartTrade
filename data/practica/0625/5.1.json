@@ -240,7 +240,7 @@
     {
       "id": "0625-5.1-014",
       "tipo": "opcion_unica",
-      "enunciado": "Con esas existencias, salen 120 uds valoradas por PMP; luego entran 200 uds a 11 €. ¿Cuál es el nuevo PMP?",
+      "enunciado": "En el almacén hay 130 uds valoradas a un PMP de 10,30 €. Entran 200 uds a 11 €. ¿Cuál es el nuevo PMP?",
       "opciones": [
         "11,00 €",
         "10,72 €",

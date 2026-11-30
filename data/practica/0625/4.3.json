@@ -186,7 +186,7 @@
     {
       "id": "0625-4.3-011",
       "tipo": "opcion_unica",
-      "enunciado": "¿Cuál es el porcentaje de desviación sobre el presupuesto con los datos anteriores?",
+      "enunciado": "El presupuesto anual era de 65.000 € y el gasto real fue de 71.500 €. ¿Cuál es el porcentaje de desviación sobre el presupuesto?",
       "opciones": [
         "10,00 %",
         "9,09 %",
@@ -258,7 +258,7 @@
     {
       "id": "0625-4.3-015",
       "tipo": "opcion_unica",
-      "enunciado": "Con ese presupuesto flexible (20.000 € + 0,50 €/u), se mueven 70.000 unidades y el coste real es de 56.000 €. ¿Qué desviación hay?",
+      "enunciado": "Un presupuesto flexible fija 20.000 € de costes fijos y 0,50 € por unidad. Se mueven 70.000 unidades y el coste real es de 56.000 €. ¿Qué desviación hay?",
       "opciones": [
         "1.000 € desfavorable",
         "6.000 € desfavorable",

@@ -114,7 +114,7 @@
     {
       "id": "0623-3.3-007",
       "tipo": "opcion_unica",
-      "enunciado": "En el préstamo anterior, ¿cuántos intereses se pagan en la primera cuota?",
+      "enunciado": "Un préstamo de 50.000,00 € al 6 % anual se amortiza por el sistema francés en 5 cuotas anuales. ¿Cuántos intereses se pagan en la primera cuota?",
       "opciones": [
         "712,19 €",
         "8.869,82 €",
@@ -132,7 +132,7 @@
     {
       "id": "0623-3.3-008",
       "tipo": "opcion_unica",
-      "enunciado": "En el préstamo anterior, ¿cuánto capital se amortiza en la primera cuota?",
+      "enunciado": "Un préstamo francés de 50.000,00 € al 6 % anual tiene una cuota anual de 11.869,82 €. ¿Cuánto capital se amortiza en la primera cuota?",
       "opciones": [
         "3.000,00 €",
         "10.000,00 €",
@@ -150,7 +150,7 @@
     {
       "id": "0623-3.3-009",
       "tipo": "opcion_unica",
-      "enunciado": "En el préstamo anterior, ¿cuál es el capital pendiente tras pagar la primera cuota?",
+      "enunciado": "En un préstamo francés de 50.000,00 €, la primera cuota amortiza 8.869,82 € de capital. ¿Cuál es el capital pendiente tras pagarla?",
       "opciones": [
         "41.130,18 €",
         "38.130,18 €",
@@ -168,7 +168,7 @@
     {
       "id": "0623-3.3-010",
       "tipo": "opcion_unica",
-      "enunciado": "¿Cuál es el total de intereses que se pagan en el préstamo francés anterior?",
+      "enunciado": "Un préstamo de 50.000,00 € al 6 % se devuelve por el sistema francés en 5 cuotas anuales de 11.869,82 €. ¿Cuánto se paga de intereses en total?",
       "opciones": [
         "15.000,00 €",
         "9.349,10 €",
@@ -186,7 +186,7 @@
     {
       "id": "0623-3.3-011",
       "tipo": "opcion_unica",
-      "enunciado": "Con amortización constante, el mismo préstamo (50.000,00 €, 6 %, 5 años), ¿cuál es la primera cuota?",
+      "enunciado": "Un préstamo de 50.000,00 € al 6 % anual a 5 años se amortiza con cuotas de capital constantes. ¿Cuál es la primera cuota (capital más intereses)?",
       "opciones": [
         "11.869,82 €",
         "10.000,00 €",

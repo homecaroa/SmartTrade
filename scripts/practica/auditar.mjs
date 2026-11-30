@@ -67,6 +67,14 @@ for (const mod of catalogo.modulos) {
     if (W[i].size > 4 && W[j].size > 4 && jaccard(W[i], W[j]) >= SIMILITUD_DUPLICADO) ko(`${mod.codigo}: casi duplicadas ${qs[i].q.id} y ${qs[j].q.id}`);
   }
 
+  // 2 bis. Preguntas encadenadas (30/11/2026, fallo visto por el dueño en 0623-1.2-013: «Con los datos de la pregunta
+  // anterior…» le salió detrás de otra que no tenía nada que ver). El orden se baraja y los tests de UD y de módulo sacan
+  // muestras sueltas, así que una pregunta que remite a otra casi nunca la tiene delante: cada enunciado debe llevar sus
+  // datos. Se buscan las fórmulas con que se escribían (36 casos ese día); «descanso anterior» y similares no remiten a
+  // otra pregunta y no casan.
+  const ENCADENADA = /pregunta anterior|datos anteriores|los mismos datos|(préstamo|base|coste|lote|presupuesto|ejercicio|proyecto|vehículo|apartado) anterior|\bcon (ese|esa|esos|esas|este|estos|estas) (datos|flujos|préstamo|base|cuota|activo|punto|coste|neto|lote|rotación|PMM|presupuesto|existencias|resultado|importe)|^Mism[oa] /i;
+  for (const { q } of qs) if (ENCADENADA.test(q.enunciado)) ko(`${q.id}: remite a otra pregunta («${q.enunciado.slice(0, 60)}…»); el orden se baraja, así que el enunciado debe traer sus datos`);
+
   // 3. Coherencia entre nivel de verificación y texto de la fuente.
   for (const { q } of qs) {
     const f = q.fuente.toLowerCase();

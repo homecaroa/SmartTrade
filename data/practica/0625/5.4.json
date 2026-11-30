@@ -204,7 +204,7 @@
     {
       "id": "0625-5.4-012",
       "tipo": "opcion_unica",
-      "enunciado": "Con los datos anteriores, ¿qué porcentaje del valor total representa P1?",
+      "enunciado": "Ventas anuales por artículo: P1 50.000 €, P2 25.000, P3 10.000, P4 6.000, P5 4.000, P6 3.000, P7 1.500 y P8 500 (total 100.000 €). ¿Qué porcentaje del valor total representa P1?",
       "opciones": [
         "25,00 %",
         "75,00 %",
