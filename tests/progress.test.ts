@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { modulosDisponibles, preguntasDe, preguntasDeUnidad, rasDe, TAM_UNIDAD, testsPorRA } from "@/lib/practica/catalog";
 import { muestraFinal, rng } from "@/lib/practica/engine";
-import { anotarIntento, HISTORIAL_KEY, HISTORIAL_MAX, leerHistorial, porRA, type Intento, type Respuestas } from "@/lib/practica/progress";
+import { anotarIntento, HISTORIAL_KEY, HISTORIAL_MAX, leerHistorial, porRA, resumenPorTest, type Intento, type Respuestas } from "@/lib/practica/progress";
 import { applyLinks, CAMPAIGN_LEVELS_BY_RA, CASES_BY_RA, raCode } from "@/lib/progress/links";
 import { exportScenario } from "@/lib/learning/export/scenarios";
 import { COMPETENCE_LABELS } from "@/lib/sim/competences";
@@ -89,5 +89,28 @@ describe("historial de tests terminados", () => {
       mem.set(HISTORIAL_KEY, JSON.stringify([{ clave: 1 }]));
       expect(leerHistorial()).toEqual([]);
     } finally { g.window = before; }
+  });
+});
+
+describe("tests hechos en la página del módulo (30/11/2026)", () => {
+  const it0 = (clave: string, nota: number, fecha: string): Intento => ({ clave, titulo: clave, href: "/", modo: "examen", aciertos: 0, fallos: 0, blancos: 0, total: 10, nota, fecha });
+  it("resume por test: veces, última nota (la más reciente) y mejor nota", () => {
+    const r = resumenPorTest([it0("0622:1.1", 6, "a"), it0("0622:ud1", 4, "b"), it0("0622:1.1", 8.5, "c"), it0("0622:1.1", 7, "d")]);
+    expect(r["0622:1.1"]).toEqual({ veces: 3, ultima: 7, mejor: 8.5, fecha: "d" });
+    expect(r["0622:ud1"]).toEqual({ veces: 1, ultima: 4, mejor: 4, fecha: "b" });
+    expect(resumenPorTest([])).toEqual({});
+  });
+  it("las insignias usan las mismas claves con que cada test guarda su intento", () => {
+    // Si no coinciden, la marca no aparece nunca y ningún render lo delata (el historial solo existe en el navegador).
+    const pagina = readFileSync("app/practica/[modulo]/page.tsx", "utf8");
+    const pares: [string, string][] = [
+      ["app/practica/[modulo]/[test]/page.tsx", "${modulo}:${test}"],
+      ["app/practica/[modulo]/ud/[num]/page.tsx", "${m.codigo}:ud${u.num}"],
+      ["app/practica/[modulo]/final/page.tsx", "${m.codigo}:final"],
+    ];
+    for (const [f, clave] of pares) expect(readFileSync(f, "utf8")).toContain(`clave={\`${clave}\`}`);
+    for (const c of ["${m.codigo}:${t.id}", "${m.codigo}:ud${u.num}", "${m.codigo}:final"]) expect(pagina).toContain(`<EstadoTestBadge clave={\`${c}\`} />`);
+    // Y la página de un apartado usa como «test» el id del apartado (el mismo t.id que la insignia).
+    expect(readFileSync("app/practica/[modulo]/[test]/page.tsx", "utf8")).toMatch(/generateStaticParams[\s\S]*test: t\.id/);
   });
 });

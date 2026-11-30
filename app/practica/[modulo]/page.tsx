@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ejerciciosDe, modulo, modulosDisponibles, preguntasDe, preguntasDeUnidad, TAM_UNIDAD, totalPreguntas } from "@/lib/practica/catalog";
 import { TAM_FINAL } from "@/lib/practica/engine";
+import { EstadoTestBadge, EstadoTestsProvider } from "@/components/practica/estado-tests";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => modulosDisponibles().map((m) => ({ modulo: m.codigo }));
@@ -15,6 +16,7 @@ export default async function ModuloPage({ params }: { params: Promise<{ modulo:
   if (!m) notFound();
   const total = totalPreguntas(m);
   return (
+    <EstadoTestsProvider>
     <div className="space-y-5">
       <header className="space-y-1">
         <h1 className="text-2xl font-bold">{m.codigo} · {m.nombre}</h1>
@@ -34,24 +36,32 @@ export default async function ModuloPage({ params }: { params: Promise<{ modulo:
                   <li key={t.id} className="rounded border border-slate-200 p-3 text-sm">
                     <Link href={`/practica/${m.codigo}/${t.id}`} className="font-semibold text-indigo-800 underline">{t.id} · {t.titulo}</Link>
                     <span className="block text-slate-600">{preguntasDe(t).length} preguntas, con corrección al momento</span>
+                    <EstadoTestBadge clave={`${m.codigo}:${t.id}`} />
                     {ejerciciosDe(t) && <Link href={`/practica/${m.codigo}/${t.id}/ejercicios`} className="block text-emerald-800 underline">Ejercicios de cálculo</Link>}
                   </li>
                 ))}
               </ul>
               {n > 0 && (
-                <Link href={`/practica/${m.codigo}/ud/${u.num}`} className="flex flex-wrap items-center justify-between gap-2 rounded border border-indigo-300 bg-indigo-50 p-3 text-sm hover:bg-indigo-100">
-                  <span className="font-semibold text-indigo-900">Test final de la UD{u.num}</span>
-                  <span className="text-indigo-800">{Math.min(TAM_UNIDAD, n)} preguntas de todos sus apartados · nota al entregar</span>
-                </Link>
+                <div className="rounded border border-indigo-300 bg-indigo-50 p-3 text-sm hover:bg-indigo-100">
+                  <Link href={`/practica/${m.codigo}/ud/${u.num}`} className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="font-semibold text-indigo-900">Test final de la UD{u.num}</span>
+                    <span className="text-indigo-800">{Math.min(TAM_UNIDAD, n)} preguntas de todos sus apartados · nota al entregar</span>
+                  </Link>
+                  <EstadoTestBadge clave={`${m.codigo}:ud${u.num}`} />
+                </div>
               )}
             </li>
           );
         })}
       </ol>
-      <Link href={`/practica/${m.codigo}/final`} className="block rounded-lg border-2 border-emerald-500 bg-emerald-50 p-4 hover:bg-emerald-100">
-        <span className="text-lg font-bold text-emerald-900">Test final del módulo</span>
-        <span className="block text-sm text-slate-700">Cuando hayas hecho las unidades: {Math.min(TAM_FINAL, total)} preguntas repartidas entre las unidades según su peso, sin corrección hasta entregar y con nota con penalización.</span>
-      </Link>
+      <div className="rounded-lg border-2 border-emerald-500 bg-emerald-50 p-4 hover:bg-emerald-100">
+        <Link href={`/practica/${m.codigo}/final`} className="block">
+          <span className="text-lg font-bold text-emerald-900">Test final del módulo</span>
+          <span className="block text-sm text-slate-700">Cuando hayas hecho las unidades: {Math.min(TAM_FINAL, total)} preguntas repartidas entre las unidades según su peso, sin corrección hasta entregar y con nota con penalización.</span>
+        </Link>
+        <EstadoTestBadge clave={`${m.codigo}:final`} />
+      </div>
     </div>
+    </EstadoTestsProvider>
   );
 }

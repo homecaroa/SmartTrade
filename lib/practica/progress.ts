@@ -59,3 +59,17 @@ export const leerHistorial = (): Intento[] => loadState(HISTORIAL_KEY, esHistori
 export function anotarIntento(i: Intento) {
   saveState(HISTORIAL_KEY, [...leerHistorial(), i].slice(-HISTORIAL_MAX));
 }
+
+/**
+ * Resumen por test para la página de selección (petición del dueño, 30/11/2026: ver qué tests están hechos y con qué
+ * nota sin entrar en ellos). Cuenta los intentos TERMINADOS del historial; la última y la mejor nota, sobre 10.
+ */
+export interface EstadoTest { veces: number; ultima: number; mejor: number; fecha: string }
+export function resumenPorTest(h: Intento[]): Record<string, EstadoTest> {
+  const out: Record<string, EstadoTest> = {};
+  for (const i of h) {
+    const e = out[i.clave];
+    out[i.clave] = e ? { veces: e.veces + 1, ultima: i.nota, mejor: Math.max(e.mejor, i.nota), fecha: i.fecha } : { veces: 1, ultima: i.nota, mejor: i.nota, fecha: i.fecha };
+  }
+  return out;
+}

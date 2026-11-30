@@ -94,6 +94,14 @@ No se tocaron el enunciado, la respuesta correcta, la explicación ni la fuente.
 
 **Lo que esto NO cambia.** El nivel de verificación de cada pregunta sigue igual: una pregunta «general» sigue sin fuente oficial leída. Las explicaciones de muchas preguntas siguen siendo escuetas; mejorarlas es otro trabajo.
 
+## Tests hechos y su nota en la página del módulo (30/11/2026, petición del dueño)
+
+Cada tarjeta de `/practica/<módulo>` (apartados, test final de cada UD y test final del módulo) muestra «✓ Hecho», la última
+nota y, si se repitió, cuántas veces y la mejor. Sale del historial de intentos terminados de este navegador
+(`resumenPorTest` en `lib/practica/progress.ts`; componente `components/practica/estado-tests.tsx`). Verde con 5 o más,
+ámbar por debajo. `tests/progress.test.ts` comprueba que las insignias usan las mismas claves con que cada test guarda su
+intento: si divergieran, la marca no saldría nunca y ningún render lo delataría (mutación comprobada: rojo).
+
 ## Ampliación de las unidades flojas (30/11/2026, prioridad 3 del dueño: «batería extensa»)
 
 **Problema.** El test final de cada UD saca 30 preguntas (`TAM_UNIDAD`). Siete unidades de las asignaturas que se cursan tenían
