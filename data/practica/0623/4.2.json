@@ -186,7 +186,7 @@
     {
       "id": "0623-4.2-011",
       "tipo": "opcion_unica",
-      "enunciado": "Con esos flujos, ¿cuál es el flujo medio anual?",
+      "enunciado": "Una inversión genera flujos anuales de 15.000, 20.000, 22.000 y 24.000 € durante cuatro años. ¿Cuál es el flujo medio anual?",
       "opciones": [
         "60.000,00 €",
         "81.000,00 €",
@@ -348,7 +348,7 @@
     {
       "id": "0623-4.2-020",
       "tipo": "opcion_unica",
-      "enunciado": "Con ese préstamo de 40.000 € al 5 % anual y amortización constante de capital, ¿qué intereses se pagan el primer año?",
+      "enunciado": "Un préstamo de 40.000 € al 5 % anual se devuelve en 4 años con amortización constante de capital. ¿Qué intereses se pagan el primer año?",
       "opciones": [
         "2.000 €",
         "1.500 €",

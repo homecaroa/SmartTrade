@@ -168,7 +168,7 @@
     {
       "id": "0625-5.2-010",
       "tipo": "opcion_unica",
-      "enunciado": "Con ese lote (707 uds) y una demanda de 12.000 uds, ¿cuántos pedidos se hacen al año (aproximadamente)?",
+      "enunciado": "Con un lote económico de 707 uds y una demanda anual de 12.000 uds, ¿cuántos pedidos se hacen al año (aproximadamente)?",
       "opciones": [
         "169,7",
         "0,06",
@@ -204,7 +204,7 @@
     {
       "id": "0625-5.2-012",
       "tipo": "opcion_unica",
-      "enunciado": "Con los datos anteriores, ¿cuál es el punto de pedido?",
+      "enunciado": "Consumo medio 40 uds/día, consumo máximo 55 uds/día y plazo de reposición de 6 días. ¿Cuál es el punto de pedido?",
       "opciones": [
         "330 uds",
         "90 uds",
@@ -240,7 +240,7 @@
     {
       "id": "0625-5.2-014",
       "tipo": "opcion_unica",
-      "enunciado": "Con esos datos (máximo 590, mínimo 90), ¿cuál es el stock medio?",
+      "enunciado": "Un artículo tiene un stock máximo de 590 uds y un stock de seguridad (mínimo) de 90 uds. ¿Cuál es su stock medio?",
       "opciones": [
         "590 uds",
         "90 uds",

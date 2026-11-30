@@ -150,7 +150,7 @@
     {
       "id": "0625-5.3-009",
       "tipo": "opcion_unica",
-      "enunciado": "Con esa rotación anual de 12 veces, ¿cuántos días permanece de media una unidad en el almacén?",
+      "enunciado": "Un artículo rota 12 veces al año. ¿Cuántos días permanece de media una unidad en el almacén (año de 365 días)?",
       "opciones": [
         "4.380 días",
         "12 días",
@@ -186,7 +186,7 @@
     {
       "id": "0625-5.3-011",
       "tipo": "opcion_unica",
-      "enunciado": "Con ese PMM económico de 92 días y un periodo medio de pago a proveedores de 30 días, ¿cuál es el PMM financiero?",
+      "enunciado": "Una empresa tiene un PMM económico de 92 días y paga a sus proveedores a 30 días. ¿Cuál es su PMM financiero?",
       "opciones": [
         "62 días",
         "122 días",

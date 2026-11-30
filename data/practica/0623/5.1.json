@@ -330,7 +330,7 @@
     {
       "id": "0623-5.1-019",
       "tipo": "opcion_unica",
-      "enunciado": "Con esa base de 1.140,00 € y un IVA del 21 %, ¿cuál es el total de la factura?",
+      "enunciado": "Una factura tiene una base imponible de 1.140,00 € y lleva un IVA del 21 %. ¿Cuál es el total de la factura?",
       "opciones": [
         "1.140,00 €",
         "1.452,00 €",

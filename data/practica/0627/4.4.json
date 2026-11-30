@@ -114,7 +114,7 @@
     {
       "id": "0627-4.4-007",
       "tipo": "opcion_unica",
-      "enunciado": "Con la base anterior y el tipo general del 21 %, ¿cuál es la cuota de IVA de importación?",
+      "enunciado": "La base imponible del IVA de una importación es de 22.817,50 €. Con el tipo general del 21 %, ¿cuál es la cuota de IVA de importación?",
       "opciones": [
         "2.281,75 €",
         "4.791,68 €",
@@ -132,7 +132,7 @@
     {
       "id": "0627-4.4-008",
       "tipo": "opcion_unica",
-      "enunciado": "¿Cuál es la deuda total (derecho de arancel + IVA) con los datos anteriores?",
+      "enunciado": "Valor en aduana 21.350,00 € con un derecho de arancel del 5 % y una cuota de IVA de importación de 4.791,68 €. ¿Cuál es la deuda total (arancel + IVA)?",
       "opciones": [
         "4.791,68 €",
         "1.067,50 €",

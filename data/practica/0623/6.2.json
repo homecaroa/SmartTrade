@@ -258,7 +258,7 @@
     {
       "id": "0623-6.2-015",
       "tipo": "opcion_unica",
-      "enunciado": "Con esa cuota de 6.750 €/año, ¿cuál es el valor contable neto tras 3 años?",
+      "enunciado": "Un camión de 60.000 € se amortiza linealmente a razón de 6.750 € al año. ¿Cuál es su valor contable neto tras 3 años?",
       "opciones": [
         "60.000,00 €",
         "20.250,00 €",

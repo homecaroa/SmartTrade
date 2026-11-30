@@ -240,7 +240,7 @@
     {
       "id": "0623-7.1-014",
       "tipo": "opcion_unica",
-      "enunciado": "Con ese activo y pasivo corrientes, ¿cuál es el ratio de liquidez general?",
+      "enunciado": "Una empresa tiene un activo corriente de 120.000 € y un pasivo corriente de 60.000 €. ¿Cuál es su ratio de liquidez general?",
       "opciones": [
         "0,50",
         "2,00",
@@ -294,7 +294,7 @@
     {
       "id": "0623-7.1-017",
       "tipo": "opcion_unica",
-      "enunciado": "Con esos datos, ¿cuál es el ratio de solvencia (activo total / pasivo exigible)?",
+      "enunciado": "Una empresa tiene un activo total de 300.000 €, un patrimonio neto de 140.000 € y un pasivo exigible de 160.000 €. ¿Cuál es su ratio de solvencia (activo total / pasivo exigible)?",
       "opciones": [
         "1,88",
         "0,53",

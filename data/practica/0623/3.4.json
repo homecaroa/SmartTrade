@@ -312,7 +312,7 @@
     {
       "id": "0623-3.4-018",
       "tipo": "opcion_unica",
-      "enunciado": "Mismo vehículo con leasing: 48 cuotas de 560 €, opción de compra de 560 €, seguro y mantenimiento como antes y valor final de 12.000 €. ¿Cuál es el coste neto?",
+      "enunciado": "Un vehículo de 30.000 € se usará 4 años en leasing: 48 cuotas de 560 €, opción de compra de 560 €, seguro (900 €/año) y mantenimiento (1.100 €/año) a cargo de la empresa, y valor final de 12.000 €. ¿Cuál es el coste neto?",
       "opciones": [
         "26.880,00 €",
         "23.440,00 €",
@@ -330,7 +330,7 @@
     {
       "id": "0623-3.4-019",
       "tipo": "opcion_unica",
-      "enunciado": "Mismo vehículo con renting: cuota de 640 € al mes durante 48 meses, que incluye seguro y mantenimiento, sin valor final. ¿Cuál es el coste total?",
+      "enunciado": "Un vehículo se usará 4 años en renting: cuota de 640 € al mes durante 48 meses, con seguro y mantenimiento incluidos y sin valor final. ¿Cuál es el coste total?",
       "opciones": [
         "18.720,00 €",
         "7.680,00 €",
@@ -348,7 +348,7 @@
     {
       "id": "0623-3.4-020",
       "tipo": "opcion_unica",
-      "enunciado": "Con los datos anteriores y sin tener en cuenta efectos fiscales ni costes de oportunidad, ¿qué alternativa resulta de menor coste neto?",
+      "enunciado": "Para usar un vehículo 4 años, el coste neto es de 26.000 € comprándolo, 23.440 € con leasing y 30.720 € con renting. Sin efectos fiscales ni costes de oportunidad, ¿qué alternativa cuesta menos?",
       "opciones": [
         "La compra (26.000,00 €)",
         "El renting (30.720,00 €)",

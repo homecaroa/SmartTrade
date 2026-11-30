@@ -204,7 +204,7 @@
     {
       "id": "0623-5.2-012",
       "tipo": "opcion_unica",
-      "enunciado": "¿Cuál es el total de la factura con los datos anteriores?",
+      "enunciado": "Un servicio de transporte nacional se factura por 5.000,00 € de base imponible al 21 % de IVA. ¿Cuál es el total de la factura?",
       "opciones": [
         "6.050,00 €",
         "1.050,00 €",
