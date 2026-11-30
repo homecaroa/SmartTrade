@@ -14,10 +14,10 @@
         "Por el IBI de los inmuebles afectos a la actividad"
       ],
       "respuesta": 2,
-      "explicacion": "Hacienda aplica la escala de gravamen del IRPF.",
+      "explicacion": "Los rendimientos de actividades económicas (ordenación por cuenta propia de medios de producción y recursos humanos, art. 27.1) tributan en el IRPF del empresario.",
       "criterio": "RA6.i",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 35/2006 del IRPF, arts. 27.1 y 28.1 (BOE-A-2006-20764, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -32,10 +32,10 @@
         "Por el Impuesto sobre Sociedades"
       ],
       "respuesta": 3,
-      "explicacion": "Es un impuesto sobre la renta de las sociedades.",
+      "explicacion": "Art. 1: el Impuesto sobre Sociedades es un tributo directo y personal que grava la renta de las sociedades y demás entidades jurídicas.",
       "criterio": "RA6.i",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 27/2014 del Impuesto sobre Sociedades, art. 1 (BOE-A-2014-12328, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -104,10 +104,10 @@
         "El resultado contable ajustado fiscalmente"
       ],
       "respuesta": 3,
-      "explicacion": "Se aplican ajustes positivos y negativos.",
+      "explicacion": "Art. 10.3: en estimación directa, la base imponible se calcula corrigiendo, con los preceptos de la Ley, el resultado contable.",
       "criterio": "RA6.i",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 27/2014 del Impuesto sobre Sociedades, art. 10.3 (BOE-A-2014-12328, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
     },
@@ -124,7 +124,7 @@
       "respuesta": 0,
       "explicacion": "Modelo 130 o 131 según el régimen.",
       "criterio": "RA6.i",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "fuente": "Reglamento del IRPF (RD 439/2007), arts. 109.1 y 111.1 (BOE-A-2007-6820), leídos el 30/11/2026 en la redacción que el BOE da como vigente desde el 01/01/2027; la de 2026 no se comparó.",
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
@@ -142,7 +142,7 @@
       "respuesta": 1,
       "explicacion": "Está sujeto a límites y requisitos.",
       "criterio": "RA6.i",
-      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "fuente": "Ley 35/2006 del IRPF, art. 31 (BOE-A-2006-20764): leído el arranque del art. 31.1, que regula el método; la expresión «signos, índices o módulos» no se ha comprobado en el texto.",
       "verificacion": "general",
       "dificultad": 3,
       "visto_en": []

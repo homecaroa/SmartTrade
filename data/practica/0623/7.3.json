@@ -14,10 +14,10 @@
         "El coste actual de un elemento equivalente"
       ],
       "respuesta": 2,
-      "explicacion": "Es la base de la amortización.",
+      "explicacion": "Precio de adquisición: lo pagado más los gastos directamente relacionados y necesarios para poner el activo «en condiciones operativas». Es la base de la amortización.",
       "criterio": "RA7.d",
-      "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), Marco Conceptual, 6.º (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -32,10 +32,10 @@
         "El periodo en que el activo es útil"
       ],
       "respuesta": 3,
-      "explicacion": "Se usa para calcular la amortización.",
+      "explicacion": "Marco Conceptual: el periodo durante el cual la empresa espera utilizar el activo, o las unidades que espera obtener de él. Se usa para calcular la amortización.",
       "criterio": "RA7.d",
-      "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), Marco Conceptual, 6.º (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -50,10 +50,10 @@
         "El coste de una reparación importante"
       ],
       "respuesta": 0,
-      "explicacion": "No se amortiza.",
+      "explicacion": "PGC: lo que podría obtenerse hoy por venderlo, deducidos los costes de venta, si ya tuviera la antigüedad y el estado previstos al final de su vida útil. No se amortiza.",
       "criterio": "RA7.d",
-      "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), Marco Conceptual, 6.º (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },

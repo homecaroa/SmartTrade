@@ -232,7 +232,7 @@
       "respuesta": 0,
       "explicacion": "Se usa en comercio exterior para permisos o créditos.",
       "criterio": "RA5.a",
-      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "fuente": "Reglamento de facturación (RD 1619/2012, BOE-A-2012-14696), leído entero el 30/11/2026: no menciona la factura proforma. Que sea un documento previo sin valor de factura es práctica comercial, no norma.",
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
@@ -302,10 +302,10 @@
         "Esperar al cierre del ejercicio para ajustarla"
       ],
       "respuesta": 0,
-      "explicacion": "Las facturas no se borran ni se tachan: el error se corrige con una rectificativa, con su propia serie y referencia a la original.",
+      "explicacion": "Art. 15: es obligatoria una factura rectificativa cuando la original no cumple sus requisitos o las cuotas repercutidas se determinaron incorrectamente. Las facturas no se borran ni se tachan.",
       "criterio": "RA5.a",
-      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Reglamento de facturación (RD 1619/2012), art. 15.1 y 15.2 (BOE-A-2012-14696, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },

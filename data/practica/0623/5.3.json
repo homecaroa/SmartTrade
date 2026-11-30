@@ -86,10 +86,10 @@
         "Un contrato de suministro entre dos empresas"
       ],
       "respuesta": 2,
-      "explicacion": "Puede descontarse en el banco.",
+      "explicacion": "Art. 1: el librador da al librado el «mandato puro y simple de pagar» una suma con un vencimiento. Puede descontarse en el banco.",
       "criterio": "RA5.e",
-      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 19/1985 Cambiaria y del Cheque, art. 1 (BOE-A-1985-14880, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -104,10 +104,10 @@
         "Un documento en que el firmante se obliga a pagar"
       ],
       "respuesta": 3,
-      "explicacion": "Interviene el emisor y el beneficiario.",
+      "explicacion": "Art. 94: el pagaré contiene «la promesa pura y simple de pagar» una cantidad; quien lo emite (el firmante) se obliga a pagar él mismo. En la letra, en cambio, se ordena pagar a otro.",
       "criterio": "RA5.e",
-      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 19/1985 Cambiaria y del Cheque, art. 94 (BOE-A-1985-14880, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -212,10 +212,10 @@
         "La aceptación de la letra por el librado"
       ],
       "respuesta": 1,
-      "explicacion": "Es necesario para ciertas acciones cambiarias.",
+      "explicacion": "Art. 51: la falta de aceptación o de pago se hace constar mediante protesto, que levanta el notario por acta (art. 52). Produce los mismos efectos la declaración firmada del librado, del domiciliatario o de la Cámara de Compensación, salvo que el librador exija el protesto notarial.",
       "criterio": "RA5.f",
-      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Ley 19/1985 Cambiaria y del Cheque, art. 51 y 52 (BOE-A-1985-14880, texto consolidado), leída el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
     },

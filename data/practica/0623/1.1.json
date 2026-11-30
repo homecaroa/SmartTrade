@@ -230,10 +230,10 @@
         "Un socio trabajador de una cooperativa"
       ],
       "respuesta": 0,
-      "explicacion": "Cotiza en el Régimen Especial de Trabajadores Autónomos (RETA) y responde con su patrimonio personal.",
+      "explicacion": "Persona física que realiza de forma habitual, personal y directa, por cuenta propia y fuera de la dirección de otra persona, una actividad económica a título lucrativo (art. 1.1 LETA). Cotiza en el RETA (art. 305 LGSS).",
       "criterio": "RA2.a",
-      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
-      "verificacion": "general",
+      "fuente": "Ley 20/2007 del Estatuto del trabajo autónomo, art. 1.1 (BOE-A-2007-13409), y LGSS (RDL 8/2015), art. 305.1 (BOE-A-2015-11724), leídos el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },

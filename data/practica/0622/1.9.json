@@ -55,7 +55,9 @@
       "fuente": "IRU («Our offices»: sede en Ginebra). Papel en TIR: conocimiento general.",
       "verificacion": "secundaria",
       "dificultad": 1,
-      "visto_en": ["2025-26"]
+      "visto_en": [
+        "2025-26"
+      ]
     },
     {
       "id": "0622-1.9-004",
@@ -116,7 +118,7 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué organismo elabora y publica las reglas Incoterms?",
       "opciones": [
-        "La Cámara de Comercio Internacional (ICC/CCI), con sede en París",
+        "La Cámara de Comercio Internacional (ICC/CCI)",
         "La Organización Mundial del Comercio",
         "La Organización Marítima Internacional",
         "La Unión Europea"
@@ -124,8 +126,8 @@
       "respuesta": 0,
       "explicacion": "Los Incoterms son reglas de la Cámara de Comercio Internacional (ICC/CCI) para la interpretación de los términos comerciales usados en la compraventa internacional (reparto de costes, riesgos y obligaciones). La ICC es una organización empresarial privada; los Incoterms son de adopción voluntaria por las partes.",
       "criterio": "RA3.a",
-      "fuente": "Currículo del módulo (RD 1574/2011: «Transferencia de riesgos. Cámara de Comercio Internacional (ICC)»; Decreto 95/2012). Sede: conocimiento general.",
-      "verificacion": "general",
+      "fuente": "ICC, página oficial de las reglas Incoterms (iccwbo.org/business-solutions/incoterms-rules), leída el 30/11/2026: «First published by ICC in 1936, Incoterms® rules are a set of eleven three-letter trade terms».",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },

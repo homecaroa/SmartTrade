@@ -248,10 +248,10 @@
         "Las cargas pueden apilarse sin límite de altura ni de peso"
       ],
       "respuesta": 2,
-      "explicacion": "El operador debe estar formado y autorizado.",
+      "explicacion": "Anexo II, 2: la conducción de equipos automotores (como las carretillas) está reservada a trabajadores con formación específica, y en la zona de trabajo deben establecerse y respetarse normas de circulación.",
       "criterio": "RA2.h",
-      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "RD 1215/1997 sobre equipos de trabajo, anexo II, apartado 2 (BOE-A-1997-17824, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },

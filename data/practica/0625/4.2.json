@@ -14,10 +14,10 @@
         "Precio de compra, sin gastos hasta el almacén"
       ],
       "respuesta": 1,
-      "explicacion": "Es la base de la valoración de existencias.",
+      "explicacion": "NRV 10.ª: importe facturado menos descuentos y rebajas, más los gastos hasta que los bienes están ubicados para su venta (transportes, aranceles, seguros…).",
       "criterio": "RA3.b",
-      "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), NRV 10.ª, 1.1 (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
     },
@@ -32,10 +32,10 @@
         "Se reparte entre las unidades como portes"
       ],
       "respuesta": 2,
-      "explicacion": "El IVA no deducible sí se incluye.",
+      "explicacion": "NRV 12.ª: el IVA soportado no deducible forma parte del precio de adquisición. NRV 10.ª: los impuestos indirectos solo se incluyen en el coste de las existencias cuando no son recuperables de Hacienda.",
       "criterio": "RA3.b",
-      "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), NRV 10.ª y 12.ª (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
     },
@@ -338,10 +338,10 @@
         "Aumentan su coste de adquisición, como el transporte"
       ],
       "respuesta": 3,
-      "explicacion": "Los aranceles no se recuperan: forman parte del precio de adquisición, junto con transporte, seguros y demás gastos hasta que la mercancía está disponible.",
+      "explicacion": "NRV 10.ª: el precio de adquisición suma los gastos hasta que la mercancía está lista para su venta, «tales como transportes, aranceles de aduanas, seguros». No se recuperan como el IVA deducible.",
       "criterio": "RA3.b",
-      "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
-      "verificacion": "general",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007), NRV 10.ª, 1.1 (BOE-A-2007-19884, texto consolidado), leído el 30/11/2026.",
+      "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
     }

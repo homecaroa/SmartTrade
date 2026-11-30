@@ -16,7 +16,7 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 1.6 Transporte aéreo | 1.6 | 15 | 13 | 1 | 1 | 3 |
 | 1.7 Mercancías peligrosas, perecederas y animales vivos | 1.7 | 12 | 9 | 1 | 2 | 0 |
 | 1.8 Calidad en el transporte: UNE, ISO y modelos de excelencia | 1.8 | 10 | 4 | 3 | 3 | 0 |
-| 1.9 Organismos y empresas públicas del transporte | 1.9 | 12 | 2 | 7 | 3 | 0 |
+| 1.9 Organismos y empresas públicas del transporte | 1.9 | 12 | 3 | 7 | 2 | 0 |
 | 2.1 Combinación de modos y tipología de empresas y servicios | 2.1, 2.2 | 10 | 6 | 2 | 2 | 0 |
 | 2.3 Transporte multimodal: Ginebra, contratación y responsabilidad | 2.3, 2.4, 2.5 | 13 | 11 | 2 | 0 | 0 |
 | 2.6 Combinaciones de modos y corredores intermodales | 2.6, 2.8 | 10 | 4 | 0 | 6 | 0 |
@@ -46,7 +46,7 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 7.1 Marco legal y contrato de seguro de mercancías | 7.1, 7.2 | 25 | 25 | 0 | 0 | 0 |
 | 7.2 Tipos de pólizas, cláusulas y cobertura de mercancías | 7.3, 7.4 | 24 | 16 | 4 | 4 | 0 |
 | 7.3 Selección de la póliza: Incoterms, riesgos y necesidades de cobertura | 7.5, 7.6 | 19 | 4 | 9 | 6 | 0 |
-| 7.4 Contratación del seguro, documentación y gestión de siniestros | 7.7, 7.8, 7.9 | 22 | 15 | 0 | 7 | 0 |
+| 7.4 Contratación del seguro, documentación y gestión de siniestros | 7.7, 7.8, 7.9 | 22 | 16 | 0 | 6 | 0 |
 | **0627 Gestión administrativa del comercio internacional** | | | | | | |
 | 1.1 Introducción a la operación de comercio internacional y balanza de pagos | 1.1, 1.2 | 19 | 0 | 0 | 19 | 0 |
 | 1.2 La Organización Mundial del Comercio (OMC) | 1.3 | 19 | 6 | 0 | 13 | 0 |
@@ -73,32 +73,32 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 5.5 Regímenes aduaneros económicos o especiales | 5.9 | 16 | 11 | 4 | 1 | 0 |
 | 5.6 Otros destinos aduaneros: reexportación, destrucción y abandono | 5.10 | 13 | 6 | 7 | 0 | 0 |
 | **0623 Gestión económica y financiera de la empresa** | | | | | | |
-| 1.1 Emprendedores, empresario y la empresa como sistema | 1.1 | 19 | 0 | 0 | 19 | 0 |
+| 1.1 Emprendedores, empresario y la empresa como sistema | 1.1 | 19 | 1 | 0 | 18 | 0 |
 | 1.2 Plan de empresa y estudio de viabilidad | 1.2 | 21 | 0 | 0 | 21 | 0 |
 | 1.3 El entorno de la empresa y la responsabilidad social | 1.3 | 21 | 0 | 4 | 17 | 0 |
-| 2.1 Empresa individual, sociedades civiles y comunidades de bienes | 2.1 | 19 | 6 | 2 | 11 | 0 |
+| 2.1 Empresa individual, sociedades civiles y comunidades de bienes | 2.1 | 19 | 13 | 2 | 4 | 0 |
 | 2.2 Sociedades mercantiles: SL, SA, colectiva, comanditaria y laboral | 2.2 | 23 | 23 | 0 | 0 | 0 |
-| 2.3 Cooperativas, constitución, puesta en marcha y obligaciones | 2.3 | 21 | 4 | 10 | 7 | 0 |
+| 2.3 Cooperativas, constitución, puesta en marcha y obligaciones | 2.3 | 21 | 7 | 10 | 4 | 0 |
 | 2.4 Insolvencia: concurso de acreedores y causas de disolución | 2.4 | 19 | 18 | 1 | 0 | 0 |
 | 3.1 Inversión y financiación: fuentes propias y ajenas | 3.1 | 19 | 0 | 3 | 16 | 0 |
 | 3.2 Interés simple y compuesto, nominal, efectivo y TAE | 3.2 | 18 | 0 | 1 | 17 | 0 |
 | 3.3 Préstamos y sistemas de amortización | 3.3 | 21 | 0 | 0 | 21 | 0 |
 | 3.4 Leasing, renting, compra y garantías bancarias | 3.4 | 20 | 0 | 2 | 18 | 0 |
-| 3.5 Financiación a corto plazo: crédito comercial, descuento, póliza y factoring | 3.5 | 22 | 0 | 0 | 22 | 0 |
-| 4.1 Necesidades de activos, compra o alquiler y mercados de segunda mano | 4.1 | 20 | 0 | 0 | 20 | 0 |
+| 3.5 Financiación a corto plazo: crédito comercial, descuento, póliza y factoring | 3.5 | 22 | 1 | 0 | 21 | 0 |
+| 4.1 Necesidades de activos, compra o alquiler y mercados de segunda mano | 4.1 | 20 | 1 | 0 | 19 | 0 |
 | 4.2 Plan de inversión, financiación y recuperación | 4.2 | 20 | 0 | 0 | 20 | 0 |
 | 4.3 Suministros, proveedores, ofertas y presupuestos | 4.3 | 20 | 0 | 0 | 20 | 0 |
-| 5.1 Facturación: requisitos, plazos, moneda y tipos de factura | 5.1 | 19 | 13 | 0 | 6 | 0 |
-| 5.2 IVA en el transporte y en las operaciones internacionales | 5.2 | 18 | 8 | 2 | 8 | 0 |
-| 5.3 Medios de cobro y pago, morosidad, impagados y divisas | 5.3 | 23 | 4 | 0 | 19 | 0 |
-| 6.1 El balance: activo, pasivo y patrimonio neto; inversión, gasto, pago, ingreso y cobro | 6.1 | 14 | 0 | 7 | 7 | 0 |
-| 6.2 El ciclo contable, las cuentas del PGC y la amortización del inmovilizado | 6.2 | 17 | 0 | 7 | 10 | 0 |
-| 6.3 Cuentas anuales, PGC para pymes y obligaciones contables | 6.3 | 13 | 3 | 5 | 5 | 0 |
-| 6.4 IVA, impuesto de circulación, tasas y otros impuestos del transporte | 6.4 | 13 | 4 | 0 | 9 | 0 |
-| 6.5 Impuestos sobre beneficios: IRPF e Impuesto sobre Sociedades | 6.5 | 13 | 3 | 0 | 10 | 0 |
+| 5.1 Facturación: requisitos, plazos, moneda y tipos de factura | 5.1 | 19 | 14 | 0 | 5 | 0 |
+| 5.2 IVA en el transporte y en las operaciones internacionales | 5.2 | 18 | 10 | 2 | 6 | 0 |
+| 5.3 Medios de cobro y pago, morosidad, impagados y divisas | 5.3 | 23 | 7 | 0 | 16 | 0 |
+| 6.1 El balance: activo, pasivo y patrimonio neto; inversión, gasto, pago, ingreso y cobro | 6.1 | 14 | 6 | 3 | 5 | 0 |
+| 6.2 El ciclo contable, las cuentas del PGC y la amortización del inmovilizado | 6.2 | 17 | 1 | 7 | 9 | 0 |
+| 6.3 Cuentas anuales, PGC para pymes y obligaciones contables | 6.3 | 13 | 5 | 5 | 3 | 0 |
+| 6.4 IVA, impuesto de circulación, tasas y otros impuestos del transporte | 6.4 | 13 | 9 | 0 | 4 | 0 |
+| 6.5 Impuestos sobre beneficios: IRPF e Impuesto sobre Sociedades | 6.5 | 13 | 6 | 0 | 7 | 0 |
 | 7.1 Equilibrio financiero, fondo de maniobra y ratios | 7.1 | 23 | 0 | 0 | 23 | 0 |
 | 7.2 Rentabilidad de inversiones: VAN, TIR y plazo de recuperación | 7.2 | 17 | 0 | 0 | 17 | 0 |
-| 7.3 Inmovilizado, cash-flow y punto muerto | 7.3 | 20 | 0 | 0 | 20 | 0 |
+| 7.3 Inmovilizado, cash-flow y punto muerto | 7.3 | 20 | 3 | 0 | 17 | 0 |
 | **0625 Logística de almacenamiento** | | | | | | |
 | 1.1 Introducción, edición de datos y formato de celdas | 1.1, 1.2 | 19 | 0 | 0 | 19 | 0 |
 | 1.2 Operaciones básicas, fórmulas y funciones | 1.3 | 25 | 0 | 0 | 25 | 0 |
@@ -113,9 +113,9 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 3.4 Almacenamiento de materiales, manipulación y medios de manutención | 3.7, 3.8 | 16 | 0 | 0 | 16 | 0 |
 | 3.5 Preparación de pedidos, picking y cross-docking | 3.9, 3.10 | 15 | 0 | 0 | 15 | 0 |
 | 3.6 Unidades de carga, sistemas de seguimiento y gestión del embalaje | 3.11, 3.12, 3.13 | 18 | 0 | 0 | 18 | 0 |
-| 3.7 Seguridad e higiene en almacenes | 3.14 | 17 | 13 | 1 | 3 | 0 |
+| 3.7 Seguridad e higiene en almacenes | 3.14 | 17 | 14 | 1 | 2 | 0 |
 | 4.1 Costes de almacenamiento: variables y clasificación | 4.1 | 22 | 0 | 0 | 22 | 0 |
-| 4.2 Coste de adquisición y coste por unidad almacenada | 4.2, 4.3 | 19 | 0 | 0 | 19 | 0 |
+| 4.2 Coste de adquisición y coste por unidad almacenada | 4.2, 4.3 | 19 | 3 | 0 | 16 | 0 |
 | 4.3 Desviaciones presupuestarias y hoja de cálculo | 4.4 | 19 | 0 | 0 | 19 | 0 |
 | 5.1 Existencias, criterios de valoración y objetivos de la gestión de stocks | 5.1, 5.2, 5.3 | 15 | 0 | 2 | 13 | 0 |
 | 5.2 Niveles de stock: óptimo, seguridad y punto de pedido | 5.4 | 14 | 0 | 0 | 14 | 0 |
@@ -126,9 +126,9 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 6.1 Actividades de la logística inversa y tratamiento de devoluciones | 6.1, 6.2 | 30 | 6 | 2 | 22 | 0 |
 | 6.2 Costes de las devoluciones y reutilización de unidades y embalajes | 6.3, 6.4, 6.5 | 30 | 5 | 0 | 25 | 0 |
 | 7.1 Sistemas de calidad, seguridad y trazabilidad en el almacén | 7.1, 7.2 | 30 | 0 | 5 | 25 | 0 |
-| 7.2 Formación del equipo y nuevas tecnologías en el almacén | 7.3, 7.4 | 30 | 0 | 0 | 30 | 0 |
+| 7.2 Formación del equipo y nuevas tecnologías en el almacén | 7.3, 7.4 | 30 | 2 | 0 | 28 | 0 |
 
-**Total:** 2022 preguntas y 10 ejercicios. Oficial 604 (30 %), secundaria 249, general 1169.
+**Total:** 2022 preguntas y 10 ejercicios. Oficial 651 (32 %), secundaria 245, general 1126.
 
 ## Preguntas con fuente secundaria (revisar contra la fuente primaria)
 
@@ -542,19 +542,11 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
   _Fuente:_ Ley 37/1992, art. 84 (leída parcialmente).
 - **0623-5.2-010** — ¿Cuándo está exenta la prestación de servicios de transporte internacional de mercancías?  
   _Fuente:_ Ley 37/1992, arts. 21, 22 y 64 (leídos parcialmente).
-- **0623-6.1-001** — ¿Qué recoge el activo del balance?  
-  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
 - **0623-6.1-002** — ¿Qué es el activo no corriente?  
-  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
-- **0623-6.1-003** — ¿Qué es el activo corriente?  
-  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
-- **0623-6.1-004** — ¿Qué recoge el patrimonio neto?  
   _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
 - **0623-6.1-005** — ¿Qué es el pasivo no corriente?  
   _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
 - **0623-6.1-006** — ¿Qué es el pasivo corriente?  
-  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
-- **0623-6.1-007** — ¿Cuál es la ecuación fundamental del patrimonio?  
   _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
 - **0623-6.2-001** — ¿Qué es un asiento contable?  
   _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
