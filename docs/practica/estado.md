@@ -563,7 +563,7 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 - **0623-6.2-012** — ¿Qué porcentaje lineal máximo fija la tabla de amortización fiscal para elementos de transporte?  
   _Fuente:_ Reglamento del Impuesto sobre Sociedades (RD 634/2015), tablas de amortización; contenido conocido, no leído en el texto oficial.
 - **0623-6.3-001** — ¿Qué documentos forman las cuentas anuales?  
-  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
+  _Fuente:_ Código de Comercio, art. 34.1, y PGC (RD 1514/2007); contenido conocido, no leído en el texto oficial el 30/11/2026.
 - **0623-6.3-002** — ¿Qué recoge la cuenta de pérdidas y ganancias?  
   _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
 - **0623-6.3-003** — ¿Qué es el resultado del ejercicio?  

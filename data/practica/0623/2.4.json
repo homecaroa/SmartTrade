@@ -50,7 +50,7 @@
         "Las comunidades de bienes con actividad económica"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 1.3 TRLC.",
+      "explicacion": "Art. 1.3 TRLC: no pueden ser declaradas en concurso las entidades que integran la organización territorial del Estado, los organismos públicos y demás entes de Derecho público. Las sociedades, los autónomos y otros deudores sí.",
       "criterio": "RA2.i",
       "fuente": "Texto refundido de la Ley Concursal, RDLeg 1/2020 (BOE-A-2020-4859, texto consolidado), art. 1.3.",
       "verificacion": "oficial",
@@ -68,7 +68,7 @@
         "No cumplir regularmente las deudas exigibles"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 2.3 TRLC.",
+      "explicacion": "Art. 2.3 TRLC: el deudor está en insolvencia actual cuando no puede cumplir regularmente sus obligaciones exigibles. Tener pérdidas o una deuda con Hacienda no es, por sí solo, insolvencia.",
       "criterio": "RA2.i",
       "fuente": "Texto refundido de la Ley Concursal, RDLeg 1/2020 (BOE-A-2020-4859, texto consolidado), art. 2.3.",
       "verificacion": "oficial",
@@ -194,7 +194,7 @@
         "Se cobran las ayudas públicas a empresas en crisis"
       ],
       "respuesta": 2,
-      "explicacion": "Si no hay convenio posible, se abre la liquidación.",
+      "explicacion": "La liquidación es la fase en la que se venden los bienes del deudor para pagar a los acreedores, en el orden que fija la ley. Se abre, entre otros casos, cuando no se alcanza o no se cumple un convenio.",
       "criterio": "RA2.i",
       "fuente": "Texto refundido de la Ley Concursal, RDLeg 1/2020 (BOE-A-2020-4859, texto consolidado), Libro I, título de la liquidación.",
       "verificacion": "oficial",
@@ -212,7 +212,7 @@
         "Acuerdo con quitas o esperas"
       ],
       "respuesta": 3,
-      "explicacion": "Permite continuar la actividad cumpliendo lo pactado.",
+      "explicacion": "El convenio es un acuerdo entre el deudor y sus acreedores para pagar las deudas con quitas (rebajas) o esperas (aplazamientos). Permite que la empresa siga funcionando si cumple lo pactado.",
       "criterio": "RA2.i",
       "fuente": "Texto refundido de la Ley Concursal, RDLeg 1/2020 (BOE-A-2020-4859, texto consolidado), Libro I, título del convenio.",
       "verificacion": "oficial",
@@ -266,7 +266,7 @@
         "No repartir dividendos durante un ejercicio"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 363.1.a LSC.",
+      "explicacion": "Art. 363.1 a) LSC: es causa de disolución el cese en el ejercicio de la actividad que constituye el objeto social; se presume cuando la inactividad dura más de un año. Un mes de inactividad o no repartir dividendos no lo son.",
       "criterio": "RA2.i",
       "fuente": "Ley de Sociedades de Capital, RDLeg 1/2010 (BOE-A-2010-10544, texto consolidado), art. 363.1.a.",
       "verificacion": "oficial",

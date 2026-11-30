@@ -14,7 +14,7 @@
         "El número de empleados necesarios en el almacén"
       ],
       "respuesta": 2,
-      "explicacion": "Rotación = consumo (o coste de ventas) / stock medio.",
+      "explicacion": "La rotación mide cuántas veces se renueva el stock en un periodo: consumo (o coste de ventas) / stock medio. Cuantas más veces, menos tiempo pasa la mercancía en el almacén.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Consumo anual dividido entre el stock medio"
       ],
       "respuesta": 3,
-      "explicacion": "Se puede expresar en veces o en días.",
+      "explicacion": "Rotación = consumo anual / stock medio, en veces al año. Dividir al revés da la fracción del año que dura el stock, no la rotación. También se expresa en días: 365 / rotación.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Que no se han producido ventas en el periodo"
       ],
       "respuesta": 0,
-      "explicacion": "En general es positiva, salvo riesgo de rotura.",
+      "explicacion": "Una rotación alta significa que el stock se renueva deprisa: menos capital inmovilizado y menos riesgo de obsolescencia. Si es excesiva, puede indicar un stock demasiado justo y riesgo de roturas.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "El tiempo que dura la reparación de un equipo"
       ],
       "respuesta": 1,
-      "explicacion": "Suma aprovisionamiento, fabricación, venta y cobro.",
+      "explicacion": "El PMM económico es el tiempo medio que tarda el dinero en dar la vuelta: desde que se compra la materia prima o la mercancía hasta que se cobra al cliente, pasando por el almacén, la fabricación y la venta.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Materias primas, venta, cobro y pago al proveedor"
       ],
       "respuesta": 2,
-      "explicacion": "El PMM financiero resta el pago a proveedores.",
+      "explicacion": "En una industria se suman los días en el almacén de materias primas, los de fabricación, los del almacén de producto terminado y los de cobro a clientes. El pago a proveedores no forma parte del económico: se resta para obtener el financiero.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "El PMM económico menos el periodo de pago a proveedores"
       ],
       "respuesta": 3,
-      "explicacion": "Mide el tiempo que hay que financiar.",
+      "explicacion": "PMM financiero = PMM económico − periodo medio de pago a proveedores. Son los días que la empresa tiene que financiar con sus propios recursos, porque el proveedor solo financia hasta que se le paga.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Porque aumenta los costes financieros del ciclo"
       ],
       "respuesta": 0,
-      "explicacion": "Menos días = menos capital circulante necesario.",
+      "explicacion": "Cuantos menos días dura el ciclo, menos dinero queda inmovilizado en existencias y en clientes, y menos financiación necesita la empresa. Por eso se intenta acortar el almacenaje y el cobro.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "36,0 veces"
       ],
       "respuesta": 1,
-      "explicacion": "Rotación = 36.000 / 3.000 = 12,0 veces.",
+      "explicacion": "Rotación = consumo / stock medio = 36.000 / 3.000 = 12 veces al año. 0,08 sale al dividir al revés y 108.000.000, al multiplicar.",
       "criterio": "RA4.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "353 días"
       ],
       "respuesta": 2,
-      "explicacion": "Días = 365 / 12 = 30,4.",
+      "explicacion": "Días de permanencia = 365 / rotación = 365 / 12 ≈ 30,4 días. 4.380 sale al multiplicar (365 × 12) en lugar de dividir.",
       "criterio": "RA4.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "92 días"
       ],
       "respuesta": 3,
-      "explicacion": "PMM = 12 + 20 + 25 + 35 = 92 días.",
+      "explicacion": "PMM económico = materias primas + fabricación + producto terminado + cobro = 12 + 20 + 25 + 35 = 92 días. 57 días olvida el cobro a clientes.",
       "criterio": "RA4.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "92 días"
       ],
       "respuesta": 0,
-      "explicacion": "PMM financiero = 92 − 30 = 62 días.",
+      "explicacion": "PMM financiero = PMM económico − pago a proveedores = 92 − 30 = 62 días. 122 días sale al sumar el pago, cuando lo que hace es reducir los días que hay que financiar.",
       "criterio": "RA4.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "4.000 uds"
       ],
       "respuesta": 1,
-      "explicacion": "Stock medio = (2.000 + 4.000) / 2 = 3.000.",
+      "explicacion": "Stock medio = (stock inicial + stock final) / 2 = (2.000 + 4.000) / 2 = 3.000 uds. 6.000 es la suma sin dividir.",
       "criterio": "RA4.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "5,0 veces"
       ],
       "respuesta": 2,
-      "explicacion": "600.000 / 50.000 = 12 veces.",
+      "explicacion": "Rotación = coste de ventas / stock medio valorado = 600.000 / 50.000 = 12 veces. Hay que usar coste de ventas y stock en la misma unidad (euros a precio de coste). 0,1 sale al dividir al revés.",
       "criterio": "RA4.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

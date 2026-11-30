@@ -32,7 +32,7 @@
         "Devoluciones, aprovisionamiento y producción"
       ],
       "respuesta": 1,
-      "explicacion": "Cada actividad tiene su propio flujo.",
+      "explicacion": "La logística inversa gestiona lo que vuelve del cliente o del mercado: devoluciones, reparación, reacondicionamiento, reciclaje y reutilización de productos y envases. Compras, aprovisionamiento y producción son flujos directos.",
       "criterio": "RA5.a",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Por la estacionalidad de la demanda del producto"
       ],
       "respuesta": 2,
-      "explicacion": "El comercio electrónico las aumenta.",
+      "explicacion": "Las causas típicas son un error en el pedido o en la preparación, un defecto del producto, daños en el transporte y el desistimiento del cliente, muy frecuente en la venta en línea. El precio o la publicidad no son motivos de devolución.",
       "criterio": "RA5.a",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Las reglas sobre cómo se aceptan devoluciones"
       ],
       "respuesta": 3,
-      "explicacion": "Debe ser clara y conocida por el cliente.",
+      "explicacion": "Es el conjunto de reglas que fija la empresa sobre qué devoluciones acepta, en qué plazo, en qué estado y cómo se reembolsan. Debe ser clara y conocida por el cliente. No es una norma fiscal ni un seguro.",
       "criterio": "RA5.a",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Se vende como reacondicionado por precaución"
       ],
       "respuesta": 0,
-      "explicacion": "Es la opción más rentable.",
+      "explicacion": "Primero se inspecciona: si está completo, en buen estado y en su embalaje, vuelve al stock vendible, que es la opción que más valor recupera. Devolverlo al stock sin revisarlo arriesga vender algo defectuoso.",
       "criterio": "RA5.b",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Se vende como producto nuevo sin informar del defecto"
       ],
       "respuesta": 1,
-      "explicacion": "Recupera parte del valor.",
+      "explicacion": "Si el defecto se puede reparar a un coste razonable, se repara y se vende como reacondicionado, informando de ello. Así se recupera parte del valor. Venderlo como nuevo engañaría al cliente.",
       "criterio": "RA5.b",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Se mezclan con el stock bueno para su venta"
       ],
       "respuesta": 2,
-      "explicacion": "Se prioriza la recuperación de materiales.",
+      "explicacion": "Lo que no se puede reparar se recicla, se desmonta para aprovechar sus piezas o, en último lugar, se elimina con un gestor. Venderlo como nuevo o mezclarlo con el stock bueno es engañar al cliente.",
       "criterio": "RA5.b",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Separarla del stock vendible y tratarla pronto"
       ],
       "respuesta": 3,
-      "explicacion": "Evita errores y reclamaciones.",
+      "explicacion": "La mercancía retornada se separa del stock vendible, se identifica y se trata cuanto antes: así no se mezcla por error con lo bueno ni pierde valor mientras espera. Dejarla sin etiquetar o sin control provoca errores.",
       "criterio": "RA5.c",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Una zona de carga para los camiones de reparto"
       ],
       "respuesta": 0,
-      "explicacion": "Evita mezclarlos con el stock disponible.",
+      "explicacion": "Es una zona separada para recibir, identificar e inspeccionar las devoluciones antes de decidir su destino. Evita que se mezclen con el stock disponible para la venta.",
       "criterio": "RA5.c",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Un sistema de nóminas para los operarios del almacén"
       ],
       "respuesta": 2,
-      "explicacion": "En España, por ejemplo, Ecoembes.",
+      "explicacion": "Un SIG (hoy, sistema colectivo de responsabilidad ampliada del productor) reúne a las empresas que ponen envases en el mercado para financiar y organizar su recogida y reciclaje. En España, por ejemplo, Ecoembes para los envases ligeros.",
       "criterio": "RA5.d",
       "fuente": "Normativa de envases; contenido conocido, no contrastado con el texto vigente.",
       "verificacion": "secundaria",
@@ -212,7 +212,7 @@
         "Identificar su lote, origen y destino final"
       ],
       "respuesta": 3,
-      "explicacion": "Facilita el control y las reclamaciones.",
+      "explicacion": "Es poder identificar de cada devolución su lote, de qué cliente y pedido viene y qué destino final se le da (stock, reparación, reciclaje). Permite controlar el proceso y reclamar al proveedor si el defecto es de origen.",
       "criterio": "RA5.c",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "155,00 €"
       ],
       "respuesta": 0,
-      "explicacion": "120 − 45 = 75 € de valor recuperado.",
+      "explicacion": "Margen recuperado = precio de venta del reacondicionado − coste de reparar = 120 − 45 = 75 €. El precio del producto nuevo (200 €) no interviene, porque ya no puede venderse como nuevo.",
       "criterio": "RA5.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "8 %"
       ],
       "respuesta": 3,
-      "explicacion": "400 / 5.000 = 0,08 = 8 %.",
+      "explicacion": "Tasa de devolución = devoluciones / unidades vendidas = 400 / 5.000 = 0,08 = 8 %. 12,5 % sale al dividir al revés (5.000 / 400 = 12,5).",
       "criterio": "RA5.a",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

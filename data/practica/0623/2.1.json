@@ -70,7 +70,7 @@
         "No puede inscribir documentos ni aprovechar sus efectos"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 19.1 Código de Comercio.",
+      "explicacion": "Art. 19.1 del Código de Comercio: la inscripción del empresario individual es potestativa, pero si no se inscribe no puede pedir la inscripción de ningún documento en el Registro Mercantil ni aprovecharse de sus efectos. No pierde la condición de empresario ni le multan.",
       "criterio": "RA2.a",
       "fuente": "Código de Comercio (BOE-A-1885-6627, texto consolidado), art. 19.1.",
       "verificacion": "oficial",
@@ -322,7 +322,7 @@
         "Personas físicas residentes en España"
       ],
       "respuesta": 1,
-      "explicacion": "No hay capital mínimo ni forma especial exigida.",
+      "explicacion": "En la sociedad civil y en la comunidad de bienes pueden participar tanto personas físicas como jurídicas (por ejemplo, otra sociedad). Tampoco se exige capital mínimo ni residir en España.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Establecimiento de la forma jurídica de la empresa»).",
       "verificacion": "general",

@@ -32,7 +32,7 @@
         "Una venta con derecho de devolución del bien"
       ],
       "respuesta": 1,
-      "explicacion": "Al terminar el contrato, el bien se devuelve.",
+      "explicacion": "El renting es un alquiler a medio o largo plazo que suele incluir mantenimiento, seguro y asistencia en la cuota. Al terminar, el bien se devuelve. No da la propiedad ni es un préstamo.",
       "criterio": "RA3.d",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Leasing y renting» y «Financiación a corto plazo»).",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "No exige la formalización de un contrato"
       ],
       "respuesta": 0,
-      "explicacion": "Al terminar, la empresa puede ejercer la opción de compra.",
+      "explicacion": "Con el leasing se usa el bien pagando cuotas, sin el gran desembolso inicial de comprarlo al contado, y al final se puede ejercer la opción de compra. Tiene un coste financiero: no es gratuito.",
       "criterio": "RA3.d",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Leasing y renting» y «Financiación a corto plazo»).",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Una comisión que se paga al abrir el contrato"
       ],
       "respuesta": 1,
-      "explicacion": "Si no se ejerce, el bien se devuelve.",
+      "explicacion": "Es el derecho, no la obligación, de comprar el bien al final del contrato por un precio pactado, normalmente igual a una cuota. Si no se ejerce, el bien se devuelve.",
       "criterio": "RA3.d",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Leasing y renting» y «Financiación a corto plazo»).",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Se evita cualquier gasto de mantenimiento"
       ],
       "respuesta": 2,
-      "explicacion": "Inmoviliza capital que podría usarse en otras inversiones.",
+      "explicacion": "Pagar con dinero propio evita los intereses de un préstamo o un leasing y el bien es de la empresa desde el primer día. A cambio inmoviliza un dinero que podría usarse en otras inversiones; no siempre es lo más rentable.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Leasing y renting» y «Financiación a corto plazo»).",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Inmoviliza liquidez y expone a depreciación"
       ],
       "respuesta": 3,
-      "explicacion": "Por eso muchas empresas prefieren leasing o renting.",
+      "explicacion": "El dinero queda inmovilizado en un activo que se deprecia y deja de estar disponible para otras necesidades. Por eso muchas empresas prefieren el leasing o el renting, aunque tengan un coste financiero.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Leasing y renting» y «Financiación a corto plazo»).",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "Una comisión que cobra el notario por la escritura"
       ],
       "respuesta": 1,
-      "explicacion": "La fianza compromete el patrimonio del fiador.",
+      "explicacion": "En la fianza, una persona (el fiador) se compromete a pagar la deuda de otra si esta no lo hace: es una garantía personal, que compromete todo el patrimonio del fiador. La que recae sobre un bien concreto es una garantía real, como la hipoteca.",
       "criterio": "RA3.h",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Leasing y renting» y «Financiación a corto plazo»).",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "Cuotas pagadas menos el precio de contado"
       ],
       "respuesta": 3,
-      "explicacion": "Es el coste de financiar la compra: intereses y comisiones.",
+      "explicacion": "Es lo que se paga de más por financiar el bien en lugar de comprarlo al contado: total de cuotas (y opción de compra) menos el precio de contado. Recoge los intereses y las comisiones. El IVA y el seguro no son coste financiero.",
       "criterio": "RA3.d",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Leasing y renting» y «Financiación a corto plazo»).",
       "verificacion": "general",
@@ -338,7 +338,7 @@
         "34.320,00 €"
       ],
       "respuesta": 2,
-      "explicacion": "Coste = 48 × 640 = 30.720 €.",
+      "explicacion": "Coste total del renting = cuota × meses = 640 × 48 = 30.720 €. La cuota ya incluye seguro y mantenimiento, así que no hay que sumarlos, y no hay valor final que restar.",
       "criterio": "RA4.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

@@ -14,7 +14,7 @@
         "La que organiza transportes internacionales por cuenta ajena"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 123 LOTT.",
+      "explicacion": "Art. 123 LOTT: el almacenista-distribuidor guarda mercancía ajena en sus almacenes y gestiona su distribución. No fabrica ni vende sus propios productos, ni alquila vehículos, ni organiza transportes internacionales (eso es el transitario).",
       "criterio": "RA1.a",
       "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres (LOTT), art. 123 (texto consolidado), leída.",
       "verificacion": "oficial",
@@ -32,7 +32,7 @@
         "Cobrar las facturas del depositante a sus clientes"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 123 LOTT, párrafo segundo.",
+      "explicacion": "Art. 123 LOTT, párrafo segundo: además de almacenar, puede consolidar o romper cargas y gestionar existencias. Cobrar las facturas o llevar la contabilidad del depositante no forma parte de su actividad.",
       "criterio": "RA1.a",
       "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres (LOTT), art. 123 (texto consolidado), leída.",
       "verificacion": "oficial",
@@ -68,7 +68,7 @@
         "La que asegura el transporte de las mercancías al exportador"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 121 LOTT.",
+      "explicacion": "Art. 121 LOTT: el transitario organiza, por cuenta ajena, transportes internacionales de mercancías. No necesita transportar con vehículos propios; quien almacena y distribuye es el almacenista-distribuidor.",
       "criterio": "RA1.a",
       "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres (LOTT), art. 121 (texto consolidado), leída.",
       "verificacion": "oficial",
@@ -86,7 +86,7 @@
         "La aseguradora que cubre las mercancías transportadas"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 120 LOTT.",
+      "explicacion": "Art. 120 LOTT: la agencia de transporte intermedia en la contratación del transporte de mercancías entre cargadores y transportistas. No fabrica vehículos ni financia ni asegura.",
       "criterio": "RA1.a",
       "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres (LOTT), art. 120 (texto consolidado), leída.",
       "verificacion": "oficial",
@@ -104,7 +104,7 @@
         "Un permiso de conducción profesional del responsable"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 119.1 LOTT, con las excepciones del propio artículo.",
+      "explicacion": "Art. 119.1 LOTT: quien intermedia en la contratación de transportes de mercancías por carretera necesita la autorización de operador de transporte, con las excepciones que prevé el propio artículo. No es una actividad libre.",
       "criterio": "RA1.a",
       "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres (LOTT), art. 119 (texto consolidado), leída.",
       "verificacion": "oficial",
@@ -122,7 +122,7 @@
         "En nombre propio, con el cliente y con el transportista"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 119.3 LOTT.",
+      "explicacion": "Art. 119.3 LOTT: el operador de transporte contrata en nombre propio tanto con su cliente como con el transportista que hace el porte. No actúa en nombre de ninguno de los dos ni de palabra sin contrato.",
       "criterio": "RA1.a",
       "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres (LOTT), art. 119.3 (texto consolidado), leída.",
       "verificacion": "oficial",
@@ -140,7 +140,7 @@
         "El 3PL solo hace transporte, no almacenaje"
       ],
       "respuesta": 0,
-      "explicacion": "3PL = third party logistics.",
+      "explicacion": "En el almacén propio la empresa pone las instalaciones, el personal y el sistema; en el subcontratado, un operador logístico (3PL, third party logistics) presta el servicio. Externalizar cambia inversión fija por coste variable.",
       "criterio": "RA1.a",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Alta como transportista y registro aduanero"
       ],
       "respuesta": 2,
-      "explicacion": "Las exigencias dependen del tipo de producto.",
+      "explicacion": "Además de la licencia municipal, almacenar ciertos productos exige registros específicos; los alimentos, por ejemplo, el registro sanitario. Las exigencias dependen del producto, así que no basta con una sola de las dos.",
       "criterio": "RA1.e",
       "fuente": "Reglamento (CE) n.º 852/2004 y RD 191/2011; contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -194,7 +194,7 @@
         "Licencia de actividad y de obras"
       ],
       "respuesta": 3,
-      "explicacion": "Se tramita ante el ayuntamiento según el uso del local.",
+      "explicacion": "El ayuntamiento concede la licencia de obras para adaptar el local y la de actividad (o la declaración responsable) para usarlo como almacén, según el uso y el tamaño. Las demás licencias del enunciado no tienen relación.",
       "criterio": "RA1.e",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Solo el IVA de importación de lo depositado"
       ],
       "respuesta": 0,
-      "explicacion": "Son las obligaciones generales de cualquier empresa.",
+      "explicacion": "Como cualquier empresa: alta censal en actividades, liquidación del IVA, ingreso de las retenciones a trabajadores y profesionales, e impuesto sobre beneficios (Sociedades o IRPF). El IVA de importación solo aparece si importa.",
       "criterio": "RA1.e",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "Un almacén frigorífico para productos perecederos"
       ],
       "respuesta": 1,
-      "explicacion": "El Código de Comercio los menciona en el art. 310.",
+      "explicacion": "Es un establecimiento que recibe en depósito mercancías de terceros, normalmente a cambio de un precio. El Código de Comercio lo menciona en el art. 310. No es el almacén de una sola empresa ni un almacén aduanero.",
       "criterio": "RA1.a",
       "fuente": "Código de Comercio, art. 310, leído.",
       "verificacion": "oficial",
@@ -248,7 +248,7 @@
         "El Ministerio de Cultura, a través de sus delegaciones"
       ],
       "respuesta": 2,
-      "explicacion": "La LOTT distribuye competencias entre Estado y comunidades.",
+      "explicacion": "La LOTT reparte las competencias sobre el transporte y sus actividades auxiliares entre el Ministerio de Transportes y las comunidades autónomas, que tramitan buena parte de las autorizaciones. La aduana controla el comercio exterior, no esta actividad.",
       "criterio": "RA1.a",
       "fuente": "LOTT (leída parcialmente).",
       "verificacion": "oficial",

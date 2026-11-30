@@ -14,7 +14,7 @@
         "Estacionar mercancías de tránsito en un almacén intermedio"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 240 CAU.",
+      "explicacion": "Art. 240 del CAU: en depósito aduanero las mercancías no de la Unión se almacenan bajo supervisión aduanera sin pagar todavía los derechos de importación ni otras cargas. No es un almacén de Hacienda ni un depósito de fondos.",
       "criterio": "RA1.d",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 240 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -32,7 +32,7 @@
         "Destinos especiales, como la importación temporal"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 210.b CAU.",
+      "explicacion": "Art. 210 del CAU: los regímenes especiales son tránsito, depósito, destino especial y perfeccionamiento. El depósito incluye el depósito aduanero y las zonas francas.",
       "criterio": "RA1.d",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 210 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -68,7 +68,7 @@
         "No, pero solo durante los primeros 30 días"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 240 CAU.",
+      "explicacion": "Art. 240 del CAU: mientras están en el depósito no se pagan derechos de importación. Se pagan si salen al mercado de la Unión (despacho a libre práctica); si se reexportan, no se pagan.",
       "criterio": "RA1.d",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 240 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -140,7 +140,7 @@
         "Una zona franca con régimen aduanero propio"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 24.uno.1.º.f Ley del IVA.",
+      "explicacion": "Art. 24.uno.1.º f) de la Ley del IVA: el depósito distinto del aduanero es un régimen fiscal que permite tener bienes con el IVA suspendido sin estar bajo un régimen aduanero. No es una zona franca ni un seguro.",
       "criterio": "RA1.d",
       "fuente": "Ley 37/1992 del IVA, art. 24 (texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -158,7 +158,7 @@
         "Sí, cuando después salen hacia la exportación"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 24.uno.1.º.e Ley 37/1992.",
+      "explicacion": "Art. 24.uno.1.º e) de la Ley 37/1992: están exentas las entregas de bienes vinculados al régimen de depósito aduanero, en las condiciones que fije el reglamento. El IVA se liquida cuando abandonan el régimen.",
       "criterio": "RA1.d",
       "fuente": "Ley 37/1992 del IVA, art. 24 (texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -176,7 +176,7 @@
         "Cuando se emite la factura de venta de la mercancía"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 18.dos Ley 37/1992.",
+      "explicacion": "Art. 18.dos de la Ley 37/1992: para los bienes en zona franca o en un régimen de depósito, la importación se produce cuando salen de la zona o abandonan el régimen, no al entrar. Por eso el depósito difiere el pago.",
       "criterio": "RA1.d",
       "fuente": "Ley 37/1992 del IVA, art. 18 (texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -194,7 +194,7 @@
         "Diferir derechos e impuestos hasta el despacho, mejorando la tesorería"
       ],
       "respuesta": 3,
-      "explicacion": "Útil para mercancías con destino incierto o reexportación.",
+      "explicacion": "Al no pagar derechos ni IVA hasta que la mercancía sale al mercado, la empresa no adelanta dinero por existencias que aún no vende: mejora su tesorería. Si la reexporta, no paga. No elimina los controles aduaneros.",
       "criterio": "RA1.d",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Una oficina del importador con archivo de los documentos"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 240 CAU: instalaciones u otros lugares autorizados.",
+      "explicacion": "Art. 240 del CAU: las mercancías se almacenan en instalaciones u otros lugares autorizados por la aduana, con la deuda suspendida. Un almacén cualquiera sin autorización no sirve.",
       "criterio": "RA1.d",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 240 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -230,7 +230,7 @@
         "Un depósito de aduanas fiscal de productos tributarios"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 240.2 CAU: depósitos públicos y privados.",
+      "explicacion": "Art. 240.2 del CAU: el depósito aduanero público puede utilizarlo cualquier persona para almacenar mercancías; el privado está reservado a su titular. No significa que sea propiedad del Estado.",
       "criterio": "RA1.d",
       "fuente": "Código Aduanero de la Unión, art. 240.2 (leído).",
       "verificacion": "oficial",
@@ -248,7 +248,7 @@
         "Un depósito de documentos de la propia empresa"
       ],
       "respuesta": 2,
-      "explicacion": "Es el que usa el propio titular.",
+      "explicacion": "El privado está destinado al almacenamiento de mercancías por su propio titular, que es a la vez quien explota el depósito. El que está abierto a cualquiera es el público.",
       "criterio": "RA1.d",
       "fuente": "Código Aduanero de la Unión, art. 240.2 (leído parcialmente).",
       "verificacion": "secundaria",
@@ -266,7 +266,7 @@
         "Una garantía y un registro de entradas y salidas"
       ],
       "respuesta": 3,
-      "explicacion": "La contabilidad permite el control aduanero.",
+      "explicacion": "La aduana suele exigir una garantía por la deuda que queda suspendida y un registro (contabilidad de existencias) de entradas, salidas y estado de las mercancías, que le permite controlarlas.",
       "criterio": "RA1.d",
       "fuente": "Código Aduanero de la Unión, régimen de depósito (leído parcialmente).",
       "verificacion": "secundaria",
@@ -284,7 +284,7 @@
         "Vuelven al régimen de tránsito antes de despacharse"
       ],
       "respuesta": 0,
-      "explicacion": "El despacho a libre práctica pone fin al régimen.",
+      "explicacion": "Para salir al mercado de la Unión se despachan a libre práctica: se pagan los derechos de importación y el IVA de importación, y termina el depósito. Lo que se ha suspendido no se condona.",
       "criterio": "RA1.d",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",

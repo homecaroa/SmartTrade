@@ -14,7 +14,7 @@
         "Publicidad, impuestos y formación del personal"
       ],
       "respuesta": 1,
-      "explicacion": "Se suman a la pérdida de venta.",
+      "explicacion": "Una devolución cuesta el transporte de vuelta, la inspección, la reparación o el reembalaje y la gestión administrativa, además de la venta perdida. Olvidar el transporte de retorno deja fuera, a menudo, la partida mayor.",
       "criterio": "RA5.a",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "La formación del personal que gestiona las devoluciones"
       ],
       "respuesta": 2,
-      "explicacion": "Por eso interesa prevenir las devoluciones.",
+      "explicacion": "Lo que más pesa suele ser el transporte de vuelta, la manipulación (recibir, inspeccionar, reembalar) y la pérdida de valor del producto. Por eso sale más barato prevenir las devoluciones que tratarlas.",
       "criterio": "RA5.a",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Mejorando embalaje, información y calidad"
       ],
       "respuesta": 3,
-      "explicacion": "La prevención es más barata que el tratamiento.",
+      "explicacion": "Se reduce atacando las causas: mejor embalaje para que no lleguen dañados, información clara del producto para que el cliente acierte, y más calidad. Rechazar todas las devoluciones choca con los derechos del cliente y con la propia política comercial.",
       "criterio": "RA5.a",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Una etiqueta adhesiva que se adhiere al bulto"
       ],
       "respuesta": 0,
-      "explicacion": "Reduce costes y residuos.",
+      "explicacion": "Es un palé, caja o contenedor diseñado para usarse muchas veces y volver al origen tras cada entrega. Reduce residuos y, si se organiza bien su retorno, también costes.",
       "criterio": "RA5.f",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Un sistema aduanero de control de los palés"
       ],
       "respuesta": 1,
-      "explicacion": "Los palés EUR/EPAL se intercambian habitualmente.",
+      "explicacion": "Al entregar palés llenos se recogen otros tantos vacíos del mismo tipo, de modo que nadie acumula ni pierde palés. Es habitual con los europalés EUR/EPAL.",
       "criterio": "RA5.f",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "No pueden reutilizarse más de una vez"
       ],
       "respuesta": 2,
-      "explicacion": "Exigen una logística de recogida.",
+      "explicacion": "Se usan muchas veces, así que generan menos residuos y, a largo plazo, cuestan menos por viaje que comprar envases nuevos. A cambio exigen organizar su recogida, limpieza y control.",
       "criterio": "RA5.e",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Recogida, limpieza, inventario y pérdida o deterioro"
       ],
       "respuesta": 3,
-      "explicacion": "Requieren trazabilidad.",
+      "explicacion": "Hay que recogerlos, limpiarlos, inventariarlos y controlar los que se pierden o se deterioran, lo que exige trazabilidad. Su mayor precio de compra es solo una parte del problema.",
       "criterio": "RA5.e",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Un descuento sobre el precio de la mercancía"
       ],
       "respuesta": 0,
-      "explicacion": "Incentiva la devolución.",
+      "explicacion": "Es una cantidad que paga el cliente al recibir el envase y que se le devuelve cuando lo retorna. Incentiva la devolución; si el envase no vuelve, el proveedor se queda la fianza para reponerlo.",
       "criterio": "RA5.e",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Un camión con caja plegable para el retorno"
       ],
       "respuesta": 1,
-      "explicacion": "Reduce el coste del flete de retorno.",
+      "explicacion": "Se pliega cuando está vacío y ocupa mucho menos volumen, de modo que en el viaje de vuelta caben muchos más en el mismo camión. Así baja el coste del flete de retorno.",
       "criterio": "RA5.f",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Por la marca del fabricante del envase"
       ],
       "respuesta": 2,
-      "explicacion": "Facilita la gestión del retorno.",
+      "explicacion": "Se clasifican por material (madera, plástico, metal, cartón), por estado (reutilizable, reparable, desechable) y por si pueden volver a usarse. El color o la marca no deciden su destino.",
       "criterio": "RA5.g",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Se repara o se recicla según la normativa"
       ],
       "respuesta": 3,
-      "explicacion": "Se separa del flujo de reutilizables.",
+      "explicacion": "Si se puede, se repara y vuelve al circuito; si no, se recicla o se entrega a un gestor según la normativa de residuos. Siempre se separa de los embalajes reutilizables y del stock vendible.",
       "criterio": "RA5.g",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Un modelo fiscal para las devoluciones de IVA"
       ],
       "respuesta": 0,
-      "explicacion": "La logística inversa es clave para ella.",
+      "explicacion": "La economía circular busca mantener los productos y materiales en uso el mayor tiempo posible (reutilizar, reparar, reciclar) y reducir los residuos. Es lo contrario del modelo lineal de producir, usar y tirar.",
       "criterio": "RA5.g",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "25,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "25,00 / 25 = 1,00 € por uso.",
+      "explicacion": "Coste por uso = coste del palé / número de usos = 25 / 25 = 1 € por uso. 625 € sale al multiplicar.",
       "criterio": "RA5.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "26,00 €"
       ],
       "respuesta": 2,
-      "explicacion": "25/10 + 1 = 3,50 €, menor que el de un solo uso (6 €).",
+      "explicacion": "Coste por viaje del reutilizable = 25 / 10 + 1 = 2,50 + 1 = 3,50 €, frente a 6 € del de un solo uso. Olvidar la gestión por viaje da 2,50 €.",
       "criterio": "RA5.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -338,7 +338,7 @@
         "240 €"
       ],
       "respuesta": 3,
-      "explicacion": "No devueltas: 150 − 120 = 30 cajas; 30 × 8 = 240 €.",
+      "explicacion": "Cajas no devueltas = 150 − 120 = 30; fianza retenida = 30 × 8 = 240 €. 1.200 € es la fianza total cobrada y 960 €, la que se devuelve.",
       "criterio": "RA5.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -428,7 +428,7 @@
         "10 €"
       ],
       "respuesta": 0,
-      "explicacion": "(6 + 2,50 + 1,50) × 300 = 10 × 300 = 3.000 €.",
+      "explicacion": "Coste unitario = 6 + 2,50 + 1,50 = 10 €; total = 10 × 300 = 3.000 €. 1.800 € solo cuenta el transporte.",
       "criterio": "RA5.a",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -446,7 +446,7 @@
         "20.000 €"
       ],
       "respuesta": 1,
-      "explicacion": "Devoluciones: 2.000 → 1.400; 600 menos × 10 € = 6.000 €.",
+      "explicacion": "Devoluciones antes = 20.000 × 10 % = 2.000; después = 20.000 × 7 % = 1.400; ahorro = 600 × 10 € = 6.000 €. 14.000 € es el coste de las devoluciones que siguen, no el ahorro.",
       "criterio": "RA5.a",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -536,7 +536,7 @@
         "El fabricante de la materia prima del envase"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 17.1 h): es una obligación del productor del producto.",
+      "explicacion": "Art. 17.1 h) del RD 1055/2022: el productor del producto, quien lo pone en el mercado envasado, debe financiar y organizar, total o parcialmente, la recogida y el tratamiento de los residuos de envases de un solo uso. No lo paga el consumidor ni el transportista.",
       "criterio": "RA5.d",
       "fuente": "Real Decreto 1055/2022 de envases y residuos de envases, art. 17.1 (BOE-A-2022-22690), leído.",
       "verificacion": "oficial",

@@ -32,7 +32,7 @@
         "Las de clientes establecidos en el extranjero"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 6.1.a RD 1619/2012.",
+      "explicacion": "Art. 6.1.a del RD 1619/2012: deben ir en series específicas, entre otras, las facturas rectificativas y las que expide el destinatario o un tercero en nombre del empresario. El importe o el destino de la venta no obligan a una serie propia.",
       "criterio": "RA5.a",
       "fuente": "Real Decreto 1619/2012 (Reglamento de facturación), art. 6.1.a (BOE-A-2012-14696, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -50,7 +50,7 @@
         "Número, emisor, importe y fecha de vencimiento"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 6 RD 1619/2012.",
+      "explicacion": "Art. 6 del RD 1619/2012: la factura completa debe incluir, entre otros, número y serie, fecha, nombre y NIF del emisor y del destinatario, domicilio, descripción de la operación, base, tipo y cuota de IVA. La firma no es obligatoria.",
       "criterio": "RA5.a",
       "fuente": "Real Decreto 1619/2012 (Reglamento de facturación), art. 6 (BOE-A-2012-14696, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -68,7 +68,7 @@
         "Por separado"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 6.1.h RD 1619/2012.",
+      "explicacion": "Art. 6.1.h del RD 1619/2012: la cuota tributaria repercutida debe consignarse por separado. No basta con incluirla en el precio sin desglosarla.",
       "criterio": "RA5.a",
       "fuente": "Real Decreto 1619/2012 (Reglamento de facturación), art. 6.1.h (BOE-A-2012-14696, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -86,7 +86,7 @@
         "En las facturas simplificadas"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 6.1.d RD 1619/2012.",
+      "explicacion": "Art. 6.1.d del RD 1619/2012: el NIF del destinatario es obligatorio, entre otros casos, en las entregas intracomunitarias exentas. Que el cliente lo pida o que la factura supere un importe no es el criterio.",
       "criterio": "RA5.a",
       "fuente": "Real Decreto 1619/2012 (Reglamento de facturación), art. 6.1.d (BOE-A-2012-14696, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -140,7 +140,7 @@
         "En cualquier lengua, con posible traducción"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 12.2 RD 1619/2012.",
+      "explicacion": "Art. 12.2 del RD 1619/2012: las facturas pueden expedirse en cualquier lengua; la Administración puede exigir una traducción al castellano u otra lengua oficial cuando lo necesite para comprobarlas.",
       "criterio": "RA5.a",
       "fuente": "Real Decreto 1619/2012 (Reglamento de facturación), art. 12.2 (BOE-A-2012-14696, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -194,7 +194,7 @@
         "Pedir al cliente el albarán de entrega"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 15 RD 1619/2012.",
+      "explicacion": "Art. 15 del RD 1619/2012: la factura rectificativa corrige una factura que no cumple sus requisitos o cuyas cuotas se calcularon mal, o recoge la modificación de la base imponible. No sirve para reclamar un impago.",
       "criterio": "RA5.a",
       "fuente": "Real Decreto 1619/2012 (Reglamento de facturación), art. 15 (BOE-A-2012-14696, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -212,7 +212,7 @@
         "Facturas en formato electrónico con garantías"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 9 RD 1619/2012.",
+      "explicacion": "Art. 9 del RD 1619/2012: es la factura expedida y recibida en formato electrónico, con garantías de autenticidad del origen e integridad del contenido. Escanear un papel sin esas garantías no lo convierte en factura electrónica.",
       "criterio": "RA5.a",
       "fuente": "Real Decreto 1619/2012 (Reglamento de facturación), art. 9 (BOE-A-2012-14696, texto consolidado), leído.",
       "verificacion": "oficial",
@@ -230,7 +230,7 @@
         "Un justificante del pago de una operación"
       ],
       "respuesta": 0,
-      "explicacion": "Se usa en comercio exterior para permisos o créditos.",
+      "explicacion": "La factura proforma es un documento previo a la venta que anticipa cómo será la factura (precio, condiciones) y se usa, por ejemplo, para tramitar permisos o créditos en comercio exterior. El Reglamento de facturación no la regula: no es una factura a efectos fiscales.",
       "criterio": "RA5.a",
       "fuente": "Reglamento de facturación (RD 1619/2012, BOE-A-2012-14696), leído entero el 30/11/2026: no menciona la factura proforma. Que sea un documento previo sin valor de factura es práctica comercial, no norma.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "Un inventario de existencias"
       ],
       "respuesta": 2,
-      "explicacion": "Los libros registro son obligatorios a efectos del IVA.",
+      "explicacion": "Las facturas emitidas y recibidas se anotan en los libros registro del IVA, que hoy suelen llevarse con el programa de facturación o contabilidad. El fichero de nóminas o el inventario no registran facturas.",
       "criterio": "RA5.d",
       "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
       "verificacion": "general",

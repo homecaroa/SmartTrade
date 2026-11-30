@@ -32,7 +32,7 @@
         "El capital pendiente y los gastos de notaría"
       ],
       "respuesta": 1,
-      "explicacion": "Anualidad = interés + cuota de amortización.",
+      "explicacion": "Cada cuota (anualidad) tiene dos partes: los intereses del periodo, calculados sobre el capital pendiente, y la cuota de amortización, que devuelve capital. Las comisiones y el IVA no forman parte de la cuota.",
       "criterio": "RA3.f",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Financiación a largo plazo. Productos financieros»).",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Se amortiza el mismo capital y la cuota total decrece"
       ],
       "respuesta": 3,
-      "explicacion": "La primera cuota es la más alta.",
+      "explicacion": "En el sistema italiano se devuelve cada periodo la misma cantidad de capital; como los intereses se calculan sobre lo pendiente, que va bajando, la cuota total decrece. La cuota constante es la del sistema francés.",
       "criterio": "RA3.f",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Financiación a largo plazo. Productos financieros»).",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "40.000,00 €"
       ],
       "respuesta": 0,
-      "explicacion": "Pendiente = 50.000 − 8.869,82 = 41.130,18 €.",
+      "explicacion": "Capital pendiente = capital inicial − capital amortizado = 50.000 − 8.869,82 = 41.130,18 €. Restar la cuota entera (11.869,82 €) daría 38.130,18 €, que olvida que una parte de la cuota son intereses.",
       "criterio": "RA3.f",
       "fuente": "Cálculo con la fórmula indicada y los datos del enunciado.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "El americano, por no amortizar capital hasta el final"
       ],
       "respuesta": 1,
-      "explicacion": "A cambio, su primera cuota es más alta.",
+      "explicacion": "Con amortización constante se devuelve más capital al principio, así que el capital pendiente baja antes y genera menos intereses. En el francés las primeras cuotas son casi todo intereses. El americano es el que más intereses genera.",
       "criterio": "RA3.f",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Financiación a largo plazo. Productos financieros»).",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "53.000,00 €"
       ],
       "respuesta": 3,
-      "explicacion": "3.000 de intereses + 50.000 de capital = 53.000 €.",
+      "explicacion": "En el sistema americano se pagan solo intereses cada año (50.000 × 6 % = 3.000 €) y el capital entero al final. El último año se paga 3.000 + 50.000 = 53.000 €. 11.869,82 € es la cuota del sistema francés.",
       "criterio": "RA3.f",
       "fuente": "Cálculo con la fórmula indicada y los datos del enunciado.",
       "verificacion": "general",
@@ -374,7 +374,7 @@
         "Plan de inversión, sin cuentas anuales"
       ],
       "respuesta": 0,
-      "explicacion": "Sirve para evaluar la solvencia y viabilidad.",
+      "explicacion": "El banco quiere comprobar la solvencia y la viabilidad: pide las cuentas anuales, los impuestos presentados, el plan de inversión que se financia y los datos de los socios y avalistas. Sin cuentas o sin plan no puede evaluar el riesgo.",
       "criterio": "RA3.c",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Financiación a largo plazo. Productos financieros»).",
       "verificacion": "general",

@@ -14,7 +14,7 @@
         "Su coste, sin valorar alternativas ni financiación"
       ],
       "respuesta": 0,
-      "explicacion": "La decisión debe basarse en datos de uso y coste.",
+      "explicacion": "Antes de invertir hay que analizar para qué se necesita el activo y cuánto se usará, su coste total, cómo se financia y las alternativas (comprar nuevo o usado, alquilar, renting). Fijarse solo en el precio o la marca lleva a malas decisiones.",
       "criterio": "RA4.a",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "No hay diferencia en el balance de la empresa"
       ],
       "respuesta": 1,
-      "explicacion": "El alquiler evita inmovilizar capital.",
+      "explicacion": "Comprar da la propiedad: el vehículo entra en el activo de la empresa y se amortiza. Alquilar solo da el uso durante un tiempo, a cambio de una cuota, sin inmovilizar capital.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Cuando se pretende revender el vehículo al cabo del tiempo"
       ],
       "respuesta": 2,
-      "explicacion": "A largo plazo, la compra suele ser más barata.",
+      "explicacion": "El alquiler conviene cuando la necesidad es puntual, breve o incierta (un pico de trabajo, un contrato de duración dudosa). Para un uso intensivo durante muchos años, comprar suele salir más barato.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Menor precio y menor depreciación inicial"
       ],
       "respuesta": 3,
-      "explicacion": "A cambio, más riesgo de averías y menor garantía.",
+      "explicacion": "El usado cuesta menos y ya ha sufrido la fuerte depreciación de los primeros años, así que pierde menos valor. A cambio tiene más riesgo de averías, menos garantía y tecnología más antigua.",
       "criterio": "RA4.f",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "La imposibilidad de financiar su compra con préstamo"
       ],
       "respuesta": 0,
-      "explicacion": "Se debe revisar su historial y estado.",
+      "explicacion": "Un vehículo usado tiene más riesgo de averías, necesita más mantenimiento y le queda menos vida útil. Por eso conviene revisar su historial y su estado. Su precio y su depreciación, en cambio, son menores.",
       "criterio": "RA4.f",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Exención de los impuestos que gravan la compra"
       ],
       "respuesta": 1,
-      "explicacion": "Tiene una fuerte depreciación en los primeros años.",
+      "explicacion": "El nuevo tiene garantía del fabricante, menos mantenimiento al principio y la tecnología más actual (menos consumo y emisiones). A cambio cuesta más y pierde mucho valor en los primeros años.",
       "criterio": "RA4.f",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Cuota fija, servicios incluidos y sin inmovilizar capital"
       ],
       "respuesta": 3,
-      "explicacion": "Habitualmente tiene límite de kilometraje.",
+      "explicacion": "El renting da una cuota fija y conocida, incluye servicios (mantenimiento, seguro, asistencia) y no inmoviliza capital. No da la propiedad al final y suele tener un límite de kilómetros contratado.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "El seguro de cada vehículo según su antigüedad"
       ],
       "respuesta": 0,
-      "explicacion": "Se calcula a partir de la demanda.",
+      "explicacion": "Hay que decidir cuántos vehículos y de qué tipo (capacidad, temperatura, carrozado) hacen falta, a partir de las rutas, las cargas y la demanda prevista. La rotulación o la marca no determinan la flota necesaria.",
       "criterio": "RA4.a",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Vehículos de sustitución, sin instalaciones"
       ],
       "respuesta": 1,
-      "explicacion": "Todos forman parte de la inversión.",
+      "explicacion": "Además de los vehículos, una transportista necesita naves o bases, muelles, equipos de manutención (carretillas, transpaletas) y sistemas de información (gestión de flota, telemática). Todos forman parte de la inversión.",
       "criterio": "RA4.a",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Un impuesto que grava la titularidad del vehículo"
       ],
       "respuesta": 2,
-      "explicacion": "Afecta a la decisión de compra o alquiler.",
+      "explicacion": "La obsolescencia es la pérdida de valor de un activo porque aparecen tecnologías mejores o cambia la normativa (por ejemplo, restricciones a vehículos contaminantes), aunque físicamente funcione. El desgaste por uso es la depreciación física.",
       "criterio": "RA4.f",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Inmoviliza liquidez y expone a la depreciación"
       ],
       "respuesta": 3,
-      "explicacion": "Se compara con alternativas de financiación.",
+      "explicacion": "Pagar con fondos propios inmoviliza un dinero que podría dedicarse a otras necesidades, y el bien comprado se deprecia. No genera intereses ni impide deducir el IVA, y la empresa es propietaria del vehículo.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -320,7 +320,7 @@
         "12 camiones"
       ],
       "respuesta": 1,
-      "explicacion": "1.200 / 300 = 4 camiones.",
+      "explicacion": "Camiones necesarios = demanda / capacidad de cada camión = 1.200 / 300 = 4 camiones. Si la división no fuera exacta, habría que redondear hacia arriba.",
       "criterio": "RA4.a",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

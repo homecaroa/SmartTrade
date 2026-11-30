@@ -145,6 +145,29 @@ mayor parte. Es una decisión documentada, no estimada. Las 7 unidades de 0622 y
     antes de entrar.
 - **Resultado.** El banco pasa de 1.887 a 2.022 preguntas: oficial 604, secundaria 249, general 1.169.
 
+## Explicaciones que enseñan (30/11/2026, petición del dueño)
+
+**Problema.** Al fallar, la explicación es lo que enseña, y muchas no explicaban nada («Es la base del PGC», «Útil en
+listados largos»). Con menos de 60 caracteres había: 0625 376 de 498 (76 %), 0623 227 de 493 (46 %), 0627 23 % y 0622 16 %.
+
+**Qué se hizo.** Se reescribieron las 603 de 0623 y 0625 para que digan por qué la correcta lo es y, cuando hay un error
+típico, en qué falla (en los cálculos, de dónde sale la cifra equivocada).
+- En las preguntas «oficial», la explicación se ciñe a lo que dice el artículo citado: se recortaron añadidos que no se
+  habían leído (arts. 306 y 309 del Código de Comercio, arts. 119 y 123 de la LOTT).
+- No se cambió el nivel de verificación de ninguna pregunta.
+
+**Defectos de contenido encontrados al reescribir:**
+
+| Pregunta | Defecto | Arreglo |
+|---|---|---|
+| 0625-4.2-004 | Decía que el descuento por pronto pago es un ingreso financiero (era así con el plan contable de 1990). Con el PGC de 2007 reduce el importe de las compras. | Explicación corregida. |
+| 0623-6.3-001 | La respuesta correcta omitía el estado de cambios en el patrimonio neto y el de flujos de efectivo. | Respuesta completada. |
+| 0625-3.6-012 | El enunciado («¿Qué gestiona un WMS?») se respondía con «un sistema de gestión de almacenes». | Enunciado reescrito. |
+| 0623-3.5-006 | Explicaba un distractor con un cálculo que no daba esa cifra. | Quitado. |
+
+**Resultado.** Con menos de 60 caracteres quedan 0623 0 %, 0625 0 %, 0622 16 % y 0627 23 %. La auditoría falla si un módulo
+supera el 25 %.
+
 ## Contraste de preguntas «general» con la fuente oficial (30/11/2026, prioridad 2 del dueño)
 
 **Qué se hizo.** Se seleccionaron a mano las preguntas «general» de 0622, 0623 y 0625 que dependen de una norma localizable

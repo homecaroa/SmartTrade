@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Explicaciones reescritas en 0623 y 0625 (30/11/2026)
+Las 603 explicaciones escuetas (menos de 60 caracteres) de 0623 y 0625 se reescriben para que expliquen por qué y el error típico; 4 defectos de contenido corregidos de paso. La auditoría impide volver a más del 25 % por módulo.
+
 ## Contraste con el BOE (30/11/2026)
 51 preguntas «general» con norma aplicable cotejadas con el texto oficial (BOE y web de la ICC): 47 pasan a «oficial» y 6 defectos de contenido corregidos (detalle en `docs/practica.md`). Oficial: 604 → 651.
 

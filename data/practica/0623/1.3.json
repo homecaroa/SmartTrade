@@ -50,7 +50,7 @@
         "Un sistema de facturación electrónica de ventas"
       ],
       "respuesta": 2,
-      "explicacion": "Ayuda a detectar oportunidades y amenazas externas.",
+      "explicacion": "PESTEL analiza los factores del entorno general: políticos, económicos, sociales, tecnológicos, ecológicos (ambientales) y legales. Sirve para detectar oportunidades y amenazas externas. No es un método contable ni de facturación.",
       "criterio": "RA1.d",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Reduce los impuestos que paga la empresa"
       ],
       "respuesta": 1,
-      "explicacion": "Es un factor del entorno económico.",
+      "explicacion": "Si suben los tipos de interés, los préstamos cuestan más: aumentan los gastos financieros de la empresa endeudada y algunas inversiones dejan de ser rentables. Es un factor económico del entorno.",
       "criterio": "RA1.d",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Los trabajadores y sus representantes"
       ],
       "respuesta": 1,
-      "explicacion": "La RSC busca equilibrar sus intereses.",
+      "explicacion": "Los grupos de interés (stakeholders) son todos los que afectan o se ven afectados por la empresa: socios, trabajadores, clientes, proveedores, administración, comunidad local. Las otras opciones citan solo una parte.",
       "criterio": "RA1.f",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Mantener tres cuentas bancarias en distintos bancos"
       ],
       "respuesta": 2,
-      "explicacion": "Es una forma de aplicar la sostenibilidad en la gestión.",
+      "explicacion": "El triple resultado mide el desempeño de la empresa en tres dimensiones: económica, social y ambiental, y no solo el beneficio. Es una forma de aplicar la sostenibilidad a la gestión.",
       "criterio": "RA1.f",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "Un fondo de inversión de la ONU para empresas"
       ],
       "respuesta": 0,
-      "explicacion": "Es voluntario y no certificable.",
+      "explicacion": "El Pacto Mundial de Naciones Unidas es una iniciativa a la que se adhieren voluntariamente las empresas, comprometiéndose con diez principios sobre derechos humanos, trabajo, medio ambiente y lucha contra la corrupción. No es un tratado ni una norma de obligado cumplimiento, ni se certifica.",
       "criterio": "RA1.f",
       "fuente": "Naciones Unidas (conocimiento general; no consultado).",
       "verificacion": "secundaria",
@@ -266,7 +266,7 @@
         "Un plan de marketing para un nuevo producto"
       ],
       "respuesta": 2,
-      "explicacion": "Es una práctica que incorpora valores éticos (RA1.g).",
+      "explicacion": "Un código ético recoge los valores de la empresa y las normas de conducta que se esperan de sus miembros (trato a clientes, conflictos de interés, regalos). Es una práctica que incorpora valores éticos a la empresa.",
       "criterio": "RA1.g",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
       "verificacion": "general",

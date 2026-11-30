@@ -14,7 +14,7 @@
         "Un plan fiscal para optimizar los impuestos de la empresa"
       ],
       "respuesta": 1,
-      "explicacion": "Se basa en las necesidades detectadas.",
+      "explicacion": "Es el conjunto de acciones formativas que la empresa planifica para su personal: qué se enseña, a quién, cuándo, cómo y con qué presupuesto. Parte de las necesidades de formación detectadas.",
       "criterio": "RA6.f",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Eliminar los procedimientos para ganar flexibilidad"
       ],
       "respuesta": 2,
-      "explicacion": "Debe alinearse con los objetivos de la empresa.",
+      "explicacion": "Se busca mejorar la eficiencia y la seguridad y reducir los errores, en línea con los objetivos de la empresa. Reducir plantilla o eliminar procedimientos no son objetivos de un plan de formación.",
       "criterio": "RA6.f",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "La del trabajador al incorporarse al puesto"
       ],
       "respuesta": 3,
-      "explicacion": "En prevención de riesgos es obligatoria al contratarse.",
+      "explicacion": "La formación inicial es la que recibe el trabajador al incorporarse a su puesto: procesos, sistemas y riesgos. En prevención de riesgos es obligatoria al contratarlo (art. 19 LPRL).",
       "criterio": "RA6.g",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "La que es obligatoria por la normativa fiscal"
       ],
       "respuesta": 0,
-      "explicacion": "Se adapta a cambios en equipos y procesos.",
+      "explicacion": "La formación continua se recibe a lo largo de la vida laboral para actualizarse: nuevos equipos, nuevos procesos, nuevas normas. La que se da solo al empezar es la inicial.",
       "criterio": "RA6.g",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Presencial y online, sin formación en el puesto"
       ],
       "respuesta": 2,
-      "explicacion": "La elección depende del objetivo y del colectivo.",
+      "explicacion": "Se puede formar de forma presencial, en el propio puesto (con un compañero experto), en línea o combinando varias (mixta). La elección depende de lo que hay que aprender y de a quién va dirigido.",
       "criterio": "RA6.f",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Midiendo reacción, aprendizaje y resultados"
       ],
       "respuesta": 3,
-      "explicacion": "Modelo de Kirkpatrick: cuatro niveles.",
+      "explicacion": "Se mide la reacción (satisfacción), el aprendizaje (lo que saben), la aplicación en el puesto y los resultados en los indicadores: es el modelo de Kirkpatrick. La asistencia y el coste no dicen si la formación sirvió.",
       "criterio": "RA6.f",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Un tipo de embalaje para las unidades de carga"
       ],
       "respuesta": 0,
-      "explicacion": "Ejemplos: diagrama de Gantt.",
+      "explicacion": "Es una herramienta que planifica las tareas, quién las hace, cuándo empiezan y cuánto duran, y permite seguir si se cumplen los plazos. El diagrama de Gantt es la forma más común.",
       "criterio": "RA6.h",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Un mapa de ubicaciones de las referencias"
       ],
       "respuesta": 1,
-      "explicacion": "Se usa para planificar proyectos y turnos.",
+      "explicacion": "El diagrama de Gantt representa cada tarea con una barra horizontal sobre una línea de tiempo: se ve cuándo empieza, cuánto dura y cuáles coinciden. Se usa para planificar proyectos, inventarios o turnos.",
       "criterio": "RA6.h",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "La formación continua del personal del almacén"
       ],
       "respuesta": 2,
-      "explicacion": "Aumenta productividad y reduce errores.",
+      "explicacion": "Automatizar es usar equipos (transelevadores, cintas, robots, clasificadores) que hacen tareas sin intervención humana directa. Sube la productividad y reduce errores, pero exige una gran inversión.",
       "criterio": "RA6.d",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Vehículos que transportan cargas sin conductor"
       ],
       "respuesta": 3,
-      "explicacion": "Los AGV siguen rutas fijas; los AMR se adaptan.",
+      "explicacion": "Son vehículos que transportan cargas sin conductor. Los AGV siguen rutas fijas (bandas, imanes, láser); los AMR navegan de forma autónoma y esquivan obstáculos. Una carretilla con operario no es autónoma.",
       "criterio": "RA6.d",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Un tipo de contrato de arrendamiento de naves"
       ],
       "respuesta": 0,
-      "explicacion": "Mejora la visibilidad y la trazabilidad.",
+      "explicacion": "Son sensores conectados (temperatura, humedad, posición, estado de los equipos) que envían datos en tiempo real al sistema. Dan visibilidad y trazabilidad y permiten reaccionar antes ante un problema.",
       "criterio": "RA6.d",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "No aporta ninguna ventaja operativa al almacén"
       ],
       "respuesta": 1,
-      "explicacion": "Se apoya en el WMS y los sensores.",
+      "explicacion": "Analizar grandes volúmenes de datos del WMS y de los sensores permite prever mejor la demanda, ajustar el stock y la plantilla y detectar cuellos de botella. No elimina el stock ni al personal.",
       "criterio": "RA6.d",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "Menor productividad que el trabajo manual en todos los casos"
       ],
       "respuesta": 2,
-      "explicacion": "Exige análisis de rentabilidad.",
+      "explicacion": "Una automatización mal planificada supone una inversión muy alta que puede no recuperarse, problemas de integración con los sistemas existentes y rigidez si cambia la actividad. Por eso exige un estudio de rentabilidad previo.",
       "criterio": "RA6.d",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "Un almacén que automatiza con tecnologías digitales"
       ],
       "respuesta": 3,
-      "explicacion": "Combina WMS, sensores, robots y analítica.",
+      "explicacion": "Un almacén inteligente combina sistemas digitales (WMS, sensores IoT, robots, analítica de datos) para automatizar y optimizar sus operaciones. No significa que no trabaje nadie ni que sea pequeño.",
       "criterio": "RA6.d",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -320,7 +320,7 @@
         "24 días"
       ],
       "respuesta": 2,
-      "explicacion": "Si van una detrás de otra, se suman: 2 + 3 + 4 = 9 días.",
+      "explicacion": "Si las tareas van una detrás de otra, la duración mínima es la suma: 2 + 3 + 4 = 9 días. 4 días sería si pudieran hacerse todas a la vez, y no es el caso.",
       "criterio": "RA6.h",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

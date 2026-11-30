@@ -14,7 +14,7 @@
         "Coste real dividido entre doce meses"
       ],
       "respuesta": 2,
-      "explicacion": "Un resultado positivo en costes es desfavorable.",
+      "explicacion": "Desviación = coste real − coste presupuestado. En costes, un resultado positivo es desfavorable (se gastó más de lo previsto) y uno negativo, favorable.",
       "criterio": "RA3.e",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Desfavorable: se ha gastado más de lo previsto"
       ],
       "respuesta": 3,
-      "explicacion": "Hay que investigar la causa.",
+      "explicacion": "Si el coste real supera al previsto, se ha gastado más: desviación desfavorable. Hay que averiguar si se debe a precios, a consumos, a más actividad o a un error de previsión.",
       "criterio": "RA3.e",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Variaciones del tipo de IVA aplicable al almacén"
       ],
       "respuesta": 0,
-      "explicacion": "Se analizan por partidas.",
+      "explicacion": "Las causas habituales son cambios de precios (energía, alquiler), consumos mayores, menor productividad, más o menos actividad de la prevista y errores en la previsión. Por eso se analiza partida por partida.",
       "criterio": "RA3.e",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Reducir la plantilla para recuperar la desviación"
       ],
       "respuesta": 1,
-      "explicacion": "El análisis permite mejorar la previsión.",
+      "explicacion": "Se busca la causa y se proponen medidas correctoras según el procedimiento de la empresa, y se usa lo aprendido para afinar el próximo presupuesto. Ignorarla o cambiar el presupuesto sin análisis no corrige nada.",
       "criterio": "RA3.e",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "SUMAR.SI, con el criterio del concepto"
       ],
       "respuesta": 3,
-      "explicacion": "Útil para totalizar por partida.",
+      "explicacion": "SUMAR.SI suma los importes de las filas cuyo concepto cumple el criterio, por ejemplo, todas las facturas de «Energía». BUSCARV devuelve un solo dato, CONTAR cuenta y PROMEDIO hace la media.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Un salto de página que divide la impresión"
       ],
       "respuesta": 0,
-      "explicacion": "Permite analizar rápidamente.",
+      "explicacion": "Una tabla dinámica agrupa un listado de gastos por mes y por concepto con sus totales, y permite cambiar la vista arrastrando campos. El formato condicional y la validación no resumen datos.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Ocultar las columnas que no tengan desviaciones"
       ],
       "respuesta": 1,
-      "explicacion": "Facilita la lectura.",
+      "explicacion": "Una regla que colorea en rojo las desviaciones que superan un umbral (por ejemplo, el 10 %) hace que salten a la vista las partidas que hay que revisar. Ocultar columnas o cambiar la fuente no ayuda a detectar nada.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "=SUMA(B2:C2)"
       ],
       "respuesta": 2,
-      "explicacion": "Se aplica formato de porcentaje.",
+      "explicacion": "Porcentaje de desviación = (real − presupuesto) / presupuesto = (B2 − C2) / C2, con formato de porcentaje. Se divide entre el presupuesto porque es la referencia.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "6.500,00 €"
       ],
       "respuesta": 3,
-      "explicacion": "Desviación = 71.500 − 65.000 = 6.500,00 € (desfavorable).",
+      "explicacion": "Desviación = real − presupuesto = 71.500 − 65.000 = 6.500 €. Es positiva en costes, así que es desfavorable. −6.500 € sale restando al revés.",
       "criterio": "RA3.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "100,00 %"
       ],
       "respuesta": 0,
-      "explicacion": "6.500 / 65.000 × 100 = 10,00 %.",
+      "explicacion": "Porcentaje = desviación / presupuesto × 100 = 6.500 / 65.000 × 100 = 10 %. 9,09 % sale al dividir entre el gasto real (71.500), que no es la referencia.",
       "criterio": "RA3.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "-15.000,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "28.500 − 30.000 = −1.500 € (favorable: se gastó menos).",
+      "explicacion": "Desviación = real − presupuesto = 28.500 − 30.000 = −1.500 €. En costes, negativa significa que se gastó menos de lo previsto: favorable.",
       "criterio": "RA3.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "100.000,00 €"
       ],
       "respuesta": 2,
-      "explicacion": "(5 − 4,5) × 20.000 = 10.000 € desfavorables.",
+      "explicacion": "Desviación = (coste real − coste previsto) × unidades = (5 − 4,5) × 20.000 = 0,5 × 20.000 = 10.000 €, desfavorable. 100.000 € y 90.000 € son los costes reales y previstos totales, no la diferencia.",
       "criterio": "RA3.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "50.000 €"
       ],
       "respuesta": 3,
-      "explicacion": "20.000 + 0,50 × 60.000 = 50.000 €.",
+      "explicacion": "Presupuesto flexible = fijos + variable unitario × actividad = 20.000 + 0,50 × 60.000 = 50.000 €. Se adapta al volumen real de actividad, a diferencia del presupuesto fijo.",
       "criterio": "RA3.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

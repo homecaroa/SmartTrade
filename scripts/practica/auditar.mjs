@@ -20,6 +20,7 @@ const SIMILITUD_DUPLICADO = 0.95;
 // las preguntas en 0622 y 0623, 19 % en 0625 y 9 % en 0627. Tras reescribir sus distractores, 0 % en los cuatro. El 3 %
 // es una decisión documentada, no estimada: deja margen para algún caso en que la restricción ES el error típico.
 const MAX_ABSOLUTOS = 0.03;
+const MIN_EXPLICACION = 60, MAX_EXPLICACION_CORTA = 0.25;
 const ABSOLUTO = /^(solo|sólo|nunca|ninguna?|nada|no hay|siempre|todos? |cualquier)|\b(sin ning[uú]n[ao]?|nunca|siempre|en ning[uú]n caso|no (genera|tiene|necesita|requiere|existe)|ninguna diferencia)\b/i;
 
 const palabras = (s) => new Set((s.toLowerCase().match(/[a-záéíóúñü0-9]+/g) || []));
@@ -66,6 +67,14 @@ for (const mod of catalogo.modulos) {
   for (let i = 0; i < qs.length; i++) for (let j = i + 1; j < qs.length; j++) {
     if (W[i].size > 4 && W[j].size > 4 && jaccard(W[i], W[j]) >= SIMILITUD_DUPLICADO) ko(`${mod.codigo}: casi duplicadas ${qs[i].q.id} y ${qs[j].q.id}`);
   }
+
+  // 1 ter. Explicaciones escuetas (30/11/2026, petición del dueño: la explicación es lo que enseña al fallar). Medido ese
+  // día, con menos de 60 caracteres: 0625 76 %, 0623 46 %, 0627 23 % y 0622 16 %. Se reescribieron todas las de 0623 y
+  // 0625 (quedan en 0 %). El 25 % es una decisión documentada, no estimada: deja pasar a 0622 y 0627 tal como están y
+  // detiene cualquier vuelta atrás de las que ya se trabajaron.
+  const cortas = qs.filter(({ q }) => q.explicacion.trim().length < MIN_EXPLICACION).length;
+  if (cortas / qs.length > MAX_EXPLICACION_CORTA) ko(`${mod.codigo}: ${cortas} explicaciones (${Math.round(100 * cortas / qs.length)} %) tienen menos de ${MIN_EXPLICACION} caracteres; umbral ${MAX_EXPLICACION_CORTA * 100} %`);
+  else if (cortas) aviso(`${mod.codigo}: ${cortas} explicaciones de menos de ${MIN_EXPLICACION} caracteres`);
 
   // 2 bis. Preguntas encadenadas (30/11/2026, fallo visto por el dueño en 0623-1.2-013: «Con los datos de la pregunta
   // anterior…» le salió detrás de otra que no tenía nada que ver). El orden se baraja y los tests de UD y de módulo sacan

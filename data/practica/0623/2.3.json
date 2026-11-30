@@ -104,7 +104,7 @@
         "Denominación, objeto y socios, sin el capital"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 23 LSC.",
+      "explicacion": "Art. 23 LSC: los estatutos deben recoger, entre otros datos, la denominación, el objeto social, el domicilio y el capital social. Los nombres de los socios van en la escritura de constitución, no en los estatutos.",
       "criterio": "RA2.e",
       "fuente": "Ley de Sociedades de Capital, RDLeg 1/2010 (BOE-A-2010-10544, texto consolidado), art. 23.",
       "verificacion": "oficial",
@@ -212,7 +212,7 @@
         "Licencia o declaración responsable de apertura"
       ],
       "respuesta": 3,
-      "explicacion": "Depende de la normativa municipal y de la actividad.",
+      "explicacion": "Según la normativa municipal y la actividad, hace falta una licencia de apertura o basta con una declaración responsable ante el ayuntamiento. El modelo 036 es el alta censal en Hacienda, que es otro trámite distinto.",
       "criterio": "RA2.f",
       "fuente": "Conocimiento general; Decreto 95/2012 (autorizaciones y licencias).",
       "verificacion": "secundaria",

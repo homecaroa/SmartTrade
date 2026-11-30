@@ -14,7 +14,7 @@
         "Salida sin orden, según la comodidad del operario"
       ],
       "respuesta": 1,
-      "explicacion": "Es el método de rotación más habitual.",
+      "explicacion": "FIFO (first in, first out): sale primero lo que entró primero, así la mercancía no envejece en el almacén. Lo contrario es LIFO; para lo que caduca se usa FEFO, que mira la fecha de caducidad y no la de entrada.",
       "criterio": "RA2.e",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Rotación aleatoria según el hueco libre más cercano"
       ],
       "respuesta": 2,
-      "explicacion": "Típico de apilados y drive-in.",
+      "explicacion": "LIFO (last in, first out): sale primero lo último que entró. Ocurre de forma natural en el apilado en bloque y en el drive-in, donde los últimos palés tapan a los primeros. No sirve para productos perecederos.",
       "criterio": "RA2.e",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "First Expired, First Out: sale antes lo que caduca"
       ],
       "respuesta": 3,
-      "explicacion": "Es el método recomendable para productos con caducidad.",
+      "explicacion": "FEFO (first expired, first out): sale primero lo que caduca antes, aunque haya entrado después. Es el criterio adecuado para alimentos o medicamentos. FIFO solo coincide con FEFO si los lotes llegan en orden de caducidad.",
       "criterio": "RA2.e",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "No hay ubicaciones asignadas a ninguna referencia"
       ],
       "respuesta": 0,
-      "explicacion": "Facilita la localización, pero puede desaprovechar espacio.",
+      "explicacion": "En la ubicación fija cada referencia tiene siempre el mismo hueco: es fácil de encontrar sin sistema informático, pero el espacio reservado a una referencia queda vacío cuando su stock baja.",
       "criterio": "RA2.e",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "La mercancía se deja siempre en el muelle de recepción"
       ],
       "respuesta": 1,
-      "explicacion": "Optimiza el espacio, pero exige un WMS fiable.",
+      "explicacion": "En la ubicación aleatoria cada unidad va al hueco libre que conviene en ese momento y el sistema (SGA o WMS) registra dónde está. Aprovecha mejor el espacio, pero sin un registro fiable la mercancía se pierde.",
       "criterio": "RA2.e",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "El precio de compra del producto exclusivamente"
       ],
       "respuesta": 2,
-      "explicacion": "Reduce los recorridos.",
+      "explicacion": "El análisis ABC por rotación identifica qué referencias se mueven más; esas se colocan cerca de los muelles y a una altura cómoda para reducir recorridos. El orden alfabético o el color no tienen relación con el esfuerzo de preparación.",
       "criterio": "RA2.e",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Elevadora con contrapeso trasero"
       ],
       "respuesta": 3,
-      "explicacion": "Es la más habitual en almacenes.",
+      "explicacion": "La contrapesada lleva un contrapeso en la parte trasera que equilibra la carga de las horquillas delanteras. Es la carretilla más habitual, pero necesita pasillos anchos para girar.",
       "criterio": "RA2.d",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Un tractor de arrastre para remolques de carga"
       ],
       "respuesta": 0,
-      "explicacion": "Permite pasillos más estrechos.",
+      "explicacion": "En la retráctil el mástil se desplaza hacia delante para coger la carga y se recoge dentro de la base para circular. Así gira en menos espacio y trabaja en pasillos más estrechos que la contrapesada.",
       "criterio": "RA2.d",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "Un apilador para elevar palés a gran altura"
       ],
       "respuesta": 1,
-      "explicacion": "Se usa para trayectos cortos.",
+      "explicacion": "La transpaleta solo levanta el palé unos centímetros para desplazarlo por el suelo, en trayectos cortos; puede ser manual o eléctrica. Para elevar a altura se usa un apilador o una carretilla.",
       "criterio": "RA2.d",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Una cinta que desplaza cajas entre dos puntos fijos"
       ],
       "respuesta": 2,
-      "explicacion": "Puede ser manual o eléctrico.",
+      "explicacion": "El apilador eleva palés a una altura media, por ejemplo, a los primeros niveles de estantería; puede ser manual o eléctrico. No llega a las alturas de una retráctil ni de un transelevador.",
       "criterio": "RA2.d",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Un medio continuo entre puntos fijos"
       ],
       "respuesta": 3,
-      "explicacion": "Se usa en preparación de pedidos y clasificación.",
+      "explicacion": "La cinta transportadora mueve cargas de forma continua entre puntos fijos, por ejemplo, de la zona de picking a la de expedición. Se usa en preparación de pedidos y clasificación de bultos.",
       "criterio": "RA2.d",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Un contenedor normalizado para carga intermodal"
       ],
       "respuesta": 0,
-      "explicacion": "Es un medio fijo.",
+      "explicacion": "El puente grúa es un equipo fijo que se desplaza sobre carriles elevados y levanta cargas muy pesadas o voluminosas, como bobinas o piezas de maquinaria. No circula por el suelo como una carretilla.",
       "criterio": "RA2.d",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "Pasillo y frecuencia, sin tener en cuenta la carga"
       ],
       "respuesta": 1,
-      "explicacion": "La elección condiciona el diseño del almacén.",
+      "explicacion": "Se elige según el peso de la carga, la altura a la que hay que llegar, el ancho de pasillo disponible, la frecuencia de movimientos y el coste. Olvidar cualquiera de ellos, como la carga, lleva a un equipo inadecuado.",
       "criterio": "RA2.d",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "Reducen el coste de los equipos de manutención"
       ],
       "respuesta": 2,
-      "explicacion": "Es una solución de alta densidad.",
+      "explicacion": "Estrechar los pasillos deja más superficie para estanterías, pero las carretillas convencionales no caben: hacen falta retráctiles, trilaterales o equipos guiados, que son más caros.",
       "criterio": "RA2.e",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "192"
       ],
       "respuesta": 3,
-      "explicacion": "Palés = 24 × 8 = 192.",
+      "explicacion": "Palés por jornada = palés por hora × horas = 24 × 8 = 192. 240 saldría con 10 horas y 144, con 6.",
       "criterio": "RA2.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "320.000"
       ],
       "respuesta": 0,
-      "explicacion": "Operaciones = 8.000 × 4 = 32.000.",
+      "explicacion": "Operaciones = palés × manipulaciones por palé = 8.000 × 4 = 32.000 al año. Dividir (2.000) o sumar (8.004) no tiene sentido para contar manipulaciones.",
       "criterio": "RA2.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

@@ -50,7 +50,7 @@
         "Rebaja del precio unitario por comprar grandes cantidades"
       ],
       "respuesta": 3,
-      "explicacion": "Reduce el coste de adquisición.",
+      "explicacion": "El proveedor baja el precio unitario si se compra una cantidad grande, porque reparte mejor sus costes. Reduce el coste de adquisición de cada unidad, pero puede subir el stock y su coste de posesión.",
       "criterio": "RA3.b",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Gasto financiero por aplazar el pago de la factura"
       ],
       "respuesta": 0,
-      "explicacion": "Es un ingreso financiero.",
+      "explicacion": "Es una rebaja por pagar antes del plazo pactado. Según el PGC de 2007, se registra como menor importe de las compras (cuenta 606), no como ingreso financiero, como se hacía con el plan anterior. No depende de la cantidad comprada.",
       "criterio": "RA3.b",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "El coste de transporte de cada unidad hasta el cliente"
       ],
       "respuesta": 1,
-      "explicacion": "Permite comparar la eficiencia.",
+      "explicacion": "Coste por unidad almacenada = coste total del almacén / unidades almacenadas. Permite comparar la eficiencia entre periodos o almacenes. El precio de compra o de venta de la unidad son otra cosa.",
       "criterio": "RA3.c",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Dividiendo el coste del almacén entre el número de empleados"
       ],
       "respuesta": 2,
-      "explicacion": "Depende del nivel de ocupación.",
+      "explicacion": "Coste por palé = coste del almacén / número medio de palés almacenados. Depende mucho de la ocupación: con los mismos costes fijos, cuantos más palés, menos cuesta cada uno.",
       "criterio": "RA3.c",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Disminuye, porque los fijos se reparten entre más unidades"
       ],
       "respuesta": 3,
-      "explicacion": "Es el efecto de las economías de escala.",
+      "explicacion": "Los costes fijos se reparten entre más unidades, así que cada unidad soporta menos: el coste unitario baja. Es un efecto de escala. El coste total sí puede subir algo por los costes variables.",
       "criterio": "RA3.c",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "El coste de compra de las mercancías almacenadas"
       ],
       "respuesta": 0,
-      "explicacion": "Es un coste implícito.",
+      "explicacion": "Es el beneficio al que se renuncia por usar el espacio para guardar mercancía en lugar de darle otro uso (alquilarlo, ampliar la producción). No aparece en ninguna factura: es un coste implícito.",
       "criterio": "RA3.c",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -158,7 +158,7 @@
         "26.000,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "Neto = 25.000,00 × (1 − 0.04) = 24.000,00 €.",
+      "explicacion": "Importe bruto = 2.000 × 12,50 = 25.000 €; descuento 4 % = 1.000 €; neto = 25.000 × 0,96 = 24.000 €. 25.000 € olvida el descuento y 1.000 € es solo el descuento.",
       "criterio": "RA3.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "25.440,00 €"
       ],
       "respuesta": 2,
-      "explicacion": "24.000,00 + 350,00 + 90,00 = 24.440,00 €.",
+      "explicacion": "Coste de adquisición = neto + gastos hasta el almacén = 24.000 + 350 + 90 = 24.440 €. Dejar fuera el transporte o el seguro (24.000 o 24.350 €) infravalora el coste.",
       "criterio": "RA3.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "12,22 €"
       ],
       "respuesta": 3,
-      "explicacion": "24.440,00 / 2.000 = 12,22 €.",
+      "explicacion": "Coste unitario = coste de adquisición total / unidades = 24.440 / 2.000 = 12,22 €. Incluye el reparto del transporte y el seguro; 12,00 € sería solo el precio neto por unidad.",
       "criterio": "RA3.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "96.000.000,00 €"
       ],
       "respuesta": 0,
-      "explicacion": "120.000 / 800 = 150,00 € por palé y año.",
+      "explicacion": "Coste por palé = 120.000 / 800 = 150 € por palé y año. Multiplicar (96.000.000) o dividir al revés (0,01) son errores de planteamiento.",
       "criterio": "RA3.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "5,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "150 / 12 = 12,50 € por palé y mes.",
+      "explicacion": "Coste mensual = coste anual / 12 = 150 / 12 = 12,50 € por palé y mes. 1.800 € sale al multiplicar por 12 en lugar de dividir.",
       "criterio": "RA3.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "10.000 €"
       ],
       "respuesta": 3,
-      "explicacion": "50.000 × 20 % = 10.000 €.",
+      "explicacion": "Coste de posesión = valor medio del stock × porcentaje = 50.000 × 20 % = 10.000 € al año. 40.000 € sería el 80 % y 2.500 €, el 5 %.",
       "criterio": "RA3.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -302,7 +302,7 @@
         "4,20 €"
       ],
       "respuesta": 1,
-      "explicacion": "84.000 / 42.000 = 2,00 € por pedido.",
+      "explicacion": "Coste por pedido = coste de preparación / pedidos = 84.000 / 42.000 = 2 €. 0,50 € sale al dividir al revés.",
       "criterio": "RA3.c",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

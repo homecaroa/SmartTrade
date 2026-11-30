@@ -14,7 +14,7 @@
         "Las inversiones financieras que mantiene a largo plazo"
       ],
       "respuesta": 0,
-      "explicacion": "Se registran en el activo corriente.",
+      "explicacion": "Las existencias son los bienes que la empresa tiene para venderlos (mercaderías) o para transformarlos y venderlos después (materias primas, productos en curso). Van en el activo corriente. Los inmuebles donde trabaja son inmovilizado.",
       "criterio": "RA4.a",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -32,7 +32,7 @@
         "Mercaderías, envases y equipos de oficina"
       ],
       "respuesta": 1,
-      "explicacion": "Según el tipo de actividad.",
+      "explicacion": "Según la actividad se distinguen mercaderías (se compran para revender), materias primas (se transforman) y productos (fabricados por la empresa). Maquinaria y equipos de oficina son inmovilizado, no existencias.",
       "criterio": "RA4.a",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Eliminar el transporte entre fábrica y cliente"
       ],
       "respuesta": 2,
-      "explicacion": "Permite continuidad del servicio.",
+      "explicacion": "El stock absorbe las diferencias de ritmo entre lo que llega (oferta, producción) y lo que se pide (demanda), y da continuidad al servicio ante retrasos o picos. Tenerlo cuesta, así que se busca el nivel justo.",
       "criterio": "RA4.a",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Cantidad adicional para imprevistos de demanda"
       ],
       "respuesta": 3,
-      "explicacion": "Evita roturas de stock.",
+      "explicacion": "Es una cantidad adicional que se mantiene para cubrir imprevistos: demanda mayor de la prevista o retrasos del proveedor. Evita roturas de stock. No lo fija la ley: lo calcula la empresa según la variabilidad.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -86,7 +86,7 @@
         "Devolución de mercancía por parte de un cliente"
       ],
       "respuesta": 0,
-      "explicacion": "Genera ventas perdidas.",
+      "explicacion": "Hay rotura cuando no hay existencias para atender un pedido. Supone ventas perdidas, pedidos parciales o urgentes y clientes descontentos. El exceso de existencias es el problema contrario.",
       "criterio": "RA4.c",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "El stock en tránsito entre proveedor y almacén"
       ],
       "respuesta": 1,
-      "explicacion": "Es un coste de posesión.",
+      "explicacion": "Es el stock que ya no se vende o ha perdido valor: modelos superados, productos caducados, fuera de temporada. Ocupa espacio y capital, y forma parte del coste de posesión, por eso conviene detectarlo y darle salida.",
       "criterio": "RA4.a",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Mercancía vendida que está pendiente de entrega"
       ],
       "respuesta": 2,
-      "explicacion": "Pertenece a la logística de aprovisionamiento.",
+      "explicacion": "Es la mercancía que el proveedor ya ha enviado y todavía no ha llegado al almacén. Cuenta para el aprovisionamiento aunque no esté disponible para servir pedidos.",
       "criterio": "RA4.a",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "El precio medio ponderado (PMP) y el FIFO"
       ],
       "respuesta": 3,
-      "explicacion": "El LIFO no está admitido por el PGC.",
+      "explicacion": "El PGC admite el precio medio ponderado (PMP) y el FIFO para valorar las salidas de existencias que no se identifican una a una; el LIFO no está admitido. El precio de venta no sirve para valorar las existencias.",
       "criterio": "RA4.d",
       "fuente": "Plan General de Contabilidad (RD 1514/2007), norma de registro y valoración 10.ª (existencias); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -176,7 +176,7 @@
         "Precio de compra, sin costes de fabricación"
       ],
       "respuesta": 1,
-      "explicacion": "Es el valor al que se contabiliza.",
+      "explicacion": "El coste de producción suma el precio de compra de las materias primas, los costes directos de fabricarlo (mano de obra, energía de la máquina) y la parte que le corresponde de los costes indirectos. Es el valor al que se registran los productos terminados.",
       "criterio": "RA4.d",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Comprar al menor precio sin mirar el servicio"
       ],
       "respuesta": 2,
-      "explicacion": "Equilibrio entre coste de posesión y de ruptura.",
+      "explicacion": "Se busca el menor coste total (posesión + pedido + ruptura) que garantice el nivel de servicio pactado. Tener el máximo stock dispara el coste de posesión y tener cero, las roturas.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Demanda, plazos, costes y nivel de servicio"
       ],
       "respuesta": 3,
-      "explicacion": "Todos condicionan las decisiones.",
+      "explicacion": "Influyen la demanda y su variabilidad, los plazos de reposición, los costes (de pedido, de posesión, de ruptura) y el nivel de servicio que se quiere dar. Si falta uno de ellos, la decisión queda coja.",
       "criterio": "RA4.b",
       "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "10,00 €"
       ],
       "respuesta": 0,
-      "explicacion": "PMP = (100 × 10 + 150 × 10,5) / 250 = 10,30 €.",
+      "explicacion": "PMP = valor total / unidades = (100 × 10 + 150 × 10,50) / 250 = (1.000 + 1.575) / 250 = 10,30 €. 10,25 € es la media simple de los dos precios, sin ponderar por las cantidades.",
       "criterio": "RA4.d",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

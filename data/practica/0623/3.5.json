@@ -104,7 +104,7 @@
         "66,67 €"
       ],
       "respuesta": 1,
-      "explicacion": "D = N × d × t / 360 = 10.000 × 0,08 × 60 / 360 = 133,33 €.",
+      "explicacion": "Descuento comercial = nominal × tipo × días / 360 = 10.000 × 0,08 × 60 / 360 = 133,33 €. 800 € sería el descuento de un año entero, y 66,67 € el de 30 días.",
       "criterio": "RA3.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "91,67 €"
       ],
       "respuesta": 2,
-      "explicacion": "Intereses = 20.000,00 × 0,055 × 90 / 360 = 275,00 €.",
+      "explicacion": "Intereses = saldo dispuesto medio × tipo × días / 360 = 20.000 × 0,055 × 90 / 360 = 275 €. Solo se pagan intereses por lo dispuesto, no por el límite de 50.000 € (687,50 €).",
       "criterio": "RA3.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "18,75 €"
       ],
       "respuesta": 3,
-      "explicacion": "Comisión = 30.000 × 0,0025 × 90 / 360 = 18,75 €.",
+      "explicacion": "Comisión de no disponibilidad = saldo no dispuesto × tipo × días / 360 = 30.000 × 0,0025 × 90 / 360 = 18,75 €. 75 € sería la comisión de un año entero.",
       "criterio": "RA3.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "19.600,00 €"
       ],
       "respuesta": 2,
-      "explicacion": "Anticipo = 20.000 × 80 % = 16.000 €.",
+      "explicacion": "Anticipo = nominal × porcentaje = 20.000 × 80 % = 16.000 €. El 20 % restante (4.000 €) lo retiene la entidad hasta el cobro.",
       "criterio": "RA3.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "300,00 €"
       ],
       "respuesta": 3,
-      "explicacion": "Comisión = 20.000 × 1,5 % = 300 €.",
+      "explicacion": "Comisión de gestión = nominal × 1,5 % = 20.000 × 0,015 = 300 €. Se calcula sobre el nominal de la factura, no sobre lo anticipado (eso daría 240 €).",
       "criterio": "RA3.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -302,7 +302,7 @@
         "286,16 €"
       ],
       "respuesta": 0,
-      "explicacion": "Intereses = 16.000 × 0,07 × 90 / 360 = 280,00 €.",
+      "explicacion": "Intereses = anticipo × tipo × días / 360 = 16.000 × 0,07 × 90 / 360 = 280 €. Se calculan sobre lo anticipado, no sobre el nominal (eso daría 350 €).",
       "criterio": "RA3.b",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

@@ -50,7 +50,7 @@
         "Apoyados únicamente contra la cabina del vehículo"
       ],
       "respuesta": 2,
-      "explicacion": "7.5.7.1 ADR.",
+      "explicacion": "ADR 7.5.7.1: los bultos de mercancías peligrosas se calzan o sujetan con medios adecuados para impedir movimientos que los dañen durante el transporte. Dejarlos sueltos o apilarlos sin sujeción provoca fugas y vuelcos.",
       "criterio": "RA1.c",
       "fuente": "ADR 2025 (BOE-A-2025-77), 7.5.7.1, leído.",
       "verificacion": "oficial",
@@ -68,7 +68,7 @@
         "El Reglamento de almacenamiento químico (RD 656/2017)"
       ],
       "respuesta": 3,
-      "explicacion": "El ADR regula el transporte; el APQ, el almacenamiento.",
+      "explicacion": "El almacenamiento de productos químicos en instalaciones fijas lo regula el Reglamento APQ (RD 656/2017) y sus instrucciones técnicas. El ADR regula el transporte por carretera, no el almacén fijo.",
       "criterio": "RA1.c",
       "fuente": "Real Decreto 656/2017 (APQ); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -104,7 +104,7 @@
         "Un certificado de origen de la mercancía peligrosa"
       ],
       "respuesta": 1,
-      "explicacion": "Es obligatoria para las sustancias y mezclas peligrosas.",
+      "explicacion": "La FDS informa de los peligros de la sustancia o mezcla y de cómo manipularla, almacenarla, actuar en caso de vertido o incendio y qué incompatibilidades tiene. Es obligatoria para las peligrosas y la entrega el proveedor.",
       "criterio": "RA1.c",
       "fuente": "Reglamento (CE) n.º 1907/2006 (REACH); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -176,7 +176,7 @@
         "El sistema OEA de operador económico autorizado"
       ],
       "respuesta": 1,
-      "explicacion": "Reglamento (CE) n.º 852/2004.",
+      "explicacion": "El Reglamento (CE) n.º 852/2004 obliga a las empresas alimentarias a aplicar procedimientos basados en el APPCC (HACCP): identificar peligros y vigilar los puntos de control críticos. ISO 14001 es ambiental y el OEA es aduanero.",
       "criterio": "RA1.c",
       "fuente": "Reglamento (CE) n.º 852/2004; contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -230,7 +230,7 @@
         "Colocar el producto químico sobre el alimento envasado"
       ],
       "respuesta": 0,
-      "explicacion": "Principio básico de seguridad alimentaria.",
+      "explicacion": "Un producto químico puede contaminar el alimento por vapores, fugas o contacto. Se separan en zonas distintas y nunca se coloca el químico encima del alimento. La contaminación cruzada es el riesgo básico de la seguridad alimentaria.",
       "criterio": "RA1.c",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "Solo cambia la tasa que se paga por cada animal"
       ],
       "respuesta": 1,
-      "explicacion": "Reglamento (CE) n.º 1/2005, art. 2.m.",
+      "explicacion": "Art. 2.m del Reglamento (CE) n.º 1/2005: el viaje que supera las ocho horas es «viaje largo», y el reglamento le exige requisitos adicionales de bienestar animal. Por eso no basta con pagar una tasa distinta.",
       "criterio": "RA1.c",
       "fuente": "Reglamento (CE) n.º 1/2005, art. 2.m (leído).",
       "verificacion": "oficial",
@@ -284,7 +284,7 @@
         "Zona restringida, vigilancia y control de accesos"
       ],
       "respuesta": 3,
-      "explicacion": "El riesgo de robo es el principal.",
+      "explicacion": "La mercancía de gran valor tiene como riesgo principal el robo: se guarda en una zona restringida, con control de accesos y vigilancia. Mezclarla con el resto o dejarla junto al muelle facilita la sustracción.",
       "criterio": "RA1.c",
       "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
       "verificacion": "general",
