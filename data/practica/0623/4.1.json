@@ -218,6 +218,150 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0623-4.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "En el renting de un vehículo, ¿quién suele asumir el mantenimiento y el seguro?",
+      "opciones": [
+        "La empresa de renting, dentro de la cuota",
+        "El arrendatario, aparte de la cuota mensual",
+        "El fabricante, mientras dure la garantía",
+        "La aseguradora del conductor habitual"
+      ],
+      "respuesta": 0,
+      "explicacion": "El renting es un alquiler a largo plazo con servicios: la cuota suele incluir mantenimiento, seguro y asistencia.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué caracteriza al leasing (arrendamiento financiero) frente al renting?",
+      "opciones": [
+        "Lo contratan particulares para un uso privado",
+        "Incluye una opción de compra al final del contrato",
+        "Su cuota incluye mantenimiento, seguro y averías",
+        "Puede cancelarse sin coste en cualquier momento"
+      ],
+      "respuesta": 1,
+      "explicacion": "El leasing es una forma de financiación con opción de compra; el renting es un alquiler con servicios y sin esa opción como elemento central.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Contablemente, ¿cómo registra el arrendatario las cuotas de un renting (arrendamiento operativo)?",
+      "opciones": [
+        "Como un elemento de su inmovilizado material",
+        "Como una deuda a largo plazo con la entidad",
+        "Como un gasto del ejercicio en que se devengan",
+        "Como un ingreso financiero por el uso del bien"
+      ],
+      "respuesta": 2,
+      "explicacion": "En el arrendamiento operativo el bien no pasa al balance del arrendatario: las cuotas son gasto (cuenta 621).",
+      "criterio": "RA4.b",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué riesgo concreto conviene revisar antes de comprar un camión de segunda mano?",
+      "opciones": [
+        "Que esté matriculado en otra provincia",
+        "Que lo venda otra empresa de transporte",
+        "Que su color no siga la imagen corporativa de la empresa",
+        "Que tenga cargas, embargos o reservas de dominio"
+      ],
+      "respuesta": 3,
+      "explicacion": "Un vehículo con cargas o reserva de dominio puede acabar embargado o no poder transferirse: se comprueba antes de pagar.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Dónde se comprueba si un vehículo tiene cargas antes de comprarlo?",
+      "opciones": [
+        "En el informe de la DGT y el Registro de Bienes Muebles",
+        "En el Registro Mercantil del domicilio del comprador",
+        "En la Agencia Tributaria mediante el modelo 303",
+        "En la Seguridad Social con el número de afiliación"
+      ],
+      "respuesta": 0,
+      "explicacion": "El informe del vehículo de la DGT muestra su historial y limitaciones; el Registro de Bienes Muebles, las reservas de dominio y otras cargas.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa mueve 1.200 palés al mes y cada camión puede llevar 300 palés al mes. ¿Cuántos camiones necesita?",
+      "opciones": [
+        "3 camiones",
+        "4 camiones",
+        "5 camiones",
+        "12 camiones"
+      ],
+      "respuesta": 1,
+      "explicacion": "1.200 / 300 = 4 camiones.",
+      "criterio": "RA4.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Si un camión cubre 300 palés mensuales y la demanda sube a 1.300, ¿cuántos camiones hacen falta como mínimo?",
+      "opciones": [
+        "4 camiones",
+        "4,33 camiones",
+        "5 camiones",
+        "6 camiones"
+      ],
+      "respuesta": 2,
+      "explicacion": "1.300 / 300 = 4,33: no se puede tener un tercio de camión, así que se redondea hacia arriba, a 5 (o se subcontrata el exceso).",
+      "criterio": "RA4.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Comprar un camión cuesta 90.000 € y se revende por 30.000 € a los 5 años; el renting cuesta 1.400 € al mes. Comparando solo esos importes, ¿qué sale más barato en 5 años?",
+      "opciones": [
+        "El renting, con un coste total de 84.000 €",
+        "La compra, con un coste neto de 120.000 €",
+        "Las dos cuestan lo mismo, 84.000 €",
+        "La compra, con un coste neto de 60.000 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "Compra: 90.000 − 30.000 = 60.000 €. Renting: 1.400 × 60 meses = 84.000 €. Para comparar bien hay que sumar a la compra el mantenimiento, el seguro y los intereses, que el renting ya incluye.",
+      "criterio": "RA4.b",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

@@ -308,6 +308,60 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0623-7.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un camión cuesta 100.000 €, tiene un valor residual de 10.000 € y una vida útil de 6 años. ¿Cuál es la amortización lineal anual?",
+      "opciones": [
+        "16.666,67 €",
+        "18.333,33 €",
+        "10.000 €",
+        "15.000 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "(100.000 − 10.000) / 6 = 15.000 € al año. Sin restar el residual saldrían 16.666,67 €.",
+      "criterio": "RA7.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-7.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa comercial tarda 30 días de media en vender, cobra a 45 días y paga a sus proveedores a 40. ¿Cuál es su periodo medio de maduración financiero?",
+      "opciones": [
+        "35 días",
+        "75 días",
+        "115 días",
+        "15 días"
+      ],
+      "respuesta": 0,
+      "explicacion": "Económico = 30 + 45 = 75 días; financiero = 75 − 40 = 35 días.",
+      "criterio": "RA7.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0623-7.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En una hoja de cálculo, ¿qué función calcula el VAN de unos flujos con una tasa dada?",
+      "opciones": [
+        "TIR, con la tasa como segundo argumento",
+        "VNA, restando aparte el desembolso inicial",
+        "PAGO, con el número de periodos y el capital",
+        "SUMA, dividiendo después entre la tasa"
+      ],
+      "respuesta": 1,
+      "explicacion": "VNA actualiza flujos a partir del periodo 1; el desembolso del momento 0 se resta fuera de la función.",
+      "criterio": "RA7.h",
+      "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

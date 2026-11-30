@@ -74,8 +74,8 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 5.6 Otros destinos aduaneros: reexportación, destrucción y abandono | 5.10 | 13 | 6 | 7 | 0 | 0 |
 | **0623 Gestión económica y financiera de la empresa** | | | | | | |
 | 1.1 Emprendedores, empresario y la empresa como sistema | 1.1 | 19 | 0 | 0 | 19 | 0 |
-| 1.2 Plan de empresa y estudio de viabilidad | 1.2 | 19 | 0 | 0 | 19 | 0 |
-| 1.3 El entorno de la empresa y la responsabilidad social | 1.3 | 20 | 0 | 4 | 16 | 0 |
+| 1.2 Plan de empresa y estudio de viabilidad | 1.2 | 21 | 0 | 0 | 21 | 0 |
+| 1.3 El entorno de la empresa y la responsabilidad social | 1.3 | 21 | 0 | 4 | 17 | 0 |
 | 2.1 Empresa individual, sociedades civiles y comunidades de bienes | 2.1 | 19 | 6 | 2 | 11 | 0 |
 | 2.2 Sociedades mercantiles: SL, SA, colectiva, comanditaria y laboral | 2.2 | 23 | 23 | 0 | 0 | 0 |
 | 2.3 Cooperativas, constitución, puesta en marcha y obligaciones | 2.3 | 21 | 4 | 10 | 7 | 0 |
@@ -85,23 +85,23 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 3.3 Préstamos y sistemas de amortización | 3.3 | 21 | 0 | 0 | 21 | 0 |
 | 3.4 Leasing, renting, compra y garantías bancarias | 3.4 | 20 | 0 | 2 | 18 | 0 |
 | 3.5 Financiación a corto plazo: crédito comercial, descuento, póliza y factoring | 3.5 | 22 | 0 | 0 | 22 | 0 |
-| 4.1 Necesidades de activos, compra o alquiler y mercados de segunda mano | 4.1 | 12 | 0 | 0 | 12 | 0 |
-| 4.2 Plan de inversión, financiación y recuperación | 4.2 | 13 | 0 | 0 | 13 | 0 |
-| 4.3 Suministros, proveedores, ofertas y presupuestos | 4.3 | 13 | 0 | 0 | 13 | 0 |
-| 5.1 Facturación: requisitos, plazos, moneda y tipos de factura | 5.1 | 15 | 13 | 0 | 2 | 0 |
-| 5.2 IVA en el transporte y en las operaciones internacionales | 5.2 | 14 | 7 | 2 | 5 | 0 |
-| 5.3 Medios de cobro y pago, morosidad, impagados y divisas | 5.3 | 17 | 4 | 0 | 13 | 0 |
+| 4.1 Necesidades de activos, compra o alquiler y mercados de segunda mano | 4.1 | 20 | 0 | 0 | 20 | 0 |
+| 4.2 Plan de inversión, financiación y recuperación | 4.2 | 20 | 0 | 0 | 20 | 0 |
+| 4.3 Suministros, proveedores, ofertas y presupuestos | 4.3 | 20 | 0 | 0 | 20 | 0 |
+| 5.1 Facturación: requisitos, plazos, moneda y tipos de factura | 5.1 | 19 | 13 | 0 | 6 | 0 |
+| 5.2 IVA en el transporte y en las operaciones internacionales | 5.2 | 18 | 8 | 2 | 8 | 0 |
+| 5.3 Medios de cobro y pago, morosidad, impagados y divisas | 5.3 | 23 | 4 | 0 | 19 | 0 |
 | 6.1 El balance: activo, pasivo y patrimonio neto; inversión, gasto, pago, ingreso y cobro | 6.1 | 14 | 0 | 7 | 7 | 0 |
 | 6.2 El ciclo contable, las cuentas del PGC y la amortización del inmovilizado | 6.2 | 17 | 0 | 7 | 10 | 0 |
 | 6.3 Cuentas anuales, PGC para pymes y obligaciones contables | 6.3 | 13 | 3 | 5 | 5 | 0 |
 | 6.4 IVA, impuesto de circulación, tasas y otros impuestos del transporte | 6.4 | 13 | 4 | 0 | 9 | 0 |
 | 6.5 Impuestos sobre beneficios: IRPF e Impuesto sobre Sociedades | 6.5 | 13 | 3 | 0 | 10 | 0 |
-| 7.1 Equilibrio financiero, fondo de maniobra y ratios | 7.1 | 19 | 0 | 0 | 19 | 0 |
-| 7.2 Rentabilidad de inversiones: VAN, TIR y plazo de recuperación | 7.2 | 13 | 0 | 0 | 13 | 0 |
-| 7.3 Inmovilizado, cash-flow y punto muerto | 7.3 | 17 | 0 | 0 | 17 | 0 |
+| 7.1 Equilibrio financiero, fondo de maniobra y ratios | 7.1 | 23 | 0 | 0 | 23 | 0 |
+| 7.2 Rentabilidad de inversiones: VAN, TIR y plazo de recuperación | 7.2 | 17 | 0 | 0 | 17 | 0 |
+| 7.3 Inmovilizado, cash-flow y punto muerto | 7.3 | 20 | 0 | 0 | 20 | 0 |
 | **0625 Logística de almacenamiento** | | | | | | |
 | 1.1 Introducción, edición de datos y formato de celdas | 1.1, 1.2 | 19 | 0 | 0 | 19 | 0 |
-| 1.2 Operaciones básicas, fórmulas y funciones | 1.3 | 19 | 0 | 0 | 19 | 0 |
+| 1.2 Operaciones básicas, fórmulas y funciones | 1.3 | 25 | 0 | 0 | 25 | 0 |
 | 1.3 Tratamiento de datos, gráficos e impresión | 1.4, 1.5, 1.6 | 17 | 0 | 0 | 17 | 0 |
 | 2.1 Marco legal del contrato de depósito | 2.1 | 15 | 8 | 1 | 6 | 0 |
 | 2.2 Marco legal de la actividad de almacenaje y distribución | 2.2 | 15 | 10 | 2 | 3 | 0 |
@@ -114,21 +114,21 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 3.5 Preparación de pedidos, picking y cross-docking | 3.9, 3.10 | 15 | 0 | 0 | 15 | 0 |
 | 3.6 Unidades de carga, sistemas de seguimiento y gestión del embalaje | 3.11, 3.12, 3.13 | 18 | 0 | 0 | 18 | 0 |
 | 3.7 Seguridad e higiene en almacenes | 3.14 | 17 | 13 | 1 | 3 | 0 |
-| 4.1 Costes de almacenamiento: variables y clasificación | 4.1 | 16 | 0 | 0 | 16 | 0 |
-| 4.2 Coste de adquisición y coste por unidad almacenada | 4.2, 4.3 | 14 | 0 | 0 | 14 | 0 |
-| 4.3 Desviaciones presupuestarias y hoja de cálculo | 4.4 | 13 | 0 | 0 | 13 | 0 |
+| 4.1 Costes de almacenamiento: variables y clasificación | 4.1 | 22 | 0 | 0 | 22 | 0 |
+| 4.2 Coste de adquisición y coste por unidad almacenada | 4.2, 4.3 | 19 | 0 | 0 | 19 | 0 |
+| 4.3 Desviaciones presupuestarias y hoja de cálculo | 4.4 | 19 | 0 | 0 | 19 | 0 |
 | 5.1 Existencias, criterios de valoración y objetivos de la gestión de stocks | 5.1, 5.2, 5.3 | 15 | 0 | 2 | 13 | 0 |
 | 5.2 Niveles de stock: óptimo, seguridad y punto de pedido | 5.4 | 14 | 0 | 0 | 14 | 0 |
 | 5.3 Rotación de existencias y período medio de maduración | 5.5 | 13 | 0 | 0 | 13 | 0 |
 | 5.4 Clasificación ABC, inventarios y control económico | 5.6, 5.7 | 14 | 0 | 0 | 14 | 0 |
 | 5.5 Control de incidencias y ciclo del pedido del cliente | 5.8, 5.9 | 14 | 0 | 0 | 14 | 0 |
 | 5.6 Software de gestión de almacenes, aprovisionamiento y existencias | 5.10, 5.11, 5.12 | 12 | 0 | 0 | 12 | 0 |
-| 6.1 Actividades de la logística inversa y tratamiento de devoluciones | 6.1, 6.2 | 13 | 0 | 2 | 11 | 0 |
-| 6.2 Costes de las devoluciones y reutilización de unidades y embalajes | 6.3, 6.4, 6.5 | 14 | 0 | 0 | 14 | 0 |
-| 7.1 Sistemas de calidad, seguridad y trazabilidad en el almacén | 7.1, 7.2 | 16 | 0 | 5 | 11 | 0 |
-| 7.2 Formación del equipo y nuevas tecnologías en el almacén | 7.3, 7.4 | 15 | 0 | 0 | 15 | 0 |
+| 6.1 Actividades de la logística inversa y tratamiento de devoluciones | 6.1, 6.2 | 30 | 6 | 2 | 22 | 0 |
+| 6.2 Costes de las devoluciones y reutilización de unidades y embalajes | 6.3, 6.4, 6.5 | 30 | 5 | 0 | 25 | 0 |
+| 7.1 Sistemas de calidad, seguridad y trazabilidad en el almacén | 7.1, 7.2 | 30 | 0 | 5 | 25 | 0 |
+| 7.2 Formación del equipo y nuevas tecnologías en el almacén | 7.3, 7.4 | 30 | 0 | 0 | 30 | 0 |
 
-**Total:** 1887 preguntas y 10 ejercicios. Oficial 592 (31 %), secundaria 249, general 1046.
+**Total:** 2022 preguntas y 10 ejercicios. Oficial 604 (30 %), secundaria 249, general 1169.
 
 ## Preguntas con fuente secundaria (revisar contra la fuente primaria)
 

@@ -272,6 +272,276 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-7.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué aporta el picking por voz a la calidad del servicio?",
+      "opciones": [
+        "Manos y vista libres, con confirmación de cada línea",
+        "Lectura automática de códigos con una cámara fija",
+        "Preparación agrupada de varios pedidos de clientes",
+        "Avisos sonoros en los pasillos ante una emergencia"
+      ],
+      "respuesta": 0,
+      "explicacion": "El operario recibe la orden por auricular y confirma de viva voz (a menudo un dígito de control de la ubicación), lo que reduce errores.",
+      "criterio": "RA6.d",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el camino crítico en un cronograma?",
+      "opciones": [
+        "La ruta más corta entre recepción y expedición",
+        "La secuencia de tareas cuyo retraso retrasa el proyecto",
+        "Las tareas que tienen más personal asignado",
+        "Las tareas con más riesgo de accidente laboral para el personal"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las tareas críticas no tienen holgura: vigilarlas es la clave para cumplir el plazo.",
+      "criterio": "RA6.h",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un inventario tiene tres tareas seguidas de 2, 3 y 4 días. ¿Cuánto dura como mínimo?",
+      "opciones": [
+        "4 días",
+        "3 días",
+        "9 días",
+        "24 días"
+      ],
+      "respuesta": 2,
+      "explicacion": "Si van una detrás de otra, se suman: 2 + 3 + 4 = 9 días.",
+      "criterio": "RA6.h",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Las tareas A (3 días) y B (5 días) pueden hacerse a la vez; C (2 días) empieza al acabar ambas. ¿Duración mínima?",
+      "opciones": [
+        "10 días",
+        "5 días",
+        "8 días",
+        "7 días"
+      ],
+      "respuesta": 3,
+      "explicacion": "A y B en paralelo terminan a los 5 días (manda la más larga); más C: 5 + 2 = 7 días. B y C forman el camino crítico.",
+      "criterio": "RA6.h",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Al asignar turnos con un cronograma, ¿qué hay que respetar en materia de prevención?",
+      "opciones": [
+        "Los descansos, los límites de jornada y la formación en cada equipo",
+        "Que cada operario prepare el mismo número de pedidos al día, sea cual sea su puesto",
+        "Que las tareas pesadas se concentren en un mismo turno",
+        "Que el encargado no aparezca en el cronograma de tareas"
+      ],
+      "respuesta": 0,
+      "explicacion": "Un cronograma que ignora descansos o asigna equipos a quien no está formado crea riesgos.",
+      "criterio": "RA6.h",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-021",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la LPRL, ¿cuándo debe recibir formación en prevención un operario?",
+      "opciones": [
+        "Al cumplir su primer año de antigüedad en la empresa",
+        "Al contratarlo y cuando cambien sus funciones o equipos",
+        "Cuando lo solicite por escrito a la dirección",
+        "Al terminar el periodo de prueba de su contrato"
+      ],
+      "respuesta": 1,
+      "explicacion": "La formación debe darse en la contratación y repetirse al cambiar funciones, tecnologías o equipos de trabajo.",
+      "criterio": "RA6.g",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales, art. 19; contenido conocido, no leído en el texto oficial.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-022",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Quién asume el coste de la formación en prevención del trabajador?",
+      "opciones": [
+        "El trabajador, con cargo a su salario del mes",
+        "El trabajador y la empresa, a partes iguales en cada curso",
+        "La empresa; se da en la jornada o se descuenta de ella",
+        "La mutua, que la imparte fuera de la jornada"
+      ],
+      "respuesta": 2,
+      "explicacion": "La formación en prevención no puede costarle nada al trabajador y se imparte en la jornada o con el tiempo descontado de ella.",
+      "criterio": "RA6.g",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales, art. 19.2; contenido conocido, no leído en el texto oficial.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-023",
+      "tipo": "opcion_unica",
+      "enunciado": "Un operario comete muchos errores de ubicación. ¿Qué necesidad de formación revela?",
+      "opciones": [
+        "De equipo, sobre la estrategia comercial de la empresa",
+        "Inicial, aunque lleve años en el mismo puesto",
+        "Directiva, sobre liderazgo y gestión de personas",
+        "Individual, sobre el uso del sistema de ubicaciones"
+      ],
+      "respuesta": 3,
+      "explicacion": "Un fallo concentrado en una persona apunta a una necesidad individual; si fuera general, sería del equipo.",
+      "criterio": "RA6.g",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-024",
+      "tipo": "opcion_unica",
+      "enunciado": "El almacén cambia a un nuevo SGA. ¿Qué formación procede?",
+      "opciones": [
+        "Formación continua de todo el equipo en el nuevo sistema",
+        "Formación inicial para los operarios que se incorporen",
+        "Formación en primeros auxilios para los encargados",
+        "Formación comercial para el personal de expedición"
+      ],
+      "respuesta": 0,
+      "explicacion": "Un cambio de herramienta afecta a todos los que la usan: es formación continua de equipo.",
+      "criterio": "RA6.g",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-025",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es un objetivo de formación bien definido?",
+      "opciones": [
+        "Mejorar en general la actitud de todo el equipo",
+        "Reducir los errores de picking un 20 % en seis meses",
+        "Que cada persona reciba veinte horas de curso",
+        "Que el formador externo quede satisfecho"
+      ],
+      "respuesta": 1,
+      "explicacion": "Un buen objetivo es medible y tiene plazo, y se fija en el resultado en el puesto, no en las horas.",
+      "criterio": "RA6.f",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-026",
+      "tipo": "opcion_unica",
+      "enunciado": "Tras un curso, los errores de preparación bajan de 50 a 35 al mes. ¿Cuánto se han reducido?",
+      "opciones": [
+        "Un 15 %",
+        "Un 35 %",
+        "Un 30 %",
+        "Un 42,9 %"
+      ],
+      "respuesta": 2,
+      "explicacion": "(50 − 35) / 50 = 0,30 = 30 %. Dividir entre 35 (42,9 %) usa la base equivocada.",
+      "criterio": "RA6.f",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-027",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué evaluación de la formación comprueba si el operario aplica lo aprendido en su puesto?",
+      "opciones": [
+        "La encuesta de satisfacción del curso",
+        "El examen de conocimientos del último día",
+        "El control de asistencia firmado",
+        "La de transferencia al puesto de trabajo"
+      ],
+      "respuesta": 3,
+      "explicacion": "Medir la satisfacción o los conocimientos no basta: lo que importa al almacén es el cambio en el trabajo y en sus indicadores.",
+      "criterio": "RA6.f",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-028",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un almacén automático con transelevadores?",
+      "opciones": [
+        "Estanterías altas donde máquinas ubican y extraen palés sin conductor",
+        "Un almacén que trabaja de noche con muy poco personal",
+        "Estanterías móviles que se desplazan sobre raíles al pulsar un botón de mando",
+        "Un almacén con cintas que llevan las cajas a los muelles"
+      ],
+      "respuesta": 0,
+      "explicacion": "El transelevador recorre el pasillo en altura guiado por el sistema: más densidad y menos errores, con una gran inversión.",
+      "criterio": "RA6.d",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-029",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un gemelo digital del almacén?",
+      "opciones": [
+        "Una copia de seguridad diaria de la base de datos del SGA",
+        "Un modelo virtual que lo reproduce para simular cambios",
+        "Un segundo almacén idéntico situado en otra provincia",
+        "Un operario que acompaña a otro durante su formación"
+      ],
+      "respuesta": 1,
+      "explicacion": "Permite probar una nueva distribución o un pico de pedidos antes de hacerlo en el almacén real.",
+      "criterio": "RA6.d",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.2-030",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el pick-to-light en la preparación de pedidos?",
+      "opciones": [
+        "Una iluminación de pasillos que ahorra energía",
+        "Un lector láser que comprueba el peso de cada caja",
+        "Luces en las ubicaciones que indican dónde y cuánto coger",
+        "Una alarma luminosa que avisa del paso de las carretillas"
+      ],
+      "respuesta": 2,
+      "explicacion": "Cada ubicación tiene un indicador con la cantidad; el operario confirma pulsando un botón.",
+      "criterio": "RA6.d",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

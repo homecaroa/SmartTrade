@@ -308,6 +308,114 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0623-5.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Al cobrar con un adeudo directo SEPA básico (CORE), ¿qué riesgo asume el acreedor?",
+      "opciones": [
+        "Que el banco retenga el cobro hasta el vencimiento pactado",
+        "Que el importe llegue en divisas y haya que convertirlo",
+        "Que el deudor lo sustituya por un cheque sin fondos",
+        "Que el deudor pida la devolución hasta ocho semanas después"
+      ],
+      "respuesta": 3,
+      "explicacion": "En el esquema básico el deudor puede pedir a su banco el reembolso de un adeudo autorizado durante ocho semanas sin dar motivo: el cobro no es firme de inmediato.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué medio de cobro da más seguridad a un exportador que no conoce a su cliente?",
+      "opciones": [
+        "El crédito documentario confirmado por un banco",
+        "La transferencia después de recibir la mercancía",
+        "El cheque personal enviado por correo postal",
+        "La remesa simple de documentos al cliente"
+      ],
+      "respuesta": 0,
+      "explicacion": "En el crédito documentario confirmado, un banco se compromete a pagar al presentar los documentos conformes: el riesgo deja de depender solo del comprador.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Se cobra una factura de 15.000 USD a un tipo de 1,20 USD por euro. ¿Cuántos euros se reciben?",
+      "opciones": [
+        "18.000,00 €",
+        "12.500,00 €",
+        "15.000,00 €",
+        "13.636,36 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "15.000 / 1,20 = 12.500,00 €. Multiplicar (18.000 €) es el error típico con un tipo expresado en dólares por euro.",
+      "criterio": "RA5.g",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.3-021",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa factura en dólares y el dólar se deprecia frente al euro antes del cobro. ¿Qué le ocurre?",
+      "opciones": [
+        "Recibe más euros de los previstos al facturar",
+        "Paga más IVA por la diferencia de cambio",
+        "Recibe menos euros de los previstos al facturar",
+        "El cliente tiene que abonarle la diferencia"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los mismos dólares valen menos euros: es el riesgo de cambio que cubre un seguro de cambio.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.3-022",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la reclamación extrajudicial de una deuda?",
+      "opciones": [
+        "Presentar una demanda contra el deudor ante el juzgado mercantil",
+        "Anular la factura y emitir otra al mismo cliente",
+        "Ceder gratis la deuda a una empresa de recobro",
+        "Requerir el pago por escrito antes de acudir al juzgado"
+      ],
+      "respuesta": 3,
+      "explicacion": "Un requerimiento fehaciente (burofax, por ejemplo) deja constancia de la reclamación y suele ser el paso previo al monitorio.",
+      "criterio": "RA5.f",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.3-023",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué procedimiento judicial sirve para reclamar con rapidez deudas de dinero documentadas?",
+      "opciones": [
+        "El proceso monitorio",
+        "El juicio de faltas",
+        "El concurso de acreedores",
+        "El arbitraje de consumo"
+      ],
+      "respuesta": 0,
+      "explicacion": "En el monitorio se pide al deudor que pague o se oponga; si no hace ninguna de las dos cosas, se pasa a la ejecución.",
+      "criterio": "RA5.f",
+      "fuente": "Ley 1/2000 de Enjuiciamiento Civil, arts. 812 y ss.; contenido conocido, no leído en el texto oficial.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

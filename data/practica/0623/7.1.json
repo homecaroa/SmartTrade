@@ -344,6 +344,78 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0623-7.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué estado financiero muestra el patrimonio de la empresa en una fecha concreta?",
+      "opciones": [
+        "La cuenta de pérdidas y ganancias",
+        "El estado de flujos de efectivo",
+        "La memoria",
+        "El balance"
+      ],
+      "respuesta": 3,
+      "explicacion": "El balance es una foto en una fecha: activo, pasivo y patrimonio neto.",
+      "criterio": "RA7.a",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-7.1-021",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué estado financiero recoge los ingresos y gastos del ejercicio y su resultado?",
+      "opciones": [
+        "La cuenta de pérdidas y ganancias",
+        "El balance",
+        "El estado de cambios en el patrimonio neto",
+        "El libro de inventarios"
+      ],
+      "respuesta": 0,
+      "explicacion": "La cuenta de pérdidas y ganancias explica cómo se ha llegado al resultado del ejercicio.",
+      "criterio": "RA7.a",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-7.1-022",
+      "tipo": "opcion_unica",
+      "enunciado": "Con un pasivo exigible de 90.000 € y un patrimonio neto de 60.000 €, ¿cuánto vale el ratio exigible / patrimonio neto?",
+      "opciones": [
+        "0,67",
+        "1,5",
+        "0,6",
+        "2,5"
+      ],
+      "respuesta": 1,
+      "explicacion": "90.000 / 60.000 = 1,5: por cada euro propio hay 1,5 € de deuda.",
+      "criterio": "RA7.g",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-7.1-023",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa compra un camión con un crédito a 90 días. ¿Qué desequilibrio crea?",
+      "opciones": [
+        "Aumenta su patrimonio neto sin aportación de socios",
+        "Reduce su activo no corriente en el mismo importe",
+        "Financia un activo no corriente con pasivo corriente",
+        "Convierte el camión en existencias del almacén"
+      ],
+      "respuesta": 2,
+      "explicacion": "La deuda vence mucho antes de que el camión genere el dinero para pagarla: empeora el fondo de maniobra.",
+      "criterio": "RA7.b",
+      "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

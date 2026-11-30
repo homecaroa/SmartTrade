@@ -254,6 +254,78 @@
       "verificacion": "general",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0623-5.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "El total de una factura es 1.815 € con un IVA del 21 % incluido. ¿Cuánto es la cuota de IVA?",
+      "opciones": [
+        "381,15 €",
+        "1.500,00 €",
+        "300,00 €",
+        "315,00 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "Base = 1.815 / 1,21 = 1.500 €; cuota = 1.815 − 1.500 = 315 €. Aplicar el 21 % al total (381,15 €) es el error típico.",
+      "criterio": "RA5.c",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué impuesto grava la titularidad de los vehículos de una transportista?",
+      "opciones": [
+        "El impuesto municipal sobre vehículos de tracción mecánica",
+        "El impuesto sobre el valor añadido de cada servicio de transporte",
+        "El impuesto sobre transmisiones patrimoniales",
+        "El impuesto especial sobre la electricidad"
+      ],
+      "respuesta": 0,
+      "explicacion": "El IVTM (el «impuesto de circulación») lo cobra el ayuntamiento cada año al titular del vehículo.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué impuesto especial va incluido en el precio del gasóleo que compra una transportista?",
+      "opciones": [
+        "El impuesto sobre actividades económicas",
+        "El impuesto sobre hidrocarburos",
+        "El impuesto sobre sociedades",
+        "El impuesto sobre vehículos de tracción mecánica"
+      ],
+      "respuesta": 1,
+      "explicacion": "El gasóleo soporta el impuesto especial sobre hidrocarburos, además del IVA.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa española vende mercancía a un cliente de Marruecos y la exportación queda documentada. ¿Qué IVA lleva la factura?",
+      "opciones": [
+        "Lleva el IVA general del 21 %",
+        "Lleva el IVA reducido del 10 %",
+        "Va exenta por tratarse de una exportación",
+        "Lleva el IVA marroquí, calculado en España"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las entregas de bienes expedidos fuera de la Comunidad están exentas (art. 21 LIVA); en destino, el importador paga los impuestos de su país.",
+      "criterio": "RA5.c",
+      "fuente": "Ley 37/1992 del IVA, art. 21 (BOE-A-1992-28740, texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

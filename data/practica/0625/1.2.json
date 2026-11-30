@@ -344,6 +344,114 @@
       "verificacion": "general",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0625-1.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué devuelve =CONTARA(A1:A10) si 7 celdas tienen datos y 3 están vacías?",
+      "opciones": [
+        "7",
+        "10",
+        "3",
+        "0"
+      ],
+      "respuesta": 0,
+      "explicacion": "CONTARA cuenta las celdas no vacías, sean números o texto.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-1.2-021",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué devuelve =MIN(B2:B5) si las celdas valen 12, 4, 9 y 7?",
+      "opciones": [
+        "12",
+        "4",
+        "32",
+        "8"
+      ],
+      "respuesta": 1,
+      "explicacion": "MIN devuelve el valor más pequeño del rango.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-1.2-022",
+      "tipo": "opcion_unica",
+      "enunciado": "El stock (B2) es 40 y el mínimo (C2) es 50. ¿Qué muestra =SI(B2<C2;\"Pedir\";\"OK\")?",
+      "opciones": [
+        "OK",
+        "40",
+        "Pedir",
+        "FALSO"
+      ],
+      "respuesta": 2,
+      "explicacion": "40 < 50 es verdadero, así que se muestra el segundo argumento: «Pedir».",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-1.2-023",
+      "tipo": "opcion_unica",
+      "enunciado": "La fórmula =B2*$C$1 está en D2. ¿Cómo queda al copiarla en D3?",
+      "opciones": [
+        "=B3*$C$2",
+        "=B2*$C$1",
+        "=C3*$D$1",
+        "=B3*$C$1"
+      ],
+      "respuesta": 3,
+      "explicacion": "La referencia relativa B2 se desplaza una fila (B3); la absoluta $C$1 no cambia.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-1.2-024",
+      "tipo": "opcion_unica",
+      "enunciado": "Con A2 = 10, A3 = 5, B2 = 2 y B3 = 4, ¿qué devuelve =SUMAPRODUCTO(A2:A3;B2:B3)?",
+      "opciones": [
+        "40",
+        "21",
+        "90",
+        "30"
+      ],
+      "respuesta": 0,
+      "explicacion": "10 × 2 + 5 × 4 = 20 + 20 = 40. Sirve, por ejemplo, para valorar un inventario (unidades × precio).",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0625-1.2-025",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace =PROMEDIO.SI(A2:A20;\"Madrid\";C2:C20)?",
+      "opciones": [
+        "Cuenta las filas en que la columna A dice «Madrid»",
+        "Calcula la media de C en las filas donde A es «Madrid»",
+        "Suma la columna C en las filas donde A es «Madrid»",
+        "Calcula la media de A dejando fuera «Madrid»"
+      ],
+      "respuesta": 1,
+      "explicacion": "El primer rango se evalúa con el criterio; el tercero es el que se promedia.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

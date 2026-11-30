@@ -344,6 +344,42 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0623-1.2-021",
+      "tipo": "opcion_unica",
+      "enunciado": "Una pyme prevé ingresos de 180.000 € y gastos totales de 165.000 € en su primer año. ¿Qué resultado prevé?",
+      "opciones": [
+        "Un beneficio de 15.000 €",
+        "Una pérdida de 15.000 €",
+        "Un beneficio de 345.000 €",
+        "Un beneficio de 18.000 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "Resultado = ingresos − gastos = 180.000 − 165.000 = 15.000 € de beneficio.",
+      "criterio": "RA1.h",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-1.2-022",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué analiza la viabilidad financiera de un plan de empresa?",
+      "opciones": [
+        "Si el producto cumple la normativa técnica aplicable",
+        "Si habrá dinero para atender cada pago en su fecha",
+        "Si la forma jurídica limita la responsabilidad",
+        "Si el local elegido tiene clientes en su entorno"
+      ],
+      "respuesta": 1,
+      "explicacion": "La viabilidad financiera mira la tesorería y la financiación: que los cobros y los recursos cubran los pagos a tiempo. La económica mira si hay beneficio.",
+      "criterio": "RA1.h",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

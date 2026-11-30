@@ -236,6 +236,114 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-4.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Un presupuesto flexible fija 20.000 € de costes fijos y 0,50 € por unidad. ¿Cuánto se presupuesta para 60.000 unidades?",
+      "opciones": [
+        "30.000 €",
+        "20.000 €",
+        "60.000 €",
+        "50.000 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "20.000 + 0,50 × 60.000 = 50.000 €.",
+      "criterio": "RA3.f",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Con ese presupuesto flexible (20.000 € + 0,50 €/u), se mueven 70.000 unidades y el coste real es de 56.000 €. ¿Qué desviación hay?",
+      "opciones": [
+        "1.000 € desfavorable",
+        "6.000 € desfavorable",
+        "1.000 € favorable",
+        "4.000 € favorable"
+      ],
+      "respuesta": 0,
+      "explicacion": "Presupuesto ajustado a la actividad real: 20.000 + 0,50 × 70.000 = 55.000 €; real 56.000 €: 1.000 € desfavorable. Contra el presupuesto fijo (50.000 €) parecerían 6.000 €, pero 5.000 € se deben solo a mover más unidades.",
+      "criterio": "RA3.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Una desviación se debe a que la energía subió más de lo previsto. ¿De qué tipo es su causa?",
+      "opciones": [
+        "Interna: un error en la preparación de pedidos",
+        "Externa: un precio de mercado no controlable",
+        "De volumen: mover más unidades de las previstas",
+        "De eficiencia: emplear más horas por pedido"
+      ],
+      "respuesta": 1,
+      "explicacion": "Identificar el origen decide la medida: una causa externa se corrige con contratos o previsiones, no con el equipo.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué medida corrige una desviación por exceso de horas extra en preparación?",
+      "opciones": [
+        "Subir el precio de venta de los productos almacenados",
+        "Quitar la partida de horas extra del próximo presupuesto",
+        "Revisar la planificación de turnos y la carga prevista",
+        "Reducir la cobertura del seguro de la mercancía"
+      ],
+      "respuesta": 2,
+      "explicacion": "La medida correctora actúa sobre la causa (planificación); quitar la partida solo esconde el problema.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En una hoja, B2 es lo presupuestado y C2 lo real. ¿Qué fórmula da la desviación en euros?",
+      "opciones": [
+        "=B2/C2",
+        "=B2+C2",
+        "=C2*B2",
+        "=C2-B2"
+      ],
+      "respuesta": 3,
+      "explicacion": "Desviación = real − presupuesto: positiva si se gasta más de lo previsto.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué fórmula muestra «Revisar» si la desviación de D2 supera el 10 %?",
+      "opciones": [
+        "=SI(D2>10%;\"Revisar\";\"\")",
+        "=SUMA(D2;10%;\"Revisar\")",
+        "=BUSCARV(D2;10%;\"Revisar\")",
+        "=CONTAR.SI(D2;\"Revisar\")"
+      ],
+      "respuesta": 0,
+      "explicacion": "SI evalúa la condición y devuelve el texto si se cumple; si no, una cadena vacía.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

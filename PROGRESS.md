@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Unidades flojas ampliadas (30/11/2026)
+Las 8 unidades de 0623 y 0625 con menos de 60 preguntas llegan a 60 o más: 135 preguntas nuevas, 12 de ellas «oficial» con la Ley 7/2022 y el RD 1055/2022 leídos en el BOE. El banco pasa a 2.022 preguntas. Detalle en `docs/practica.md`.
+
 ## Fusión de la web de tests en SmarTrade (29/11/2026)
 Decisión del dueño: un solo proyecto. `data/practica` pasa a ser la fuente de verdad; se portan las auditorías (`scripts/practica`, ejecutadas por `tests/practica.test.ts`), los 10 ejercicios de cálculo (`/practica/<módulo>/<test>/ejercicios`) y los informes (`docs/practica/`). La web estática antigua queda retirada. Detalle en `docs/practica.md`.
 

@@ -236,6 +236,312 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-6.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una autorización de devolución (RMA)?",
+      "opciones": [
+        "El albarán que acompaña la mercancía en la entrega inicial",
+        "Un número que da el vendedor para aceptar y seguir una devolución",
+        "Un seguro que cubre la pérdida del producto en el transporte",
+        "La factura rectificativa que se emite al recibir el producto"
+      ],
+      "respuesta": 1,
+      "explicacion": "Con el RMA el almacén sabe qué va a llegar, por qué motivo y qué hacer con ello.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué conviene pactar con el cliente un plazo para devolver mercancía?",
+      "opciones": [
+        "Para cobrar por adelantado al cliente el IVA de la devolución",
+        "Para que el transportista pague el coste del retorno",
+        "Para planificar la recepción y limitar productos obsoletos",
+        "Para poder dejar sin inspeccionar lo que se devuelve"
+      ],
+      "respuesta": 2,
+      "explicacion": "Cuanto antes vuelve el producto, más valor conserva y mejor se organiza su recepción.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Una tienda en línea vende 5.000 unidades y recibe 400 devoluciones. ¿Cuál es su tasa de devolución?",
+      "opciones": [
+        "12,5 %",
+        "4 %",
+        "80 %",
+        "8 %"
+      ],
+      "respuesta": 3,
+      "explicacion": "400 / 5.000 = 0,08 = 8 %.",
+      "criterio": "RA5.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué indica una tasa de devolución alta en una referencia concreta?",
+      "opciones": [
+        "Un posible problema de calidad, descripción o embalaje",
+        "Que el almacén tiene exceso de stock de esa referencia",
+        "Que su precio está por debajo del de la competencia",
+        "Que el transportista entrega antes del plazo pactado"
+      ],
+      "respuesta": 0,
+      "explicacion": "Analizar los motivos de devolución por referencia permite atacar la causa en origen.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un producto devuelto está nuevo, pero con el embalaje dañado. ¿Qué tratamiento es más habitual?",
+      "opciones": [
+        "Entregarlo a un gestor como residuo peligroso",
+        "Reembalarlo y venderlo como saldo o reacondicionado",
+        "Devolverlo al cliente con un cargo por los daños",
+        "Desmontarlo para aprovechar sus materiales"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si el producto está bien, recupera casi todo su valor con un nuevo embalaje.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué son los mercados secundarios para la mercancía retornada?",
+      "opciones": [
+        "Mercados de futuros donde se negocian materias primas",
+        "Los proveedores que fabrican la mercancía de primera mano",
+        "Outlets, saldistas o reacondicionados que la venden más barata",
+        "Los clientes que pagan por el producto su precio original"
+      ],
+      "respuesta": 2,
+      "explicacion": "Permiten recuperar parte del valor de lo que ya no puede venderse como nuevo.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Reparar un retorno cuesta 30 € y permite venderlo a 90 €; venderlo tal cual en saldo da 40 €. ¿Qué conviene?",
+      "opciones": [
+        "Venderlo en saldo: deja 40 € frente a 30 €",
+        "Repararlo: deja 90 € frente a 40 €",
+        "Venderlo en saldo: deja 70 € frente a 60 €",
+        "Repararlo: deja 60 € frente a 40 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "Reparar: 90 − 30 = 60 €; saldo: 40 €. Se compara lo que queda después del coste de cada tratamiento.",
+      "criterio": "RA5.b",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-021",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significa aprovechar piezas de productos retornados (canibalización)?",
+      "opciones": [
+        "Usar componentes en buen estado para reparar otras unidades",
+        "Vender el producto devuelto por debajo de su coste",
+        "Retirar del mercado un lote completo con defectos de fabricación",
+        "Comprar piezas nuevas para sustituir las devueltas"
+      ],
+      "respuesta": 0,
+      "explicacion": "Cuando la unidad entera no compensa repararla, sus piezas sanas siguen teniendo valor.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-022",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué evita la obsolescencia de las devoluciones de moda o tecnología?",
+      "opciones": [
+        "Guardarlas en la zona de devoluciones hasta el cierre de fin de año",
+        "Procesarlas rápido para que vuelvan a la venta en temporada",
+        "Esperar a reunir un camión completo para tratarlas",
+        "Ponerlas a la venta en el mismo canal sin revisarlas"
+      ],
+      "respuesta": 1,
+      "explicacion": "Son productos que pierden valor deprisa: el tiempo de proceso es lo que más cuenta.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-023",
+      "tipo": "opcion_unica",
+      "enunciado": "Llega devuelto un producto químico con el envase roto. ¿Qué es prioritario?",
+      "opciones": [
+        "Dejarlo en la zona de devoluciones con el resto de productos",
+        "Trasvasarlo a un envase nuevo para revenderlo cuanto antes",
+        "Aislarlo en una zona señalizada según su ficha de seguridad",
+        "Devolvérselo al cliente de inmediato por transporte ordinario"
+      ],
+      "respuesta": 2,
+      "explicacion": "La ficha de datos de seguridad indica cómo manipularlo y contenerlo para evitar contaminar otras mercancías y dañar a las personas.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-024",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué se separan los alimentos devueltos del resto de la mercancía?",
+      "opciones": [
+        "Para venderlos antes que la mercancía recién recibida",
+        "Para pagar menos alquiler por la zona de devoluciones",
+        "Para agruparlos con los productos de limpieza devueltos ese día",
+        "Para evitar la contaminación cruzada y controlar su seguridad"
+      ],
+      "respuesta": 3,
+      "explicacion": "Un alimento devuelto puede haber perdido la cadena de frío o estar dañado: se aísla hasta decidir su destino.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-025",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley 7/2022, ¿qué va primero en la jerarquía de residuos?",
+      "opciones": [
+        "La prevención",
+        "El reciclado",
+        "La valorización energética",
+        "La preparación para la reutilización"
+      ],
+      "respuesta": 0,
+      "explicacion": "Orden del art. 8.1: prevención, preparación para la reutilización, reciclado, otro tipo de valorización (incluida la energética) y eliminación.",
+      "criterio": "RA5.d",
+      "fuente": "Ley 7/2022 de residuos y suelos contaminados para una economía circular, art. 8.1 (BOE-A-2022-5809, texto consolidado), leída.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-026",
+      "tipo": "opcion_unica",
+      "enunciado": "En la jerarquía de residuos de la Ley 7/2022, ¿qué va justo después de la preparación para la reutilización?",
+      "opciones": [
+        "La prevención",
+        "El reciclado",
+        "La eliminación",
+        "La valorización energética"
+      ],
+      "respuesta": 1,
+      "explicacion": "Art. 8.1: prevención → preparación para la reutilización → reciclado → otra valorización → eliminación.",
+      "criterio": "RA5.d",
+      "fuente": "Ley 7/2022 de residuos y suelos contaminados para una economía circular, art. 8.1 (BOE-A-2022-5809, texto consolidado), leída.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-027",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué lugar ocupa la eliminación (por ejemplo, el vertedero) en la jerarquía de residuos?",
+      "opciones": [
+        "El primero, por ser la opción más segura",
+        "El tercero, por delante del reciclado",
+        "El último, detrás de cualquier valorización",
+        "El segundo, justo después de la prevención"
+      ],
+      "respuesta": 2,
+      "explicacion": "Es la última opción del art. 8.1. La ley admite otro orden solo con una justificación basada en el ciclo de vida.",
+      "criterio": "RA5.d",
+      "fuente": "Ley 7/2022 de residuos y suelos contaminados para una economía circular, art. 8.1 (BOE-A-2022-5809, texto consolidado), leída.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-028",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley 7/2022, ¿qué diferencia la reutilización de la preparación para la reutilización?",
+      "opciones": [
+        "La primera exige un gestor de residuos autorizado; la segunda la hace el consumidor",
+        "La primera transforma materiales; la segunda los quema para dar energía",
+        "La primera se aplica a envases; la segunda, a los vehículos usados",
+        "La primera usa productos que no son residuos; la segunda limpia o repara residuos"
+      ],
+      "respuesta": 3,
+      "explicacion": "Reutilización: productos que no son residuos se usan de nuevo para lo mismo. Preparación para la reutilización: operación de valorización (comprobar, limpiar, reparar) sobre algo que ya es residuo.",
+      "criterio": "RA5.b",
+      "fuente": "Ley 7/2022 de residuos y suelos contaminados para una economía circular, art. 2 (BOE-A-2022-5809, texto consolidado), leída.",
+      "verificacion": "oficial",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-029",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley 7/2022, ¿es reciclado convertir residuos en combustible?",
+      "opciones": [
+        "No: el reciclado excluye la valorización energética",
+        "Sí, si el combustible se usa en la propia empresa",
+        "Sí: toda transformación de residuos es reciclado",
+        "No: eso se considera prevención en origen"
+      ],
+      "respuesta": 0,
+      "explicacion": "La definición de reciclado del art. 2 excluye la valorización energética y la transformación en materiales que se vayan a usar como combustibles.",
+      "criterio": "RA5.b",
+      "fuente": "Ley 7/2022 de residuos y suelos contaminados para una economía circular, art. 2 (BOE-A-2022-5809, texto consolidado), leída.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.1-030",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley 7/2022, ¿qué es la valorización de un residuo?",
+      "opciones": [
+        "La tasación del residuo por un perito para fijar su precio de venta",
+        "Una operación cuyo resultado principal es darle una finalidad útil",
+        "El depósito controlado del residuo en un vertedero",
+        "La clasificación del residuo según su peligrosidad"
+      ],
+      "respuesta": 1,
+      "explicacion": "Art. 2: el residuo sirve a una finalidad útil, por ejemplo al sustituir a otros materiales. El vertedero es eliminación.",
+      "criterio": "RA5.d",
+      "fuente": "Ley 7/2022 de residuos y suelos contaminados para una economía circular, art. 2 (BOE-A-2022-5809, texto consolidado), leída.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

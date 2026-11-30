@@ -290,6 +290,114 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-4.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el co-packing en un almacén?",
+      "opciones": [
+        "Reempaquetar o combinar productos en nuevos formatos",
+        "Compartir el mismo almacén entre dos empresas distintas",
+        "Cargar dos camiones a la vez en un mismo muelle",
+        "Embalar la mercancía con dos capas de film"
+      ],
+      "respuesta": 0,
+      "explicacion": "Por ejemplo, formar packs promocionales: es un servicio de valor añadido con su propio coste de mano de obra y material.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Preparar un pedido normal cuesta 3,20 €; uno urgente lleva un recargo del 25 %. ¿Cuánto cuesta preparar 40 pedidos urgentes?",
+      "opciones": [
+        "128,00 €",
+        "160,00 €",
+        "4,00 €",
+        "200,00 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "3,20 × 1,25 = 4,00 € por pedido; × 40 = 160,00 €.",
+      "criterio": "RA3.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Paletizar cuesta 1,80 € por palé y el film, 0,60 € por palé. ¿Cuánto cuesta paletizar 250 palés?",
+      "opciones": [
+        "450,00 €",
+        "150,00 €",
+        "600,00 €",
+        "2,40 €"
+      ],
+      "respuesta": 2,
+      "explicacion": "(1,80 + 0,60) × 250 = 600,00 €.",
+      "criterio": "RA3.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Un almacén tiene 12 operarios de 1.760 horas al año cada uno y un coste de personal de 316.800 €. ¿Cuál es el coste por hora de operario?",
+      "opciones": [
+        "180,00 €/h",
+        "12,50 €/h",
+        "18,00 €/h",
+        "15,00 €/h"
+      ],
+      "respuesta": 3,
+      "explicacion": "Horas = 12 × 1.760 = 21.120; 316.800 / 21.120 = 15,00 €/h.",
+      "criterio": "RA3.c",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.1-021",
+      "tipo": "opcion_unica",
+      "enunciado": "En el presupuesto del almacén, ¿qué recoge la partida de amortización?",
+      "opciones": [
+        "La pérdida de valor anual de estanterías e instalaciones",
+        "El pago mensual del alquiler de la nave",
+        "El importe de las mercancías compradas para vender",
+        "El sueldo de los operarios contratados por horas en campaña"
+      ],
+      "respuesta": 0,
+      "explicacion": "La amortización reparte el coste de los activos (estanterías, carretillas, instalaciones) entre los años en que se usan.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.1-022",
+      "tipo": "opcion_unica",
+      "enunciado": "El alquiler es fijo (12.000 € al año) y el coste variable es de 0,40 € por unidad. ¿Cuánto cuesta el almacén con 30.000 unidades?",
+      "opciones": [
+        "12.000 €",
+        "24.000 €",
+        "12.400 €",
+        "36.000 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "12.000 + 0,40 × 30.000 = 12.000 + 12.000 = 24.000 €.",
+      "criterio": "RA3.b",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

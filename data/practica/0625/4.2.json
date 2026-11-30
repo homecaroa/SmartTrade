@@ -254,6 +254,96 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-4.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "El coste de posesión es el 20 % anual del valor medio del stock, que es de 50.000 €. ¿Cuánto cuesta mantenerlo un año?",
+      "opciones": [
+        "2.500 €",
+        "5.000 €",
+        "40.000 €",
+        "10.000 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "50.000 × 20 % = 10.000 €.",
+      "criterio": "RA3.b",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo se calcula el coste por pedido preparado?",
+      "opciones": [
+        "Coste de preparación entre pedidos preparados",
+        "Pedidos preparados entre número de operarios",
+        "Coste total del almacén entre metros cuadrados",
+        "Ventas totales entre el número de clientes"
+      ],
+      "respuesta": 0,
+      "explicacion": "Es un indicador de coste por servicio: cuánto cuesta cada unidad de trabajo que hace el almacén.",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Un almacén gastó 84.000 € en preparar 42.000 pedidos. ¿Cuál es el coste por pedido?",
+      "opciones": [
+        "0,50 €",
+        "2,00 €",
+        "20,00 €",
+        "4,20 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "84.000 / 42.000 = 2,00 € por pedido.",
+      "criterio": "RA3.c",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Una unidad cuesta 8 € con un descuento del 5 % sobre el precio, más 0,60 € de transporte y 0,15 € de seguro. ¿Cuál es su coste de adquisición?",
+      "opciones": [
+        "8,75 €",
+        "7,95 €",
+        "8,35 €",
+        "8,31 €"
+      ],
+      "respuesta": 2,
+      "explicacion": "8 × 0,95 = 7,60 €; + 0,60 + 0,15 = 8,35 €. El descuento afecta al precio, no a los gastos.",
+      "criterio": "RA3.b",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-4.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo afectan los aranceles al coste de una mercancía importada?",
+      "opciones": [
+        "Se registran aparte, como un gasto financiero",
+        "Reducen el precio de venta al cliente final",
+        "Se recuperan después, igual que el IVA deducible",
+        "Aumentan su coste de adquisición, como el transporte"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los aranceles no se recuperan: forman parte del precio de adquisición, junto con transporte, seguros y demás gastos hasta que la mercancía está disponible.",
+      "criterio": "RA3.b",
+      "fuente": "Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

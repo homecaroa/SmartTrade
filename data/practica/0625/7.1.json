@@ -290,6 +290,258 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-7.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un indicador clave (KPI) de calidad en el almacén?",
+      "opciones": [
+        "Una medida numérica que sigue si un proceso cumple su objetivo",
+        "Un documento que describe paso a paso cada tarea del almacén",
+        "Un certificado externo que acredita la calidad de la empresa",
+        "Un registro de las mercancías que entran cada día al almacén"
+      ],
+      "respuesta": 0,
+      "explicacion": "Ejemplos: pedidos perfectos, entregas a tiempo, fiabilidad del inventario.",
+      "criterio": "RA6.a",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Se prepararon 4.000 pedidos y 3.880 salieron sin errores. ¿Qué porcentaje de pedidos perfectos hay?",
+      "opciones": [
+        "3,0 %",
+        "97,0 %",
+        "95,5 %",
+        "99,7 %"
+      ],
+      "respuesta": 1,
+      "explicacion": "3.880 / 4.000 = 0,97 = 97,0 %.",
+      "criterio": "RA6.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "De 2.500 pedidos, 2.300 se entregaron dentro de plazo. ¿Cuál es el nivel de servicio en plazo?",
+      "opciones": [
+        "8 %",
+        "90 %",
+        "92 %",
+        "108 %"
+      ],
+      "respuesta": 2,
+      "explicacion": "2.300 / 2.500 = 0,92 = 92 %.",
+      "criterio": "RA6.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "El sistema dice que hay 1.000 unidades de una referencia y el recuento físico da 980. ¿Cuál es su exactitud de inventario?",
+      "opciones": [
+        "2 %",
+        "102 %",
+        "80 %",
+        "98 %"
+      ],
+      "respuesta": 3,
+      "explicacion": "980 / 1.000 = 98 %; la diferencia del 2 % hay que investigarla y regularizarla.",
+      "criterio": "RA6.c",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-021",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una acción correctiva en un sistema de calidad?",
+      "opciones": [
+        "Una medida que elimina la causa de una no conformidad",
+        "Una sanción al operario que cometió el error detectado",
+        "Repetir la auditoría hasta que no aparezcan fallos",
+        "Un cambio en el manual para que el fallo deje de contar"
+      ],
+      "respuesta": 0,
+      "explicacion": "Busca que el problema no se repita actuando sobre su causa raíz, no sobre la persona ni sobre el registro.",
+      "criterio": "RA6.c",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-022",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre una acción correctiva y una preventiva?",
+      "opciones": [
+        "La correctiva la decide la dirección; la preventiva, el propio operario",
+        "La correctiva actúa sobre un fallo ocurrido; la preventiva, sobre uno posible",
+        "La correctiva es interna; la preventiva la exige el cliente por contrato firmado",
+        "La correctiva se da de palabra; la preventiva se deja por escrito"
+      ],
+      "respuesta": 1,
+      "explicacion": "La versión de 2015 de la ISO 9001 integra la prevención en el enfoque basado en riesgos, pero la distinción sigue siendo útil.",
+      "criterio": "RA6.c",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-023",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el método de las 5S?",
+      "opciones": [
+        "Cinco controles de seguridad antes de usar la carretilla",
+        "Cinco niveles de stock de seguridad según la demanda",
+        "Clasificar, ordenar, limpiar, estandarizar y mantener la disciplina",
+        "Cinco fases de una auditoría externa de certificación de la calidad"
+      ],
+      "respuesta": 2,
+      "explicacion": "Es una técnica japonesa de orden en el puesto de trabajo, base de la mejora continua.",
+      "criterio": "RA6.b",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-024",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significa «mejora continua» (kaizen) en el almacén?",
+      "opciones": [
+        "Renovar las instalaciones enteras cada cinco años",
+        "Contratar una consultora para cada cambio de proceso",
+        "Aumentar la plantilla cuando crecen los pedidos",
+        "Introducir pequeñas mejoras constantes en los procesos"
+      ],
+      "respuesta": 3,
+      "explicacion": "Mejoras pequeñas y frecuentes, propuestas a menudo por quien hace el trabajo.",
+      "criterio": "RA6.b",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-025",
+      "tipo": "opcion_unica",
+      "enunciado": "En el ciclo PDCA, ¿qué se hace en la fase «Verificar» (Check)?",
+      "opciones": [
+        "Medir los resultados y compararlos con lo planificado",
+        "Definir los objetivos y los procesos necesarios para lograrlos",
+        "Extender los cambios a todo el almacén",
+        "Ejecutar el plan en una prueba piloto"
+      ],
+      "respuesta": 0,
+      "explicacion": "Planificar (definir), Hacer (ejecutar, a menudo en piloto), Verificar (medir y comparar) y Actuar (estandarizar o corregir).",
+      "criterio": "RA6.b",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-026",
+      "tipo": "opcion_unica",
+      "enunciado": "En la trazabilidad, ¿qué es un lote?",
+      "opciones": [
+        "El hueco de la estantería asignado a una referencia",
+        "Unidades producidas en las mismas condiciones e identificadas juntas",
+        "El pedido completo que se envía a un mismo cliente en una sola expedición",
+        "El grupo de operarios que trabaja en un mismo turno"
+      ],
+      "respuesta": 1,
+      "explicacion": "Identificar el lote permite localizar todas las unidades afectadas por un mismo problema.",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-027",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la trazabilidad hacia atrás?",
+      "opciones": [
+        "Saber a qué clientes se ha enviado cada lote",
+        "Seguir el recorrido interno de la mercancía",
+        "Saber de qué proveedor y lote procede lo recibido",
+        "Recuperar los envases vacíos de los clientes"
+      ],
+      "respuesta": 2,
+      "explicacion": "Hacia atrás: proveedores. Interna: dentro del almacén. Hacia delante: clientes.",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-028",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué estándar de codificación identifica productos y unidades logísticas en la cadena de suministro?",
+      "opciones": [
+        "El número de identificación fiscal del proveedor",
+        "El código postal del almacén de destino",
+        "La referencia interna del albarán de salida",
+        "Los códigos GS1, como el GTIN y el SSCC"
+      ],
+      "respuesta": 3,
+      "explicacion": "GTIN identifica el artículo; SSCC, cada unidad logística (por ejemplo, un palé concreto).",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-029",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene la RFID frente al código de barras?",
+      "opciones": [
+        "Lee etiquetas sin visión directa y varias a la vez",
+        "Su etiqueta cuesta menos que una impresa en papel",
+        "Funciona igual de bien a través de metal y líquidos",
+        "Hace innecesario un sistema de gestión de almacén"
+      ],
+      "respuesta": 0,
+      "explicacion": "La RFID lee por radiofrecuencia; sus etiquetas son más caras y el metal y los líquidos dificultan la lectura.",
+      "criterio": "RA6.d",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-7.1-030",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué controla un SGA (WMS) en el día a día del almacén?",
+      "opciones": [
+        "La altura y la carga máxima de las estanterías móviles",
+        "Ubicaciones, entradas, salidas y stock de cada referencia",
+        "El cumplimiento de la norma de calidad de los frigoríficos",
+        "El guiado láser de las carretillas elevadoras del almacén"
+      ],
+      "respuesta": 1,
+      "explicacion": "El SGA asigna ubicaciones, dirige las tareas y mantiene el stock al día; puede integrarse con RFID o terminales.",
+      "criterio": "RA6.d",
+      "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

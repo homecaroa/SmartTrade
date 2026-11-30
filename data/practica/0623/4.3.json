@@ -236,6 +236,132 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0623-4.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el mantenimiento preventivo de la flota?",
+      "opciones": [
+        "Reparaciones hechas después de una avería",
+        "La sustitución del vehículo al final de su vida",
+        "La limpieza del vehículo tras cada ruta",
+        "Revisiones programadas para evitar averías"
+      ],
+      "respuesta": 3,
+      "explicacion": "El preventivo se planifica (kilómetros, horas, fechas); el correctivo repara lo que ya ha fallado.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué coste del aprovisionamiento crece al mantener más stock de repuestos?",
+      "opciones": [
+        "El de posesión: espacio, capital inmovilizado y obsolescencia",
+        "El de emisión de cada pedido enviado al proveedor",
+        "El de ruptura por quedarse sin la pieza necesaria en el taller",
+        "El del transporte de cada pedido de repuestos"
+      ],
+      "respuesta": 0,
+      "explicacion": "Más stock reduce las rupturas y el número de pedidos, pero aumenta el coste de tenerlo: dinero parado, espacio y riesgo de que se quede obsoleto.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Un proveedor cobra 120 € de gestión por pedido y el consumo anual exige 24 pedidos. ¿Cuál es el coste anual de emisión?",
+      "opciones": [
+        "1.440 €",
+        "2.880 €",
+        "5.760 €",
+        "144 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "120 × 24 = 2.880 €.",
+      "criterio": "RA4.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene pedir ofertas a proveedores por una plataforma en línea?",
+      "opciones": [
+        "Evitar que el proveedor conozca las especificaciones",
+        "Obligar al proveedor a mantener el precio durante años",
+        "Comparar varias ofertas rápido y con constancia escrita",
+        "Ahorrarse la revisión del albarán en la recepción"
+      ],
+      "respuesta": 2,
+      "explicacion": "La vía en línea agiliza la comparación y deja registro; las especificaciones hay que enviarlas igual, para que las ofertas sean comparables.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Aceptada una oferta, ¿qué documento envía el comprador para formalizar la compra?",
+      "opciones": [
+        "La factura rectificativa",
+        "El albarán de entrega",
+        "La carta de porte",
+        "El pedido u orden de compra"
+      ],
+      "respuesta": 3,
+      "explicacion": "El pedido concreta lo que se compra, el precio y las condiciones. El albarán lo emite el proveedor al entregar.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Oferta A: 50.000 € con un 2 % de descuento por pronto pago. Oferta B: 49.500 € sin descuento. Pagando al contado, ¿cuál es más barata?",
+      "opciones": [
+        "La A, que queda en 49.000 €",
+        "La B, que queda en 49.500 €",
+        "La A, que queda en 49.900 €",
+        "Las dos cuestan 49.500 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "A: 50.000 × (1 − 0,02) = 49.000 €, por debajo de los 49.500 € de B.",
+      "criterio": "RA4.h",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Además del precio, ¿qué conviene comparar en las ofertas de compra de vehículos?",
+      "opciones": [
+        "El número de empleados del concesionario",
+        "El plazo de entrega, la garantía y la forma de pago",
+        "Los años que lleva la marca en el mercado",
+        "La provincia en que tiene su sede social el proveedor elegido"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las condiciones de entrega, garantía y pago cambian el coste real y el riesgo de la compra.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

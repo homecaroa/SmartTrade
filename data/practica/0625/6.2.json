@@ -254,6 +254,294 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-6.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un retorno en vacío?",
+      "opciones": [
+        "Un transporte de mercancía sin embalaje exterior",
+        "Un envío cuyo valor no se declara en la carta de porte",
+        "Un transporte en contenedor con atmósfera controlada",
+        "Un viaje del vehículo sin carga, al volver a su base"
+      ],
+      "respuesta": 3,
+      "explicacion": "Es coste sin ingreso: aprovechar ese viaje para recoger envases o unidades de carga lo reduce.",
+      "criterio": "RA5.f",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo se evita el retorno en vacío al recoger envases retornables?",
+      "opciones": [
+        "Recogiéndolos en el mismo viaje en que se entrega mercancía",
+        "Recogiéndolos en un viaje específico a final de mes",
+        "Pidiendo al cliente que los destruya en su almacén",
+        "Enviando otro vehículo más pequeño solo para recoger los envases"
+      ],
+      "respuesta": 0,
+      "explicacion": "Entregar lleno y volver con los envases vacíos aprovecha un viaje que ya se paga.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Un cliente recibe 20 palés retornables en cada entrega semanal y devuelve 18. ¿Cuántos se le acumulan en 10 semanas?",
+      "opciones": [
+        "18 palés",
+        "20 palés",
+        "2 palés",
+        "180 palés"
+      ],
+      "respuesta": 1,
+      "explicacion": "Se queda 2 palés por semana: 2 × 10 = 20 palés de saldo pendiente.",
+      "criterio": "RA5.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué se lleva un control de saldos de envases con cada cliente?",
+      "opciones": [
+        "Para facturarle el IVA de cada envase que se le vende",
+        "Para calcular el peso de los envases en el transporte",
+        "Para saber cuántos envases entregados quedan por devolver",
+        "Para comprobar la fecha de fabricación de los envases"
+      ],
+      "respuesta": 2,
+      "explicacion": "Registrar entregas y recogidas evita perder envases y permite reclamar el saldo o cobrar la fianza.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "La fianza es de 8 € por caja retornable. Se entregan 150 y se devuelven 120. ¿Cuánto se queda el proveedor de fianza?",
+      "opciones": [
+        "960 €",
+        "1.200 €",
+        "30 €",
+        "240 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "No devueltas: 150 − 120 = 30 cajas; 30 × 8 = 240 €.",
+      "criterio": "RA5.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un GRG (IBC) en la reutilización de unidades de carga?",
+      "opciones": [
+        "Un contenedor intermedio para graneles, reutilizable tras limpiarlo",
+        "Un camión con caja frigorífica para el transporte de alimentos perecederos",
+        "Una etiqueta de radiofrecuencia que se pega en cada palé",
+        "Un muelle de carga con nivelador hidráulico para camiones"
+      ],
+      "respuesta": 0,
+      "explicacion": "Los GRG (de unos 1.000 litros) se vacían, se limpian y se vuelven a llenar varias veces.",
+      "criterio": "RA5.f",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-021",
+      "tipo": "opcion_unica",
+      "enunciado": "Un contenedor plegable vacío ocupa el 25 % de su volumen montado. ¿Cuántos plegados caben donde caben 10 montados?",
+      "opciones": [
+        "25",
+        "40",
+        "10",
+        "250"
+      ],
+      "respuesta": 1,
+      "explicacion": "Cada plegado ocupa 1/4: en el espacio de 10 montados caben 10 / 0,25 = 40.",
+      "criterio": "RA5.f",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-022",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué exige la norma NIMF 15 a los embalajes de madera del comercio internacional?",
+      "opciones": [
+        "Un barnizado impermeable en todas sus caras",
+        "Su sustitución por embalajes de plástico",
+        "Un tratamiento térmico o fumigación y su marca",
+        "Un certificado de origen del árbol talado"
+      ],
+      "respuesta": 2,
+      "explicacion": "La NIMF 15 (FAO) busca impedir la propagación de plagas: la madera tratada lleva una marca normalizada.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-023",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué envases suelen poder reutilizarse varias veces tras limpiarlos?",
+      "opciones": [
+        "El film estirable que envuelve los palés expedidos",
+        "El cartón ondulado que ha cogido humedad",
+        "Las bolsas de papel de un uso para graneles",
+        "Las cajas de plástico rígido y los palés en buen estado"
+      ],
+      "respuesta": 3,
+      "explicacion": "La reutilización exige un envase resistente, diseñado para varias rotaciones.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-024",
+      "tipo": "opcion_unica",
+      "enunciado": "Cada devolución cuesta 6 € de transporte, 2,50 € de inspección y 1,50 € de reembalaje. ¿Cuánto cuestan 300 devoluciones?",
+      "opciones": [
+        "3.000 €",
+        "1.800 €",
+        "2.550 €",
+        "10 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "(6 + 2,50 + 1,50) × 300 = 10 × 300 = 3.000 €.",
+      "criterio": "RA5.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-025",
+      "tipo": "opcion_unica",
+      "enunciado": "Sobre 20.000 envíos, la tasa de devolución baja del 10 % al 7 % y cada devolución cuesta 10 €. ¿Cuánto se ahorra?",
+      "opciones": [
+        "3.000 €",
+        "6.000 €",
+        "14.000 €",
+        "20.000 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "Devoluciones: 2.000 → 1.400; 600 menos × 10 € = 6.000 €.",
+      "criterio": "RA5.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-026",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el régimen de responsabilidad ampliada del productor?",
+      "opciones": [
+        "Que responda de los accidentes de tráfico de los transportistas que contrata para el reparto",
+        "Que el comprador pague la gestión del residuo al tirarlo al contenedor",
+        "Que asuma el coste, y a veces la organización, de sus productos convertidos en residuo",
+        "Que el ayuntamiento financie la recogida de los envases comerciales"
+      ],
+      "respuesta": 2,
+      "explicacion": "La ley lo define como la responsabilidad financiera, o financiera y organizativa, de la gestión de la fase de residuo. El RD de envases obliga al productor a financiar y organizar, total o parcialmente, la recogida de los envases de un solo uso.",
+      "criterio": "RA5.d",
+      "fuente": "Ley 7/2022, art. 2 aj) (BOE-A-2022-5809) y Real Decreto 1055/2022, art. 17.1 h) (BOE-A-2022-22690), leídos.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-027",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el RD 1055/2022, ¿qué es un envase reutilizable?",
+      "opciones": [
+        "El fabricado con más de un 50 % de material reciclado",
+        "El que el consumidor puede tirar al contenedor amarillo",
+        "El que puede reciclarse en una planta de clasificación de residuos",
+        "El concebido y comercializado para múltiples circuitos o rotaciones"
+      ],
+      "respuesta": 3,
+      "explicacion": "Art. 2 ñ): lo define su diseño para varias rotaciones, no el material ni que sea reciclable.",
+      "criterio": "RA5.g",
+      "fuente": "Real Decreto 1055/2022 de envases y residuos de envases, art. 2 (BOE-A-2022-22690), leído.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-028",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el RD 1055/2022, ¿qué sistema debe establecer quien pone en el mercado envases reutilizables?",
+      "opciones": [
+        "Un sistema de depósito, devolución y retorno",
+        "Un sistema de recogida en el contenedor municipal",
+        "Un sistema de destrucción certificada de envases",
+        "Un sistema de etiquetado de envases de un solo uso"
+      ],
+      "respuesta": 0,
+      "explicacion": "Art. 17.1 f): sistemas de depósito, devolución y retorno para los envases reutilizables.",
+      "criterio": "RA5.e",
+      "fuente": "Real Decreto 1055/2022 de envases y residuos de envases, art. 17.1 (BOE-A-2022-22690), leído.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-029",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el RD 1055/2022, ¿qué es un envase industrial?",
+      "opciones": [
+        "El que contiene productos fabricados en serie para hogares",
+        "El destinado al consumo propio de la actividad de las industrias",
+        "El que se usa para vender alimentos en el comercio minorista",
+        "El que fabrica la industria del plástico para exportar"
+      ],
+      "respuesta": 1,
+      "explicacion": "Art. 2 n): envase destinado al uso y consumo propio del ejercicio de la actividad económica de las industrias.",
+      "criterio": "RA5.g",
+      "fuente": "Real Decreto 1055/2022 de envases y residuos de envases, art. 2 (BOE-A-2022-22690), leído.",
+      "verificacion": "oficial",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0625-6.2-030",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el RD 1055/2022, ¿quién debe financiar y organizar, total o parcialmente, la recogida de los residuos de envases de un solo uso?",
+      "opciones": [
+        "El consumidor final que compra el producto envasado",
+        "El transportista que lleva la mercancía al cliente",
+        "El productor del producto que los pone en el mercado",
+        "El fabricante de la materia prima del envase"
+      ],
+      "respuesta": 2,
+      "explicacion": "Art. 17.1 h): es una obligación del productor del producto.",
+      "criterio": "RA5.d",
+      "fuente": "Real Decreto 1055/2022 de envases y residuos de envases, art. 17.1 (BOE-A-2022-22690), leído.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }
