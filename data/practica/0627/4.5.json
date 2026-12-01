@@ -140,7 +140,7 @@
         "Obtener bienes enviados desde otro Estado miembro a un empresario"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 15 Ley 37/1992.",
+      "explicacion": "Art. 15 de la Ley 37/1992: es la obtención del poder de disposición sobre bienes enviados desde otro Estado miembro al adquirente en España. Comprar a un proveedor español es una compra interior e importar es traer bienes de un país tercero.",
       "criterio": "RA4.f",
       "fuente": "Ley 37/1992 del IVA, art. 15 y 13 (BOE-A-1992-28740, texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -266,7 +266,7 @@
         "1.900,00 € devengado y 2.100,00 € soportado"
       ],
       "respuesta": 2,
-      "explicacion": "La cuota neta es 0 €: ingreso y deducción se compensan.",
+      "explicacion": "En la adquisición intracomunitaria el comprador se autorrepercute el IVA: declara 10.000 × 21 % = 2.100 € como devengado y, si tiene derecho a deducción total, los mismos 2.100 € como soportado. El efecto neto es cero.",
       "criterio": "RA4.f",
       "fuente": "Ley 37/1992 (leída parcialmente).",
       "verificacion": "secundaria",

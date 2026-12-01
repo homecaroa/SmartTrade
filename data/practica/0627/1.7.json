@@ -50,7 +50,7 @@
         "EXW, FCA, CPT, CIP, DAP, DPU y DDP"
       ],
       "respuesta": 3,
-      "explicacion": "Los cuatro marítimos son FAS, FOB, CFR y CIF.",
+      "explicacion": "Siete Incoterms 2020 sirven para cualquier modo o combinación de modos: EXW, FCA, CPT, CIP, DAP, DPU y DDP. Los otros cuatro (FAS, FOB, CFR y CIF) son solo para transporte marítimo y fluvial; por eso FOB no vale para un multimodal.",
       "criterio": "RA5.a",
       "fuente": "Incoterms® 2020 (ICC); contenido conocido, no leído en el texto oficial (de pago).",
       "verificacion": "secundaria",
@@ -212,7 +212,7 @@
         "Entregar la mercancía a bordo"
       ],
       "respuesta": 0,
-      "explicacion": "CFR = coste y flete, sin seguro.",
+      "explicacion": "CFR (coste y flete): el vendedor despacha la exportación, entrega a bordo y paga el flete hasta el puerto de destino, pero no tiene que contratar seguro. Si se quiere seguro a cargo del vendedor, el término es CIF.",
       "criterio": "RA5.a",
       "fuente": "Incoterms® 2020 (ICC); contenido conocido, no leído en el texto oficial (de pago).",
       "verificacion": "secundaria",
@@ -338,7 +338,7 @@
         "CIP, con la cobertura (A)"
       ],
       "respuesta": 3,
-      "explicacion": "CIF mantiene el mínimo (C).",
+      "explicacion": "En los Incoterms 2020, CIP obliga al vendedor a contratar un seguro con la cobertura amplia de las cláusulas (A) del Instituto, mientras que CIF mantiene la cobertura mínima (C). CPT y FOB no incluyen seguro a cargo del vendedor.",
       "criterio": "RA5.a",
       "fuente": "Incoterms® 2020 (ICC); contenido conocido, no leído en el texto oficial (de pago).",
       "verificacion": "secundaria",

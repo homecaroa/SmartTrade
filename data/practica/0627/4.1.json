@@ -32,7 +32,7 @@
         "La procedencia es el país del fabricante y el origen, el del vendedor"
       ],
       "respuesta": 1,
-      "explicacion": "El origen determina los derechos y el trato preferencial.",
+      "explicacion": "El origen es el país donde la mercancía se ha obtenido o transformado lo suficiente (su «nacionalidad» económica); la procedencia, el país desde el que se envía. Un producto chino enviado desde Marruecos tiene origen China y procedencia Marruecos.",
       "criterio": "RA4.c",
       "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "El del primer puerto de entrada en el territorio aduanero"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 60.1 CAU.",
+      "explicacion": "Según el CAU, las mercancías enteramente obtenidas en un solo país o territorio tienen el origen de ese país o territorio. No importa el país del comprador ni el puerto por el que entran en la Unión.",
       "criterio": "RA4.c",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 60.1 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -158,7 +158,7 @@
         "Las navieras que realizan el transporte marítimo"
       ],
       "respuesta": 0,
-      "explicacion": "Acreditan el origen para el país de destino.",
+      "explicacion": "En España, los certificados de origen no preferencial los expiden normalmente las cámaras de comercio, que comprueban los documentos del exportador. Los certificados preferenciales siguen otras reglas y procedimientos.",
       "criterio": "RA4.c",
       "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Una nueva declaración de valor en aduana del importador"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 61.2 CAU.",
+      "explicacion": "Si hay dudas razonables sobre la prueba de origen presentada, las autoridades aduaneras pueden exigir cualquier prueba complementaria para asegurarse de que la indicación de origen cumple las normas. No están obligadas a aceptarla sin más.",
       "criterio": "RA4.c",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 61.2 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -194,7 +194,7 @@
         "Nada, porque el origen declarado no puede cuestionarse"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 61.1 CAU.",
+      "explicacion": "Cuando en la declaración se indica un origen, la aduana puede exigir al declarante que lo acredite. Es una facultad de control, no una tasa ni una obligación de cambiar lo declarado.",
       "criterio": "RA4.c",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 61.1 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -266,7 +266,7 @@
         "Que el pago de la operación se haga en euros"
       ],
       "respuesta": 2,
-      "explicacion": "Las reglas varían por producto y por acuerdo.",
+      "explicacion": "Para que un producto transformado sea originario de un país, las reglas de origen suelen exigir una transformación suficiente: un cambio de partida arancelaria, un porcentaje mínimo de valor añadido o una operación concreta. El modo de transporte o el peso no cuentan.",
       "criterio": "RA4.c",
       "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "La prueba de origen que exija el acuerdo, como el EUR.1"
       ],
       "respuesta": 3,
-      "explicacion": "Sin prueba de origen, se aplica el derecho normal.",
+      "explicacion": "Para aplicar el arancel preferencial, el importador debe presentar una prueba de origen preferencial (un certificado de circulación EUR.1 o una declaración de origen del exportador, según el acuerdo). Sin ella paga el arancel general.",
       "criterio": "RA4.c",
       "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
       "verificacion": "general",

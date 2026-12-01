@@ -145,6 +145,24 @@ mayor parte. Es una decisión documentada, no estimada. Las 7 unidades de 0622 y
     antes de entrar.
 - **Resultado.** El banco pasa de 1.887 a 2.022 preguntas: oficial 604, secundaria 249, general 1.169.
 
+## Gestión administrativa del comercio internacional: tema 2 y explicaciones (01/12/2026)
+
+- **Tema 2 (sistemas de información): de 33 a 60 preguntas.** Hay 14 nuevas sobre fuentes de información, estudio de
+  mercado, oferta y riesgo país, y 13 sobre bases de datos, CRM, comunicación y archivo. Los dos tests quedan en 30, el máximo.
+- **Código de Comercio, art. 30, leído en el BOE:**
+  - la documentación se conserva seis años desde el último asiento;
+  - el cese del empresario no le exime de conservarla, y si fallece la obligación pasa a sus herederos;
+  - en las sociedades disueltas, la obligación recae en los liquidadores.
+
+  La pregunta de conservación que ya había pasa a «oficial» y hay dos nuevas «oficial».
+- **Explicaciones escuetas: de 94 a 0.**
+  - En las preguntas «oficial», la explicación se ciñe al artículo citado.
+  - En la de importación temporal se mantiene el artículo de su fuente leída (art. 250 del CAU) en lugar del que se
+    recordaba (251), porque EUR-Lex no deja comprobarlo.
+- **Sesgo de longitud.** Los tests 1.1–1.2 y 3.7–3.8 tenían la correcta como opción más larga en el 63 %. Se alargaron 24
+  distractores y la auditoría ya no avisa. En las preguntas nuevas, la correcta es la más larga en el 4 %.
+- **Banco:** 2.099 preguntas.
+
 ## Apartados flojos de Gestión económica, ampliados (01/12/2026)
 
 Al seguir el libro quedaron apartados casi sin preguntas propias. Se añaden 50 preguntas, de modo que el banco pasa a 2.072:

@@ -14,7 +14,7 @@
         "Comercio, transporte, seguro y financiación de las operaciones"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 210 CAU.",
+      "explicacion": "El art. 210 del CAU agrupa los regímenes especiales en cuatro categorías: tránsito, depósito, destinos especiales y perfeccionamiento. La importación definitiva es el despacho a libre práctica, y la exportación es otro régimen.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 210 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -32,7 +32,7 @@
         "El tránsito fiscal y el tránsito aduanero de bienes de consumo"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 210.a CAU.",
+      "explicacion": "Art. 210 a) del CAU: el tránsito comprende el tránsito externo (mercancías no de la Unión) y el tránsito interno (mercancías de la Unión que pasan por un país tercero, por ejemplo). No se divide por modo de transporte.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 210 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -50,7 +50,7 @@
         "El depósito en origen y el depósito en destino de la carga"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 210.b CAU.",
+      "explicacion": "Art. 210 b) del CAU: el depósito comprende el depósito aduanero y las zonas francas. El depósito temporal no es un régimen sino una situación previa a él.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 210 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -68,7 +68,7 @@
         "La importación temporal y el destino final"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 210.c CAU.",
+      "explicacion": "Art. 210 c) del CAU: los destinos especiales comprenden la importación temporal y el destino final. El perfeccionamiento es otra categoría.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 210 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -86,7 +86,7 @@
         "La reexportación y la destrucción de mercancías no UE"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 210.d CAU.",
+      "explicacion": "Art. 210 d) del CAU: el perfeccionamiento comprende el activo (transformar en la Unión mercancías no UE para reexportarlas) y el pasivo (exportar temporalmente mercancías UE para transformarlas fuera y reimportarlas).",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 210 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -104,7 +104,7 @@
         "Mercancías no UE se destruyen bajo vigilancia aduanera en el puerto"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 226 CAU.",
+      "explicacion": "En el tránsito externo, las mercancías no de la Unión circulan de un punto a otro del territorio aduanero sin pagar derechos ni aplicarles medidas de política comercial, bajo garantía. Las mercancías de la Unión circulan libremente.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 226 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -140,7 +140,7 @@
         "24 meses"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 250 CAU: plazo de 24 meses para el fin autorizado.",
+      "explicacion": "El CAU (art. 250, que regula la importación temporal) fija en 24 meses el plazo máximo durante el que las mercancías pueden estar en importación temporal para el mismo fin, salvo circunstancias excepcionales. Ni 6 ni 12 meses, ni 60.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 250 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -158,7 +158,7 @@
         "Almacenamiento indefinido de las mercancías en un depósito"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 254 CAU.",
+      "explicacion": "Art. 254 del CAU: el destino final permite despachar mercancías a libre práctica con exención de derechos o a un tipo reducido por su destino específico (por ejemplo, piezas para aeronaves), bajo vigilancia aduanera.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 254 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -212,7 +212,7 @@
         "Requieren autorización de las autoridades aduaneras"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 211 CAU.",
+      "explicacion": "Art. 211 del CAU: los regímenes especiales, salvo el tránsito, necesitan una autorización de las autoridades aduaneras. No basta con comunicarlo.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 211 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -248,7 +248,7 @@
         "Eliminar la necesidad de acreditar el origen de la mercancía"
       ],
       "respuesta": 1,
-      "explicacion": "Siguen sujetos a control y a garantía.",
+      "explicacion": "Permiten suspender o reducir los derechos mientras las mercancías se almacenan, transforman o usan temporalmente, lo que mejora la tesorería y la competitividad. No eliminan los controles ni el IVA de forma definitiva.",
       "criterio": "RA5.e",
       "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -266,7 +266,7 @@
         "Solicitud y garantía, sin justificación económica"
       ],
       "respuesta": 2,
-      "explicacion": "El procedimiento y plazos dependen del régimen.",
+      "explicacion": "Se presenta una solicitud de autorización con la justificación económica de la operación, la garantía cuando se exige y los documentos propios del régimen. Una factura o un pasaporte no bastan.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, art. 211 (leído parcialmente).",
       "verificacion": "secundaria",

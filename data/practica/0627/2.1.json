@@ -290,6 +290,258 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0627-2.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre una fuente de información primaria y una secundaria?",
+      "opciones": [
+        "La primaria se obtiene directamente; la secundaria ya está publicada",
+        "La primaria es gratuita y propia; la secundaria es de pago y ajena a la empresa",
+        "La primaria es oficial; la secundaria es privada",
+        "La primaria es nacional; la secundaria es extranjera"
+      ],
+      "respuesta": 0,
+      "explicacion": "La fuente primaria la genera la propia empresa para su objetivo (encuestas, entrevistas, visitas a ferias); la secundaria ya existe y otros la han publicado (estadísticas, informes). Que sea gratuita, oficial o extranjera no es lo que las distingue.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es un ejemplo de fuente primaria al estudiar un mercado exterior?",
+      "opciones": [
+        "Un informe sectorial publicado por el ICEX",
+        "Una encuesta propia a importadores del país",
+        "Las estadísticas de comercio de Eurostat",
+        "Un artículo de la prensa económica del país de destino"
+      ],
+      "respuesta": 1,
+      "explicacion": "La encuesta la diseña y la hace la propia empresa para su estudio: es información primaria. Los informes del ICEX, las estadísticas y la prensa ya están publicados, así que son fuentes secundarias.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Además del ICEX, ¿qué organismos españoles ofrecen información y apoyo a la exportación?",
+      "opciones": [
+        "La Dirección General de Tráfico y los ayuntamientos",
+        "Los juzgados de lo mercantil de cada provincia y sus secretarías judiciales",
+        "Las Cámaras de Comercio y los organismos autonómicos de promoción",
+        "Las mutuas de accidentes de trabajo y enfermedades"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las Cámaras de Comercio y los organismos de promoción exterior de las comunidades autónomas ofrecen información de mercados, formación y apoyo para salir al exterior. Los demás organismos no tienen esa función.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirven a una empresa las estadísticas de comercio exterior (Eurostat, aduanas)?",
+      "opciones": [
+        "Para conocer el contacto de cada importador concreto",
+        "Para fijar el precio de venta al público en el país de destino elegido",
+        "Para obtener el certificado de origen de la mercancía",
+        "Para ver qué países importan un producto y cómo evoluciona"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las estadísticas muestran volúmenes y valores importados por país y producto y su evolución, lo que ayuda a elegir mercados. No dan los datos de contacto de empresas concretas (están protegidos por el secreto estadístico).",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-021",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué código se usa para buscar las estadísticas y los aranceles de un producto concreto?",
+      "opciones": [
+        "Su código arancelario (SA, NC o TARIC)",
+        "Su código de barras EAN de venta",
+        "El NIF de la empresa que lo fabrica",
+        "El número de lote que figura en el envase"
+      ],
+      "respuesta": 0,
+      "explicacion": "Estadísticas y aranceles se organizan por la nomenclatura arancelaria: SA (6 dígitos, mundial), NC (8, de la UE) y TARIC (10, con las medidas de la UE). El EAN identifica un artículo comercial, no su clase arancelaria.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-022",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué conviene contrastar la información de comercio exterior obtenida en Internet?",
+      "opciones": [
+        "Porque la ley prohíbe usar información publicada en Internet",
+        "Porque puede estar desactualizada o no venir de una fuente fiable",
+        "Porque las webs oficiales cobran por cada consulta que se hace",
+        "Porque en Internet no hay datos oficiales sobre los países de fuera de la UE"
+      ],
+      "respuesta": 1,
+      "explicacion": "Aranceles, requisitos y estadísticas cambian, y en Internet conviven fuentes oficiales con otras sin respaldo. Por eso se comprueba la fecha y el origen, y se contrasta con la fuente oficial antes de decidir.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-023",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué indica que una web de información de comercio exterior es fiable?",
+      "opciones": [
+        "Que aparezca la primera en los resultados del buscador",
+        "Que tenga muchos anuncios y enlaces patrocinados",
+        "Que la publique un organismo oficial y diga su fecha y su fuente",
+        "Que esté escrita en inglés y tenga un diseño moderno y muchas visitas"
+      ],
+      "respuesta": 2,
+      "explicacion": "La fiabilidad viene del origen (organismo oficial o entidad reconocida), de que cite sus fuentes y de que indique cuándo se actualizó. El puesto en el buscador o el idioma no garantizan nada.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-024",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la vigilancia de mercados (inteligencia comercial)?",
+      "opciones": [
+        "Acceder a las cuentas bancarias de la competencia",
+        "Contratar detectives privados para seguir a los clientes y a sus directivos",
+        "Revisar una vez al año los precios propios",
+        "Seguir de forma continua los mercados, la competencia y la normativa"
+      ],
+      "respuesta": 3,
+      "explicacion": "Consiste en recoger y analizar de forma sistemática información de mercados, competidores, precios y cambios normativos, para anticiparse. Se hace con fuentes lícitas: no consiste en espiar.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-025",
+      "tipo": "opcion_unica",
+      "enunciado": "Al introducir en la base de datos un posible cliente conocido en una feria, ¿qué hay que hacer?",
+      "opciones": [
+        "Registrar la fuente y la fecha y completar los campos acordados",
+        "Copiar sus datos sin revisarlos para no perder tiempo",
+        "Guardar su tarjeta de visita en papel hasta que haga el primer pedido",
+        "Publicar sus datos en redes sociales para validarlos"
+      ],
+      "respuesta": 0,
+      "explicacion": "Anotar de dónde y cuándo viene el contacto permite hacer seguimiento y valorar las ferias, y completar los campos acordados mantiene la base de datos útil. Si no se revisan los datos, se acumulan errores; y publicarlos vulnera la protección de datos.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-026",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un directorio de importadores?",
+      "opciones": [
+        "El registro oficial y público de todas las importaciones realizadas en la Unión",
+        "Una relación de empresas importadoras de un país o sector, con sus datos",
+        "La lista de aranceles que paga cada producto en destino",
+        "El catálogo de productos que ofrece un exportador"
+      ],
+      "respuesta": 1,
+      "explicacion": "Es una base de datos (de cámaras de comercio, organismos de promoción o empresas privadas) con importadores y distribuidores por país y sector, útil para buscar clientes. Los aranceles se consultan en el TARIC o en Access2Markets.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-027",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué información suele pedir un importador antes de hacer un pedido?",
+      "opciones": [
+        "El balance de la empresa exportadora de los últimos diez años",
+        "La relación nominal de los empleados del exportador",
+        "Ficha técnica, precio, Incoterm, plazo de entrega y condiciones de pago",
+        "El nombre del transportista de cada uno de los envíos anteriores del exportador"
+      ],
+      "respuesta": 2,
+      "explicacion": "Para decidir, el importador necesita saber qué compra (ficha técnica), cuánto le cuesta y hasta dónde llega el precio (Incoterm), cuándo lo recibirá y cómo pagará. Los datos internos del exportador no son lo habitual.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-028",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una oferta comercial internacional?",
+      "opciones": [
+        "La factura que se emite cuando se envía la mercancía",
+        "El documento aduanero que acompaña obligatoriamente a toda exportación",
+        "El contrato que se firma con el transportista",
+        "Una propuesta de venta con producto, precio, Incoterm y condiciones"
+      ],
+      "respuesta": 3,
+      "explicacion": "La oferta concreta lo que se vende, a qué precio, con qué Incoterm, plazo y forma de pago, y su validez. Si el cliente la acepta, sus condiciones rigen la operación. La factura llega después.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-029",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un estudio de mercado de exportación?",
+      "opciones": [
+        "El análisis de un mercado exterior para decidir si entrar y cómo",
+        "El inventario anual de la mercancía del almacén exportador",
+        "El cálculo del IVA de las ventas al exterior",
+        "El registro de las facturas emitidas a los clientes extranjeros del año"
+      ],
+      "respuesta": 0,
+      "explicacion": "Reúne información de demanda, competencia, precios, canales, barreras y riesgos de un país para decidir si exportar allí y con qué estrategia. Se apoya en fuentes primarias y secundarias.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.1-030",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el riesgo país?",
+      "opciones": [
+        "El riesgo de que la mercancía se dañe durante el transporte",
+        "La posibilidad de pérdidas o impagos por causas políticas o económicas del país",
+        "El riesgo de que el cliente cambie de proveedor habitual por otro más barato y cercano",
+        "El riesgo de que suba el tipo general del IVA en España"
+      ],
+      "respuesta": 1,
+      "explicacion": "Es el riesgo que no depende del cliente sino de su país: inestabilidad política, controles de cambio, crisis económicas que impiden pagar o transferir. Se valora antes de exportar y puede asegurarse. Los daños en el transporte son otro riesgo.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

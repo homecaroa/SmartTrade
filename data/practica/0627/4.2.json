@@ -140,7 +140,7 @@
         "Diez años"
       ],
       "respuesta": 0,
-      "explicacion": "Según el Código Aduanero de la Unión.",
+      "explicacion": "Según el CAU, una decisión de información arancelaria vinculante (IAV) es válida durante tres años desde que surte efecto. Da seguridad jurídica sobre la clasificación de una mercancía en toda la Unión.",
       "criterio": "RA4.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, decisiones IAV (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -158,7 +158,7 @@
         "Derecho de salvaguardia"
       ],
       "respuesta": 1,
-      "explicacion": "El específico se calcula por unidad de peso o cantidad.",
+      "explicacion": "El derecho ad valorem se calcula como un porcentaje del valor en aduana. El específico se calcula por unidad de peso, volumen o número; el mixto combina ambos. El de salvaguardia es una medida de defensa comercial.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Derecho compensatorio"
       ],
       "respuesta": 2,
-      "explicacion": "El mixto combina ad valorem y específico.",
+      "explicacion": "El derecho específico es una cantidad fija por unidad de medida (por ejemplo, euros por 100 kg o por litro), sin mirar el valor. El ad valorem es un porcentaje del valor y el mixto combina los dos.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "780,00 €"
       ],
       "respuesta": 3,
-      "explicacion": "Derecho = 12.000,00 × 6,50 % = 780,00 €.",
+      "explicacion": "Derecho = valor en aduana × tipo = 12.000 × 6,50 % = 780 €. 7.800 € sale al usar 65 % y 1.846,15 €, al dividir el valor entre 6,5.",
       "criterio": "RA4.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "375,00 €"
       ],
       "respuesta": 0,
-      "explicacion": "Derecho = 4.500 / 100 × 12 = 540,00 €.",
+      "explicacion": "Derecho específico = (peso / 100) × tarifa = (4.500 / 100) × 12 = 45 × 12 = 540 €. 54.000 € multiplica el peso en kilos por la tarifa sin dividir entre 100.",
       "criterio": "RA4.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

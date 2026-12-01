@@ -10,7 +10,7 @@
       "opciones": [
         "Un precio de exportación a la UE inferior al comparable en el país de origen",
         "Un precio de venta superior al precio comparable en el mercado de la UE",
-        "Una subvención pública al transporte de la mercancía exportada",
+        "Una subvención pública al transporte internacional de la mercancía exportada",
         "Un arancel muy elevado que grava la entrada de la mercancía"
       ],
       "respuesta": 0,
@@ -28,7 +28,7 @@
       "opciones": [
         "Siempre que se importe un producto de un país tercero",
         "Si hay dumping y su despacho a libre práctica causa un perjuicio",
-        "Cuando el exportador sea un Estado o un ente público",
+        "Cuando el exportador sea un Estado, un ente público o una empresa pública",
         "Cuando el producto sea nuevo en el mercado de la Unión"
       ],
       "respuesta": 1,
@@ -47,7 +47,7 @@
         "Un producto con el mismo embalaje y presentación comercial",
         "Un producto con el mismo precio de venta en el mercado",
         "Un producto idéntico o, a falta de este, de características muy parecidas",
-        "Cualquier producto de la misma industria o del mismo sector"
+        "Cualquier producto de la misma industria o del mismo sector económico del país"
       ],
       "respuesta": 2,
       "explicacion": "Sirve para calcular el valor normal y para definir la rama de producción de la Unión.",
@@ -63,7 +63,7 @@
       "enunciado": "¿Quién puede presentar una denuncia para que se abra una investigación antidumping en la UE?",
       "opciones": [
         "Solo la Comisión Europea, de oficio y sin denuncia previa",
-        "Cualquier consumidor extranjero perjudicado por los precios",
+        "Cualquier consumidor extranjero perjudicado por los precios de los productos importados",
         "Únicamente los Estados miembros mediante su representante",
         "Cualquier persona o asociación que actúe en nombre de la industria de la Unión"
       ],
@@ -117,7 +117,7 @@
       "enunciado": "¿Cuándo expiran, en principio, las medidas antidumping definitivas de la UE?",
       "opciones": [
         "A los 12 meses, salvo que se prorroguen de oficio",
-        "A los 10 años en todos los casos sin excepción",
+        "A los diez años en todos los casos, sin excepción ni reconsideración",
         "A los cinco años, salvo reconsideración por expiración",
         "Nunca expiran, porque son medidas permanentes"
       ],
@@ -154,7 +154,7 @@
       "opciones": [
         "Derechos sobre importaciones subvencionadas que dañan a la industria",
         "Un descuento que se concede al exportador por pronto pago",
-        "Un impuesto sobre las exportaciones de materias primas",
+        "Un impuesto sobre las exportaciones de materias primas a países terceros",
         "Un seguro obligatorio para los importadores de la Unión"
       ],
       "respuesta": 0,
@@ -172,7 +172,7 @@
       "opciones": [
         "No se diferencian, son el mismo instrumento con dos nombres",
         "El dumping, a precios desleales; los compensatorios, a subvenciones",
-        "El antidumping afecta a servicios y el compensatorio, a mercancías",
+        "El antidumping afecta a los servicios y el compensatorio, a las mercancías",
         "El antidumping lo aplica la OMC y el compensatorio la ONU"
       ],
       "respuesta": 1,
@@ -191,7 +191,7 @@
         "Una sanción que se impone a un exportador por prácticas desleales",
         "Un seguro de transporte para mercancías de alto valor",
         "Una medida temporal ante un aumento de importaciones que causa perjuicio grave",
-        "Un impuesto interior que grava el consumo de productos importados"
+        "Un impuesto interior que grava el consumo de los productos importados en la UE"
       ],
       "respuesta": 2,
       "explicacion": "A diferencia del antidumping, no requiere una práctica desleal: basta el aumento de importaciones y el perjuicio grave.",
@@ -207,12 +207,12 @@
       "enunciado": "¿Quién puede adoptar medidas de salvaguardia en la UE?",
       "opciones": [
         "Cada Estado miembro por separado en su territorio",
-        "El Banco Central Europeo, a propuesta del Consejo",
+        "El Banco Central Europeo, a propuesta del Consejo de la Unión Europea",
         "Solo el Parlamento Europeo, mediante resolución",
         "La Comisión, a instancia de un Estado miembro o de oficio"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 15 del Reglamento (UE) 2015/478.",
+      "explicacion": "Art. 15 del Reglamento (UE) 2015/478: las medidas de salvaguardia las adopta la Comisión, a petición de un Estado miembro o por iniciativa propia. Es política comercial común: los Estados miembros no pueden adoptarlas por separado.",
       "criterio": "RA3.e",
       "fuente": "Reglamento (UE) 2015/478 (régimen común aplicable a las importaciones), DOUE L 83, 27.3.2015, vía BOE, art. 15.",
       "verificacion": "oficial",
@@ -244,7 +244,7 @@
       "opciones": [
         "Un impuesto especial que grava ciertas importaciones",
         "Un seguimiento de las importaciones mediante documentos de vigilancia",
-        "Una prohibición temporal de importar un producto determinado",
+        "Una prohibición temporal de importar un producto determinado de un país concreto",
         "Un control sanitario previo de los productos de origen animal"
       ],
       "respuesta": 1,
@@ -280,7 +280,7 @@
       "opciones": [
         "No hay diferencia entre ambas medidas de defensa comercial",
         "La salvaguardia se aplica a las exportaciones y el antidumping, a las importaciones",
-        "El antidumping es temporal y la salvaguardia, permanente",
+        "El antidumping es una medida temporal y la salvaguardia, una medida permanente de la Unión",
         "La salvaguardia, a un aumento súbito de importaciones; el antidumping, a precios desleales"
       ],
       "respuesta": 3,
@@ -314,7 +314,7 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué efecto tiene un derecho antidumping definitivo en el precio de la mercancía importada?",
       "opciones": [
-        "Abarata el producto importado frente al nacional",
+        "Abarata el producto importado frente al producto nacional",
         "Encarece la importación, pues se suma al arancel normal",
         "No afecta al precio de la mercancía importada",
         "Sustituye el arancel por una subvención compensatoria"
