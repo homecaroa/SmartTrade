@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Gestión administrativa del comercio internacional: índice cotejado (01/12/2026)
+El libro del dueño es el que ya seguía el banco; se corrigen tres páginas de inicio, los títulos de los apartados (completos) y el orden de los tests en dos temas.
+
 ## Gestión económica y financiera sigue el índice del libro (01/12/2026)
 Con las fotos del índice del dueño: temas, 59 apartados y páginas del libro; los tests se numeran y ordenan como el libro sin cambiar sus ids (el progreso guardado se conserva).
 

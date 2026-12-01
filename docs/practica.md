@@ -145,6 +145,18 @@ mayor parte. Es una decisión documentada, no estimada. Las 7 unidades de 0622 y
     antes de entrar.
 - **Resultado.** El banco pasa de 1.887 a 2.022 preguntas: oficial 604, secundaria 249, general 1.169.
 
+## Gestión administrativa del comercio internacional: índice cotejado (01/12/2026)
+
+Con las fotos del índice del dueño se confirmó que el banco ya seguía su libro (Academia del Transportista). Los 51
+apartados y sus páginas coincidían.
+
+**Corregido:**
+- Las páginas de inicio de los temas 1, 3 y 5: eran 8, 101 y 189, y el libro dice 7, 100 y 188.
+- Los títulos de los apartados, que estaban abreviados y ahora son los completos del libro.
+- El orden de los tests de los temas 1 y 3, que no seguía al libro: el de Incoterms (apartado 1.1) aparecía el último.
+
+Una prueba vigila ese orden.
+
 ## Gestión económica y financiera sigue el libro (01/12/2026)
 
 El dueño envió fotos del índice de su libro. Los 7 temas coincidían con las unidades del banco, que seguían el Decreto,

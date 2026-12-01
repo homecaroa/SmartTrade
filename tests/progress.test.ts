@@ -136,4 +136,15 @@ describe("los tests siguen la numeración del libro (01/12/2026)", () => {
     // Los ids de siempre siguen existiendo: el historial guardado en el navegador no se pierde.
     expect(m.unidades.flatMap((u) => u.tests.map((t) => t.id)).sort()).toEqual(["1.1","1.2","1.3","2.1","2.2","2.3","2.4","3.1","3.2","3.3","3.4","3.5","4.1","4.2","4.3","5.1","5.2","5.3","6.1","6.2","6.3","6.4","6.5","7.1","7.2","7.3"]);
   });
+  it("en Gestión administrativa del comercio internacional los tests también van en el orden del libro", () => {
+    type U = { pagina: number | null; apartados: { id: string }[]; tests: { apartados: string[] }[] };
+    const cat = JSON.parse(readFileSync("data/practica/modulos.json", "utf8")) as { modulos: { codigo: string; unidades: U[] }[] };
+    const m = cat.modulos.find((x) => x.codigo === "0627")!;
+    expect(m.unidades.map((u) => u.pagina)).toEqual([7, 70, 100, 133, 188]);
+    for (const u of m.unidades) {
+      const orden = u.apartados.map((a) => a.id);
+      const primeros = u.tests.map((t) => orden.indexOf(t.apartados[0]));
+      expect(primeros).toEqual([...primeros].sort((x, y) => x - y));
+    }
+  });
 });
