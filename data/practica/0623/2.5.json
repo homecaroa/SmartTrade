@@ -1,0 +1,223 @@
+{
+  "modulo": "0623",
+  "tema": "2.5",
+  "titulo": "Organismos e instituciones con competencias en el ámbito del transporte",
+  "preguntas": [
+    {
+      "id": "0623-2.5-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la LOTT, ¿qué órgano promueve el ejercicio coordinado de las competencias del Estado y de las comunidades autónomas en materia de transportes?",
+      "opciones": [
+        "La Conferencia Sectorial de Transportes",
+        "El Consejo Nacional de Transportes Terrestres",
+        "La Junta Arbitral del Transporte",
+        "El Registro de Empresas y Actividades de Transporte"
+      ],
+      "respuesta": 0,
+      "explicacion": "Art. 9.1 de la LOTT: la Conferencia Sectorial de Transportes promueve el ejercicio coordinado de las potestades del Estado y de las comunidades autónomas en transportes y asegura un sistema común en toda la nación. El Consejo Nacional asesora y las Juntas arbitran.",
+      "criterio": "RA2.f",
+      "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres, art. 9.1 (BOE-A-1987-17803, texto consolidado), leída el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Quién forma la Conferencia Sectorial de Transportes según la LOTT?",
+      "opciones": [
+        "Las asociaciones de transportistas y los sindicatos",
+        "El ministro competente y los consejeros autonómicos del ramo",
+        "Los jueces de lo mercantil de cada provincia",
+        "Las cámaras de comercio y las asociaciones de usuarios del transporte"
+      ],
+      "respuesta": 1,
+      "explicacion": "Art. 9.1: la integran el miembro del Gobierno competente en transportes, en representación del Estado, y los miembros de los Consejos de Gobierno de las comunidades autónomas. Las asociaciones y sindicatos participan en el Consejo Nacional, no aquí.",
+      "criterio": "RA2.f",
+      "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres, art. 9.1 (BOE-A-1987-17803, texto consolidado), leída el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la LOTT, ¿qué es el Consejo Nacional de Transportes Terrestres?",
+      "opciones": [
+        "El tribunal especial que juzga las infracciones de los transportistas",
+        "La empresa pública que gestiona la red de autovías",
+        "El órgano superior de asesoramiento, consulta y debate del sector",
+        "El registro donde se inscriben las autorizaciones"
+      ],
+      "respuesta": 2,
+      "explicacion": "Art. 36.1 de la LOTT: es el órgano superior de asesoramiento, consulta y debate sectorial de la Administración en los asuntos que afectan al sistema de transportes. No sanciona ni gestiona infraestructuras.",
+      "criterio": "RA2.f",
+      "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres, art. 36.1 (BOE-A-1987-17803, texto consolidado), leída el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿A través de qué órgano proponen las empresas de transporte por carretera a sus expertos del Consejo Nacional de Transportes Terrestres?",
+      "opciones": [
+        "La Conferencia Sectorial de Transportes",
+        "La Dirección General de Tráfico del Ministerio del Interior",
+        "La Junta Arbitral del Transporte",
+        "El Comité Nacional del Transporte por Carretera"
+      ],
+      "respuesta": 3,
+      "explicacion": "Art. 36.2 de la LOTT: los expertos del Consejo los designa la Administración a propuesta, entre otros, de las empresas de transporte por carretera a través del Comité Nacional del Transporte por Carretera. La Conferencia Sectorial reúne a administraciones, no a empresas.",
+      "criterio": "RA2.f",
+      "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres, art. 36.2 (BOE-A-1987-17803, texto consolidado), leída el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la LOTT, ¿qué resuelven las Juntas Arbitrales del Transporte?",
+      "opciones": [
+        "Controversias mercantiles sobre el cumplimiento de contratos de transporte",
+        "Las solicitudes de autorización para el transporte público de mercancías",
+        "Recursos contra las multas por exceso de velocidad",
+        "Revisiones de los tacógrafos de los camiones"
+      ],
+      "respuesta": 0,
+      "explicacion": "Art. 38.1 de la LOTT: resuelven, con los efectos de la legislación de arbitraje, las controversias mercantiles sobre el cumplimiento de los contratos de transporte terrestre y de otros contratos de las empresas del sector. Las autorizaciones y las multas son de la Administración.",
+      "criterio": "RA2.f",
+      "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres, art. 38.1 (BOE-A-1987-17803, texto consolidado), leída el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la LOTT, ¿hasta qué cuantía se presume que las partes se someten al arbitraje de las Juntas si ninguna lo rechaza antes del transporte?",
+      "opciones": [
+        "3.000 euros",
+        "15.000 euros",
+        "60.000 euros",
+        "150.000 euros"
+      ],
+      "respuesta": 1,
+      "explicacion": "Art. 38.1: se presume el acuerdo de sometimiento cuando la cuantía no excede de 15.000 euros y ninguna parte manifestó expresamente lo contrario antes de iniciarse el transporte. Por encima hace falta pactarlo.",
+      "criterio": "RA2.f",
+      "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres, art. 38.1 (BOE-A-1987-17803, texto consolidado), leída el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Un cliente reclama 9.000 € a una transportista por un porte. Ninguna parte rechazó el arbitraje antes del transporte. ¿Qué ocurre?",
+      "opciones": [
+        "La reclamación tiene que ir a los tribunales ordinarios",
+        "Hace falta un convenio arbitral firmado antes",
+        "Se presume el sometimiento al arbitraje de la Junta",
+        "La resuelve la inspección del transporte"
+      ],
+      "respuesta": 2,
+      "explicacion": "9.000 € no superan los 15.000 € del art. 38.1 de la LOTT y nadie se opuso antes del transporte, así que se presume que ambas partes aceptan el arbitraje de la Junta. La inspección vigila el cumplimiento de la ley, no resuelve contratos.",
+      "criterio": "RA2.f",
+      "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres, art. 38.1 (BOE-A-1987-17803, texto consolidado), leída el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la LOTT, ¿quiénes forman parte de las Juntas Arbitrales del Transporte?",
+      "opciones": [
+        "Jueces del orden mercantil designados por el CGPJ",
+        "Abogados elegidos por sorteo entre los colegiados de cada provincia",
+        "Representantes de las aseguradoras de mercancías",
+        "La Administración, que preside, transportistas y cargadores o usuarios"
+      ],
+      "respuesta": 3,
+      "explicacion": "Art. 37.1 de la LOTT: deben formar parte miembros de la Administración, a los que corresponde la presidencia, representantes de las empresas de transporte y representantes de los cargadores y usuarios. No son órganos judiciales.",
+      "criterio": "RA2.f",
+      "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres, art. 37.1 (BOE-A-1987-17803, texto consolidado), leída el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la LOTT, ¿qué consideración tiene el personal de los Servicios de Inspección del Transporte Terrestre en sus funciones?",
+      "opciones": [
+        "La de autoridad",
+        "La de agente comercial",
+        "La de perito judicial",
+        "La de testigo cualificado"
+      ],
+      "respuesta": 0,
+      "explicacion": "Art. 33.1 de la LOTT: en el ejercicio de sus funciones tiene la consideración de autoridad. Por eso las empresas deben facilitarle el examen de vehículos, instalaciones y documentos.",
+      "criterio": "RA2.f",
+      "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres, art. 33.1 (BOE-A-1987-17803, texto consolidado), leída el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la LOTT, ¿qué valor tienen los hechos que constata la inspección del transporte en un documento público?",
+      "opciones": [
+        "El valor de una sentencia firme que no admite ningún recurso",
+        "Valor probatorio, sin perjuicio de las pruebas del interesado",
+        "Valor meramente informativo para la empresa",
+        "Valor nulo hasta que los confirme un juez"
+      ],
+      "respuesta": 1,
+      "explicacion": "Art. 33.2: los hechos constatados por la inspección, formalizados en documento público, tienen valor probatorio, sin perjuicio de las pruebas que aporten los interesados en su defensa. No son una sentencia.",
+      "criterio": "RA2.f",
+      "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres, art. 33.2 (BOE-A-1987-17803, texto consolidado), leída el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la LOTT, ¿qué se inscribe en el Registro de Empresas y Actividades de Transporte?",
+      "opciones": [
+        "Los vehículos particulares y sus conductores habituales",
+        "Los contratos de trabajo de los conductores profesionales de la flota",
+        "Las empresas y personas con títulos que habilitan para el transporte",
+        "Las facturas que emiten las empresas transportistas"
+      ],
+      "respuesta": 2,
+      "explicacion": "Art. 53.1 a) de la LOTT: se inscriben las empresas y personas que obtienen alguno de los títulos que habilitan para las actividades y profesiones de la ley, además de sus incidencias. Los contratos laborales o las facturas van a otros registros.",
+      "criterio": "RA2.e",
+      "fuente": "Ley 16/1987 de Ordenación de los Transportes Terrestres, art. 53.1 (BOE-A-1987-17803, texto consolidado), leída el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué administración tramita habitualmente las autorizaciones de transporte de mercancías por carretera?",
+      "opciones": [
+        "Los ayuntamientos del domicilio de la empresa",
+        "La Dirección General de Tráfico en cada una de las provincias",
+        "Las cámaras de comercio de cada provincia",
+        "Las comunidades autónomas, por delegación del Estado"
+      ],
+      "respuesta": 3,
+      "explicacion": "La competencia es estatal, pero su gestión está delegada en las comunidades autónomas, que son las que tramitan y visan las autorizaciones. La DGT se ocupa del tráfico y de los permisos de conducir, no de las autorizaciones de transporte.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la organización administrativa del transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

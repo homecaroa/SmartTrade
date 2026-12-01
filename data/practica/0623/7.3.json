@@ -362,6 +362,132 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0623-7.3-021",
+      "tipo": "opcion_unica",
+      "enunciado": "En una hoja de cálculo, el activo corriente está en B5 y el pasivo corriente en B9. ¿Qué fórmula da la liquidez general?",
+      "opciones": [
+        "=B9/B5",
+        "=B5-B9",
+        "=B5/B9",
+        "=B5*B9"
+      ],
+      "respuesta": 2,
+      "explicacion": "Liquidez general = activo corriente / pasivo corriente, así que =B5/B9. =B5-B9 daría el fondo de maniobra y =B9/B5, el ratio invertido.",
+      "criterio": "RA7.h",
+      "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-7.3-022",
+      "tipo": "opcion_unica",
+      "enunciado": "Con el activo corriente en B5 y el pasivo corriente en B9, ¿qué fórmula da el fondo de maniobra?",
+      "opciones": [
+        "=B5/B9",
+        "=B9-B5",
+        "=B5+B9",
+        "=B5-B9"
+      ],
+      "respuesta": 3,
+      "explicacion": "Fondo de maniobra = activo corriente − pasivo corriente: =B5-B9. =B5/B9 es la liquidez general y =B9-B5 da el mismo importe con el signo cambiado.",
+      "criterio": "RA7.h",
+      "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-7.3-023",
+      "tipo": "opcion_unica",
+      "enunciado": "Los flujos de un proyecto están en B2:B6, con el desembolso en negativo en B2. ¿Qué fórmula da su TIR?",
+      "opciones": [
+        "=TIR(B2:B6)",
+        "=VNA(B2:B6)",
+        "=PAGO(B2:B6)",
+        "=SUMA(B2:B6)"
+      ],
+      "respuesta": 0,
+      "explicacion": "TIR calcula la tasa que anula el VAN de los flujos, incluido el desembolso inicial negativo. VNA necesita una tasa y actualiza desde el periodo 1; SUMA solo suma los flujos sin actualizarlos.",
+      "criterio": "RA7.h",
+      "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-7.3-024",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene calcular los ratios en una hoja de cálculo enlazada al balance?",
+      "opciones": [
+        "Ya no hace falta interpretar lo que indican los resultados",
+        "Se recalculan al cambiar los datos y se comparan varios años",
+        "Los ratios pasan a figurar en la memoria",
+        "Se evitan los errores de la contabilidad"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si los ratios se calculan con fórmulas enlazadas a las cifras, cualquier cambio se refleja al momento y es fácil comparar ejercicios o simular escenarios. Interpretarlos sigue siendo trabajo de la persona.",
+      "criterio": "RA7.h",
+      "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-7.3-025",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué gráfico de la hoja de cálculo muestra mejor la evolución de la rentabilidad financiera en cinco años?",
+      "opciones": [
+        "Un gráfico circular",
+        "Un gráfico de anillos",
+        "Un gráfico de líneas",
+        "Un gráfico de áreas apiladas"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las líneas muestran la tendencia de un valor a lo largo del tiempo. El circular y el de anillos reparten un total en partes, que no es el caso.",
+      "criterio": "RA7.h",
+      "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-7.3-026",
+      "tipo": "opcion_unica",
+      "enunciado": "Los costes fijos están en C2, el precio de venta en C3 y el coste variable unitario en C4. ¿Qué fórmula da el punto muerto en unidades?",
+      "opciones": [
+        "=C2/C3-C4",
+        "=(C2-C4)/C3",
+        "=C2*(C3-C4)",
+        "=C2/(C3-C4)"
+      ],
+      "respuesta": 3,
+      "explicacion": "Punto muerto = fijos / (precio − variable unitario), así que hacen falta los paréntesis: =C2/(C3-C4). Sin ellos, =C2/C3-C4 divide primero y resta después, y da un resultado erróneo.",
+      "criterio": "RA7.h",
+      "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-7.3-027",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve el formato condicional en una tabla de ratios?",
+      "opciones": [
+        "Para resaltar los ratios que se salen de los valores de referencia",
+        "Para calcular los ratios automáticamente sin escribir ninguna fórmula",
+        "Para proteger la hoja frente a cambios",
+        "Para imprimir los ratios positivos"
+      ],
+      "respuesta": 0,
+      "explicacion": "Una regla que colorea, por ejemplo, la liquidez por debajo de 1 hace que los problemas salten a la vista. No calcula ni protege nada: solo cambia el aspecto según el valor.",
+      "criterio": "RA7.h",
+      "fuente": "Conocimiento general de análisis económico-financiero; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

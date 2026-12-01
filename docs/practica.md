@@ -145,6 +145,21 @@ mayor parte. Es una decisión documentada, no estimada. Las 7 unidades de 0622 y
     antes de entrar.
 - **Resultado.** El banco pasa de 1.887 a 2.022 preguntas: oficial 604, secundaria 249, general 1.169.
 
+## Apartados flojos de Gestión económica, ampliados (01/12/2026)
+
+Al seguir el libro quedaron apartados casi sin preguntas propias. Se añaden 50 preguntas, de modo que el banco pasa a 2.072:
+
+| Apartado | Preguntas | Dónde |
+|---|---|---|
+| 2.5 Organismos con competencias en transporte | 12 | Test propio (`2.5`). 11 son «oficial», con la LOTT leída en el BOE: Conferencia Sectorial (art. 9), inspección (art. 33), Consejo Nacional de Transportes Terrestres (art. 36), Juntas Arbitrales (arts. 37-38, presunción de arbitraje hasta 15.000 €) y Registro de Empresas y Actividades de Transporte (art. 53). |
+| 3.2 Necesidades de inversión | 8 | Test 3.1, que pasa a admitir criterios del RA4 (`ra_extra`). |
+| 4.8 Aplicación de gestión de compras | 6 | Test 4.3. |
+| 5.1 Presupuestos, 5.8 Base de datos de clientes y 5.9 Aplicación de facturación | 11 | Test 5.1, que queda en 30, el máximo. |
+| 6.14 Aplicación de contabilidad | 6 | Test 6.5. |
+| 7.8 Hoja de cálculo para ratios | 7 | Test 7.3. |
+
+Los distractores se alargaron donde delataban la respuesta: la correcta es la más larga en el 22 % de las nuevas.
+
 ## Gestión administrativa del comercio internacional: índice cotejado (01/12/2026)
 
 Con las fotos del índice del dueño se confirmó que el banco ya seguía su libro (Academia del Transportista). Los 51

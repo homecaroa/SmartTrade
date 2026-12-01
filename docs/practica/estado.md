@@ -49,18 +49,18 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 7.4 Contratación del seguro, documentación y gestión de siniestros | 7.7, 7.8, 7.9 | 22 | 16 | 0 | 6 | 0 |
 | **0627 Gestión administrativa del comercio internacional** | | | | | | |
 | 1.1 Introducción a la operación de comercio internacional y balanza de pagos | 1.1, 1.2 | 19 | 0 | 0 | 19 | 0 |
+| 1.7 Incoterms 2020 y su aplicación en la compraventa internacional | 1.1 | 20 | 0 | 20 | 0 | 0 |
 | 1.2 La Organización Mundial del Comercio (OMC) | 1.3 | 19 | 6 | 0 | 13 | 0 |
 | 1.3 OCDE, UNCTAD, FMI, Banco Mundial y otros organismos internacionales | 1.4, 1.5, 1.6, 1.7, 1.8 | 19 | 5 | 0 | 14 | 0 |
 | 1.4 El proceso de integración económica | 1.9 | 21 | 0 | 0 | 21 | 0 |
 | 1.5 Instituciones de la Unión Europea | 1.10 | 19 | 17 | 0 | 2 | 0 |
 | 1.6 Marco jurídico comunitario, derecho aduanero y presupuesto de la UE | 1.11, 1.12, 1.13 | 20 | 12 | 0 | 8 | 0 |
-| 1.7 Incoterms 2020 y su aplicación en la compraventa internacional | 1.1 | 20 | 0 | 20 | 0 | 0 |
 | 2.1 Fuentes de información: ICEX, Cámara de Comercio Internacional, Internet | 2.1, 2.2, 2.3, 2.4, 2.5 | 16 | 3 | 1 | 12 | 0 |
 | 2.2 Bases de datos de clientes y proveedores, CRM, comunicación y archivo | 2.6, 2.7, 2.8, 2.9, 2.10 | 17 | 0 | 3 | 14 | 0 |
 | 3.1 Política comercial común y barreras arancelarias: el arancel de aduanas | 3.1, 3.2, 3.6 | 19 | 8 | 1 | 10 | 0 |
-| 3.2 Defensa comercial: salvaguardia, vigilancia, antidumping y antisubvención | 3.7, 3.8 | 19 | 14 | 3 | 2 | 0 |
-| 3.3 Barreras no arancelarias, técnicas, administrativas y fiscales | 3.5, 3.9, 3.10, 3.11, 3.12 | 19 | 3 | 0 | 16 | 0 |
 | 3.4 Política agrícola común y medidas de apoyo a las exportaciones | 3.3, 3.4, 3.13 | 18 | 4 | 4 | 10 | 0 |
+| 3.3 Barreras no arancelarias, técnicas, administrativas y fiscales | 3.5, 3.9, 3.10, 3.11, 3.12 | 19 | 3 | 0 | 16 | 0 |
+| 3.2 Defensa comercial: salvaguardia, vigilancia, antidumping y antisubvención | 3.7, 3.8 | 19 | 14 | 3 | 2 | 0 |
 | 4.1 El origen de las mercancías | 4.1 | 17 | 6 | 2 | 9 | 0 |
 | 4.2 Estructura del arancel de aduanas y clasificación arancelaria | 4.2 | 17 | 2 | 6 | 9 | 0 |
 | 4.3 Valoración en aduana de las mercancías | 4.3 | 16 | 7 | 5 | 4 | 0 |
@@ -78,26 +78,27 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 1.3 El entorno de la empresa y la responsabilidad social | 1.6, 1.7 | 21 | 0 | 4 | 17 | 0 |
 | 2.1 Empresa individual, sociedades civiles y comunidades de bienes | 2.1, 2.2 | 19 | 13 | 2 | 4 | 0 |
 | 2.2 Sociedades mercantiles: SL, SA, colectiva, comanditaria y laboral | 2.3 | 23 | 23 | 0 | 0 | 0 |
-| 2.3 Cooperativas, constitución, puesta en marcha y obligaciones | 2.4, 2.5, 2.6, 2.7, 2.8 | 21 | 7 | 10 | 4 | 0 |
+| 2.3 Cooperativas, constitución, puesta en marcha y obligaciones | 2.4, 2.6, 2.7, 2.8 | 21 | 7 | 10 | 4 | 0 |
+| 2.5 Organismos e instituciones con competencias en el ámbito del transporte | 2.5 | 12 | 11 | 0 | 1 | 0 |
 | 2.4 Insolvencia: concurso de acreedores y causas de disolución | 2.9 | 19 | 18 | 1 | 0 | 0 |
-| 3.1 Inversión y financiación: fuentes propias y ajenas | 3.1, 3.2, 3.3, 3.4 | 19 | 0 | 3 | 16 | 0 |
+| 3.1 Inversión y financiación: fuentes propias y ajenas | 3.1, 3.2, 3.3, 3.4 | 27 | 0 | 3 | 24 | 0 |
 | 3.3 Préstamos y sistemas de amortización | 3.5 | 21 | 0 | 0 | 21 | 0 |
 | 3.5 Financiación a corto plazo: crédito comercial, descuento, póliza y factoring | 3.6 | 22 | 1 | 0 | 21 | 0 |
 | 3.4 Leasing, renting, compra y garantías bancarias | 3.7 | 20 | 0 | 2 | 18 | 0 |
 | 3.2 Interés simple y compuesto, nominal, efectivo y TAE | 3.8 | 18 | 0 | 1 | 17 | 0 |
 | 4.1 Necesidades de activos, compra o alquiler y mercados de segunda mano | 4.1, 4.2 | 20 | 1 | 0 | 19 | 0 |
 | 4.2 Plan de inversión, financiación y recuperación | 4.3 | 20 | 0 | 0 | 20 | 0 |
-| 4.3 Suministros, proveedores, ofertas y presupuestos | 4.4, 4.5, 4.6, 4.7, 4.8 | 20 | 0 | 0 | 20 | 0 |
-| 5.1 Facturación: requisitos, plazos, moneda y tipos de factura | 5.1, 5.2, 5.3, 5.8, 5.9 | 19 | 14 | 0 | 5 | 0 |
+| 4.3 Suministros, proveedores, ofertas y presupuestos | 4.4, 4.5, 4.6, 4.7, 4.8 | 26 | 0 | 0 | 26 | 0 |
+| 5.1 Facturación: requisitos, plazos, moneda y tipos de factura | 5.1, 5.2, 5.3, 5.8, 5.9 | 30 | 14 | 0 | 16 | 0 |
 | 5.2 IVA en el transporte y en las operaciones internacionales | 5.4, 5.5 | 18 | 10 | 2 | 6 | 0 |
 | 5.3 Medios de cobro y pago, morosidad, impagados y divisas | 5.6, 5.7 | 23 | 7 | 0 | 16 | 0 |
 | 6.3 Cuentas anuales, PGC para pymes y obligaciones contables | 6.1, 6.5, 6.7, 6.8 | 13 | 5 | 5 | 3 | 0 |
 | 6.1 El balance: activo, pasivo y patrimonio neto; inversión, gasto, pago, ingreso y cobro | 6.2 | 14 | 6 | 3 | 5 | 0 |
 | 6.2 El ciclo contable, las cuentas del PGC y la amortización del inmovilizado | 6.3, 6.4, 6.6 | 17 | 1 | 7 | 9 | 0 |
-| 6.5 Impuestos sobre beneficios: IRPF e Impuesto sobre Sociedades | 6.9, 6.10, 6.14 | 13 | 6 | 0 | 7 | 0 |
+| 6.5 Impuestos sobre beneficios: IRPF e Impuesto sobre Sociedades | 6.9, 6.10, 6.14 | 19 | 6 | 0 | 13 | 0 |
 | 6.4 IVA, impuesto de circulación, tasas y otros impuestos del transporte | 6.11, 6.12, 6.13 | 13 | 9 | 0 | 4 | 0 |
 | 7.1 Equilibrio financiero, fondo de maniobra y ratios | 7.1, 7.5, 7.6, 7.7 | 23 | 0 | 0 | 23 | 0 |
-| 7.3 Inmovilizado, cash-flow y punto muerto | 7.2, 7.4, 7.8 | 20 | 3 | 0 | 17 | 0 |
+| 7.3 Inmovilizado, cash-flow y punto muerto | 7.2, 7.4, 7.8 | 27 | 3 | 0 | 24 | 0 |
 | 7.2 Rentabilidad de inversiones: VAN, TIR y plazo de recuperación | 7.3 | 17 | 0 | 0 | 17 | 0 |
 | **0625 Logística de almacenamiento** | | | | | | |
 | 1.1 Introducción, edición de datos y formato de celdas | 1.1, 1.2 | 19 | 0 | 0 | 19 | 0 |
@@ -128,7 +129,7 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 7.1 Sistemas de calidad, seguridad y trazabilidad en el almacén | 7.1, 7.2 | 30 | 0 | 5 | 25 | 0 |
 | 7.2 Formación del equipo y nuevas tecnologías en el almacén | 7.3, 7.4 | 30 | 2 | 0 | 28 | 0 |
 
-**Total:** 2022 preguntas y 10 ejercicios. Oficial 651 (32 %), secundaria 245, general 1126.
+**Total:** 2072 preguntas y 10 ejercicios. Oficial 662 (32 %), secundaria 245, general 1165.
 
 ## Preguntas con fuente secundaria (revisar contra la fuente primaria)
 
@@ -358,12 +359,6 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
   _Fuente:_ Código de Comercio, art. 30 (conocimiento general; no contrastado en el texto legal).
 - **0627-3.1-016** — ¿Quién negocia los acuerdos comerciales de la UE con terceros países?  
   _Fuente:_ TFUE, versión consolidada (DOUE C 202, 7.6.2016, vía BOE), art. 207 y 218 (conocimiento general).
-- **0627-3.2-009** — ¿Qué son los derechos compensatorios o antisubvención?  
-  _Fuente:_ Conocimiento general; Reglamento (UE) 2016/1037 (no leído).
-- **0627-3.2-017** — ¿Qué es el «perjuicio» en una investigación antidumping?  
-  _Fuente:_ Reglamento (UE) 2016/1036 (antidumping), DOUE L 176, 30.6.2016, vía BOE (art. 3, conocimiento general del concepto).
-- **0627-3.2-019** — En la UE, ¿qué se publica en el Diario Oficial de la UE al imponerse medidas definitivas?  
-  _Fuente:_ Reglamento (UE) 2016/1036 (antidumping), DOUE L 176, 30.6.2016, vía BOE (conocimiento general sobre el instrumento).
 - **0627-3.4-009** — ¿Qué eran las «restituciones a la exportación» en la PAC?  
   _Fuente:_ Conocimiento general; no contrastado con la decisión de la OMC.
 - **0627-3.4-014** — ¿Qué es el FIEM?  
@@ -372,6 +367,12 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
   _Fuente:_ Acuerdo SMC de la OMC (art. 3). Conocimiento general; no consultado el texto oficial.
 - **0627-3.4-018** — ¿Qué es una ayuda de Estado en la UE?  
   _Fuente:_ Conocimiento general; arts. 107-109 TFUE (no leídos).
+- **0627-3.2-009** — ¿Qué son los derechos compensatorios o antisubvención?  
+  _Fuente:_ Conocimiento general; Reglamento (UE) 2016/1037 (no leído).
+- **0627-3.2-017** — ¿Qué es el «perjuicio» en una investigación antidumping?  
+  _Fuente:_ Reglamento (UE) 2016/1036 (antidumping), DOUE L 176, 30.6.2016, vía BOE (art. 3, conocimiento general del concepto).
+- **0627-3.2-019** — En la UE, ¿qué se publica en el Diario Oficial de la UE al imponerse medidas definitivas?  
+  _Fuente:_ Reglamento (UE) 2016/1036 (antidumping), DOUE L 176, 30.6.2016, vía BOE (conocimiento general sobre el instrumento).
 - **0627-4.1-006** — ¿Qué es el origen preferencial?  
   _Fuente:_ Código Aduanero de la Unión, sección 2 «Origen preferencial» (leído); detalles de los certificados, conocimiento general.
 - **0627-4.1-008** — ¿Qué es el sistema REX?  
