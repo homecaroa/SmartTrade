@@ -887,7 +887,7 @@
    "codigo": "0627",
    "nombre": "Gestión administrativa del comercio internacional",
    "horas": 210,
-   "fuente": "Decreto 95/2012 (BOCM 06/09/2012), RD 1574/2011 (BOE-A-2011-19439) e índice del libro de texto del alumno",
+   "fuente": "Decreto 95/2012 (BOCM 06/09/2012), RD 1574/2011 (BOE-A-2011-19439) e índice del libro de texto del alumno (Academia del Transportista; índice cotejado con las fotos del dueño el 01/12/2026).",
    "disponible": true,
    "resultados_aprendizaje": {
     "1": "Determina organismos e instituciones relacionados con el comercio internacional, analizando sus principales funciones.",
@@ -939,11 +939,11 @@
      "ra": [
       1
      ],
-     "pagina": 8,
+     "pagina": 7,
      "apartados": [
       {
        "id": "1.1",
-       "titulo": "Introducción a una operación de comercio internacional. Incoterms. Glosario español-inglés",
+       "titulo": "Introducción a una operación de comercio internacional. Introducción a los términos internacionales de comercio (INCOTERMS). Glosario de términos del comercio internacional en español e inglés",
        "pagina": 10
       },
       {
@@ -958,12 +958,12 @@
       },
       {
        "id": "1.4",
-       "titulo": "La OCDE",
+       "titulo": "La Organización para la Cooperación y el Desarrollo Económico (OCDE)",
        "pagina": 32
       },
       {
        "id": "1.5",
-       "titulo": "La UNCTAD",
+       "titulo": "La Conferencia de las Naciones Unidas para el Comercio y el Desarrollo (UNCTAD)",
        "pagina": 34
       },
       {
@@ -983,17 +983,17 @@
       },
       {
        "id": "1.9",
-       "titulo": "El proceso de integración económica. Integración europea",
+       "titulo": "El proceso de integración económica. Niveles y fases de integración. Integración europea. Integraciones económicas internacionales",
        "pagina": 44
       },
       {
        "id": "1.10",
-       "titulo": "Instituciones de la Unión Europea",
+       "titulo": "Instituciones de la Unión Europea: la Comisión Europea, el Consejo de la UE (Consejo de Ministros), el Parlamento Europeo, el Consejo Europeo, el Banco Central Europeo (BCE) y otros organismos e instituciones",
        "pagina": 47
       },
       {
        "id": "1.11",
-       "titulo": "El marco jurídico comunitario",
+       "titulo": "El marco jurídico comunitario. Fuentes de derecho comunitario. El acervo jurídico comunitario. Derecho vinculante (reglamento, directiva y decisión) y no vinculante (dictamen y recomendación)",
        "pagina": 59
       },
       {
@@ -1003,7 +1003,7 @@
       },
       {
        "id": "1.13",
-       "titulo": "El presupuesto comunitario. Recursos propios de la UE",
+       "titulo": "El presupuesto comunitario. Recursos propios de la UE. Estructura del gasto",
        "pagina": 63
       }
      ],
@@ -1016,6 +1016,20 @@
         "1.2"
        ],
        "archivo": "0627/1.1",
+       "ra_extra": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "id": "1.7",
+       "titulo": "Incoterms 2020 y su aplicación en la compraventa internacional",
+       "apartados": [
+        "1.1"
+       ],
+       "archivo": "0627/1.7",
        "ra_extra": [
         2,
         3,
@@ -1098,20 +1112,6 @@
         4,
         5
        ]
-      },
-      {
-       "id": "1.7",
-       "titulo": "Incoterms 2020 y su aplicación en la compraventa internacional",
-       "apartados": [
-        "1.1"
-       ],
-       "archivo": "0627/1.7",
-       "ra_extra": [
-        2,
-        3,
-        4,
-        5
-       ]
       }
      ],
      "en_alcance": true
@@ -1126,12 +1126,12 @@
      "apartados": [
       {
        "id": "2.1",
-       "titulo": "Fuentes de información sobre comercio internacional",
+       "titulo": "Fuentes de información sobre comercio internacional. Identificación de organismos e instituciones que facilitan información",
        "pagina": 72
       },
       {
        "id": "2.2",
-       "titulo": "El Instituto de Comercio Exterior (ICEX)",
+       "titulo": "El Instituto de Comercio Exterior (ICEX). Servicios que presta. Bases de datos",
        "pagina": 73
       },
       {
@@ -1146,12 +1146,12 @@
       },
       {
        "id": "2.5",
-       "titulo": "Utilización de la información disponible e introducción en la base de datos de la empresa",
+       "titulo": "Utilización de la información disponible, impresa o en soporte informático, y su introducción en la base de datos de la empresa",
        "pagina": 80
       },
       {
        "id": "2.6",
-       "titulo": "Diseño y mantenimiento de bases de datos de clientes y proveedores",
+       "titulo": "Diseño, utilización y mantenimiento de bases de datos de clientes y proveedores",
        "pagina": 83
       },
       {
@@ -1161,17 +1161,17 @@
       },
       {
        "id": "2.8",
-       "titulo": "Herramienta de gestión de relaciones con clientes (CRM)",
+       "titulo": "Manejo de la herramienta de gestión de relaciones con clientes",
        "pagina": 89
       },
       {
        "id": "2.9",
-       "titulo": "Sistemas de archivo de documentación",
+       "titulo": "Sistemas de archivo de documentación generada en las operaciones de comercio internacional. Archivo manual e informático",
        "pagina": 92
       },
       {
        "id": "2.10",
-       "titulo": "Bases de datos con información de las operaciones",
+       "titulo": "Diseño, utilización y actualización de bases de datos con información de las operaciones de comercio internacional",
        "pagina": 95
       }
      ],
@@ -1219,11 +1219,11 @@
      "ra": [
       3
      ],
-     "pagina": 101,
+     "pagina": 100,
      "apartados": [
       {
        "id": "3.1",
-       "titulo": "La política comercial común. La defensa comercial",
+       "titulo": "La política comercial común. Política comercial autónoma y convencional. Política de cooperación y desarrollo con terceros países. Instrumentos de la política comercial común. La defensa comercial",
        "pagina": 103
       },
       {
@@ -1233,7 +1233,7 @@
       },
       {
        "id": "3.3",
-       "titulo": "La política agrícola común (PAC)",
+       "titulo": "La política agrícola común (PAC). Objetivos. Las organizaciones comunes de mercados (OCM). Medidas aplicables. Derechos y exacciones agrícolas",
        "pagina": 110
       },
       {
@@ -1243,12 +1243,12 @@
       },
       {
        "id": "3.5",
-       "titulo": "Concepto y clasificación de las barreras al comercio internacional",
+       "titulo": "Concepto de barreras, obstáculos y restricciones al comercio internacional. Clasificación de las barreras al comercio internacional",
        "pagina": 119
       },
       {
        "id": "3.6",
-       "titulo": "Barreras arancelarias a la importación: el arancel de aduanas",
+       "titulo": "Barreras arancelarias a la importación de mercancías: el arancel de aduanas y medidas de efecto equivalente",
        "pagina": 120
       },
       {
@@ -1258,17 +1258,17 @@
       },
       {
        "id": "3.8",
-       "titulo": "Medidas de defensa de la competencia: antidumping y antisubvención",
+       "titulo": "Medidas de defensa de la competencia: derechos antidumping y derechos compensatorios o antisubvención",
        "pagina": 122
       },
       {
        "id": "3.9",
-       "titulo": "Barreras no arancelarias: contingentes, licencias, autolimitación",
+       "titulo": "Barreras no arancelarias. Restricciones cuantitativas a la importación: cupos o contingentes, licencias de importación y autolimitación de las exportaciones",
        "pagina": 123
       },
       {
        "id": "3.10",
-       "titulo": "Barreras técnicas y administrativas (SOIVRE, CITES, certificados)",
+       "titulo": "Barreras técnicas y administrativas a la importación: certificados de normalización, homologación y control de calidad, certificados sanitarios, fitosanitarios y veterinarios, certificados SOIVRE y certificados CITES, entre otros",
        "pagina": 125
       },
       {
@@ -1283,7 +1283,7 @@
       },
       {
        "id": "3.13",
-       "titulo": "Instrumentos de protección y fomento de las exportaciones",
+       "titulo": "Instrumentos de protección de las exportaciones. Medidas de apoyo y fomento de las exportaciones",
        "pagina": 130
       }
      ],
@@ -1304,13 +1304,14 @@
        ]
       },
       {
-       "id": "3.2",
-       "titulo": "Defensa comercial: salvaguardia, vigilancia, antidumping y antisubvención",
+       "id": "3.4",
+       "titulo": "Política agrícola común y medidas de apoyo a las exportaciones",
        "apartados": [
-        "3.7",
-        "3.8"
+        "3.3",
+        "3.4",
+        "3.13"
        ],
-       "archivo": "0627/3.2",
+       "archivo": "0627/3.4",
        "ra_extra": [
         1,
         2,
@@ -1335,14 +1336,13 @@
        ]
       },
       {
-       "id": "3.4",
-       "titulo": "Política agrícola común y medidas de apoyo a las exportaciones",
+       "id": "3.2",
+       "titulo": "Defensa comercial: salvaguardia, vigilancia, antidumping y antisubvención",
        "apartados": [
-        "3.3",
-        "3.4",
-        "3.13"
+        "3.7",
+        "3.8"
        ],
-       "archivo": "0627/3.4",
+       "archivo": "0627/3.2",
        "ra_extra": [
         1,
         2,
@@ -1436,7 +1436,7 @@
      "ra": [
       5
      ],
-     "pagina": 189,
+     "pagina": 188,
      "apartados": [
       {
        "id": "5.1",
@@ -1445,27 +1445,27 @@
       },
       {
        "id": "5.2",
-       "titulo": "Procedimiento de gestión aduanera. Presentación de la mercancía. Declaración sumaria",
+       "titulo": "Procedimiento de gestión aduanera o despacho de importaciones y exportaciones. Presentación de la mercancía. La declaración sumaria",
        "pagina": 195
       },
       {
        "id": "5.3",
-       "titulo": "Presentación del DUA y demás documentos. Documentación en español e inglés",
+       "titulo": "Presentación de la declaración de importación/exportación (DUA) y demás documentos que lo acompañan. Estudio de la documentación que acompaña a la mercancía en español e inglés",
        "pagina": 199
       },
       {
        "id": "5.4",
-       "titulo": "Despacho a libre práctica y despacho a consumo",
+       "titulo": "Despacho a libre práctica y despacho a consumo de las mercancías",
        "pagina": 210
       },
       {
        "id": "5.5",
-       "titulo": "Aceptación de la declaración y nacimiento de la deuda aduanera. Garantía",
+       "titulo": "Aceptación de la declaración y nacimiento de la deuda aduanera. Garantía de la deuda aduanera",
        "pagina": 210
       },
       {
        "id": "5.6",
-       "titulo": "Levante de la mercancía. Pago, liquidación e ingreso de la deuda aduanera",
+       "titulo": "Levante de la mercancía. Contracción de la deuda aduanera. Pago, liquidación e ingreso de la deuda aduanera",
        "pagina": 212
       },
       {
@@ -1475,17 +1475,17 @@
       },
       {
        "id": "5.8",
-       "titulo": "Aplicación informática de gestión administrativa y aduanera",
+       "titulo": "Aplicación informática de gestión administrativa y aduanera de las operaciones de importación y exportación",
        "pagina": 214
       },
       {
        "id": "5.9",
-       "titulo": "Regímenes económicos aduaneros",
+       "titulo": "Regímenes económicos aduaneros: normativa vigente aplicable. Procedimiento y documentación necesaria para su gestión",
        "pagina": 216
       },
       {
        "id": "5.10",
-       "titulo": "Otros destinos aduaneros",
+       "titulo": "Otros destinos aduaneros: normativa vigente, documentación y procedimiento de gestión",
        "pagina": 224
       }
      ],
