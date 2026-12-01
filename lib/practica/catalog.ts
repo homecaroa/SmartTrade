@@ -26,6 +26,22 @@ export function buscarTest(codigo: string, testId: string): { modulo: ModuloCat;
   return undefined;
 }
 
+/**
+ * Numeración que se enseña de un test: la de los apartados del libro que cubre (01/12/2026). El id del test NO se cambia
+ * aunque el libro numere distinto, porque es la clave del historial, las notas y las respuestas guardadas en el navegador
+ * (y forma parte del id de cada pregunta). Así, en Gestión económica el test «1.3» cubre los apartados 1.6 y 1.7 del libro
+ * y se enseña como «1.6–1.7». Si el test cubre un solo apartado y su id empieza por él («1.2a» → 1.2), se enseña el id.
+ */
+export function etiquetaTest(t: Pick<TestCat, "id" | "apartados">): string {
+  const a = t.apartados;
+  if (!a.length) return t.id;
+  if (a.length === 1) return t.id.startsWith(a[0]) ? t.id : a[0];
+  const partes = a.map((x) => x.split("."));
+  const mismaUd = partes.every((x) => x.length === 2 && x[0] === partes[0][0]);
+  const seguidos = mismaUd && partes.every((x, i) => i === 0 || Number(x[1]) === Number(partes[i - 1][1]) + 1);
+  return seguidos ? `${a[0]}–${a[a.length - 1]}` : a.join(", ");
+}
+
 export function preguntasDe(test: TestCat): Pregunta[] {
   const hit = bancoCache.get(test.archivo);
   if (hit) return hit.preguntas;

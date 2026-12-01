@@ -73,32 +73,32 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 5.5 Regímenes aduaneros económicos o especiales | 5.9 | 16 | 11 | 4 | 1 | 0 |
 | 5.6 Otros destinos aduaneros: reexportación, destrucción y abandono | 5.10 | 13 | 6 | 7 | 0 | 0 |
 | **0623 Gestión económica y financiera de la empresa** | | | | | | |
-| 1.1 Emprendedores, empresario y la empresa como sistema | 1.1 | 19 | 1 | 0 | 18 | 0 |
-| 1.2 Plan de empresa y estudio de viabilidad | 1.2 | 21 | 0 | 0 | 21 | 0 |
-| 1.3 El entorno de la empresa y la responsabilidad social | 1.3 | 21 | 0 | 4 | 17 | 0 |
-| 2.1 Empresa individual, sociedades civiles y comunidades de bienes | 2.1 | 19 | 13 | 2 | 4 | 0 |
-| 2.2 Sociedades mercantiles: SL, SA, colectiva, comanditaria y laboral | 2.2 | 23 | 23 | 0 | 0 | 0 |
-| 2.3 Cooperativas, constitución, puesta en marcha y obligaciones | 2.3 | 21 | 7 | 10 | 4 | 0 |
-| 2.4 Insolvencia: concurso de acreedores y causas de disolución | 2.4 | 19 | 18 | 1 | 0 | 0 |
-| 3.1 Inversión y financiación: fuentes propias y ajenas | 3.1 | 19 | 0 | 3 | 16 | 0 |
-| 3.2 Interés simple y compuesto, nominal, efectivo y TAE | 3.2 | 18 | 0 | 1 | 17 | 0 |
-| 3.3 Préstamos y sistemas de amortización | 3.3 | 21 | 0 | 0 | 21 | 0 |
-| 3.4 Leasing, renting, compra y garantías bancarias | 3.4 | 20 | 0 | 2 | 18 | 0 |
-| 3.5 Financiación a corto plazo: crédito comercial, descuento, póliza y factoring | 3.5 | 22 | 1 | 0 | 21 | 0 |
-| 4.1 Necesidades de activos, compra o alquiler y mercados de segunda mano | 4.1 | 20 | 1 | 0 | 19 | 0 |
-| 4.2 Plan de inversión, financiación y recuperación | 4.2 | 20 | 0 | 0 | 20 | 0 |
-| 4.3 Suministros, proveedores, ofertas y presupuestos | 4.3 | 20 | 0 | 0 | 20 | 0 |
-| 5.1 Facturación: requisitos, plazos, moneda y tipos de factura | 5.1 | 19 | 14 | 0 | 5 | 0 |
-| 5.2 IVA en el transporte y en las operaciones internacionales | 5.2 | 18 | 10 | 2 | 6 | 0 |
-| 5.3 Medios de cobro y pago, morosidad, impagados y divisas | 5.3 | 23 | 7 | 0 | 16 | 0 |
-| 6.1 El balance: activo, pasivo y patrimonio neto; inversión, gasto, pago, ingreso y cobro | 6.1 | 14 | 6 | 3 | 5 | 0 |
-| 6.2 El ciclo contable, las cuentas del PGC y la amortización del inmovilizado | 6.2 | 17 | 1 | 7 | 9 | 0 |
-| 6.3 Cuentas anuales, PGC para pymes y obligaciones contables | 6.3 | 13 | 5 | 5 | 3 | 0 |
-| 6.4 IVA, impuesto de circulación, tasas y otros impuestos del transporte | 6.4 | 13 | 9 | 0 | 4 | 0 |
-| 6.5 Impuestos sobre beneficios: IRPF e Impuesto sobre Sociedades | 6.5 | 13 | 6 | 0 | 7 | 0 |
-| 7.1 Equilibrio financiero, fondo de maniobra y ratios | 7.1 | 23 | 0 | 0 | 23 | 0 |
-| 7.2 Rentabilidad de inversiones: VAN, TIR y plazo de recuperación | 7.2 | 17 | 0 | 0 | 17 | 0 |
-| 7.3 Inmovilizado, cash-flow y punto muerto | 7.3 | 20 | 3 | 0 | 17 | 0 |
+| 1.1 Emprendedores, empresario y la empresa como sistema | 1.1, 1.2, 1.3, 1.4 | 19 | 1 | 0 | 18 | 0 |
+| 1.2 Plan de empresa y estudio de viabilidad | 1.5 | 21 | 0 | 0 | 21 | 0 |
+| 1.3 El entorno de la empresa y la responsabilidad social | 1.6, 1.7 | 21 | 0 | 4 | 17 | 0 |
+| 2.1 Empresa individual, sociedades civiles y comunidades de bienes | 2.1, 2.2 | 19 | 13 | 2 | 4 | 0 |
+| 2.2 Sociedades mercantiles: SL, SA, colectiva, comanditaria y laboral | 2.3 | 23 | 23 | 0 | 0 | 0 |
+| 2.3 Cooperativas, constitución, puesta en marcha y obligaciones | 2.4, 2.5, 2.6, 2.7, 2.8 | 21 | 7 | 10 | 4 | 0 |
+| 2.4 Insolvencia: concurso de acreedores y causas de disolución | 2.9 | 19 | 18 | 1 | 0 | 0 |
+| 3.1 Inversión y financiación: fuentes propias y ajenas | 3.1, 3.2, 3.3, 3.4 | 19 | 0 | 3 | 16 | 0 |
+| 3.3 Préstamos y sistemas de amortización | 3.5 | 21 | 0 | 0 | 21 | 0 |
+| 3.5 Financiación a corto plazo: crédito comercial, descuento, póliza y factoring | 3.6 | 22 | 1 | 0 | 21 | 0 |
+| 3.4 Leasing, renting, compra y garantías bancarias | 3.7 | 20 | 0 | 2 | 18 | 0 |
+| 3.2 Interés simple y compuesto, nominal, efectivo y TAE | 3.8 | 18 | 0 | 1 | 17 | 0 |
+| 4.1 Necesidades de activos, compra o alquiler y mercados de segunda mano | 4.1, 4.2 | 20 | 1 | 0 | 19 | 0 |
+| 4.2 Plan de inversión, financiación y recuperación | 4.3 | 20 | 0 | 0 | 20 | 0 |
+| 4.3 Suministros, proveedores, ofertas y presupuestos | 4.4, 4.5, 4.6, 4.7, 4.8 | 20 | 0 | 0 | 20 | 0 |
+| 5.1 Facturación: requisitos, plazos, moneda y tipos de factura | 5.1, 5.2, 5.3, 5.8, 5.9 | 19 | 14 | 0 | 5 | 0 |
+| 5.2 IVA en el transporte y en las operaciones internacionales | 5.4, 5.5 | 18 | 10 | 2 | 6 | 0 |
+| 5.3 Medios de cobro y pago, morosidad, impagados y divisas | 5.6, 5.7 | 23 | 7 | 0 | 16 | 0 |
+| 6.3 Cuentas anuales, PGC para pymes y obligaciones contables | 6.1, 6.5, 6.7, 6.8 | 13 | 5 | 5 | 3 | 0 |
+| 6.1 El balance: activo, pasivo y patrimonio neto; inversión, gasto, pago, ingreso y cobro | 6.2 | 14 | 6 | 3 | 5 | 0 |
+| 6.2 El ciclo contable, las cuentas del PGC y la amortización del inmovilizado | 6.3, 6.4, 6.6 | 17 | 1 | 7 | 9 | 0 |
+| 6.5 Impuestos sobre beneficios: IRPF e Impuesto sobre Sociedades | 6.9, 6.10, 6.14 | 13 | 6 | 0 | 7 | 0 |
+| 6.4 IVA, impuesto de circulación, tasas y otros impuestos del transporte | 6.11, 6.12, 6.13 | 13 | 9 | 0 | 4 | 0 |
+| 7.1 Equilibrio financiero, fondo de maniobra y ratios | 7.1, 7.5, 7.6, 7.7 | 23 | 0 | 0 | 23 | 0 |
+| 7.3 Inmovilizado, cash-flow y punto muerto | 7.2, 7.4, 7.8 | 20 | 3 | 0 | 17 | 0 |
+| 7.2 Rentabilidad de inversiones: VAN, TIR y plazo de recuperación | 7.3 | 17 | 0 | 0 | 17 | 0 |
 | **0625 Logística de almacenamiento** | | | | | | |
 | 1.1 Introducción, edición de datos y formato de celdas | 1.1, 1.2 | 19 | 0 | 0 | 19 | 0 |
 | 1.2 Operaciones básicas, fórmulas y funciones | 1.3 | 25 | 0 | 0 | 25 | 0 |
@@ -532,16 +532,26 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
   _Fuente:_ Conocimiento general (ENISA); no contrastado en su web.
 - **0623-3.1-017** — ¿Qué es una sociedad de garantía recíproca (SGR)?  
   _Fuente:_ Conocimiento general; no contrastado.
-- **0623-3.2-012** — ¿Qué es el Euríbor?  
-  _Fuente:_ Conocimiento general; no contrastado en la web del Instituto Europeo de Mercados Monetarios.
 - **0623-3.4-005** — ¿Cómo se registra contablemente un leasing en el balance del arrendatario?  
   _Fuente:_ Plan General de Contabilidad (conocimiento general; no contrastado en el texto legal).
 - **0623-3.4-006** — ¿Cómo se registra contablemente el renting?  
   _Fuente:_ Plan General de Contabilidad (conocimiento general; no contrastado).
+- **0623-3.2-012** — ¿Qué es el Euríbor?  
+  _Fuente:_ Conocimiento general; no contrastado en la web del Instituto Europeo de Mercados Monetarios.
 - **0623-5.2-006** — ¿Qué ocurre con el IVA en una adquisición intracomunitaria?  
   _Fuente:_ Ley 37/1992, art. 84 (leída parcialmente).
 - **0623-5.2-010** — ¿Cuándo está exenta la prestación de servicios de transporte internacional de mercancías?  
   _Fuente:_ Ley 37/1992, arts. 21, 22 y 64 (leídos parcialmente).
+- **0623-6.3-001** — ¿Qué documentos forman las cuentas anuales?  
+  _Fuente:_ Código de Comercio, art. 34.1, y PGC (RD 1514/2007); contenido conocido, no leído en el texto oficial el 30/11/2026.
+- **0623-6.3-002** — ¿Qué recoge la cuenta de pérdidas y ganancias?  
+  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
+- **0623-6.3-003** — ¿Qué es el resultado del ejercicio?  
+  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
+- **0623-6.3-004** — ¿Qué es la memoria?  
+  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
+- **0623-6.3-008** — ¿Qué es el PGC para pymes?  
+  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
 - **0623-6.1-002** — ¿Qué es el activo no corriente?  
   _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
 - **0623-6.1-005** — ¿Qué es el pasivo no corriente?  
@@ -562,16 +572,6 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
   _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
 - **0623-6.2-012** — ¿Qué porcentaje lineal máximo fija la tabla de amortización fiscal para elementos de transporte?  
   _Fuente:_ Reglamento del Impuesto sobre Sociedades (RD 634/2015), tablas de amortización; contenido conocido, no leído en el texto oficial.
-- **0623-6.3-001** — ¿Qué documentos forman las cuentas anuales?  
-  _Fuente:_ Código de Comercio, art. 34.1, y PGC (RD 1514/2007); contenido conocido, no leído en el texto oficial el 30/11/2026.
-- **0623-6.3-002** — ¿Qué recoge la cuenta de pérdidas y ganancias?  
-  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
-- **0623-6.3-003** — ¿Qué es el resultado del ejercicio?  
-  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
-- **0623-6.3-004** — ¿Qué es la memoria?  
-  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
-- **0623-6.3-008** — ¿Qué es el PGC para pymes?  
-  _Fuente:_ Plan General de Contabilidad (RD 1514/2007) y PGC de pymes (RD 1515/2007); contenido conocido, no leído en el texto oficial.
 - **0625-2.1-001** — ¿Qué es el contrato de depósito?  
   _Fuente:_ Código Civil, art. 1758; contenido conocido, no leído en el texto oficial.
 - **0625-2.2-010** — ¿Qué registros o autorizaciones suele exigir la actividad de almacenaje de productos específicos (por ejemplo, alimentos)?  

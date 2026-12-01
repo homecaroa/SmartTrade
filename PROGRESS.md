@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Gestión económica y financiera sigue el índice del libro (01/12/2026)
+Con las fotos del índice del dueño: temas, 59 apartados y páginas del libro; los tests se numeran y ordenan como el libro sin cambiar sus ids (el progreso guardado se conserva).
+
 ## Explicaciones reescritas en 0623 y 0625 (30/11/2026)
 Las 603 explicaciones escuetas (menos de 60 caracteres) de 0623 y 0625 se reescriben para que expliquen por qué y el error típico; 4 defectos de contenido corregidos de paso. La auditoría impide volver a más del 25 % por módulo.
 

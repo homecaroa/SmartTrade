@@ -145,6 +145,23 @@ mayor parte. Es una decisión documentada, no estimada. Las 7 unidades de 0622 y
     antes de entrar.
 - **Resultado.** El banco pasa de 1.887 a 2.022 preguntas: oficial 604, secundaria 249, general 1.169.
 
+## Gestión económica y financiera sigue el libro (01/12/2026)
+
+El dueño envió fotos del índice de su libro. Los 7 temas coincidían con las unidades del banco, que seguían el Decreto,
+pero no los apartados: el libro tiene 59 y el banco tenía 26 tests.
+
+**Qué cambia:**
+- Títulos y páginas de los temas y de los 59 apartados, tal como están en el libro.
+- Cada test se asigna a los apartados del libro que cubre y se ordena como en el libro.
+- En pantalla, el test se numera como el libro («1.6–1.7»), con `etiquetaTest` en `lib/practica/catalog.ts`.
+
+**Qué NO cambia, a propósito:** el id interno de cada test (0623:1.3…), que es la clave del historial, las notas y las
+respuestas guardadas en el navegador, y parte del id de cada pregunta. Renumerarlos borraría el progreso del dueño.
+
+**Cobertura.** Algunos apartados quedan asignados a un test cercano pero casi sin preguntas propias: 2.5, 3.2, 4.8, 5.1,
+5.8, 5.9, 6.14 y 7.8 (organismos del transporte, aplicaciones informáticas, presupuestos). Es lo siguiente que hay que
+ampliar.
+
 ## Explicaciones que enseñan (30/11/2026, petición del dueño)
 
 **Problema.** Al fallar, la explicación es lo que enseña, y muchas no explicaban nada («Es la base del PGC», «Útil en
