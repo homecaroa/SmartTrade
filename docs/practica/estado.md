@@ -55,8 +55,8 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 1.4 El proceso de integración económica | 1.9 | 21 | 0 | 0 | 21 | 0 |
 | 1.5 Instituciones de la Unión Europea | 1.10 | 19 | 17 | 0 | 2 | 0 |
 | 1.6 Marco jurídico comunitario, derecho aduanero y presupuesto de la UE | 1.11, 1.12, 1.13 | 20 | 12 | 0 | 8 | 0 |
-| 2.1 Fuentes de información: ICEX, Cámara de Comercio Internacional, Internet | 2.1, 2.2, 2.3, 2.4, 2.5 | 16 | 3 | 1 | 12 | 0 |
-| 2.2 Bases de datos de clientes y proveedores, CRM, comunicación y archivo | 2.6, 2.7, 2.8, 2.9, 2.10 | 17 | 0 | 3 | 14 | 0 |
+| 2.1 Fuentes de información: ICEX, Cámara de Comercio Internacional, Internet | 2.1, 2.2, 2.3, 2.4, 2.5 | 30 | 3 | 1 | 26 | 0 |
+| 2.2 Bases de datos de clientes y proveedores, CRM, comunicación y archivo | 2.6, 2.7, 2.8, 2.9, 2.10 | 30 | 3 | 2 | 25 | 0 |
 | 3.1 Política comercial común y barreras arancelarias: el arancel de aduanas | 3.1, 3.2, 3.6 | 19 | 8 | 1 | 10 | 0 |
 | 3.4 Política agrícola común y medidas de apoyo a las exportaciones | 3.3, 3.4, 3.13 | 18 | 4 | 4 | 10 | 0 |
 | 3.3 Barreras no arancelarias, técnicas, administrativas y fiscales | 3.5, 3.9, 3.10, 3.11, 3.12 | 19 | 3 | 0 | 16 | 0 |
@@ -129,7 +129,7 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 7.1 Sistemas de calidad, seguridad y trazabilidad en el almacén | 7.1, 7.2 | 30 | 0 | 5 | 25 | 0 |
 | 7.2 Formación del equipo y nuevas tecnologías en el almacén | 7.3, 7.4 | 30 | 2 | 0 | 28 | 0 |
 
-**Total:** 2072 preguntas y 10 ejercicios. Oficial 662 (32 %), secundaria 245, general 1165.
+**Total:** 2099 preguntas y 10 ejercicios. Oficial 665 (32 %), secundaria 244, general 1190.
 
 ## Preguntas con fuente secundaria (revisar contra la fuente primaria)
 
@@ -355,8 +355,6 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
   _Fuente:_ Conocimiento general; sistema VIES de la Comisión Europea.
 - **0627-2.2-010** — ¿Qué debe cumplir el tratamiento de datos personales de clientes y proveedores personas físicas?  
   _Fuente:_ Conocimiento general; RGPD (Reglamento (UE) 2016/679).
-- **0627-2.2-013** — ¿Cuánto tiempo hay que conservar, en general, la documentación mercantil de las operaciones?  
-  _Fuente:_ Código de Comercio, art. 30 (conocimiento general; no contrastado en el texto legal).
 - **0627-3.1-016** — ¿Quién negocia los acuerdos comerciales de la UE con terceros países?  
   _Fuente:_ TFUE, versión consolidada (DOUE C 202, 7.6.2016, vía BOE), art. 207 y 218 (conocimiento general).
 - **0627-3.4-009** — ¿Qué eran las «restituciones a la exportación» en la PAC?  

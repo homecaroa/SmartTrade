@@ -14,7 +14,7 @@
         "Admisión temporal, destino final y perfeccionamiento pasivo"
       ],
       "respuesta": 2,
-      "explicacion": "El CAU contempla estos destinos para las mercancías no UE.",
+      "explicacion": "Además de los regímenes aduaneros, las mercancías pueden tener otros destinos: zona franca, reexportación fuera de la Unión, destrucción o abandono al Estado. La importación y la exportación son regímenes.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, arts. 197-199 (leídos parcialmente).",
       "verificacion": "secundaria",
@@ -32,7 +32,7 @@
         "La salida de mercancías no UE del territorio aduanero de la Unión"
       ],
       "respuesta": 3,
-      "explicacion": "Es el destino de mercancías no UE que salen del territorio.",
+      "explicacion": "Reexportar es sacar del territorio aduanero de la Unión mercancías no de la Unión, por ejemplo tras un depósito o un perfeccionamiento activo. Sacar mercancías de la Unión es exportar.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, art. 5 (leído parcialmente).",
       "verificacion": "secundaria",
@@ -50,7 +50,7 @@
         "Que se donen a una entidad benéfica a cargo del presupuesto estatal"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 197 CAU.",
+      "explicacion": "Cuando hay motivos razonables, la aduana puede disponer la destrucción de las mercancías presentadas, con los costes a cargo de su titular. No las subasta para el titular ni paga ella la devolución.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 197 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -86,7 +86,7 @@
         "Solo una multa fija sin intervención sobre la mercancía"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 198 CAU.",
+      "explicacion": "Si se incumplen obligaciones, la aduana puede adoptar medidas como el decomiso y la posterior venta o destrucción de las mercancías, además de las sanciones que correspondan. No se limita a una advertencia.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 198 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -104,7 +104,7 @@
         "Las que van a salir del territorio aduanero de la Unión"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 267 CAU: pueden ser objeto de controles aduaneros.",
+      "explicacion": "Art. 267 del CAU: las mercancías que van a salir del territorio aduanero de la Unión quedan sujetas a vigilancia aduanera y pueden ser controladas. No solo las peligrosas o de gran valor.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 267 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -176,7 +176,7 @@
         "Muestras comerciales, material profesional y bienes para ferias"
       ],
       "respuesta": 3,
-      "explicacion": "Se reexportan al terminar la presentación.",
+      "explicacion": "El cuaderno ATA permite introducir temporalmente, sin pagar derechos, muestras comerciales, material profesional y bienes para ferias o exposiciones, que luego vuelven a salir. No sirve para el consumo definitivo ni para transformar.",
       "criterio": "RA5.e",
       "fuente": "Convenio ATA; contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -194,7 +194,7 @@
         "Se condonan los derechos y se archiva el expediente de oficio"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 149 y art. 198 CAU.",
+      "explicacion": "Si en 90 días no se incluyen en un régimen ni se reexportan, se incumple el plazo del depósito temporal y la aduana puede adoptar medidas, como la venta o la destrucción. No hay prórroga automática ni se convierten en mercancías de la Unión.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, arts. 149 y 198 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -212,7 +212,7 @@
         "La reexportación se aplica solo a España y la exportación, a la UE"
       ],
       "respuesta": 1,
-      "explicacion": "Distinguir el estatuto aduanero de la mercancía.",
+      "explicacion": "La reexportación saca de la Unión mercancías no de la Unión; la exportación saca mercancías de la Unión. Por eso los trámites y efectos fiscales son distintos.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión (leído parcialmente).",
       "verificacion": "secundaria",
@@ -230,7 +230,7 @@
         "Devolverse al proveedor sin ningún tipo de control aduanero"
       ],
       "respuesta": 2,
-      "explicacion": "Son los otros destinos aduaneros.",
+      "explicacion": "Si una prohibición impide importar la mercancía, según el caso se reexporta, se destruye o se abandona al Estado. No puede despacharse pagando un recargo ni venderse sin control.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, arts. 197-199 (leídos parcialmente).",
       "verificacion": "secundaria",

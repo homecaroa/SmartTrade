@@ -50,7 +50,7 @@
         "El código arancelario con el que se clasifica la mercancía en el intercambio"
       ],
       "respuesta": 2,
-      "explicacion": "Se puede validar en el sistema VIES de la Comisión Europea.",
+      "explicacion": "Es el número que identifica a un empresario a efectos del IVA en las operaciones intracomunitarias, con el prefijo de su país (ES en España). Se comprueba en el sistema VIES y es necesario para que una entrega intracomunitaria vaya exenta.",
       "criterio": "RA2.b",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "La copia de seguridad principal que se guarda fuera de la empresa"
       ],
       "respuesta": 2,
-      "explicacion": "Por ejemplo, el código de cliente o el NIF.",
+      "explicacion": "La clave primaria es el campo (o la combinación de campos) que identifica cada registro de forma única, como un código de cliente o el NIF-IVA. Impide duplicados y permite relacionar tablas. No tiene que ser el primer campo ni es una contraseña.",
       "criterio": "RA2.a",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
       "verificacion": "general",
@@ -230,10 +230,10 @@
         "No existe ninguna obligación legal de conservarla, solo una costumbre"
       ],
       "respuesta": 0,
-      "explicacion": "A efectos aduaneros, el Código Aduanero de la Unión exige conservar la documentación un mínimo de tres años (y más en ciertos casos).",
+      "explicacion": "Art. 30.1 del Código de Comercio: los empresarios conservarán los libros, la correspondencia, la documentación y los justificantes de su negocio, debidamente ordenados, durante seis años a partir del último asiento de los libros, salvo lo que establezcan otras disposiciones. Las normas fiscales pueden fijar sus propios plazos.",
       "criterio": "RA2.g",
-      "fuente": "Código de Comercio, art. 30 (conocimiento general; no contrastado en el texto legal).",
-      "verificacion": "secundaria",
+      "fuente": "Código de Comercio, art. 30.1 (BOE-A-1885-6627, texto consolidado), leído el 01/12/2026.",
+      "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
     },
@@ -304,6 +304,240 @@
       "respuesta": 0,
       "explicacion": "Ambos necesitan ficha maestra con sus condiciones de pago y datos fiscales.",
       "criterio": "RA2.b",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un registro duplicado en una base de datos de clientes?",
+      "opciones": [
+        "Una copia de seguridad del fichero de clientes",
+        "El mismo cliente dado de alta dos veces",
+        "Un cliente con dos pedidos en el mismo mes",
+        "Un campo que se repite en todas las fichas"
+      ],
+      "respuesta": 1,
+      "explicacion": "Ocurre cuando un mismo cliente aparece en dos fichas (por ejemplo, con el nombre escrito de dos formas). Se evita buscando antes de dar de alta y usando un identificador único, como el NIF-IVA.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué problemas causan los clientes duplicados en la base de datos?",
+      "opciones": [
+        "Que el cliente tenga que pagar dos veces el IVA",
+        "Que la base de datos deje de funcionar por completo hasta repararla",
+        "Envíos y facturas repetidos e informes de ventas erróneos",
+        "Que el cliente no pueda volver a hacer pedidos"
+      ],
+      "respuesta": 2,
+      "explicacion": "Con dos fichas, las ventas se reparten entre ellas, los informes salen mal y se pueden mandar comunicaciones o documentos repetidos. Por eso el mantenimiento incluye fusionar duplicados.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un campo obligatorio en la ficha de un cliente?",
+      "opciones": [
+        "Un dato que la ley obliga a publicar en la web",
+        "Un dato que solo puede consultar el director",
+        "Un dato que se rellena una vez al año",
+        "Un dato sin el cual no se puede guardar la ficha"
+      ],
+      "respuesta": 3,
+      "explicacion": "La base de datos no deja guardar la ficha si falta ese dato (por ejemplo, el NIF-IVA o el país). Así se asegura que estén los datos imprescindibles para facturar y operar.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-021",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué informe de la base de datos ayuda a decidir a qué clientes visitar en un viaje comercial?",
+      "opciones": [
+        "Las ventas por cliente y país con la fecha del último pedido",
+        "La lista de proveedores ordenada alfabéticamente",
+        "El inventario valorado de las existencias del almacén",
+        "El calendario de pagos de los impuestos de la empresa en el trimestre"
+      ],
+      "respuesta": 0,
+      "explicacion": "Cruzar ventas, país y último pedido muestra qué clientes son importantes y cuáles llevan tiempo sin comprar, lo que ayuda a planificar el viaje. Los otros informes no dicen nada de los clientes.",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-022",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es segmentar la base de datos de clientes?",
+      "opciones": [
+        "Dividir el fichero en varias copias de seguridad",
+        "Agruparlos por criterios como país, sector o volumen de compras",
+        "Borrar de la base de datos los clientes que no han comprado este año",
+        "Ordenar los clientes por orden alfabético"
+      ],
+      "respuesta": 1,
+      "explicacion": "Segmentar es formar grupos homogéneos de clientes para tratarlos de forma distinta (ofertas, visitas, condiciones). Ordenar alfabéticamente no crea grupos y borrar clientes inactivos hace perder información.",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-023",
+      "tipo": "opcion_unica",
+      "enunciado": "En un CRM, ¿qué se registra en el historial de cada cliente?",
+      "opciones": [
+        "Los pagos recibidos, sin ofertas ni contactos",
+        "El organigrama interno de la empresa del cliente",
+        "Contactos, ofertas, pedidos e incidencias, con su fecha",
+        "Las cuentas anuales que deposita el cliente en su registro mercantil"
+      ],
+      "respuesta": 2,
+      "explicacion": "El valor del CRM está en reunir toda la relación con el cliente: llamadas, correos, ofertas enviadas, pedidos y reclamaciones, con fechas y responsables. Así cualquier persona del equipo sabe en qué punto está.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-024",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué medio deja constancia fehaciente de una reclamación enviada a un cliente extranjero?",
+      "opciones": [
+        "Una llamada telefónica que no queda grabada",
+        "Un mensaje en una red social de la empresa",
+        "Una visita personal al cliente en la que no se deja nada por escrito",
+        "Un burofax o correo certificado internacional con acuse de recibo"
+      ],
+      "respuesta": 3,
+      "explicacion": "Para poder probar que se reclamó, qué se dijo y cuándo, se usa un medio que acredite el envío, el contenido y la recepción. Una llamada o una visita sin papel no dejan prueba.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-025",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Código de Comercio, si un empresario cesa en su actividad, ¿sigue obligado a conservar su documentación?",
+      "opciones": [
+        "Sí: el cese no le exime y, si fallece, pasa a sus herederos",
+        "No: la obligación termina al darse de baja",
+        "Sí, pero solo durante el primer año tras el cese",
+        "No, salvo que Hacienda se lo pida por escrito antes de la baja en el censo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Art. 30.2 del Código de Comercio: el cese en la actividad no exime de conservar los libros, la correspondencia y los justificantes durante el plazo legal; si el empresario fallece, la obligación recae en sus herederos.",
+      "criterio": "RA2.g",
+      "fuente": "Código de Comercio, art. 30.2 (BOE-A-1885-6627, texto consolidado), leído el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-026",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Código de Comercio, cuando se disuelve una sociedad, ¿quién debe conservar sus libros y documentación?",
+      "opciones": [
+        "Los clientes de la sociedad",
+        "Los liquidadores",
+        "El Registro Mercantil",
+        "El banco de la sociedad"
+      ],
+      "respuesta": 1,
+      "explicacion": "Art. 30.2 del Código de Comercio: en caso de disolución de sociedades, los obligados a conservar la documentación son sus liquidadores.",
+      "criterio": "RA2.g",
+      "fuente": "Código de Comercio, art. 30.2 (BOE-A-1885-6627, texto consolidado), leído el 01/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-027",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un archivo cronológico?",
+      "opciones": [
+        "El que los ordena por el nombre del cliente",
+        "El que los ordena por el país de destino",
+        "El que ordena los documentos por su fecha",
+        "El que los ordena por el importe de la operación"
+      ],
+      "respuesta": 2,
+      "explicacion": "En el archivo cronológico los documentos se ordenan por fecha. Ordenar por nombre es alfabético, por país es geográfico y por importe, numérico. A menudo se combinan, por ejemplo, por cliente y, dentro de cada uno, por fecha.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-028",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué conviene archivar en el expediente de cada operación de exportación?",
+      "opciones": [
+        "La factura, sin los documentos de transporte",
+        "Los correos internos de la empresa, sin los documentos oficiales de la operación",
+        "El presupuesto, que sustituye a los demás",
+        "Oferta, pedido, factura y documentos de transporte, aduana y cobro"
+      ],
+      "respuesta": 3,
+      "explicacion": "Tener toda la operación junta (de la oferta al cobro) permite responder a una reclamación, a una inspección o a una auditoría y reutilizar la información. Los justificantes deben conservarse durante el plazo legal.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-029",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve una base de datos de operaciones de comercio internacional?",
+      "opciones": [
+        "Para consultar cada operación y analizar costes, plazos e incidencias",
+        "Para sustituir a la contabilidad oficial de la empresa y a sus libros obligatorios",
+        "Para presentar las declaraciones aduaneras",
+        "Para fijar el arancel que paga cada producto"
+      ],
+      "respuesta": 0,
+      "explicacion": "Registrar cada operación con sus datos permite buscarla, comparar costes y plazos entre transportistas o mercados y detectar incidencias repetidas. No sustituye a la contabilidad ni a la declaración en aduana.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-2.2-030",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué campos son útiles en una base de datos de operaciones de exportación?",
+      "opciones": [
+        "Nombres de los empleados de la empresa y sus horarios de trabajo",
+        "Cliente, país, Incoterm, importe, fechas y estado del cobro",
+        "Color y diseño del embalaje de cada producto",
+        "Las cuentas anuales del ejercicio anterior"
+      ],
+      "respuesta": 1,
+      "explicacion": "Son los datos que permiten seguir y analizar cada operación: con quién, adónde, en qué condiciones, por cuánto, cuándo y si ya se ha cobrado. Los horarios o las cuentas anuales no describen la operación.",
+      "criterio": "RA2.a",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Organización de sistemas de información»).",
       "verificacion": "general",
       "dificultad": 1,

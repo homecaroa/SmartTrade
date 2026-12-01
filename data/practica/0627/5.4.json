@@ -14,7 +14,7 @@
         "Una declaración que sustituye al DUA en todas las exportaciones"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 166 CAU: las aduanas podrán aceptar su uso.",
+      "explicacion": "La declaración simplificada permite incluir las mercancías en un régimen omitiendo algunos datos o documentos, que se completan después en una declaración complementaria. No exime de pagar derechos.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 166 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -32,7 +32,7 @@
         "Registrar una marca comercial ante la oficina de propiedad industrial"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 182 CAU.",
+      "explicacion": "Con autorización, el operador incluye las mercancías en un régimen mediante su anotación en sus propios registros contables, sin presentarlas cada vez en la aduana. Debe poner los datos a disposición de la aduana.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 182 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -50,7 +50,7 @@
         "Presentar la declaración en la aduana de establecimiento del operador"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 179 CAU: requiere autorización.",
+      "explicacion": "El despacho centralizado permite al operador presentar la declaración en la aduana del lugar donde está establecido, aunque las mercancías se presenten en otra aduana. Requiere autorización.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 179 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -68,7 +68,7 @@
         "Examinar a los agentes de aduanas para renovar su habilitación"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 185 CAU: debe ser OEA de simplificaciones aduaneras.",
+      "explicacion": "Art. 185 del CAU: con la autoevaluación, el operador autorizado determina él mismo el importe de los derechos y realiza ciertos controles bajo vigilancia aduanera. Exige estar autorizado como OEA.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 185 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -104,7 +104,7 @@
         "Nacional e internacional, según el país de establecimiento"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 38.2 CAU.",
+      "explicacion": "El estatuto OEA tiene dos tipos de autorización: simplificaciones aduaneras (OEAC) y seguridad y protección (OEAS). Pueden tenerse a la vez. No depende del modo de transporte ni del sentido de la operación.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 38.2 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -140,7 +140,7 @@
         "Un tránsito que se hace sin precinto en el vehículo"
       ],
       "respuesta": 0,
-      "explicacion": "Requiere autorización y garantía.",
+      "explicacion": "Los operadores autorizados pueden expedir o recibir mercancías en tránsito con trámites facilitados (por ejemplo, como expedidor o destinatario autorizado), sin pasar por la oficina de aduanas. Requiere autorización y garantía.",
       "criterio": "RA5.e",
       "fuente": "Convenio de tránsito común; contenido conocido, no leído.",
       "verificacion": "secundaria",
@@ -158,7 +158,7 @@
         "El tránsito externo con garantía del titular del régimen"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 182 CAU.",
+      "explicacion": "La inscripción en los registros del declarante, con autorización, permite incluir las mercancías en un régimen sin presentarlas físicamente en la aduana, mediante el registro en la contabilidad del operador.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 182 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -176,7 +176,7 @@
         "Ser una empresa de gran tamaño con más de 250 empleados"
       ],
       "respuesta": 2,
-      "explicacion": "Las autorizaciones se conceden previa solicitud.",
+      "explicacion": "Para autorizar una simplificación, la aduana exige fiabilidad (cumplimiento de la normativa), registros que permitan el control y, según el caso, una garantía o el estatuto OEA. No es un derecho automático.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, arts. 179-185 (leídos parcialmente).",
       "verificacion": "secundaria",
@@ -212,7 +212,7 @@
         "Se cancela la deuda aduanera si el declarante no la completa"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 167 CAU.",
+      "explicacion": "Tras la declaración simplificada hay que presentar, en el plazo fijado, una declaración complementaria con los datos y documentos que faltaban. Si no se presenta, la deuda no desaparece.",
       "criterio": "RA5.e",
       "fuente": "Código Aduanero de la Unión, art. 167 (leído parcialmente).",
       "verificacion": "secundaria",

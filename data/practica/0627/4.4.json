@@ -68,7 +68,7 @@
         "El valor en aduana, sin sumar los derechos ni los gastos hasta destino"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 83.uno Ley 37/1992.",
+      "explicacion": "Art. 83.uno de la Ley 37/1992: la base imponible del IVA de importación es el valor en aduana, más los derechos, gravámenes e impuestos que se devenguen con ocasión de la importación (salvo el IVA) y los gastos accesorios hasta el primer lugar de destino. No es el valor de factura ni el FOB.",
       "criterio": "RA4.f",
       "fuente": "Ley 37/1992 del IVA, art. 83 (BOE-A-1992-28740, texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -86,7 +86,7 @@
         "El de la carta de porte o donde se desagrega la carga"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 83.uno Ley 37/1992.",
+      "explicacion": "El primer lugar de destino es el que figura en la carta de porte o documento de transporte con que las mercancías entran en España; si no consta, el lugar de la primera desagregación de la carga. Los gastos hasta ese punto se suman a la base del IVA.",
       "criterio": "RA4.f",
       "fuente": "Ley 37/1992 del IVA, art. 83 (BOE-A-1992-28740, texto consolidado), leída; la versión descargada puede no recoger las últimas reformas.",
       "verificacion": "oficial",
@@ -122,7 +122,7 @@
         "5.797,93 €"
       ],
       "respuesta": 1,
-      "explicacion": "IVA = 22.817,50 × 21 % = 4.791,68 €.",
+      "explicacion": "Cuota = base × tipo = 22.817,50 × 21 % = 4.791,68 €. 2.281,75 € sale al aplicar un 10 % en lugar del 21 %.",
       "criterio": "RA4.f",
       "fuente": "Cálculo con los datos del enunciado. Art. 90 Ley 37/1992.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "6.259,18 €"
       ],
       "respuesta": 2,
-      "explicacion": "Derecho 1.067,50 + IVA 4.791,68 = 5.859,18 €.",
+      "explicacion": "Derecho = 21.350 × 5 % = 1.067,50 €; deuda total = 1.067,50 + 4.791,68 = 5.859,18 €. 6.259,18 € suma también los 400 € de transporte, que forman parte de la base del IVA pero no son deuda tributaria.",
       "criterio": "RA4.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Impuestos que gravan las rentas del trabajo de los empleados"
       ],
       "respuesta": 1,
-      "explicacion": "Se aplican también a la importación de estos productos.",
+      "explicacion": "Los impuestos especiales gravan el consumo de productos concretos, como el alcohol, el tabaco, los hidrocarburos o la electricidad. En una importación se liquidan junto a los derechos y el IVA, salvo que los productos entren en un régimen suspensivo.",
       "criterio": "RA4.f",
       "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
       "verificacion": "general",

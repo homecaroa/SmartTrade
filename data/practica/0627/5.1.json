@@ -50,7 +50,7 @@
         "1 año"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 149 CAU.",
+      "explicacion": "Art. 149 del CAU: las mercancías no de la Unión en depósito temporal deben incluirse en un régimen aduanero o reexportarse en un plazo de 90 días. Si no, la aduana puede adoptar medidas.",
       "criterio": "RA4.g",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 149 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -68,7 +68,7 @@
         "La situación previa a su inclusión en un régimen"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 5 CAU define «depósito temporal».",
+      "explicacion": "Art. 5 del CAU: el depósito temporal es la situación de las mercancías no de la Unión almacenadas provisionalmente bajo vigilancia aduanera desde que se presentan en aduana hasta que se incluyen en un régimen o se reexportan. No es un régimen de importación.",
       "criterio": "RA4.g",
       "fuente": "Código Aduanero de la Unión, art. 5 (leído).",
       "verificacion": "oficial",
@@ -86,7 +86,7 @@
         "La factura que emite el transportista por el flete"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 5.12 CAU.",
+      "explicacion": "Art. 5.12 del CAU: la declaración en aduana es el acto por el que una persona manifiesta, en la forma establecida, su voluntad de incluir unas mercancías en un régimen aduanero determinado. No es un pago ni un albarán.",
       "criterio": "RA4.g",
       "fuente": "Código Aduanero de la Unión, art. 5.12 (leído).",
       "verificacion": "oficial",
@@ -104,7 +104,7 @@
         "Las que tienen un origen preferencial acreditado"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 158.1 CAU.",
+      "explicacion": "Art. 158.1 del CAU: todas las mercancías que vayan a incluirse en un régimen aduanero, salvo el de zona franca, deben ser objeto de una declaración en aduana. No depende del valor ni del tipo de mercancía.",
       "criterio": "RA4.g",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 158 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -176,7 +176,7 @@
         "Las mercancías de bajo valor que no tienen que declararse"
       ],
       "respuesta": 1,
-      "explicacion": "La distinción es clave para saber si se pagan derechos.",
+      "explicacion": "Son las mercancías que no tienen el estatuto aduanero de mercancías de la Unión: las que vienen de terceros países y no se han despachado a libre práctica, o las que han perdido ese estatuto. Las mercancías de la Unión circulan libremente en el mercado interior.",
       "criterio": "RA4.g",
       "fuente": "Código Aduanero de la Unión, art. 5 (leído parcialmente).",
       "verificacion": "secundaria",
@@ -212,7 +212,7 @@
         "Pueden retenerse o no autorizarse su descarga"
       ],
       "respuesta": 3,
-      "explicacion": "La ENS es necesaria para el análisis de riesgos previo.",
+      "explicacion": "La declaración sumaria de entrada (ENS) debe presentarse antes de la llegada para el análisis de riesgos de seguridad. Si no se ha presentado, la aduana puede retener la mercancía o no autorizar su descarga hasta que se presente.",
       "criterio": "RA4.g",
       "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "La declaración del IVA que se presenta cada trimestre"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 271 CAU.",
+      "explicacion": "Art. 271 del CAU: cuando las mercancías van a salir del territorio aduanero sin una declaración en aduana (por ejemplo, mercancías en tránsito o reexportadas), se presenta una declaración sumaria de salida.",
       "criterio": "RA4.g",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 271 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -266,7 +266,7 @@
         "Porteador, que realiza el transporte material de la carga"
       ],
       "respuesta": 2,
-      "explicacion": "Puede actuar en nombre propio o como representante.",
+      "explicacion": "El declarante es quien presenta la declaración en aduana en su propio nombre o la persona en cuyo nombre se presenta. Puede actuar por sí mismo o a través de un representante aduanero. El transitario, el asegurador y el porteador tienen otros papeles.",
       "criterio": "RA5.d",
       "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -284,7 +284,7 @@
         "Directa, en nombre del representado; indirecta, en nombre propio"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 18 CAU.",
+      "explicacion": "Art. 18 del CAU: en la representación directa, el representante actúa en nombre y por cuenta del representado; en la indirecta, en nombre propio pero por cuenta de otra persona. En la indirecta, el representante también es deudor.",
       "criterio": "RA5.d",
       "fuente": "Código Aduanero de la Unión, art. 18 (leído parcialmente).",
       "verificacion": "secundaria",

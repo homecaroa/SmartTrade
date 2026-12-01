@@ -68,7 +68,7 @@
         "Al comprobarse la declaración, si no hay restricciones"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 194.1 CAU.",
+      "explicacion": "Art. 194.1 del CAU: si se cumplen las condiciones del régimen y la mercancía no está sujeta a prohibiciones o restricciones, la aduana concede el levante en cuanto se han comprobado (o aceptado sin comprobar) los datos de la declaración. No espera un plazo fijo.",
       "criterio": "RA4.g",
       "fuente": "Código Aduanero de la Unión, Reglamento (UE) n.º 952/2013, art. 194 (texto original de 2013, leído; modificado posteriormente).",
       "verificacion": "oficial",
@@ -104,7 +104,7 @@
         "El aplazamiento del pago de los derechos hasta el vencimiento"
       ],
       "respuesta": 1,
-      "explicacion": "Tras la contracción se notifica el importe al deudor.",
+      "explicacion": "La contracción es el registro en las cuentas de la aduana del importe de los derechos exigibles, que da paso a la notificación al deudor. No es el pago ni el levante.",
       "criterio": "RA4.f",
       "fuente": "Código Aduanero de la Unión, art. 102 (leído parcialmente).",
       "verificacion": "secundaria",
@@ -122,7 +122,7 @@
         "La factura comercial firmada por el importador"
       ],
       "respuesta": 2,
-      "explicacion": "Las garantías pueden ser globales o individuales.",
+      "explicacion": "Para asegurar el pago de la deuda aduanera puede exigirse un aval bancario, un depósito en efectivo u otra garantía admitida por la aduana. Una póliza del vendedor o la factura comercial no garantizan nada ante la aduana.",
       "criterio": "RA4.f",
       "fuente": "Código Aduanero de la Unión, arts. 89 y ss. (leídos parcialmente).",
       "verificacion": "secundaria",
@@ -140,7 +140,7 @@
         "Extingue la deuda aduanera"
       ],
       "respuesta": 3,
-      "explicacion": "El pago es una de las causas de extinción de la deuda.",
+      "explicacion": "El pago de los derechos es una de las causas por las que se extingue la deuda aduanera. No concede el estatuto OEA ni cierra otros regímenes.",
       "criterio": "RA4.f",
       "fuente": "Código Aduanero de la Unión, art. 124 (leído parcialmente).",
       "verificacion": "secundaria",
@@ -194,7 +194,7 @@
         "Sí, cuando el valor supera los 5.000 euros"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 79 CAU: deuda por incumplimiento.",
+      "explicacion": "La deuda aduanera puede nacer también por incumplir las obligaciones del régimen (por ejemplo, retirar la mercancía de la vigilancia aduanera o no cumplir las condiciones de un régimen especial), no solo por la admisión de la declaración.",
       "criterio": "RA4.f",
       "fuente": "Código Aduanero de la Unión, art. 79 (leído parcialmente).",
       "verificacion": "secundaria",
@@ -212,7 +212,7 @@
         "El declarante y, si la representación es indirecta, quien encarga"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 77.3 CAU.",
+      "explicacion": "En la importación a libre práctica el deudor es el declarante; si la representación es indirecta, también lo es la persona por cuenta de la cual se hace la declaración. El transportista o el exportador del país tercero no son deudores por el despacho.",
       "criterio": "RA4.f",
       "fuente": "Código Aduanero de la Unión, art. 77.3 (leído parcialmente).",
       "verificacion": "secundaria",
@@ -248,7 +248,7 @@
         "Se pierde la mercancía en favor del Estado sin compensación"
       ],
       "respuesta": 1,
-      "explicacion": "Existen supuestos de devolución o condonación.",
+      "explicacion": "Si las mercancías se rechazan y reexportan, puede solicitarse que no se exijan los derechos o que se devuelvan, según el caso y con los requisitos de la normativa. No se duplican ni se pagan sin más.",
       "criterio": "RA4.f",
       "fuente": "Código Aduanero de la Unión, arts. 116-124 (leídos parcialmente).",
       "verificacion": "secundaria",
