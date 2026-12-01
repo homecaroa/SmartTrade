@@ -194,9 +194,9 @@
         "Una base de datos que acredita el origen de la mercancía"
       ],
       "respuesta": 2,
-      "explicacion": "Sustituyó a la información de las fronteras interiores tras la unión aduanera.",
+      "explicacion": "Según la AEAT, la información de las declaraciones Intrastat se usa para elaborar la estadística del comercio de mercancías con otros Estados miembros. Los datos individuales son confidenciales.",
       "criterio": "RA4.h",
-      "fuente": "Reglamento (UE) 2019/2152 (estadísticas europeas sobre empresas); contenido conocido, no leído en el texto oficial.",
+      "fuente": "Agencia Tributaria, sede electrónica, «Intrastat. Obligación de presentar la declaración y plazos» (sede.agenciatributaria.gob.es/Sede/aduanas/intrastat-obligaciones-estadisticas/obligacion-presentar-declaracion-plazos-presentacion.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 1,
       "visto_en": []
@@ -212,9 +212,9 @@
         "Las introducciones y expediciones con otros Estados miembros, sobre umbrales"
       ],
       "respuesta": 3,
-      "explicacion": "Los umbrales los fija cada Estado miembro y varían con los años.",
+      "explicacion": "Según la AEAT, la declaración Intrastat es mensual y la presentan los sujetos pasivos del IVA con intercambios de mercancías con otros Estados miembros cuando superan el umbral anual de exención (actualmente 400.000 euros). El umbral se mide por separado para introducciones y expediciones.",
       "criterio": "RA4.h",
-      "fuente": "Normativa estadística de comercio intracomunitario; umbrales no verificados.",
+      "fuente": "Agencia Tributaria, sede electrónica, «Intrastat. Obligación de presentar la declaración y plazos» (sede.agenciatributaria.gob.es/Sede/aduanas/intrastat-obligaciones-estadisticas/obligacion-presentar-declaracion-plazos-presentacion.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []

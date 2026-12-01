@@ -14,10 +14,10 @@
         "El país de la nacionalidad de la empresa que la transporta"
       ],
       "respuesta": 0,
-      "explicacion": "Origen y procedencia pueden diferir: una mercancía china enviada desde Rotterdam tiene origen chino y procedencia neerlandesa.",
+      "explicacion": "La AEAT describe el origen como la «nacionalidad económica» de la mercancía: el país donde se obtiene totalmente o, si intervienen varios, donde sufre su última transformación sustancial. No es el país desde el que se envía, que es la procedencia.",
       "criterio": "RA4.c",
-      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Agencia Tributaria, «Orientación sobre las normas de origen no preferenciales» (sede electrónica, Normas_origen_nopref.pdf), leída el 01/12/2026.",
+      "verificacion": "secundaria",
       "dificultad": 1,
       "visto_en": []
     },
@@ -104,9 +104,9 @@
         "El origen de las mercancías perecederas con despacho rápido"
       ],
       "respuesta": 1,
-      "explicacion": "Se acredita con pruebas de origen, como el EUR.1, la declaración en factura o la declaración de origen REX.",
+      "explicacion": "Según la AEAT, se confiere a mercancías de determinados países que cumplen las normas del régimen preferencial pertinente, y les permite un derecho reducido o nulo. No todo producto tiene origen preferencial, y se acredita con la prueba que pida cada acuerdo (EUR.1, declaración de origen…).",
       "criterio": "RA4.c",
-      "fuente": "Código Aduanero de la Unión, sección 2 «Origen preferencial» (leído); detalles de los certificados, conocimiento general.",
+      "fuente": "Agencia Tributaria, «Orientación sobre las normas de origen no preferenciales» (sede electrónica, Normas_origen_nopref.pdf), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []
@@ -230,10 +230,10 @@
         "Sí, pero únicamente cambia el IVA de importación"
       ],
       "respuesta": 0,
-      "explicacion": "El origen es el punto de partida para aplicar medidas comerciales.",
+      "explicacion": "Sí. Con origen preferencial se aplica un derecho reducido o nulo; el origen no preferencial sirve para aplicar derechos antidumping y compensatorios, salvaguardias o contingentes. Según la AEAT, el trato en aduana depende de tres elementos: clasificación, valor y origen.",
       "criterio": "RA4.c",
-      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Agencia Tributaria, «Orientación sobre las normas de origen no preferenciales» (sede electrónica, Normas_origen_nopref.pdf), leída el 01/12/2026.",
+      "verificacion": "secundaria",
       "dificultad": 1,
       "visto_en": []
     },

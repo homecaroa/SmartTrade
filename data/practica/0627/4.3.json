@@ -104,9 +104,9 @@
         "El precio CIF: mercancía, transporte y seguro hasta la frontera de la UE"
       ],
       "respuesta": 3,
-      "explicacion": "El valor en aduana se establece en la frontera de la UE: incluye transporte y seguro hasta ese punto.",
+      "explicacion": "Según la AEAT, el valor en aduana es el valor de transacción: el precio de compra más los costes de entrega en el momento de entrada en la UE. Por eso, en la práctica, incluye la mercancía, el transporte y el seguro hasta la frontera, como un precio CIF.",
       "criterio": "RA4.d",
-      "fuente": "Código Aduanero de la Unión (valor en aduana) y práctica habitual.",
+      "fuente": "Agencia Tributaria, sede electrónica, «Valor de transacción. Definición» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/valor-mercancia/valor-transaccion-definicion.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []
@@ -158,9 +158,9 @@
         "Primero el valor reconstruido y después el deductivo"
       ],
       "respuesta": 2,
-      "explicacion": "El orden es secuencial salvo opción entre deductivo y reconstruido.",
+      "explicacion": "Según la AEAT, si no puede usarse el valor de transacción hay cinco métodos secundarios que se aplican en este orden: mercancías idénticas, similares, deductivo, valor calculado y último recurso. Los métodos deductivo y calculado pueden invertirse.",
       "criterio": "RA4.d",
-      "fuente": "Código Aduanero de la Unión, arts. 70-74 (leídos parcialmente) y Acuerdo de Valoración de la OMC.",
+      "fuente": "Agencia Tributaria, sede electrónica, «Métodos secundarios de valoración. Cuándo se utilizan y cuáles son» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/valor-mercancia/metodos-secundarios-valoracion-cuando-se-son.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
@@ -194,9 +194,9 @@
         "La carta de porte firmada por el transportista y el cargador"
       ],
       "respuesta": 0,
-      "explicacion": "La DV1 se exige cuando el valor supera cierto umbral o hay elementos a ajustar.",
+      "explicacion": "Se presenta la factura comercial y, cuando se exige, la declaración de valor (DV1). Según la AEAT, el DV1 es obligatorio cuando el valor de las mercancías importadas excede de 20.000 euros, con algunas dispensas.",
       "criterio": "RA4.d",
-      "fuente": "Práctica aduanera habitual; no contrastado con la norma vigente.",
+      "fuente": "Agencia Tributaria, sede electrónica, «Declaración de valor. Qué es el documento DV1» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/valor-mercancia/declaracion-valor-que-documento-dv1-presentacion.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []
@@ -266,9 +266,9 @@
         "Porque lo decide el transportista en el contrato de transporte"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 71 CAU: costes de transporte, carga, descarga y seguro hasta el lugar de entrada.",
+      "explicacion": "Según la AEAT, el valor en aduana es el precio de compra más los costes de entrega hasta la entrada en la UE. Con un precio EXW, el comprador paga aparte el transporte hasta la frontera, así que hay que sumarlo.",
       "criterio": "RA4.d",
-      "fuente": "Código Aduanero de la Unión, art. 71 (leído parcialmente).",
+      "fuente": "Agencia Tributaria, sede electrónica, «Valor de transacción. Definición» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/valor-mercancia/valor-transaccion-definicion.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []

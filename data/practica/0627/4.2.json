@@ -14,9 +14,9 @@
         "Un sistema de rutas aéreas para el transporte de carga"
       ],
       "respuesta": 1,
-      "explicacion": "Gestionado por la Organización Mundial de Aduanas, con convenio de 1983 y revisiones periódicas.",
+      "explicacion": "Según la AEAT, el código de una mercancía se forma con grupos de dígitos: seis (Sistema Armonizado), ocho (Nomenclatura Combinada) y diez (TARIC). El SA lo gestiona la Organización Mundial de Aduanas y es común a la mayoría de países.",
       "criterio": "RA4.e",
-      "fuente": "Convenio del Sistema Armonizado (OMA); contenido conocido, no leído en el texto oficial.",
+      "fuente": "Agencia Tributaria, sede electrónica, «Clasificación de la mercancía. TARIC» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/clasificacion-mercancia-taric.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 1,
       "visto_en": []
@@ -32,9 +32,9 @@
         "Cuatro"
       ],
       "respuesta": 2,
-      "explicacion": "Los seis primeros son del SA; los dígitos 7 y 8 son subdivisiones comunitarias.",
+      "explicacion": "Según la AEAT, el código tiene seis dígitos en el Sistema Armonizado, ocho en la Nomenclatura Combinada y diez en el TARIC. Los dígitos 7 y 8 son las subdivisiones propias de la UE.",
       "criterio": "RA4.e",
-      "fuente": "Reglamento (CEE) n.º 2658/87; contenido conocido, no leído en el texto oficial.",
+      "fuente": "Agencia Tributaria, sede electrónica, «Clasificación de la mercancía. TARIC» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/clasificacion-mercancia-taric.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 1,
       "visto_en": []
@@ -50,9 +50,9 @@
         "Diez"
       ],
       "respuesta": 3,
-      "explicacion": "Añade a la NC dos dígitos con medidas comunitarias específicas (antidumping, contingentes, preferencias).",
+      "explicacion": "Según la AEAT, el código TARIC tiene diez dígitos: los ocho de la Nomenclatura Combinada (que incluyen los seis del SA) y dos más, que recogen las medidas específicas de la UE (preferencias, antidumping, contingentes…).",
       "criterio": "RA4.e",
-      "fuente": "Arancel Integrado de la UE (TARIC); contenido conocido, no leído en el texto oficial.",
+      "fuente": "Agencia Tributaria, sede electrónica, «Clasificación de la mercancía. TARIC» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/clasificacion-mercancia-taric.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 1,
       "visto_en": []
@@ -86,10 +86,10 @@
         "Fijar los horarios de atención de las oficinas de aduanas"
       ],
       "respuesta": 1,
-      "explicacion": "El Arancel Aduanero Común de la UE se aplica a la importación desde terceros países.",
+      "explicacion": "La AEAT explica que clasificar bien la mercancía permite conocer el importe exacto de los derechos y del IVA a la importación, los requisitos para importar o exportar y las posibles ayudas. El arancel fija los derechos de cada código.",
       "criterio": "RA4.e",
-      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Agencia Tributaria, sede electrónica, «Clasificación de la mercancía. TARIC» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/clasificacion-mercancia-taric.html), leída el 01/12/2026.",
+      "verificacion": "secundaria",
       "dificultad": 1,
       "visto_en": []
     },
@@ -284,10 +284,10 @@
         "Comprobar únicamente el Incoterm pactado en el contrato"
       ],
       "respuesta": 0,
-      "explicacion": "La clasificación y el origen determinan los derechos y las medidas.",
+      "explicacion": "Primero se clasifica la mercancía (código TARIC); luego se identifica su origen y se consultan las medidas aplicables (derechos, preferencias, antidumping, requisitos). Según la AEAT, el trato en aduana depende de la clasificación, el valor y el origen.",
       "criterio": "RA4.e",
-      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
-      "verificacion": "general",
+      "fuente": "Agencia Tributaria, sede electrónica, «Clasificación de la mercancía. TARIC» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/clasificacion-mercancia-taric.html), leída el 01/12/2026.",
+      "verificacion": "secundaria",
       "dificultad": 1,
       "visto_en": []
     },

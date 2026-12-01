@@ -145,6 +145,31 @@ mayor parte. Es una decisión documentada, no estimada. Las 7 unidades de 0622 y
     antes de entrar.
 - **Resultado.** El banco pasa de 1.887 a 2.022 preguntas: oficial 604, secundaria 249, general 1.169.
 
+## Aduanas contrastadas con la Agencia Tributaria (01/12/2026, decisión del dueño)
+
+EUR-Lex rechaza la descarga automática del Código Aduanero de la Unión, y la copia del DOUE en el BOE tiene un control
+antirrobots. El dueño eligió contrastar con la Agencia Tributaria, la autoridad aduanera española. Sus páginas explican la
+norma, pero no son el texto legal, así que las preguntas quedan como **«secundaria»** y no como «oficial».
+
+**23 preguntas contrastadas,** con la página de la AEAT citada en su fuente:
+- clasificación (SA 6 dígitos, NC 8 y TARIC 10);
+- valor en aduana: valor de transacción, orden de los métodos secundarios y DV1 a partir de 20.000 €;
+- origen preferencial y no preferencial;
+- declaración sumaria de entrada (en general la presenta el transportista, art. 127.4 del CAU);
+- representación directa e indirecta;
+- EORI;
+- Intrastat (umbral de 400.000 € al año, por flujo);
+- plazo de pago de la deuda aduanera: 10 días, según la nota informativa 03/2026, que cita el art. 108.1 del CAU;
+- cuaderno ATA.
+
+**Método.** Se leyó el texto de cada página o PDF de la sede electrónica. Los resúmenes del buscador no se usaron como
+fuente. Ninguna respuesta ha tenido que cambiar; sí se han precisado las explicaciones.
+
+**Pendiente:**
+- unas 115 preguntas de los temas 3 a 5 sin fuente oficial: barreras comerciales, política agrícola común y otros
+  regímenes;
+- el texto del CAU, si algún día está accesible.
+
 ## Gestión administrativa del comercio internacional: tema 2 y explicaciones (01/12/2026)
 
 - **Tema 2 (sistemas de información): de 33 a 60 preguntas.** Hay 14 nuevas sobre fuentes de información, estudio de

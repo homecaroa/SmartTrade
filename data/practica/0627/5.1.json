@@ -32,9 +32,9 @@
         "La declaración que se presenta al salir de la Unión Europea"
       ],
       "respuesta": 1,
-      "explicacion": "Es previa a la llegada y se presenta por el transportista (u otra persona).",
+      "explicacion": "Según la AEAT, la ENS es el acto por el que se informa a la aduana, antes de la llegada, de la entrada de mercancías en el territorio aduanero de la UE (art. 5.9 del CAU). Permite hacer controles de seguridad basados en el riesgo.",
       "criterio": "RA4.g",
-      "fuente": "Código Aduanero de la Unión, art. 127 (leído parcialmente).",
+      "fuente": "Agencia Tributaria, sede electrónica, «Declaraciones sumarias. Las ENS y EXS» (sede.agenciatributaria.gob.es/Sede/aduanas/entrada-salida-mercancias/declaraciones-sumarias-ens.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []
@@ -230,9 +230,9 @@
         "El asegurador que cubre la mercancía en el viaje"
       ],
       "respuesta": 0,
-      "explicacion": "El CAU lo atribuye al que introduce las mercancías o su representante.",
+      "explicacion": "Según la AEAT, en general debe presentarla el transportista que introduce las mercancías en la UE (art. 127.4 del CAU). Si no tiene todos los datos, los aportan quienes los tengan, como el transitario o el destinatario.",
       "criterio": "RA4.g",
-      "fuente": "Código Aduanero de la Unión, art. 127 (leído parcialmente).",
+      "fuente": "Agencia Tributaria, sede electrónica, «Declaraciones sumarias. Las ENS y EXS» (sede.agenciatributaria.gob.es/Sede/aduanas/entrada-salida-mercancias/declaraciones-sumarias-ens.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
@@ -284,9 +284,9 @@
         "Directa, en nombre del representado; indirecta, en nombre propio"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 18 del CAU: en la representación directa, el representante actúa en nombre y por cuenta del representado; en la indirecta, en nombre propio pero por cuenta de otra persona. En la indirecta, el representante también es deudor.",
+      "explicacion": "Según la AEAT, la representación es directa cuando se presentan declaraciones en nombre y por cuenta ajena, e indirecta cuando se presentan en nombre propio y por cuenta ajena. En la indirecta, el representante es codeudor y responsable solidario.",
       "criterio": "RA5.d",
-      "fuente": "Código Aduanero de la Unión, art. 18 (leído parcialmente).",
+      "fuente": "Agencia Tributaria, sede electrónica, «Representación aduanera» (sede.agenciatributaria.gob.es/Sede/colaborar-agencia-tributaria/representantes-aduaneros/representacion-aduanera.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []

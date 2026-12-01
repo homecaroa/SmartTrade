@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Aduanas contrastadas con la Agencia Tributaria (01/12/2026)
+23 preguntas de aduanas cotejadas con la sede de la AEAT (nivel «secundaria»: explica la norma, no es su texto). Ninguna respuesta cambió.
+
 ## Gestión administrativa del comercio internacional: tema 2 y explicaciones (01/12/2026)
 Tema de sistemas de información de 33 a 60 preguntas; las 94 explicaciones escuetas reescritas; dos tests con sesgo de longitud corregidos. Banco: 2.099 preguntas.
 

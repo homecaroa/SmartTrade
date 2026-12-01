@@ -61,8 +61,8 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 3.4 Política agrícola común y medidas de apoyo a las exportaciones | 3.3, 3.4, 3.13 | 18 | 4 | 4 | 10 | 0 |
 | 3.3 Barreras no arancelarias, técnicas, administrativas y fiscales | 3.5, 3.9, 3.10, 3.11, 3.12 | 19 | 3 | 0 | 16 | 0 |
 | 3.2 Defensa comercial: salvaguardia, vigilancia, antidumping y antisubvención | 3.7, 3.8 | 19 | 14 | 3 | 2 | 0 |
-| 4.1 El origen de las mercancías | 4.1 | 17 | 6 | 2 | 9 | 0 |
-| 4.2 Estructura del arancel de aduanas y clasificación arancelaria | 4.2 | 17 | 2 | 6 | 9 | 0 |
+| 4.1 El origen de las mercancías | 4.1 | 17 | 6 | 4 | 7 | 0 |
+| 4.2 Estructura del arancel de aduanas y clasificación arancelaria | 4.2 | 17 | 2 | 8 | 7 | 0 |
 | 4.3 Valoración en aduana de las mercancías | 4.3 | 16 | 7 | 5 | 4 | 0 |
 | 4.4 Fiscalidad del comercio exterior: arancel, IVA e impuestos especiales | 4.4 | 13 | 7 | 0 | 6 | 0 |
 | 4.5 Operaciones intracomunitarias, IVA e INTRASTAT | 4.5 | 16 | 5 | 7 | 4 | 0 |
@@ -129,7 +129,7 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 7.1 Sistemas de calidad, seguridad y trazabilidad en el almacén | 7.1, 7.2 | 30 | 0 | 5 | 25 | 0 |
 | 7.2 Formación del equipo y nuevas tecnologías en el almacén | 7.3, 7.4 | 30 | 2 | 0 | 28 | 0 |
 
-**Total:** 2099 preguntas y 10 ejercicios. Oficial 665 (32 %), secundaria 244, general 1190.
+**Total:** 2099 preguntas y 10 ejercicios. Oficial 665 (32 %), secundaria 248, general 1186.
 
 ## Preguntas con fuente secundaria (revisar contra la fuente primaria)
 
@@ -371,30 +371,38 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
   _Fuente:_ Reglamento (UE) 2016/1036 (antidumping), DOUE L 176, 30.6.2016, vía BOE (art. 3, conocimiento general del concepto).
 - **0627-3.2-019** — En la UE, ¿qué se publica en el Diario Oficial de la UE al imponerse medidas definitivas?  
   _Fuente:_ Reglamento (UE) 2016/1036 (antidumping), DOUE L 176, 30.6.2016, vía BOE (conocimiento general sobre el instrumento).
+- **0627-4.1-001** — ¿Qué es el origen de una mercancía a efectos aduaneros?  
+  _Fuente:_ Agencia Tributaria, «Orientación sobre las normas de origen no preferenciales» (sede electrónica, Normas_origen_nopref.pdf), leída el 01/12/2026.
 - **0627-4.1-006** — ¿Qué es el origen preferencial?  
-  _Fuente:_ Código Aduanero de la Unión, sección 2 «Origen preferencial» (leído); detalles de los certificados, conocimiento general.
+  _Fuente:_ Agencia Tributaria, «Orientación sobre las normas de origen no preferenciales» (sede electrónica, Normas_origen_nopref.pdf), leída el 01/12/2026.
 - **0627-4.1-008** — ¿Qué es el sistema REX?  
   _Fuente:_ Reglamento Delegado (UE) 2015/2446 y práctica habitual; no leído en el texto oficial.
+- **0627-4.1-013** — ¿Puede el origen de una mercancía modificar los derechos que se pagan en la importación?  
+  _Fuente:_ Agencia Tributaria, «Orientación sobre las normas de origen no preferenciales» (sede electrónica, Normas_origen_nopref.pdf), leída el 01/12/2026.
 - **0627-4.2-001** — En clasificación arancelaria, el Sistema Armonizado (SA) se define como…  
-  _Fuente:_ Convenio del Sistema Armonizado (OMA); contenido conocido, no leído en el texto oficial.
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Clasificación de la mercancía. TARIC» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/clasificacion-mercancia-taric.html), leída el 01/12/2026.
 - **0627-4.2-002** — ¿Cuántos dígitos tiene la Nomenclatura Combinada (NC) de la UE?  
-  _Fuente:_ Reglamento (CEE) n.º 2658/87; contenido conocido, no leído en el texto oficial.
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Clasificación de la mercancía. TARIC» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/clasificacion-mercancia-taric.html), leída el 01/12/2026.
 - **0627-4.2-003** — ¿Cuántos dígitos tiene el código TARIC?  
-  _Fuente:_ Arancel Integrado de la UE (TARIC); contenido conocido, no leído en el texto oficial.
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Clasificación de la mercancía. TARIC» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/clasificacion-mercancia-taric.html), leída el 01/12/2026.
+- **0627-4.2-005** — ¿Cuál es la principal finalidad del arancel de aduanas?  
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Clasificación de la mercancía. TARIC» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/clasificacion-mercancia-taric.html), leída el 01/12/2026.
 - **0627-4.2-006** — ¿Cuántas Reglas Generales de Interpretación (RGI) tiene el Sistema Armonizado?  
   _Fuente:_ Sistema Armonizado; contenido conocido, no leído en el texto oficial.
 - **0627-4.2-014** — ¿Qué capítulo del Sistema Armonizado agrupa los vehículos automóviles (Sección XVII)?  
   _Fuente:_ Sistema Armonizado; contenido conocido, no leído en el texto oficial.
 - **0627-4.2-015** — ¿Cuántos capítulos tiene el Sistema Armonizado?  
   _Fuente:_ Sistema Armonizado; contenido conocido, no leído en el texto oficial.
+- **0627-4.2-016** — ¿Qué debe hacerse para conocer los derechos aplicables a un producto?  
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Clasificación de la mercancía. TARIC» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/clasificacion-mercancia-taric.html), leída el 01/12/2026.
 - **0627-4.3-006** — ¿Qué valor en aduana se toma en la práctica en España para una importación con Incoterm CIF puerto de destino?  
-  _Fuente:_ Código Aduanero de la Unión (valor en aduana) y práctica habitual.
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Valor de transacción. Definición» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/valor-mercancia/valor-transaccion-definicion.html), leída el 01/12/2026.
 - **0627-4.3-009** — ¿En qué orden se aplican los métodos de valoración en aduana?  
-  _Fuente:_ Código Aduanero de la Unión, arts. 70-74 (leídos parcialmente) y Acuerdo de Valoración de la OMC.
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Métodos secundarios de valoración. Cuándo se utilizan y cuáles son» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/valor-mercancia/metodos-secundarios-valoracion-cuando-se-son.html), leída el 01/12/2026.
 - **0627-4.3-011** — ¿Qué documento se presenta con la declaración de importación para justificar el valor en aduana?  
-  _Fuente:_ Práctica aduanera habitual; no contrastado con la norma vigente.
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Declaración de valor. Qué es el documento DV1» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/valor-mercancia/declaracion-valor-que-documento-dv1-presentacion.html), leída el 01/12/2026.
 - **0627-4.3-015** — ¿Por qué el valor en aduana de una mercancía EXW incluye costes de transporte hasta la frontera de la UE?  
-  _Fuente:_ Código Aduanero de la Unión, art. 71 (leído parcialmente).
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Valor de transacción. Definición» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/valor-mercancia/valor-transaccion-definicion.html), leída el 01/12/2026.
 - **0627-4.3-016** — ¿Qué son los cánones y derechos de licencia (royalties) en la valoración?  
   _Fuente:_ Código Aduanero de la Unión, art. 71 (leído parcialmente).
 - **0627-4.5-007** — ¿Qué sistema permite comprobar la validez de un NIF-IVA de otro Estado miembro?  
@@ -402,9 +410,9 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 - **0627-4.5-010** — En una adquisición intracomunitaria de bienes, ¿quién ingresa el IVA en España?  
   _Fuente:_ Ley 37/1992, arts. 84 y 25 (leídos parcialmente).
 - **0627-4.5-011** — ¿Qué es INTRASTAT?  
-  _Fuente:_ Reglamento (UE) 2019/2152 (estadísticas europeas sobre empresas); contenido conocido, no leído en el texto oficial.
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Intrastat. Obligación de presentar la declaración y plazos» (sede.agenciatributaria.gob.es/Sede/aduanas/intrastat-obligaciones-estadisticas/obligacion-presentar-declaracion-plazos-presentacion.html), leída el 01/12/2026.
 - **0627-4.5-012** — ¿Qué operaciones recoge la declaración INTRASTAT?  
-  _Fuente:_ Normativa estadística de comercio intracomunitario; umbrales no verificados.
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Intrastat. Obligación de presentar la declaración y plazos» (sede.agenciatributaria.gob.es/Sede/aduanas/intrastat-obligaciones-estadisticas/obligacion-presentar-declaracion-plazos-presentacion.html), leída el 01/12/2026.
 - **0627-4.5-013** — ¿Qué información debe contener la factura de una entrega intracomunitaria exenta?  
   _Fuente:_ Ley 37/1992, art. 25 (leída) y Reglamento de facturación (no contrastado).
 - **0627-4.5-014** — Una empresa española compra a un proveedor alemán mercancía por 10.000,00 € con NIF-IVA válidos en ambos países. ¿Cuánto IVA le factura el proveedor?  
@@ -412,7 +420,7 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 - **0627-4.5-015** — La empresa española compra por 10.000,00 € y autorrepercute el IVA al 21 %. ¿Cuánto IVA devengado y cuánto soportado declara (suponiendo derecho a deducción total)?  
   _Fuente:_ Ley 37/1992 (leída parcialmente).
 - **0627-5.1-002** — ¿Qué es la declaración sumaria de entrada (ENS)?  
-  _Fuente:_ Código Aduanero de la Unión, art. 127 (leído parcialmente).
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Declaraciones sumarias. Las ENS y EXS» (sede.agenciatributaria.gob.es/Sede/aduanas/entrada-salida-mercancias/declaraciones-sumarias-ens.html), leída el 01/12/2026.
 - **0627-5.1-007** — ¿Cuál es la diferencia entre un destino aduanero y un régimen aduanero?  
   _Fuente:_ Código Aduanero de la Unión (leído parcialmente).
 - **0627-5.1-008** — ¿Qué trámites básicos tiene una importación en aduana?  
@@ -424,9 +432,9 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 - **0627-5.1-011** — ¿Qué es el estatuto aduanero de una mercancía?  
   _Fuente:_ Código Aduanero de la Unión (leído parcialmente).
 - **0627-5.1-013** — ¿Quién suele presentar la declaración sumaria de entrada?  
-  _Fuente:_ Código Aduanero de la Unión, art. 127 (leído parcialmente).
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Declaraciones sumarias. Las ENS y EXS» (sede.agenciatributaria.gob.es/Sede/aduanas/entrada-salida-mercancias/declaraciones-sumarias-ens.html), leída el 01/12/2026.
 - **0627-5.1-016** — ¿Qué tipos de representación aduanera existen?  
-  _Fuente:_ Código Aduanero de la Unión, art. 18 (leído parcialmente).
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Representación aduanera» (sede.agenciatributaria.gob.es/Sede/colaborar-agencia-tributaria/representantes-aduaneros/representacion-aduanera.html), leída el 01/12/2026.
 - **0627-5.2-002** — ¿Qué documentos justificativos suelen acompañar a la declaración en aduana?  
   _Fuente:_ Código Aduanero de la Unión, art. 163 (leído parcialmente).
 - **0627-5.2-004** — ¿Qué código de régimen aduanero se utiliza en la casilla 37 del DUA para el despacho a libre práctica y consumo?  
@@ -436,9 +444,9 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 - **0627-5.2-006** — ¿Qué se declara en la casilla del código de mercancía en el DUA?  
   _Fuente:_ Formato del DUA; contenido conocido, no contrastado con la norma vigente.
 - **0627-5.2-007** — ¿Qué es el EORI?  
-  _Fuente:_ Código Aduanero de la Unión, arts. 9 y 30 (leídos parcialmente).
+  _Fuente:_ Agencia Tributaria, sede electrónica, «El EORI y su estructura» (sede.agenciatributaria.gob.es/Sede/EORI.html), leída el 01/12/2026.
 - **0627-5.2-008** — ¿Qué es la declaración de valor en aduana (DV1)?  
-  _Fuente:_ Práctica aduanera habitual; no contrastado con la norma vigente.
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Declaración de valor. Qué es el documento DV1» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/valor-mercancia/declaracion-valor-que-documento-dv1-presentacion.html), leída el 01/12/2026.
 - **0627-5.2-011** — ¿Cuál es el efecto de la admisión de la declaración en aduana?  
   _Fuente:_ Código Aduanero de la Unión, art. 77 (leído parcialmente).
 - **0627-5.2-012** — ¿Es lo mismo la declaración en aduana de exportación que el EAD (documento de acompañamiento de exportación)?  
@@ -448,7 +456,7 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 - **0627-5.3-002** — ¿Cuándo nace la deuda aduanera de importación por despacho a libre práctica?  
   _Fuente:_ Código Aduanero de la Unión, art. 77 (leído parcialmente).
 - **0627-5.3-005** — ¿Cuál es el plazo máximo de pago de la deuda aduanera desde su notificación al deudor, salvo aplazamiento?  
-  _Fuente:_ Código Aduanero de la Unión, arts. 105 y 108 (leídos parcialmente).
+  _Fuente:_ Agencia Tributaria, Nota informativa 03/2026 del Departamento de Aduanas e Impuestos Especiales (pago de la deuda aduanera; cita el art. 108.1 del CAU), leída el 01/12/2026.
 - **0627-5.3-006** — ¿Qué es la contracción de la deuda aduanera?  
   _Fuente:_ Código Aduanero de la Unión, art. 102 (leído parcialmente).
 - **0627-5.3-007** — ¿Qué garantía puede exigirse para asegurar el pago de la deuda aduanera?  
@@ -458,7 +466,7 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 - **0627-5.3-011** — Si una mercancía importada incumple una obligación aduanera, ¿puede nacer una deuda aduanera?  
   _Fuente:_ Código Aduanero de la Unión, art. 79 (leído parcialmente).
 - **0627-5.3-012** — ¿Quién es el deudor aduanero en una importación a libre práctica?  
-  _Fuente:_ Código Aduanero de la Unión, art. 77.3 (leído parcialmente).
+  _Fuente:_ Agencia Tributaria, sede electrónica, «Representación aduanera» (sede.agenciatributaria.gob.es/Sede/colaborar-agencia-tributaria/representantes-aduaneros/representacion-aduanera.html), leída el 01/12/2026.
 - **0627-5.3-014** — ¿Qué ocurre con los derechos si las mercancías son rechazadas y reexportadas antes del despacho?  
   _Fuente:_ Código Aduanero de la Unión, arts. 116-124 (leídos parcialmente).
 - **0627-5.4-007** — ¿Qué ventaja tiene un OEA en los controles aduaneros?  
@@ -484,9 +492,9 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 - **0627-5.6-004** — ¿Qué es el abandono en favor del Estado?  
   _Fuente:_ Código Aduanero de la Unión, art. 199 (leído parcialmente).
 - **0627-5.6-009** — ¿Qué es el cuaderno ATA?  
-  _Fuente:_ Convenio ATA; contenido conocido, no leído en el texto oficial.
+  _Fuente:_ Agencia Tributaria, «Cuadernos ATA», guía para operadores (sede electrónica, Cuardernos_ATA_operadores.pdf), leída el 01/12/2026.
 - **0627-5.6-010** — ¿Qué mercancías suelen introducirse con cuaderno ATA?  
-  _Fuente:_ Convenio ATA; contenido conocido, no leído en el texto oficial.
+  _Fuente:_ Agencia Tributaria, «Cuadernos ATA», guía para operadores (sede electrónica, Cuardernos_ATA_operadores.pdf), leída el 01/12/2026.
 - **0627-5.6-012** — ¿Qué diferencia hay entre «reexportación» y «exportación»?  
   _Fuente:_ Código Aduanero de la Unión (leído parcialmente).
 - **0627-5.6-013** — ¿Qué se hace con una mercancía que no puede importarse por incumplir una prohibición?  
