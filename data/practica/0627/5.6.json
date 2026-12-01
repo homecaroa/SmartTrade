@@ -158,9 +158,9 @@
         "Una póliza que garantiza el pago de los derechos de importación"
       ],
       "respuesta": 2,
-      "explicacion": "Está respaldado por una garantía internacional gestionada por las cámaras de comercio.",
+      "explicacion": "Según la AEAT, el cuaderno ATA (Admission Temporaire / Temporary Admission) es un documento aduanero internacional que permite la importación temporal sin pagar derechos ni otros gravámenes en los países del sistema. Funciona con garantías de las cámaras de comercio de cada país.",
       "criterio": "RA5.e",
-      "fuente": "Convenio ATA; contenido conocido, no leído en el texto oficial.",
+      "fuente": "Agencia Tributaria, «Cuadernos ATA», guía para operadores (sede electrónica, Cuardernos_ATA_operadores.pdf), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
@@ -176,9 +176,9 @@
         "Muestras comerciales, material profesional y bienes para ferias"
       ],
       "respuesta": 3,
-      "explicacion": "El cuaderno ATA permite introducir temporalmente, sin pagar derechos, muestras comerciales, material profesional y bienes para ferias o exposiciones, que luego vuelven a salir. No sirve para el consumo definitivo ni para transformar.",
+      "explicacion": "Según la AEAT, el cuaderno ATA está pensado para fines específicos: ferias, exposiciones, muestras comerciales, eventos culturales o deportivos y equipos profesionales. No sirve para mercancías que se quedan para su consumo ni para transformarlas.",
       "criterio": "RA5.e",
-      "fuente": "Convenio ATA; contenido conocido, no leído en el texto oficial.",
+      "fuente": "Agencia Tributaria, «Cuadernos ATA», guía para operadores (sede electrónica, Cuardernos_ATA_operadores.pdf), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []

@@ -86,9 +86,9 @@
         "6 meses, con aval bancario"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 108 CAU (con las condiciones del art. 105 y el pago aplazado).",
+      "explicacion": "Según la nota informativa 03/2026 de la AEAT, una vez notificada la deuda aduanera hay que pagarla en los 10 días siguientes (art. 108.1 del CAU), salvo que se hayan concedido facilidades de pago, que fijan otro plazo.",
       "criterio": "RA4.f",
-      "fuente": "Código Aduanero de la Unión, arts. 105 y 108 (leídos parcialmente).",
+      "fuente": "Agencia Tributaria, Nota informativa 03/2026 del Departamento de Aduanas e Impuestos Especiales (pago de la deuda aduanera; cita el art. 108.1 del CAU), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
@@ -212,9 +212,9 @@
         "El declarante y, si la representación es indirecta, quien encarga"
       ],
       "respuesta": 3,
-      "explicacion": "En la importación a libre práctica el deudor es el declarante; si la representación es indirecta, también lo es la persona por cuenta de la cual se hace la declaración. El transportista o el exportador del país tercero no son deudores por el despacho.",
+      "explicacion": "El deudor es el declarante. Si el representante aduanero actúa en representación indirecta (en nombre propio y por cuenta ajena), la AEAT indica que es codeudor y responsable solidario junto a la persona por cuenta de la cual declara.",
       "criterio": "RA4.f",
-      "fuente": "Código Aduanero de la Unión, art. 77.3 (leído parcialmente).",
+      "fuente": "Agencia Tributaria, sede electrónica, «Representación aduanera» (sede.agenciatributaria.gob.es/Sede/colaborar-agencia-tributaria/representantes-aduaneros/representacion-aduanera.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []

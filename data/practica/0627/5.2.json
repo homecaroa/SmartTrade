@@ -122,9 +122,9 @@
         "El número que identifica a los operadores ante las aduanas de la UE"
       ],
       "respuesta": 3,
-      "explicacion": "El EORI es el número de registro e identificación de los operadores económicos ante las aduanas de la UE. Se usa en las declaraciones en aduana y en las declaraciones sumarias. No es un impuesto ni un certificado.",
+      "explicacion": "Según la AEAT, el EORI es un número de identificación, único en el territorio aduanero de la Unión, que asigna una autoridad aduanera a un operador para registrarlo a efectos aduaneros. No es el número VIES (operaciones intracomunitarias de IVA) ni el estatuto OEA.",
       "criterio": "RA5.d",
-      "fuente": "Código Aduanero de la Unión, arts. 9 y 30 (leídos parcialmente).",
+      "fuente": "Agencia Tributaria, sede electrónica, «El EORI y su estructura» (sede.agenciatributaria.gob.es/Sede/EORI.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []
@@ -140,9 +140,9 @@
         "La póliza de seguro que cubre la mercancía hasta destino"
       ],
       "respuesta": 0,
-      "explicacion": "La declaración del valor en aduana (DV1) recoge los elementos para determinar el valor: precio, relación entre comprador y vendedor, ajustes. Se aporta junto al DUA de importación cuando se exige. No es la factura ni la carta de porte.",
+      "explicacion": "Según la AEAT, la declaración del valor en aduana (impreso DV1) sirve para establecer el valor de transacción sobre el que se aplican los derechos. Debe presentarse cuando el valor de las mercancías importadas excede de 20.000 euros, salvo dispensa.",
       "criterio": "RA5.d",
-      "fuente": "Práctica aduanera habitual; no contrastado con la norma vigente.",
+      "fuente": "Agencia Tributaria, sede electrónica, «Declaración de valor. Qué es el documento DV1» (sede.agenciatributaria.gob.es/Sede/aduanas/deuda-aduanera-garantias-elementos/valor-mercancia/declaracion-valor-que-documento-dv1-presentacion.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []
