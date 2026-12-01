@@ -344,6 +344,204 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0623-5.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el presupuesto que una transportista envía a un cliente?",
+      "opciones": [
+        "La factura que se emite una vez que se ha hecho el servicio",
+        "El justificante de que se ha cobrado un servicio",
+        "La previsión de gastos internos para el año",
+        "La oferta de precio y condiciones antes de hacer el servicio"
+      ],
+      "respuesta": 3,
+      "explicacion": "Es la oferta previa: qué servicio se hará, a qué precio y en qué condiciones, para que el cliente decida. La factura llega después, cuando el servicio está hecho.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-021",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué datos debe incluir un presupuesto de transporte?",
+      "opciones": [
+        "Servicio, precio, impuestos, plazo de validez y condiciones",
+        "El precio final, sin detallar condiciones",
+        "Los datos bancarios del cliente, su NIF y su forma jurídica",
+        "El nombre del conductor y la matrícula"
+      ],
+      "respuesta": 0,
+      "explicacion": "Para que el cliente sepa qué acepta: descripción del servicio, precio desglosado con impuestos, plazo de validez y condiciones (pago, plazos, recargos). Sin condiciones se generan malentendidos al facturar.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-022",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve indicar un plazo de validez en un presupuesto?",
+      "opciones": [
+        "Para fijar la fecha en que se cobrará el servicio",
+        "Para que el precio no obligue indefinidamente si cambian los costes",
+        "Para indicar el día en que vence el pago de la factura del servicio",
+        "Para que el cliente pueda devolver la mercancía"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si el combustible o los peajes suben, un presupuesto sin plazo podría obligar a mantener un precio que ya no cubre los costes. El vencimiento del pago se fija en la factura.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-023",
+      "tipo": "opcion_unica",
+      "enunciado": "Un presupuesto incluye un porte de 1.200 € y una carga y descarga de 150 €, con un 5 % de descuento sobre el total. ¿Cuál es la base imponible?",
+      "opciones": [
+        "1.350,00 €",
+        "1.290,00 €",
+        "1.282,50 €",
+        "1.551,83 €"
+      ],
+      "respuesta": 2,
+      "explicacion": "Base = (1.200 + 150) × (1 − 0,05) = 1.350 × 0,95 = 1.282,50 €. 1.290 € aplica el descuento solo al porte; 1.551,83 € ya incluye el IVA.",
+      "criterio": "RA5.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-024",
+      "tipo": "opcion_unica",
+      "enunciado": "Un presupuesto tiene una base imponible de 1.282,50 € y un IVA del 21 %. ¿Cuál es su total?",
+      "opciones": [
+        "1.282,50 €",
+        "269,33 €",
+        "1.633,50 €",
+        "1.551,83 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "Cuota = 1.282,50 × 21 % = 269,33 €; total = 1.282,50 + 269,33 = 1.551,83 €. 1.633,50 € aplica el IVA sobre el importe sin descuento (1.350 €).",
+      "criterio": "RA5.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-025",
+      "tipo": "opcion_unica",
+      "enunciado": "Si el cliente acepta el presupuesto, ¿qué valor tiene?",
+      "opciones": [
+        "Sus condiciones pasan a regir el servicio contratado",
+        "Sustituye a la factura a efectos del IVA",
+        "Obliga al cliente a pagar el servicio por adelantado",
+        "Pierde su valor al no ser una factura"
+      ],
+      "respuesta": 0,
+      "explicacion": "Al aceptarlo, precio y condiciones forman parte del acuerdo: la factura posterior debe respetarlos. No sustituye a la factura, que sigue siendo obligatoria.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-026",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué hay que mantener actualizada la base de datos de clientes?",
+      "opciones": [
+        "Para que Hacienda conozca la cartera de clientes",
+        "Para facturar y cobrar sin errores de datos",
+        "Para calcular las amortizaciones del ejercicio",
+        "Para planificar las rutas de reparto diarias"
+      ],
+      "respuesta": 1,
+      "explicacion": "Un NIF, una dirección o una forma de pago desactualizados producen facturas incorrectas (que hay que rectificar) y cobros fallidos. Las rutas o las amortizaciones no dependen de ese fichero.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-027",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué exige la protección de datos al gestionar la base de datos de clientes?",
+      "opciones": [
+        "Publicar los datos para dar transparencia",
+        "Borrarlos cada mes aunque siga la relación",
+        "Tratar los datos personales para fines legítimos e informados",
+        "Cederlos a otras empresas del sector con fines comerciales"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los datos personales solo pueden usarse para fines legítimos que se han informado al titular (gestionar el contrato, facturar), con medidas de seguridad. Publicarlos o cederlos sin base legal no está permitido.",
+      "criterio": "RA5.d",
+      "fuente": "Reglamento (UE) 2016/679 (RGPD); conocimiento general, no leído en el texto oficial.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-028",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué permite clasificar a los clientes de la base de datos por volumen de facturación?",
+      "opciones": [
+        "Aplicar un tipo de IVA distinto a cada grupo de clientes según su tamaño",
+        "Dejar de facturar a los clientes pequeños",
+        "Calcular el impuesto de circulación",
+        "Priorizar la atención y ajustar las condiciones comerciales"
+      ],
+      "respuesta": 3,
+      "explicacion": "Saber qué clientes pesan más (por ejemplo, con un ABC) ayuda a priorizar su atención y negociar condiciones. El IVA no depende del tamaño del cliente y todos deben recibir factura.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-029",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace una aplicación de facturación al emitir una factura?",
+      "opciones": [
+        "Asigna el número correlativo de la serie y calcula impuestos y totales",
+        "Cobra la factura directamente en la cuenta bancaria del cliente afectado",
+        "Presenta la declaración trimestral del IVA",
+        "Envía la mercancía al domicilio del cliente"
+      ],
+      "respuesta": 0,
+      "explicacion": "La aplicación numera de forma correlativa dentro de cada serie, toma los datos del cliente, calcula bases, cuotas y totales, y deja la factura registrada. El cobro y la declaración del IVA son pasos distintos.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.1-030",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene integrar la aplicación de facturación con la contabilidad?",
+      "opciones": [
+        "Ya no hace falta conservar las facturas emitidas a los clientes",
+        "Las facturas se contabilizan sin teclearlas otra vez",
+        "Se evita tener que declarar el IVA",
+        "Los clientes pagan antes sus facturas"
+      ],
+      "respuesta": 1,
+      "explicacion": "Cada factura emitida genera su asiento automáticamente: menos trabajo y menos errores de transcripción. Las facturas hay que conservarlas igual y el IVA se sigue declarando.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

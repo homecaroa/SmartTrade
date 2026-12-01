@@ -348,6 +348,150 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0623-3.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué son las necesidades de inversión de una empresa?",
+      "opciones": [
+        "Las deudas que tiene que pagar en los próximos meses",
+        "Los beneficios que reparte cada año entre sus socios",
+        "Los gastos corrientes de cada mes de funcionamiento normal",
+        "Los activos que debe adquirir para desarrollar su actividad"
+      ],
+      "respuesta": 3,
+      "explicacion": "Son los bienes y recursos que la empresa necesita tener para funcionar: vehículos, instalaciones, equipos y un circulante para operar. Las deudas o los gastos del mes son otra cosa; el reparto de beneficios, también.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-3.1-021",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué inversiones forman parte del activo no corriente de una empresa de transporte?",
+      "opciones": [
+        "Vehículos, naves y equipos de manutención",
+        "Combustible y neumáticos de consumo",
+        "Facturas pendientes de cobro a clientes",
+        "El saldo de la cuenta corriente del banco"
+      ],
+      "respuesta": 0,
+      "explicacion": "El activo no corriente son los bienes que se usarán varios años: camiones, naves, carretillas. El combustible y los neumáticos se consumen; las facturas pendientes y el banco son activo corriente.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-3.1-022",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el circulante necesario al empezar la actividad?",
+      "opciones": [
+        "El valor de compra de los camiones de la flota",
+        "El dinero para existencias, cobros pendientes y gastos hasta cobrar",
+        "El capital mínimo que exige la ley para constituir la sociedad elegida",
+        "El importe de la subvención concedida al empezar"
+      ],
+      "respuesta": 1,
+      "explicacion": "Además de los activos fijos, hay que financiar el ciclo de explotación: existencias, ventas aún no cobradas y gastos que se pagan antes de cobrar. Si no se prevé, la empresa puede quedarse sin liquidez aunque sea rentable.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-3.1-023",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa necesita 2 camiones de 85.000 €, una nave de 120.000 € y 30.000 € de circulante. ¿Cuál es su inversión total?",
+      "opciones": [
+        "290.000 €",
+        "205.000 €",
+        "320.000 €",
+        "235.000 €"
+      ],
+      "respuesta": 2,
+      "explicacion": "Inversión = 2 × 85.000 + 120.000 + 30.000 = 170.000 + 120.000 + 30.000 = 320.000 €. 290.000 € olvida el circulante y 235.000 € cuenta un solo camión.",
+      "criterio": "RA4.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-3.1-024",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una inversión de reposición?",
+      "opciones": [
+        "La que amplía la capacidad con nuevos vehículos",
+        "La que abre una línea de negocio diferente",
+        "La que compra acciones de otra empresa del sector",
+        "La que sustituye activos desgastados u obsoletos"
+      ],
+      "respuesta": 3,
+      "explicacion": "Reponer es sustituir lo que se ha desgastado o quedado obsoleto para mantener la capacidad que ya se tenía. Ampliarla es una inversión de expansión y comprar acciones, una inversión financiera.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-3.1-025",
+      "tipo": "opcion_unica",
+      "enunciado": "Comprar dos camiones más para atender a clientes nuevos es una inversión de…",
+      "opciones": [
+        "Expansión, porque amplía la capacidad",
+        "Reposición, porque sustituye la flota",
+        "Mantenimiento, porque conserva lo que hay",
+        "Carácter financiero, porque da intereses"
+      ],
+      "respuesta": 0,
+      "explicacion": "Añadir vehículos para servir a más clientes aumenta la capacidad productiva: es una inversión de expansión. Sería de reposición si sustituyeran a camiones viejos.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-3.1-026",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué hay que prever el circulante además de los activos fijos al montar una empresa?",
+      "opciones": [
+        "Porque lo exige el Registro Mercantil al inscribirla",
+        "Porque hay pagos antes de cobrar las primeras ventas",
+        "Porque los activos fijos no se pueden financiar",
+        "Porque el circulante se amortiza en cinco años"
+      ],
+      "respuesta": 1,
+      "explicacion": "Sueldos, combustible o alquileres se pagan desde el primer mes, pero los clientes pagan más tarde (a 30, 60 días). Ese desfase hay que financiarlo; si no, falta liquidez.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Organización de los trámites para la obtención de recursos financieros»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-3.1-027",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa tiene unos gastos de 18.000 € al mes y cobra a sus clientes a 60 días. ¿Qué circulante mínimo necesita para cubrir los gastos hasta el primer cobro?",
+      "opciones": [
+        "18.000 €",
+        "54.000 €",
+        "36.000 €",
+        "216.000 €"
+      ],
+      "respuesta": 2,
+      "explicacion": "Hasta cobrar pasan dos meses de gastos: 18.000 × 2 = 36.000 €. 216.000 € serían los gastos de todo un año.",
+      "criterio": "RA4.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

@@ -236,6 +236,114 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0623-6.5-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace una aplicación de contabilidad al introducir un asiento?",
+      "opciones": [
+        "Envía la factura correspondiente al cliente",
+        "Liquida automáticamente el Impuesto sobre Sociedades del año",
+        "Cambia el plan de cuentas de la empresa",
+        "Lo registra en el diario y actualiza los saldos del mayor"
+      ],
+      "respuesta": 3,
+      "explicacion": "Al grabar el asiento, queda en el libro diario y se actualizan los saldos de las cuentas en el mayor, que pasan a los balances. La factura y los impuestos son procesos aparte.",
+      "criterio": "RA6.j",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.5-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué comprueba la aplicación de contabilidad antes de aceptar un asiento?",
+      "opciones": [
+        "Que la suma del debe sea igual a la del haber",
+        "Que el importe sea un múltiplo de cien euros",
+        "Que las cuentas sean del grupo 6 o del 7",
+        "Que el asiento lo firme un auditor externo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Por la partida doble, todo asiento debe cuadrar: debe = haber. Si no, la aplicación no lo acepta. Pueden usarse cuentas de cualquier grupo y no hace falta un auditor.",
+      "criterio": "RA6.j",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.5-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Al cierre del ejercicio, ¿qué puede generar una aplicación de contabilidad?",
+      "opciones": [
+        "Los contratos de trabajo de toda la plantilla",
+        "El balance, la cuenta de pérdidas y ganancias y otros estados",
+        "Los pedidos de compra a los proveedores",
+        "Las autorizaciones de transporte de cada vehículo de la flota"
+      ],
+      "respuesta": 1,
+      "explicacion": "Con los asientos del año, la aplicación prepara los estados de las cuentas anuales (balance, pérdidas y ganancias…) y facilita los modelos fiscales. Contratos, pedidos o autorizaciones no salen de la contabilidad.",
+      "criterio": "RA6.j",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.5-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el plan de cuentas de una aplicación de contabilidad?",
+      "opciones": [
+        "El presupuesto de gastos de la empresa para el año siguiente",
+        "El calendario de pagos de los impuestos",
+        "La lista de cuentas, basada en el PGC, con la que se registra",
+        "La relación de clientes y de proveedores"
+      ],
+      "respuesta": 2,
+      "explicacion": "Es el catálogo de cuentas (por ejemplo, 572 Bancos, 600 Compras) que se usan en los asientos, tomado del PGC y desarrollado con subcuentas por la empresa. No es un presupuesto ni un calendario.",
+      "criterio": "RA6.j",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.5-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué conviene hacer copias de seguridad de la contabilidad?",
+      "opciones": [
+        "Para que la aplicación calcule más deprisa",
+        "Para cambiar cifras de ejercicios cerrados",
+        "Para no tener que depositar las cuentas",
+        "Para no perder registros que hay que conservar"
+      ],
+      "respuesta": 3,
+      "explicacion": "La contabilidad y sus justificantes deben conservarse durante años; una avería o un borrado no puede hacerlos desaparecer. Las copias no aceleran nada ni eximen del depósito de las cuentas.",
+      "criterio": "RA6.j",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.5-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el extracto de una cuenta en la aplicación de contabilidad?",
+      "opciones": [
+        "La lista de sus movimientos con el saldo resultante",
+        "El resumen anual de la cuenta de resultados",
+        "La copia de una factura recibida de un proveedor",
+        "El cierre definitivo de esa cuenta concreta"
+      ],
+      "respuesta": 0,
+      "explicacion": "El extracto (o mayor de la cuenta) muestra todos los cargos y abonos de una cuenta en un periodo y su saldo. Sirve, por ejemplo, para puntear el banco con su extracto bancario.",
+      "criterio": "RA6.j",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

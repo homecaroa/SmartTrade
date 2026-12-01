@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Apartados flojos de Gestión económica, ampliados (01/12/2026)
+50 preguntas nuevas en los 8 apartados del libro que casi no tenían; organismos del transporte con test propio y 11 preguntas «oficial» de la LOTT. Banco: 2.072 preguntas.
+
 ## Gestión administrativa del comercio internacional: índice cotejado (01/12/2026)
 El libro del dueño es el que ya seguía el banco; se corrigen tres páginas de inicio, los títulos de los apartados (completos) y el orden de los tests en dos temas.
 

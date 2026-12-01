@@ -362,6 +362,114 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0623-4.3-021",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué permite una aplicación informática de gestión de compras?",
+      "opciones": [
+        "Calcular las nóminas de los conductores de la flota",
+        "Planificar las rutas de reparto de cada día",
+        "Registrar proveedores, pedidos, recepciones y facturas de compra",
+        "Presentar a Hacienda la declaración anual del Impuesto sobre Sociedades"
+      ],
+      "respuesta": 2,
+      "explicacion": "Lleva todo el ciclo de compra: fichero de proveedores, pedidos, recepción de la mercancía y facturas recibidas, con el stock actualizado. Las nóminas, las rutas o los impuestos se gestionan con otros programas.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.3-022",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene que la aplicación de compras avise cuando un artículo llega al punto de pedido?",
+      "opciones": [
+        "Pagar antes a los proveedores habituales",
+        "Evitar tener que registrar las facturas de compra",
+        "Recibir la mercancía sin comprobarla",
+        "Reponer a tiempo sin revisar el stock a mano"
+      ],
+      "respuesta": 3,
+      "explicacion": "La aplicación compara el stock con el punto de pedido y avisa (o propone el pedido) cuando toca reponer, de modo que no se producen roturas por olvido. La factura y la recepción hay que registrarlas igual.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.3-023",
+      "tipo": "opcion_unica",
+      "enunciado": "Al registrar en la aplicación la recepción de un pedido de compra, ¿qué se actualiza?",
+      "opciones": [
+        "El stock y el estado del pedido pendiente",
+        "La cuenta de resultados del ejercicio anterior",
+        "El precio de venta a los clientes",
+        "La lista de conductores disponibles"
+      ],
+      "respuesta": 0,
+      "explicacion": "La entrada suma las unidades al stock y marca el pedido como recibido (total o parcialmente), lo que permite controlar lo que falta por llegar. No toca ejercicios cerrados ni precios de venta.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.3-024",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué datos del proveedor conviene tener en la aplicación para comparar ofertas?",
+      "opciones": [
+        "Su número de empleados y su año de fundación",
+        "Precios, plazos de entrega, descuentos y condiciones de pago",
+        "La marca de los vehículos con que reparte",
+        "Su cifra de ventas al resto de sus clientes en los últimos años"
+      ],
+      "respuesta": 1,
+      "explicacion": "Para comparar hay que tener las condiciones que cambian el coste real y el servicio: precio, descuentos, plazos de entrega y de pago. El tamaño o la antigüedad del proveedor dicen poco de su oferta.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.3-025",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve el histórico de compras de la aplicación?",
+      "opciones": [
+        "Para calcular las amortizaciones anuales de los camiones de la flota",
+        "Para elaborar las nóminas de cada mes",
+        "Para analizar consumos, precios y cumplimiento de cada proveedor",
+        "Para liquidar el impuesto de circulación"
+      ],
+      "respuesta": 2,
+      "explicacion": "El historial muestra cuánto se compra de cada cosa, a qué precio y si el proveedor cumple plazos y calidad. Es la base para negociar y para elegir proveedor.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-4.3-026",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué control evita aprobar en la aplicación una factura de compra incorrecta?",
+      "opciones": [
+        "Pagarla en cuanto llega para evitar recargos",
+        "Archivarla sin registrarla hasta el cierre del final de año",
+        "Pedir al proveedor que la vuelva a firmar",
+        "Cotejarla con el pedido y la recepción antes de aprobarla"
+      ],
+      "respuesta": 3,
+      "explicacion": "Antes de aprobar el pago se comprueba que la factura coincide con lo pedido y lo recibido (conciliación de tres vías). Pagar sin cotejar o dejarla sin registrar provoca pagos indebidos y errores en el IVA.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión de empresas de transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }
