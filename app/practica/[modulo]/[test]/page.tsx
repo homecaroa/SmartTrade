@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { Quiz } from "@/components/practica/quiz";
 import Link from "next/link";
-import { buscarTest, ejerciciosDe, modulosDisponibles, preguntasDe, rasDe } from "@/lib/practica/catalog";
+import { buscarTest, ejerciciosDe, etiquetaTest, modulosDisponibles, preguntasDe, rasDe } from "@/lib/practica/catalog";
 import { applyLinks } from "@/lib/progress/links";
 
 export const dynamicParams = false;
@@ -16,7 +16,7 @@ export default async function TestPage({ params }: { params: Promise<{ modulo: s
   return (
     <>
     {hayEjercicios && <p className="mb-3 text-sm"><Link href={`/practica/${modulo}/${test}/ejercicios`} className="font-semibold text-emerald-800 underline">Ejercicios de cálculo de este test</Link></p>}
-    <Quiz clave={`${modulo}:${test}`} titulo={`${modulo} · ${hit.test.id} ${hit.test.titulo}`} modo="estudio" preguntas={preguntasDe(hit.test)}
+    <Quiz clave={`${modulo}:${test}`} titulo={`${modulo} · ${etiquetaTest(hit.test)} ${hit.test.titulo}`} modo="estudio" preguntas={preguntasDe(hit.test)}
       aplicar={aplicar} volver={{ href: `/practica/${modulo}`, texto: `Volver a ${modulo}` }} />
     </>
   );

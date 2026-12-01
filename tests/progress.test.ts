@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { modulosDisponibles, preguntasDe, preguntasDeUnidad, rasDe, TAM_UNIDAD, testsPorRA } from "@/lib/practica/catalog";
+import { etiquetaTest, modulosDisponibles, preguntasDe, preguntasDeUnidad, rasDe, TAM_UNIDAD, testsPorRA } from "@/lib/practica/catalog";
 import { muestraFinal, rng } from "@/lib/practica/engine";
 import { anotarIntento, HISTORIAL_KEY, HISTORIAL_MAX, leerHistorial, porRA, resumenPorTest, type Intento, type Respuestas } from "@/lib/practica/progress";
 import { applyLinks, CAMPAIGN_LEVELS_BY_RA, CASES_BY_RA, raCode } from "@/lib/progress/links";
@@ -112,5 +112,28 @@ describe("tests hechos en la página del módulo (30/11/2026)", () => {
     for (const c of ["${m.codigo}:${t.id}", "${m.codigo}:ud${u.num}", "${m.codigo}:final"]) expect(pagina).toContain(`<EstadoTestBadge clave={\`${c}\`} />`);
     // Y la página de un apartado usa como «test» el id del apartado (el mismo t.id que la insignia).
     expect(readFileSync("app/practica/[modulo]/[test]/page.tsx", "utf8")).toMatch(/generateStaticParams[\s\S]*test: t\.id/);
+  });
+});
+
+describe("los tests siguen la numeración del libro (01/12/2026)", () => {
+  it("la etiqueta muestra los apartados del libro sin cambiar el id del test", () => {
+    expect(etiquetaTest({ id: "1.3", apartados: ["1.6", "1.7"] })).toBe("1.6–1.7");
+    expect(etiquetaTest({ id: "1.2", apartados: ["1.5"] })).toBe("1.5");
+    expect(etiquetaTest({ id: "1.2a", apartados: ["1.2"] })).toBe("1.2a");
+    expect(etiquetaTest({ id: "5.1", apartados: ["5.1", "5.2", "5.3", "5.8", "5.9"] })).toBe("5.1, 5.2, 5.3, 5.8, 5.9");
+  });
+  it("en Gestión económica cada unidad sigue el índice del libro y sus tests van en el orden del libro", () => {
+    type U = { num: number; pagina: number | null; apartados: { id: string }[]; tests: { id: string; apartados: string[] }[] };
+    const cat = JSON.parse(readFileSync("data/practica/modulos.json", "utf8")) as { modulos: { codigo: string; unidades: U[] }[] };
+    const m = cat.modulos.find((x) => x.codigo === "0623")!;
+    expect(m.unidades.map((u) => u.apartados.length)).toEqual([7, 9, 8, 8, 9, 14, 8]);
+    for (const u of m.unidades) {
+      expect(u.pagina).not.toBeNull();
+      const orden = u.apartados.map((a) => a.id);
+      const primeros = u.tests.map((t) => orden.indexOf(t.apartados[0]));
+      expect(primeros).toEqual([...primeros].sort((a, b) => a - b));
+    }
+    // Los ids de siempre siguen existiendo: el historial guardado en el navegador no se pierde.
+    expect(m.unidades.flatMap((u) => u.tests.map((t) => t.id)).sort()).toEqual(["1.1","1.2","1.3","2.1","2.2","2.3","2.4","3.1","3.2","3.3","3.4","3.5","4.1","4.2","4.3","5.1","5.2","5.3","6.1","6.2","6.3","6.4","6.5","7.1","7.2","7.3"]);
   });
 });

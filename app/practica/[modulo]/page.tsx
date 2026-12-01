@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ejerciciosDe, modulo, modulosDisponibles, preguntasDe, preguntasDeUnidad, TAM_UNIDAD, totalPreguntas } from "@/lib/practica/catalog";
+import { ejerciciosDe, etiquetaTest, modulo, modulosDisponibles, preguntasDe, preguntasDeUnidad, TAM_UNIDAD, totalPreguntas } from "@/lib/practica/catalog";
 import { TAM_FINAL } from "@/lib/practica/engine";
 import { EstadoTestBadge, EstadoTestsProvider } from "@/components/practica/estado-tests";
 
@@ -34,7 +34,7 @@ export default async function ModuloPage({ params }: { params: Promise<{ modulo:
               <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
                 {u.tests.map((t) => (
                   <li key={t.id} className="rounded border border-slate-200 p-3 text-sm">
-                    <Link href={`/practica/${m.codigo}/${t.id}`} className="font-semibold text-indigo-800 underline">{t.id} · {t.titulo}</Link>
+                    <Link href={`/practica/${m.codigo}/${t.id}`} className="font-semibold text-indigo-800 underline">{etiquetaTest(t)} · {t.titulo}</Link>
                     <span className="block text-slate-600">{preguntasDe(t).length} preguntas, con corrección al momento</span>
                     <EstadoTestBadge clave={`${m.codigo}:${t.id}`} />
                     {ejerciciosDe(t) && <Link href={`/practica/${m.codigo}/${t.id}/ejercicios`} className="block text-emerald-800 underline">Ejercicios de cálculo</Link>}

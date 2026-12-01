@@ -1569,7 +1569,7 @@
    "codigo": "0623",
    "nombre": "Gestión económica y financiera de la empresa",
    "horas": 210,
-   "fuente": "Decreto 95/2012 (BOCM 06/09/2012) y RD 1574/2011 (BOE-A-2011-19439). Unidades = bloques de contenidos del Decreto (no se dispone del índice del libro).",
+   "fuente": "Decreto 95/2012 (BOCM 06/09/2012), RD 1574/2011 (BOE-A-2011-19439) e índice del libro de texto del alumno (fotos del índice enviadas por el dueño el 01/12/2026; editorial y edición no constan en ellas).",
    "disponible": true,
    "resultados_aprendizaje": {
     "1": "Recopila información sobre iniciativas emprendedoras y oportunidades de creación de empresas, valorando el impacto sobre el entorno de actuación e incorporando valores éticos.",
@@ -1644,26 +1644,46 @@
    "unidades": [
     {
      "num": 1,
-     "titulo": "Iniciativa emprendedora y la empresa",
+     "titulo": "Recopilación de la información sobre iniciativas emprendedoras y oportunidades de creación de empresas",
      "ra": [
       1
      ],
-     "pagina": null,
+     "pagina": 7,
      "apartados": [
       {
        "id": "1.1",
-       "titulo": "Emprendedores, empresario y la empresa como sistema",
-       "pagina": null
+       "titulo": "Factores claves de los emprendedores. Iniciativa y creatividad. Formación",
+       "pagina": 9
       },
       {
        "id": "1.2",
-       "titulo": "Plan de empresa y estudio de viabilidad",
-       "pagina": null
+       "titulo": "Funciones básicas de la empresa",
+       "pagina": 12
       },
       {
        "id": "1.3",
-       "titulo": "El entorno de la empresa y la responsabilidad social",
-       "pagina": null
+       "titulo": "El empresario. Requisitos",
+       "pagina": 14
+      },
+      {
+       "id": "1.4",
+       "titulo": "La empresa como sistema. Los objetivos empresariales. La cultura empresarial y la imagen corporativa",
+       "pagina": 15
+      },
+      {
+       "id": "1.5",
+       "titulo": "Plan de empresa: la idea de negocio. Contenido y utilidad del plan de empresa",
+       "pagina": 20
+      },
+      {
+       "id": "1.6",
+       "titulo": "Análisis del entorno general y específico de una PYME",
+       "pagina": 23
+      },
+      {
+       "id": "1.7",
+       "titulo": "Relaciones de la PYME con su entorno y con el conjunto de la sociedad. La responsabilidad social de la empresa",
+       "pagina": 25
       }
      ],
      "tests": [
@@ -1671,7 +1691,10 @@
        "id": "1.1",
        "titulo": "Emprendedores, empresario y la empresa como sistema",
        "apartados": [
-        "1.1"
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4"
        ],
        "archivo": "0623/1.1",
        "ra_extra": [
@@ -1682,7 +1705,7 @@
        "id": "1.2",
        "titulo": "Plan de empresa y estudio de viabilidad",
        "apartados": [
-        "1.2"
+        "1.5"
        ],
        "archivo": "0623/1.2"
       },
@@ -1690,7 +1713,8 @@
        "id": "1.3",
        "titulo": "El entorno de la empresa y la responsabilidad social",
        "apartados": [
-        "1.3"
+        "1.6",
+        "1.7"
        ],
        "archivo": "0623/1.3"
       }
@@ -1699,31 +1723,56 @@
     },
     {
      "num": 2,
-     "titulo": "Forma jurídica de la empresa y constitución",
+     "titulo": "Establecimiento de la forma jurídica de la empresa",
      "ra": [
       2
      ],
-     "pagina": null,
+     "pagina": 31,
      "apartados": [
       {
        "id": "2.1",
-       "titulo": "Empresa individual, sociedades civiles y comunidades de bienes",
-       "pagina": null
+       "titulo": "La empresa individual. Responsabilidad jurídica y obligaciones formales",
+       "pagina": 34
       },
       {
        "id": "2.2",
-       "titulo": "Sociedades mercantiles: SL, SA, colectiva, comanditaria y laboral",
-       "pagina": null
+       "titulo": "Sociedades civiles y comunidades de bienes. Concepto, características y normativa aplicable",
+       "pagina": 37
       },
       {
        "id": "2.3",
-       "titulo": "Cooperativas, constitución, puesta en marcha y obligaciones",
-       "pagina": null
+       "titulo": "Las sociedades mercantiles",
+       "pagina": 41
       },
       {
        "id": "2.4",
-       "titulo": "Insolvencia: concurso de acreedores y causas de disolución",
-       "pagina": null
+       "titulo": "Cooperativas de trabajo asociado y cooperativas de transporte. Concepto, características y normativa aplicable",
+       "pagina": 47
+      },
+      {
+       "id": "2.5",
+       "titulo": "Organismos e instituciones con competencias en el ámbito de transporte",
+       "pagina": 55
+      },
+      {
+       "id": "2.6",
+       "titulo": "Constitución y puesta en marcha de la empresa",
+       "pagina": 57
+      },
+      {
+       "id": "2.7",
+       "titulo": "Subvenciones oficiales y ayudas para la constitución y puesta en marcha de una empresa",
+       "pagina": 68
+      },
+      {
+       "id": "2.8",
+       "titulo": "Obligaciones fiscales y laborales de la empresa",
+       "pagina": 71
+      },
+      {
+       "id": "2.9",
+       "titulo": "Situaciones de insolvencia",
+       "pagina": 73
       }
      ],
      "tests": [
@@ -1731,7 +1780,8 @@
        "id": "2.1",
        "titulo": "Empresa individual, sociedades civiles y comunidades de bienes",
        "apartados": [
-        "2.1"
+        "2.1",
+        "2.2"
        ],
        "archivo": "0623/2.1"
       },
@@ -1739,7 +1789,7 @@
        "id": "2.2",
        "titulo": "Sociedades mercantiles: SL, SA, colectiva, comanditaria y laboral",
        "apartados": [
-        "2.2"
+        "2.3"
        ],
        "archivo": "0623/2.2"
       },
@@ -1747,7 +1797,11 @@
        "id": "2.3",
        "titulo": "Cooperativas, constitución, puesta en marcha y obligaciones",
        "apartados": [
-        "2.3"
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8"
        ],
        "archivo": "0623/2.3"
       },
@@ -1755,7 +1809,7 @@
        "id": "2.4",
        "titulo": "Insolvencia: concurso de acreedores y causas de disolución",
        "apartados": [
-        "2.4"
+        "2.9"
        ],
        "archivo": "0623/2.4"
       }
@@ -1764,36 +1818,51 @@
     },
     {
      "num": 3,
-     "titulo": "Recursos financieros: inversión y financiación",
+     "titulo": "Organización de los trámites para la obtención de recursos financieros",
      "ra": [
       3
      ],
-     "pagina": null,
+     "pagina": 85,
      "apartados": [
       {
        "id": "3.1",
-       "titulo": "Inversión y financiación: fuentes propias y ajenas",
-       "pagina": null
+       "titulo": "Inversión y financiación: estructura económica y estructura financiera de la empresa",
+       "pagina": 87
       },
       {
        "id": "3.2",
-       "titulo": "Interés simple y compuesto, nominal, efectivo y TAE",
-       "pagina": null
+       "titulo": "Necesidades de inversión en la empresa",
+       "pagina": 102
       },
       {
        "id": "3.3",
-       "titulo": "Préstamos y sistemas de amortización",
-       "pagina": null
+       "titulo": "Fuentes de financiación propia",
+       "pagina": 106
       },
       {
        "id": "3.4",
-       "titulo": "Leasing, renting, compra y garantías bancarias",
-       "pagina": null
+       "titulo": "Fuentes de financiación ajena",
+       "pagina": 110
       },
       {
        "id": "3.5",
-       "titulo": "Financiación a corto plazo: crédito comercial, descuento, póliza y factoring",
-       "pagina": null
+       "titulo": "Financiación a largo plazo. Productos financieros",
+       "pagina": 115
+      },
+      {
+       "id": "3.6",
+       "titulo": "Financiación a corto plazo. Concepto y características de las siguientes fuentes",
+       "pagina": 132
+      },
+      {
+       "id": "3.7",
+       "titulo": "Evaluación de las diferentes alternativas de financiación",
+       "pagina": 139
+      },
+      {
+       "id": "3.8",
+       "titulo": "Manejo de la hoja de cálculo, otras aplicaciones informáticas y herramientas tecnológicas para el cálculo de los costes financieros y la amortización de préstamos y otros productos financieros",
+       "pagina": 140
       }
      ],
      "tests": [
@@ -1801,31 +1870,34 @@
        "id": "3.1",
        "titulo": "Inversión y financiación: fuentes propias y ajenas",
        "apartados": [
-        "3.1"
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
        ],
        "archivo": "0623/3.1"
-      },
-      {
-       "id": "3.2",
-       "titulo": "Interés simple y compuesto, nominal, efectivo y TAE",
-       "apartados": [
-        "3.2"
-       ],
-       "archivo": "0623/3.2"
       },
       {
        "id": "3.3",
        "titulo": "Préstamos y sistemas de amortización",
        "apartados": [
-        "3.3"
+        "3.5"
        ],
        "archivo": "0623/3.3"
+      },
+      {
+       "id": "3.5",
+       "titulo": "Financiación a corto plazo: crédito comercial, descuento, póliza y factoring",
+       "apartados": [
+        "3.6"
+       ],
+       "archivo": "0623/3.5"
       },
       {
        "id": "3.4",
        "titulo": "Leasing, renting, compra y garantías bancarias",
        "apartados": [
-        "3.4"
+        "3.7"
        ],
        "archivo": "0623/3.4",
        "ra_extra": [
@@ -1833,38 +1905,63 @@
        ]
       },
       {
-       "id": "3.5",
-       "titulo": "Financiación a corto plazo: crédito comercial, descuento, póliza y factoring",
+       "id": "3.2",
+       "titulo": "Interés simple y compuesto, nominal, efectivo y TAE",
        "apartados": [
-        "3.5"
+        "3.8"
        ],
-       "archivo": "0623/3.5"
+       "archivo": "0623/3.2"
       }
      ],
      "en_alcance": true
     },
     {
      "num": 4,
-     "titulo": "Compraventa y alquiler de vehículos y otros activos",
+     "titulo": "Determinación de las formalidades para la compra y/o alquiler de vehículos y otros activos",
      "ra": [
       4
      ],
-     "pagina": null,
+     "pagina": 146,
      "apartados": [
       {
        "id": "4.1",
-       "titulo": "Necesidades de activos, compra o alquiler y mercados de segunda mano",
-       "pagina": null
+       "titulo": "Determinación de las necesidades de equipamiento e inversión",
+       "pagina": 149
       },
       {
        "id": "4.2",
-       "titulo": "Plan de inversión, financiación y recuperación",
-       "pagina": null
+       "titulo": "Gestión de compras y alquiler de vehículos y suministros",
+       "pagina": 151
       },
       {
        "id": "4.3",
-       "titulo": "Suministros, proveedores, ofertas y presupuestos",
-       "pagina": null
+       "titulo": "Análisis y selección de inversiones. Decisión de compra o alquiler de vehículos y otros inmovilizados",
+       "pagina": 153
+      },
+      {
+       "id": "4.4",
+       "titulo": "Búsqueda de proveedores y suministradores. Solicitud de ofertas y presupuestos online y offline incluyendo las condiciones de compra y de alquiler necesarias para evaluar la propuesta: cantidad, calidad, precio, descuentos, plazos de entrega, impuestos, condiciones de pago y financiación",
+       "pagina": 159
+      },
+      {
+       "id": "4.5",
+       "titulo": "Análisis y evaluación de presupuestos y condiciones de compra y de alquiler recibidos",
+       "pagina": 165
+      },
+      {
+       "id": "4.6",
+       "titulo": "Elaboración de documentos relativos a la compra y alquiler de vehículos y otros equipamientos utilizando las herramientas informáticas adecuadas y haciendo un uso correcto del lenguaje y de vocabulario técnico especializado. Elaboración de contratos y formulación de pedidos",
+       "pagina": 167
+      },
+      {
+       "id": "4.7",
+       "titulo": "Creación y mantenimiento de bases de datos de proveedores y suministradores",
+       "pagina": 172
+      },
+      {
+       "id": "4.8",
+       "titulo": "Utilización de una aplicación informática de gestión de compras",
+       "pagina": 214
       }
      ],
      "tests": [
@@ -1872,7 +1969,8 @@
        "id": "4.1",
        "titulo": "Necesidades de activos, compra o alquiler y mercados de segunda mano",
        "apartados": [
-        "4.1"
+        "4.1",
+        "4.2"
        ],
        "archivo": "0623/4.1"
       },
@@ -1880,7 +1978,7 @@
        "id": "4.2",
        "titulo": "Plan de inversión, financiación y recuperación",
        "apartados": [
-        "4.2"
+        "4.3"
        ],
        "archivo": "0623/4.2"
       },
@@ -1888,7 +1986,11 @@
        "id": "4.3",
        "titulo": "Suministros, proveedores, ofertas y presupuestos",
        "apartados": [
-        "4.3"
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8"
        ],
        "archivo": "0623/4.3"
       }
@@ -1897,26 +1999,56 @@
     },
     {
      "num": 5,
-     "titulo": "Facturación, cobros y pagos",
+     "titulo": "Elaboración de facturas, recibos y documentos de cobros y pagos",
      "ra": [
       5
      ],
-     "pagina": null,
+     "pagina": 228,
      "apartados": [
       {
        "id": "5.1",
-       "titulo": "Facturación: requisitos, plazos, moneda y tipos de factura",
-       "pagina": null
+       "titulo": "Elaboración de presupuestos",
+       "pagina": 230
       },
       {
        "id": "5.2",
-       "titulo": "IVA en el transporte y en las operaciones internacionales",
-       "pagina": null
+       "titulo": "Facturación de servicios y devengo de facturas: características y requisitos legales, modelos y tipos de facturas, cumplimentación y expedición de facturas",
+       "pagina": 232
       },
       {
        "id": "5.3",
-       "titulo": "Medios de cobro y pago, morosidad, impagados y divisas",
-       "pagina": null
+       "titulo": "Conservación y registro de facturas de acuerdo con la normativa mercantil y fiscal",
+       "pagina": 243
+      },
+      {
+       "id": "5.4",
+       "titulo": "Fiscalidad de las operaciones de la empresa: Impuesto sobre el Valor Añadido (IVA) y otros tributos",
+       "pagina": 248
+      },
+      {
+       "id": "5.5",
+       "titulo": "Operaciones intracomunitarias: características y facturación de los productos y/o servicios",
+       "pagina": 253
+      },
+      {
+       "id": "5.6",
+       "titulo": "Medios y documentos de pago y cobro: cheque, transferencia bancaria, recibo normalizado, letra de cambio, tarjeta de crédito y pagaré, entre otros",
+       "pagina": 262
+      },
+      {
+       "id": "5.7",
+       "titulo": "Gestión de los impagos de clientes según la normativa vigente",
+       "pagina": 286
+      },
+      {
+       "id": "5.8",
+       "titulo": "Creación y mantenimiento de bases de datos de clientes",
+       "pagina": 300
+      },
+      {
+       "id": "5.9",
+       "titulo": "Manejo de una aplicación informática de facturación",
+       "pagina": 302
       }
      ],
      "tests": [
@@ -1924,7 +2056,11 @@
        "id": "5.1",
        "titulo": "Facturación: requisitos, plazos, moneda y tipos de factura",
        "apartados": [
-        "5.1"
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.8",
+        "5.9"
        ],
        "archivo": "0623/5.1"
       },
@@ -1932,7 +2068,8 @@
        "id": "5.2",
        "titulo": "IVA en el transporte y en las operaciones internacionales",
        "apartados": [
-        "5.2"
+        "5.4",
+        "5.5"
        ],
        "archivo": "0623/5.2"
       },
@@ -1940,7 +2077,8 @@
        "id": "5.3",
        "titulo": "Medios de cobro y pago, morosidad, impagados y divisas",
        "apartados": [
-        "5.3"
+        "5.6",
+        "5.7"
        ],
        "archivo": "0623/5.3"
       }
@@ -1949,44 +2087,100 @@
     },
     {
      "num": 6,
-     "titulo": "Proceso contable y fiscal",
+     "titulo": "Gestión del proceso contable y fiscal en las empresas",
      "ra": [
       6
      ],
-     "pagina": null,
+     "pagina": 307,
      "apartados": [
       {
        "id": "6.1",
-       "titulo": "El balance: activo, pasivo y patrimonio neto; inversión, gasto, pago, ingreso y cobro",
-       "pagina": null
+       "titulo": "Obligaciones contables de la empresa. Normativa mercantil y fiscal",
+       "pagina": 310
       },
       {
        "id": "6.2",
-       "titulo": "El ciclo contable, las cuentas del PGC y la amortización del inmovilizado",
-       "pagina": null
+       "titulo": "El patrimonio de la empresa. El activo, el pasivo y el patrimonio neto",
+       "pagina": 315
       },
       {
        "id": "6.3",
-       "titulo": "Cuentas anuales, PGC para pymes y obligaciones contables",
-       "pagina": null
+       "titulo": "Las cuentas. Terminología. Estructura. Tipos",
+       "pagina": 318
       },
       {
        "id": "6.4",
-       "titulo": "IVA, impuesto de circulación, tasas y otros impuestos del transporte",
-       "pagina": null
+       "titulo": "Los libros contables y de registro",
+       "pagina": 323
       },
       {
        "id": "6.5",
-       "titulo": "Impuestos sobre beneficios: IRPF e Impuesto sobre Sociedades",
-       "pagina": null
+       "titulo": "El Plan General Contable para las PYMES",
+       "pagina": 326
+      },
+      {
+       "id": "6.6",
+       "titulo": "El ciclo contable",
+       "pagina": 330
+      },
+      {
+       "id": "6.7",
+       "titulo": "Las cuentas anuales",
+       "pagina": 349
+      },
+      {
+       "id": "6.8",
+       "titulo": "El resultado del ejercicio. Resultado contable y resultado fiscal",
+       "pagina": 353
+      },
+      {
+       "id": "6.9",
+       "titulo": "El Impuesto sobre la Renta de las Personas Físicas (IRPF)",
+       "pagina": 365
+      },
+      {
+       "id": "6.10",
+       "titulo": "El Impuesto de Sociedades",
+       "pagina": 374
+      },
+      {
+       "id": "6.11",
+       "titulo": "El Impuesto sobre el Valor Añadido",
+       "pagina": 385
+      },
+      {
+       "id": "6.12",
+       "titulo": "El Impuesto de Circulación de Vehículos",
+       "pagina": 409
+      },
+      {
+       "id": "6.13",
+       "titulo": "Los impuestos sobre determinados vehículos, peajes, tasas y cánones por la utilización de determinadas infraestructuras",
+       "pagina": 410
+      },
+      {
+       "id": "6.14",
+       "titulo": "Manejo de una aplicación informática de contabilidad financiera para el registro contable y para la elaboración de las cuentas anuales",
+       "pagina": 418
       }
      ],
      "tests": [
       {
+       "id": "6.3",
+       "titulo": "Cuentas anuales, PGC para pymes y obligaciones contables",
+       "apartados": [
+        "6.1",
+        "6.5",
+        "6.7",
+        "6.8"
+       ],
+       "archivo": "0623/6.3"
+      },
+      {
        "id": "6.1",
        "titulo": "El balance: activo, pasivo y patrimonio neto; inversión, gasto, pago, ingreso y cobro",
        "apartados": [
-        "6.1"
+        "6.2"
        ],
        "archivo": "0623/6.1"
       },
@@ -1994,59 +2188,82 @@
        "id": "6.2",
        "titulo": "El ciclo contable, las cuentas del PGC y la amortización del inmovilizado",
        "apartados": [
-        "6.2"
+        "6.3",
+        "6.4",
+        "6.6"
        ],
        "archivo": "0623/6.2"
-      },
-      {
-       "id": "6.3",
-       "titulo": "Cuentas anuales, PGC para pymes y obligaciones contables",
-       "apartados": [
-        "6.3"
-       ],
-       "archivo": "0623/6.3"
-      },
-      {
-       "id": "6.4",
-       "titulo": "IVA, impuesto de circulación, tasas y otros impuestos del transporte",
-       "apartados": [
-        "6.4"
-       ],
-       "archivo": "0623/6.4"
       },
       {
        "id": "6.5",
        "titulo": "Impuestos sobre beneficios: IRPF e Impuesto sobre Sociedades",
        "apartados": [
-        "6.5"
+        "6.9",
+        "6.10",
+        "6.14"
        ],
        "archivo": "0623/6.5"
+      },
+      {
+       "id": "6.4",
+       "titulo": "IVA, impuesto de circulación, tasas y otros impuestos del transporte",
+       "apartados": [
+        "6.11",
+        "6.12",
+        "6.13"
+       ],
+       "archivo": "0623/6.4"
       }
      ],
      "en_alcance": true
     },
     {
      "num": 7,
-     "titulo": "Rentabilidad, solvencia y eficiencia",
+     "titulo": "Determinación de la rentabilidad de las inversiones",
      "ra": [
       7
      ],
-     "pagina": null,
+     "pagina": 435,
      "apartados": [
       {
        "id": "7.1",
-       "titulo": "Equilibrio financiero, fondo de maniobra y ratios",
-       "pagina": null
+       "titulo": "Interpretación y análisis de la información contable y económico-financiera de la empresa aplicable a la gestión empresarial",
+       "pagina": 437
       },
       {
        "id": "7.2",
-       "titulo": "Rentabilidad de inversiones: VAN, TIR y plazo de recuperación",
-       "pagina": null
+       "titulo": "El punto muerto o umbral de rentabilidad",
+       "pagina": 438
       },
       {
        "id": "7.3",
-       "titulo": "Inmovilizado, cash-flow y punto muerto",
-       "pagina": null
+       "titulo": "Evaluación de inversiones y cálculo de la rentabilidad",
+       "pagina": 442
+      },
+      {
+       "id": "7.4",
+       "titulo": "Periodo medio de maduración",
+       "pagina": 449
+      },
+      {
+       "id": "7.5",
+       "titulo": "Análisis e interpretación de los resultados",
+       "pagina": 453
+      },
+      {
+       "id": "7.6",
+       "titulo": "Análisis de estados financieros de la empresa",
+       "pagina": 454
+      },
+      {
+       "id": "7.7",
+       "titulo": "Ratios económicos y financieros",
+       "pagina": 469
+      },
+      {
+       "id": "7.8",
+       "titulo": "Utilización de la hoja de cálculo, otras aplicaciones informáticas o herramientas tecnológicas para el cálculo de ratios y para el análisis económico-financiero de la empresa",
+       "pagina": 484
       }
      ],
      "tests": [
@@ -2054,25 +2271,30 @@
        "id": "7.1",
        "titulo": "Equilibrio financiero, fondo de maniobra y ratios",
        "apartados": [
-        "7.1"
+        "7.1",
+        "7.5",
+        "7.6",
+        "7.7"
        ],
        "archivo": "0623/7.1"
-      },
-      {
-       "id": "7.2",
-       "titulo": "Rentabilidad de inversiones: VAN, TIR y plazo de recuperación",
-       "apartados": [
-        "7.2"
-       ],
-       "archivo": "0623/7.2"
       },
       {
        "id": "7.3",
        "titulo": "Inmovilizado, cash-flow y punto muerto",
        "apartados": [
-        "7.3"
+        "7.2",
+        "7.4",
+        "7.8"
        ],
        "archivo": "0623/7.3"
+      },
+      {
+       "id": "7.2",
+       "titulo": "Rentabilidad de inversiones: VAN, TIR y plazo de recuperación",
+       "apartados": [
+        "7.3"
+       ],
+       "archivo": "0623/7.2"
       }
      ],
      "en_alcance": true

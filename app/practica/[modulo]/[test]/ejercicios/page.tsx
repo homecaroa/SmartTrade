@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { buscarTest, ejerciciosDe, modulosDisponibles } from "@/lib/practica/catalog";
+import { buscarTest, ejerciciosDe, etiquetaTest, modulosDisponibles } from "@/lib/practica/catalog";
 import { VERIFICACION_TEXTO } from "@/lib/practica/schema";
 
 export const dynamicParams = false;
@@ -16,7 +16,7 @@ export default async function EjerciciosPage({ params }: { params: Promise<{ mod
   if (!hit || !ej) notFound();
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">{modulo} · Test {hit.test.id}: ejercicios de cálculo</h1>
+      <h1 className="text-2xl font-bold">{modulo} · Test {etiquetaTest(hit.test)}: ejercicios de cálculo</h1>
       <p className="text-sm text-slate-700">{ej.nota}</p>
       {ej.ejercicios.map((e) => (
         <article key={e.id} className="space-y-2 rounded border bg-white p-4">

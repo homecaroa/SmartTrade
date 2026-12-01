@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { Quiz } from "@/components/practica/quiz";
-import { modulo as buscarModulo, modulosDisponibles, preguntasDe, rasDe, TAM_UNIDAD } from "@/lib/practica/catalog";
+import { etiquetaTest, modulo as buscarModulo, modulosDisponibles, preguntasDe, rasDe, TAM_UNIDAD } from "@/lib/practica/catalog";
 import { applyLinks } from "@/lib/progress/links";
 
 export const dynamicParams = false;
@@ -14,7 +14,7 @@ export default async function UnidadPage({ params }: { params: Promise<{ modulo:
   if (!m || !u) notFound();
   const porApartado = u.tests.map(preguntasDe).filter((g) => g.length > 0);
   const grupos: Record<string, string> = {};
-  for (const t of u.tests) for (const q of preguntasDe(t)) grupos[q.id] = `${t.id} ${t.titulo}`;
+  for (const t of u.tests) for (const q of preguntasDe(t)) grupos[q.id] = `${etiquetaTest(t)} ${t.titulo}`;
   const aplicar = [...new Map(rasDe(m.codigo, porApartado.flat()).flatMap(applyLinks).map((x) => [x.href + x.label, x])).values()].slice(0, 4);
   return (
     <Quiz clave={`${m.codigo}:ud${u.num}`} titulo={`${m.codigo} · Test final de la UD${u.num}. ${u.titulo}`} modo="examen" preguntas={[]} porUnidad={porApartado} tam={TAM_UNIDAD} grupos={grupos}
