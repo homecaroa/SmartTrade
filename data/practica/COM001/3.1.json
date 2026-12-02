@@ -1,0 +1,367 @@
+{
+  "modulo": "COM001",
+  "tema": "3.1",
+  "titulo": "Expresiones de uso común, saludos y actividades profesionales",
+  "preguntas": [
+    {
+      "id": "COM001-3.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "At a hotel reception, what do you say when you arrive and want to register?",
+      "opciones": [
+        "I'd like to check in, please.",
+        "I'd like to check out, please.",
+        "I'd like to log out, please.",
+        "I'd like to sign off, please."
+      ],
+      "respuesta": 0,
+      "explicacion": "«Check in» es registrarse al llegar al hotel (o facturar en el aeropuerto). «Check out» es dejar la habitación al irse.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "In a British restaurant, how do you ask for the bill?",
+      "opciones": [
+        "Could we have the account, please?",
+        "Could we have the bill, please?",
+        "Could we have the invoice, please?",
+        "Could we have the ticket, please?"
+      ],
+      "respuesta": 1,
+      "explicacion": "En el restaurante británico se pide «the bill»; en Estados Unidos, «the check». Invoice es la factura comercial.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "At the airport, what is «hand luggage»?",
+      "opciones": [
+        "The bag you check in at the airline desk",
+        "A bag that the airline has lost",
+        "The bag you take with you on the plane",
+        "A bag carried by airport staff"
+      ],
+      "respuesta": 2,
+      "explicacion": "Hand luggage (o carry-on) es el equipaje de mano. El que se factura es checked luggage.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «How much is it?» ask about?",
+      "opciones": [
+        "The weight",
+        "The size",
+        "The time",
+        "The price"
+      ],
+      "respuesta": 3,
+      "explicacion": "«How much is it?» pregunta el precio. Para el peso se diría «How much does it weigh?».",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "You want to reserve a meeting room. What do you say?",
+      "opciones": [
+        "I'd like to book a meeting room for Friday.",
+        "I'd like to read a meeting room for Friday.",
+        "I'd like to cook a meeting room for Friday.",
+        "I'd like to look a meeting room for Friday."
+      ],
+      "respuesta": 0,
+      "explicacion": "«Book» como verbo significa reservar: book a room, book a flight, book a table.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Which question is the correct way to ask for directions?",
+      "opciones": [
+        "Excuse me, how do I get the station?",
+        "Excuse me, how do I get to the station?",
+        "Excuse me, how I get to the station?",
+        "Excuse me, how do I getting to the station?"
+      ],
+      "respuesta": 1,
+      "explicacion": "La pregunta lleva auxiliar (do), sujeto y verbo base, y «get to» + lugar: how do I get to the station?",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Which greeting is suitable at 10 a.m.?",
+      "opciones": [
+        "Good evening",
+        "Good night",
+        "Good morning",
+        "Good afternoon"
+      ],
+      "respuesta": 2,
+      "explicacion": "Hasta el mediodía se dice «Good morning»; después, «Good afternoon» y, a partir de media tarde, «Good evening». «Good night» es para despedirse.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "You meet a business contact again after a long time. What can you say?",
+      "opciones": [
+        "Nice to meet you!",
+        "Pleased to meet you!",
+        "How do you do?",
+        "It's good to see you again!"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Nice to meet you», «Pleased to meet you» y «How do you do?» se usan solo la primera vez. Al reencontrarse se dice «Good to see you again».",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Which expression do you use when you leave at the end of the working day?",
+      "opciones": [
+        "See you tomorrow!",
+        "Good morning!",
+        "Welcome back!",
+        "Nice to meet you!"
+      ],
+      "respuesta": 0,
+      "explicacion": "«See you tomorrow!» es la despedida habitual al acabar la jornada con compañeros a los que verás al día siguiente.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Someone arrives and says «Sorry I'm late». What is a polite reply?",
+      "opciones": [
+        "Yes, you are very late today.",
+        "Don't worry, we've just started.",
+        "Why are you always so late?",
+        "Go home, then, it's too late for the meeting."
+      ],
+      "respuesta": 1,
+      "explicacion": "«Don't worry» quita importancia y tranquiliza a la otra persona. Es la reacción cortés ante una disculpa.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase do you use to apologise for a small mistake?",
+      "opciones": [
+        "Bless you.",
+        "Cheers.",
+        "Sorry about that.",
+        "Well done."
+      ],
+      "respuesta": 2,
+      "explicacion": "«Sorry about that» es una disculpa sencilla por un error pequeño. «Bless you» se dice cuando alguien estornuda.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "How do you reply to «Have a nice weekend!»?",
+      "opciones": [
+        "Yes, I have.",
+        "No, thanks.",
+        "You're welcome.",
+        "Thanks, you too!"
+      ],
+      "respuesta": 3,
+      "explicacion": "A un buen deseo se responde agradeciendo y devolviéndolo: «Thanks, you too!» (o «Same to you!»).",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase do you say to a colleague before a job interview?",
+      "opciones": [
+        "Good luck!",
+        "Bless you!",
+        "Cheers!",
+        "Congratulations!"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Good luck!» desea suerte antes de algo. «Congratulations!» es la felicitación después de conseguirlo.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "In a transport company, who plans the trucks' routes and loads?",
+      "opciones": [
+        "The receptionist",
+        "The traffic planner or dispatcher",
+        "The accountant",
+        "The cleaner"
+      ],
+      "respuesta": 1,
+      "explicacion": "El traffic planner (o dispatcher) es el jefe de tráfico: asigna cargas, vehículos y conductores y planifica las rutas.",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "What does a «warehouse operative» do?",
+      "opciones": [
+        "Designs the company website",
+        "Signs contracts with the banks",
+        "Receives, stores and prepares goods",
+        "Flies cargo planes"
+      ],
+      "respuesta": 2,
+      "explicacion": "El warehouse operative (mozo de almacén) recibe, ubica, prepara y expide la mercancía.",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "In logistics, «order picking» is…",
+      "opciones": [
+        "paying for an order online",
+        "cancelling an order",
+        "choosing which supplier to use",
+        "collecting the items of an order from the shelves"
+      ],
+      "respuesta": 3,
+      "explicacion": "El picking es la preparación de pedidos: recoger de las estanterías los artículos de cada pedido.",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "What does a «customs broker» do?",
+      "opciones": [
+        "Handles customs formalities for clients",
+        "Repairs trucks at the border",
+        "Sells goods in duty-free shops",
+        "Drives the goods across the border by truck"
+      ],
+      "respuesta": 0,
+      "explicacion": "El customs broker es el agente o representante aduanero: presenta las declaraciones y gestiona los trámites de aduana por cuenta del cliente.",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «tracking» a shipment mean?",
+      "opciones": [
+        "Paying for it when it reaches the destination",
+        "Following where it is at each moment",
+        "Packing it in a container",
+        "Insuring it against damage"
+      ],
+      "respuesta": 1,
+      "explicacion": "Tracking es el seguimiento del envío: saber dónde está y en qué estado en cada momento.",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "In a warehouse, «inbound» goods are…",
+      "opciones": [
+        "goods leaving the warehouse",
+        "goods that are damaged",
+        "goods arriving at the warehouse",
+        "goods sold at a discount"
+      ],
+      "respuesta": 2,
+      "explicacion": "Inbound son las entradas (mercancía que llega); outbound, las salidas (mercancía que se expide).",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "What is a «delivery note»?",
+      "opciones": [
+        "A thank-you card that the client writes to the driver",
+        "A bank document used for paying the carrier",
+        "A note with the driver's holiday dates",
+        "A document that goes with the goods and lists what is delivered"
+      ],
+      "respuesta": 3,
+      "explicacion": "El delivery note es el albarán: acompaña a la mercancía, detalla lo entregado y lo firma quien la recibe.",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

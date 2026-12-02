@@ -141,8 +141,15 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 4.1 Registro escrito, avisos, mensajes, informes y facturas | 4.1, 4.2 | 20 | 0 | 0 | 20 | 0 |
 | 4.3 Currículum, carta de presentación y correspondencia | 4.3, 4.4 | 20 | 0 | 0 | 20 | 0 |
 | 4.5 Recursos gramaticales y lingüísticos para escribir | 4.5, 4.6 | 20 | 0 | 0 | 20 | 0 |
+| **COM001 Habilidades comunicativas en lengua extranjera profesional** | | | | | | |
+| 1.1 Deducir significados, tipos de texto y comprensión básica | 1.1, 1.2, 1.3 | 20 | 0 | 0 | 20 | 0 |
+| 1.4 Fuentes de información, lenguaje técnico y argumentos | 1.4, 1.5, 1.6 | 20 | 0 | 0 | 20 | 0 |
+| 2.1 Organizar el mensaje, comprobar la comprensión y cortesía | 2.1, 2.2, 2.3 | 20 | 0 | 0 | 20 | 0 |
+| 2.4 Participar, improvisar y documentos con estándares internacionales | 2.4, 2.5, 2.6 | 20 | 0 | 0 | 20 | 0 |
+| 3.1 Expresiones de uso común, saludos y actividades profesionales | 3.1, 3.2, 3.3 | 20 | 0 | 0 | 20 | 0 |
+| 3.4 Organizaciones internacionales, entonación y gramática básica | 3.4, 3.5, 3.6 | 20 | 0 | 0 | 20 | 0 |
 
-**Total:** 2339 preguntas y 10 ejercicios. Oficial 665 (28 %), secundaria 248, general 1426.
+**Total:** 2459 preguntas y 10 ejercicios. Oficial 665 (27 %), secundaria 248, general 1546.
 
 ## Preguntas con fuente secundaria (revisar contra la fuente primaria)
 

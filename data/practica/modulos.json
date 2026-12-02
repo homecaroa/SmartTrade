@@ -3383,6 +3383,229 @@
      "en_alcance": true
     }
    ]
+  },
+  {
+   "codigo": "COM001",
+   "nombre": "Habilidades comunicativas en lengua extranjera profesional",
+   "horas": null,
+   "fuente": "Índice del libro de texto del alumno (Academia del Transportista, «Módulo Profesional COM001», Técnico Superior en Transporte y Logística; fotos del dueño del 02/12/2026). El módulo no figura en el RD 1574/2011 ni en la Orden EFP/628/2022 y no se ha localizado su currículo: los resultados de aprendizaje y criterios son NO OFICIALES, uno por apartado del libro, por decisión del dueño (02/12/2026). Horas: no constan.",
+   "disponible": true,
+   "resultados_aprendizaje": {
+    "1": "No oficial: redactado a partir del tema 1 del libro, porque no se ha localizado el currículo de este módulo. Comprende mensajes orales y escritos sencillos del ámbito profesional y cotidiano, aplicando técnicas de comprensión.",
+    "2": "No oficial: redactado a partir del tema 2 del libro, porque no se ha localizado el currículo de este módulo. Produce mensajes orales y escritos sencillos del ámbito profesional, organizando la información y adecuando el registro.",
+    "3": "No oficial: redactado a partir del tema 3 del libro, porque no se ha localizado el currículo de este módulo. Utiliza recursos comunicativos básicos (léxico, fórmulas de cortesía, entonación y gramática) en situaciones profesionales."
+   },
+   "criterios": {
+    "RA1.a": "No oficial (apartado 1.1 del libro): Uso de estrategias básicas que permiten deducir el significado de partes del mensaje que no se han entendido.",
+    "RA1.b": "No oficial (apartado 1.2 del libro): Análisis de la estructura, el tono y la tipología de diferentes textos tanto profesionales como de carácter cotidiano.",
+    "RA1.c": "No oficial (apartado 1.3 del libro): Comprensión del contenido básico de discursos orales y escritos de diferente naturaleza.",
+    "RA1.d": "No oficial (apartado 1.4 del libro): Uso de fuentes de información variadas para la comprensión del mensaje.",
+    "RA1.e": "No oficial (apartado 1.5 del libro): Reconocimiento del lenguaje técnico básico utilizado en el entorno laboral.",
+    "RA1.f": "No oficial (apartado 1.6 del libro): Identificación del argumento de distintos mensajes y de determinadas informaciones del ámbito profesional.",
+    "RA2.a": "No oficial (apartado 2.1 del libro): Estrategias básicas para organizar la información que se quiere transmitir.",
+    "RA2.b": "No oficial (apartado 2.2 del libro): Reformulación de preguntas que permita verificar la comprensión global de mensaje sencillo durante la comunicación.",
+    "RA2.c": "No oficial (apartado 2.3 del libro): Respeto de las normas de cortesía y uso de registros lingüísticos adecuados a la finalidad y al contexto donde se produce el mensaje.",
+    "RA2.d": "No oficial (apartado 2.4 del libro): Uso de estrategias de comunicación básicas que fomenten la participación en una situación de comunicación y contribuyen a la transmisión de un mensaje de manera efectiva.",
+    "RA2.e": "No oficial (apartado 2.5 del libro): Uso de estrategias tales como la improvisación para responder las necesidades comunicativas concretas.",
+    "RA2.f": "No oficial (apartado 2.6 del libro): Redacción de documentación profesional básica conforme a los estándares internacionales.",
+    "RA3.a": "No oficial (apartado 3.1 del libro): Utilización de léxico y expresiones de uso común necesarios para comunicarse en situaciones concretas de comunicación.",
+    "RA3.b": "No oficial (apartado 3.2 del libro): Uso de fórmulas de cortesía, de saludo y de despedida básicas para participar en una comunicación oral.",
+    "RA3.c": "No oficial (apartado 3.3 del libro): Introducción a las actividades propias del ámbito profesional.",
+    "RA3.d": "No oficial (apartado 3.4 del libro): Iniciación al uso de diferentes fuentes de información para reconocer los distintos tipos de organizaciones internacionales.",
+    "RA3.e": "No oficial (apartado 3.5 del libro): Introducción al uso de la entonación y del ritmo como elementos fundamentales para transmitir un mensaje.",
+    "RA3.f": "No oficial (apartado 3.6 del libro): Aplicación de estructuras gramaticales básicas para participar en una interacción sobre temas de diferente naturaleza."
+   },
+   "unidades": [
+    {
+     "num": 1,
+     "titulo": "Técnicas de comprensión oral/escrita",
+     "ra": [
+      1
+     ],
+     "pagina": 7,
+     "apartados": [
+      {
+       "id": "1.1",
+       "titulo": "Uso de estrategias básicas que permiten deducir el significado de partes del mensaje que no se han entendido",
+       "pagina": 9
+      },
+      {
+       "id": "1.2",
+       "titulo": "Análisis de la estructura, el tono y la tipología de diferentes textos tanto profesionales como de carácter cotidiano",
+       "pagina": 12
+      },
+      {
+       "id": "1.3",
+       "titulo": "Comprensión del contenido básico de discursos orales y escritos de diferente naturaleza",
+       "pagina": 19
+      },
+      {
+       "id": "1.4",
+       "titulo": "Uso de fuentes de información variadas para la comprensión del mensaje",
+       "pagina": 21
+      },
+      {
+       "id": "1.5",
+       "titulo": "Reconocimiento del lenguaje técnico básico utilizado en el entorno laboral",
+       "pagina": 24
+      },
+      {
+       "id": "1.6",
+       "titulo": "Identificación del argumento de distintos mensajes y de determinadas informaciones del ámbito profesional",
+       "pagina": 28
+      }
+     ],
+     "tests": [
+      {
+       "id": "1.1",
+       "titulo": "Deducir significados, tipos de texto y comprensión básica",
+       "apartados": [
+        "1.1",
+        "1.2",
+        "1.3"
+       ],
+       "archivo": "COM001/1.1"
+      },
+      {
+       "id": "1.4",
+       "titulo": "Fuentes de información, lenguaje técnico y argumentos",
+       "apartados": [
+        "1.4",
+        "1.5",
+        "1.6"
+       ],
+       "archivo": "COM001/1.4"
+      }
+     ],
+     "en_alcance": true
+    },
+    {
+     "num": 2,
+     "titulo": "Técnicas de producción oral/escrita",
+     "ra": [
+      2
+     ],
+     "pagina": 33,
+     "apartados": [
+      {
+       "id": "2.1",
+       "titulo": "Estrategias básicas para organizar la información que se quiere transmitir",
+       "pagina": 35
+      },
+      {
+       "id": "2.2",
+       "titulo": "Reformulación de preguntas que permita verificar la comprensión global de mensaje sencillo durante la comunicación",
+       "pagina": 38
+      },
+      {
+       "id": "2.3",
+       "titulo": "Respeto de las normas de cortesía y uso de registros lingüísticos adecuados a la finalidad y al contexto donde se produce el mensaje",
+       "pagina": 41
+      },
+      {
+       "id": "2.4",
+       "titulo": "Uso de estrategias de comunicación básicas que fomenten la participación en una situación de comunicación y contribuyen a la transmisión de un mensaje de manera efectiva",
+       "pagina": 42
+      },
+      {
+       "id": "2.5",
+       "titulo": "Uso de estrategias tales como la improvisación para responder las necesidades comunicativas concretas",
+       "pagina": 46
+      },
+      {
+       "id": "2.6",
+       "titulo": "Redacción de documentación profesional básica conforme a los estándares internacionales",
+       "pagina": 49
+      }
+     ],
+     "tests": [
+      {
+       "id": "2.1",
+       "titulo": "Organizar el mensaje, comprobar la comprensión y cortesía",
+       "apartados": [
+        "2.1",
+        "2.2",
+        "2.3"
+       ],
+       "archivo": "COM001/2.1"
+      },
+      {
+       "id": "2.4",
+       "titulo": "Participar, improvisar y documentos con estándares internacionales",
+       "apartados": [
+        "2.4",
+        "2.5",
+        "2.6"
+       ],
+       "archivo": "COM001/2.4"
+      }
+     ],
+     "en_alcance": true
+    },
+    {
+     "num": 3,
+     "titulo": "Recursos comunicativos",
+     "ra": [
+      3
+     ],
+     "pagina": 61,
+     "apartados": [
+      {
+       "id": "3.1",
+       "titulo": "Utilización de léxico y expresiones de uso común necesarios para comunicarse en situaciones concretas de comunicación",
+       "pagina": 63
+      },
+      {
+       "id": "3.2",
+       "titulo": "Uso de fórmulas de cortesía, de saludo y de despedida básicas para participar en una comunicación oral",
+       "pagina": 67
+      },
+      {
+       "id": "3.3",
+       "titulo": "Introducción a las actividades propias del ámbito profesional",
+       "pagina": 72
+      },
+      {
+       "id": "3.4",
+       "titulo": "Iniciación al uso de diferentes fuentes de información para reconocer los distintos tipos de organizaciones internacionales",
+       "pagina": 76
+      },
+      {
+       "id": "3.5",
+       "titulo": "Introducción al uso de la entonación y del ritmo como elementos fundamentales para transmitir un mensaje",
+       "pagina": 77
+      },
+      {
+       "id": "3.6",
+       "titulo": "Aplicación de estructuras gramaticales básicas para participar en una interacción sobre temas de diferente naturaleza",
+       "pagina": 79
+      }
+     ],
+     "tests": [
+      {
+       "id": "3.1",
+       "titulo": "Expresiones de uso común, saludos y actividades profesionales",
+       "apartados": [
+        "3.1",
+        "3.2",
+        "3.3"
+       ],
+       "archivo": "COM001/3.1"
+      },
+      {
+       "id": "3.4",
+       "titulo": "Organizaciones internacionales, entonación y gramática básica",
+       "apartados": [
+        "3.4",
+        "3.5",
+        "3.6"
+       ],
+       "archivo": "COM001/3.4"
+      }
+     ],
+     "en_alcance": true
+    }
+   ]
   }
  ],
  "convocatorias_madrid": [

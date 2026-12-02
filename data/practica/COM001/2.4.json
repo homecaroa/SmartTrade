@@ -1,0 +1,367 @@
+{
+  "modulo": "COM001",
+  "tema": "2.4",
+  "titulo": "Participar, improvisar y documentos con estándares internacionales",
+  "preguntas": [
+    {
+      "id": "COM001-2.4-001",
+      "tipo": "opcion_unica",
+      "enunciado": "In a meeting, which phrase invites a quiet colleague to take part?",
+      "opciones": [
+        "Ana, what do you think about this?",
+        "Ana, please stay quiet for now.",
+        "Ana, you can go now, thank you for coming.",
+        "Ana, could you close the door?"
+      ],
+      "respuesta": 0,
+      "explicacion": "Preguntar directamente la opinión de alguien («What do you think…?») le invita a participar.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase shows you are actively listening?",
+      "opciones": [
+        "Whatever you say, really.",
+        "I see. Could you tell me more?",
+        "Sorry, I wasn't listening.",
+        "Let's change the topic."
+      ],
+      "respuesta": 1,
+      "explicacion": "Mostrar que entiendes (I see) y pedir más información demuestra escucha activa.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Which body language usually shows interest when someone is speaking?",
+      "opciones": [
+        "Looking at your phone",
+        "Crossing your arms and turning away",
+        "Nodding and keeping eye contact",
+        "Yawning loudly"
+      ],
+      "respuesta": 2,
+      "explicacion": "Asentir y mantener el contacto visual muestra atención. Mirar el móvil o bostezar transmite desinterés.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase helps you gain time while you think?",
+      "opciones": [
+        "I really don't care about that at all, sorry…",
+        "That's none of your business…",
+        "Go away and come back later…",
+        "Let me think about that for a second…"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Let me think…» o «That's a good question…» dan unos segundos para pensar sin cortar la comunicación.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase helps you join a conversation politely?",
+      "opciones": [
+        "Can I add something here?",
+        "Stop talking, it's my turn.",
+        "Nobody asked you anything.",
+        "Be quiet and listen to me."
+      ],
+      "respuesta": 0,
+      "explicacion": "«Can I add something here?» pide la palabra con cortesía. Las demás interrumpen o mandan callar.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-006",
+      "tipo": "opcion_unica",
+      "enunciado": "You don't know the English word for «carretilla elevadora». What can you do?",
+      "opciones": [
+        "Say the Spanish word louder and slower",
+        "Describe it: «the machine that lifts pallets»",
+        "Stop talking and leave the meeting",
+        "Use any English word that sounds similar to the Spanish one"
+      ],
+      "respuesta": 1,
+      "explicacion": "Describir el objeto o su función es una estrategia de improvisación útil. La palabra es forklift (truck).",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase helps you explain a word you don't know?",
+      "opciones": [
+        "It's nothing, just forget it.",
+        "I can't, sorry, bye.",
+        "It's a kind of… / It's used for…",
+        "Ask somebody else."
+      ],
+      "respuesta": 2,
+      "explicacion": "«It's a kind of…» y «It's used for…» permiten explicar una cosa cuando no te sale la palabra exacta.",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-008",
+      "tipo": "opcion_unica",
+      "enunciado": "A client asks an unexpected question you can't answer. What is the best reply?",
+      "opciones": [
+        "I don't know, and it isn't really my job to find that out.",
+        "That's a strange question; nobody asks that.",
+        "Why are you asking me that kind of question?",
+        "Good question. Let me check and get back to you."
+      ],
+      "respuesta": 3,
+      "explicacion": "Reconocer la pregunta y comprometerse a responder («get back to you») resuelve la situación de forma profesional.",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-009",
+      "tipo": "opcion_unica",
+      "enunciado": "In a conversation, «paraphrasing» means…",
+      "opciones": [
+        "saying the same idea in other words",
+        "repeating the exact same words",
+        "translating word for word",
+        "speaking very fast"
+      ],
+      "respuesta": 0,
+      "explicacion": "Parafrasear es decir lo mismo con otras palabras. Sirve cuando no recuerdas una palabra o para comprobar que has entendido.",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-010",
+      "tipo": "opcion_unica",
+      "enunciado": "You forget a word while talking. Which phrase is useful?",
+      "opciones": [
+        "Sorry, I'm leaving now.",
+        "What's the word… I mean the thing you use to…",
+        "I never knew English.",
+        "Let's speak only Spanish."
+      ],
+      "respuesta": 1,
+      "explicacion": "Admitir que buscas la palabra y describirla («the thing you use to…») mantiene la conversación.",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-011",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «to get back to someone» mean?",
+      "opciones": [
+        "To return to their office",
+        "To pay them back their money",
+        "To contact them again later with an answer",
+        "To go back home with them"
+      ],
+      "respuesta": 2,
+      "explicacion": "«I'll get back to you» significa «le contesto más tarde», cuando tengas la información.",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Which date format avoids confusion in international documents?",
+      "opciones": [
+        "12/03/27",
+        "03/12/27",
+        "12-3-27",
+        "12 March 2027"
+      ],
+      "respuesta": 3,
+      "explicacion": "Con el mes en letras no hay duda. 12/03/27 sería 12 de marzo en Europa y 3 de diciembre en Estados Unidos.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-013",
+      "tipo": "opcion_unica",
+      "enunciado": "How should you write a time in an international document to avoid confusion?",
+      "opciones": [
+        "In the 24-hour format, e.g. 15:30",
+        "As «half three», like in speech",
+        "As «3.30» without a.m. or p.m.",
+        "As «in the afternoon», without a number"
+      ],
+      "respuesta": 0,
+      "explicacion": "El formato de 24 horas no deja dudas entre mañana y tarde. «Half three» es coloquial y ambiguo para un extranjero.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-014",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «ISO» refer to in professional documents?",
+      "opciones": [
+        "An Italian shipping office",
+        "International standards, such as ISO 9001 for quality",
+        "An invoice summary order",
+        "A type of insurance policy"
+      ],
+      "respuesta": 1,
+      "explicacion": "ISO es la Organización Internacional de Normalización y publica normas como la ISO 9001 (gestión de la calidad).",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "In international documents, which code is used for the euro?",
+      "opciones": [
+        "EU",
+        "ERO",
+        "EUR",
+        "EUO"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los códigos de moneda siguen la norma ISO 4217: EUR para el euro, USD para el dólar estadounidense y GBP para la libra.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Which two-letter code represents Spain in international country codes?",
+      "opciones": [
+        "SP",
+        "SA",
+        "EP",
+        "ES"
+      ],
+      "respuesta": 3,
+      "explicacion": "Según la norma ISO 3166, España es ES (el mismo que se usa en el NIF-IVA intracomunitario y en el dominio .es).",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "How should «1.250,50 €» be written in an English document?",
+      "opciones": [
+        "€1,250.50",
+        "€1.250,50",
+        "€1250,50",
+        "€1,250,50"
+      ],
+      "respuesta": 0,
+      "explicacion": "En inglés la coma separa los miles y el punto los decimales, y el símbolo va delante: €1,250.50 (o EUR 1,250.50).",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "A «CMR» consignment note is used for…",
+      "opciones": [
+        "international air transport of passengers",
+        "international carriage of goods by road",
+        "sea transport of containers",
+        "paying customs duties"
+      ],
+      "respuesta": 1,
+      "explicacion": "La carta de porte CMR es el documento del transporte internacional de mercancías por carretera, regulado por el Convenio CMR.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "An «Air Waybill» (AWB) is the transport document for goods sent…",
+      "opciones": [
+        "by road",
+        "by rail",
+        "by air",
+        "by sea"
+      ],
+      "respuesta": 2,
+      "explicacion": "El AWB es la carta de porte aéreo. En carretera se usa el CMR y en el mar, el conocimiento de embarque (bill of lading).",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Which information is usually included in a professional email signature?",
+      "opciones": [
+        "Your favourite quote, hobbies and a photo",
+        "Your home address, your age and your marital status",
+        "A long text about your private life",
+        "Name, job title, company and contact details"
+      ],
+      "respuesta": 3,
+      "explicacion": "La firma profesional incluye nombre, cargo, empresa y datos de contacto. Los datos personales no tienen sitio en ella.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

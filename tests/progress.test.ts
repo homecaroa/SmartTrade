@@ -2,8 +2,8 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { etiquetaTest, modulosDisponibles, preguntasDe, preguntasDeUnidad, rasDe, TAM_UNIDAD, testsPorRA } from "@/lib/practica/catalog";
 import { muestraFinal, rng } from "@/lib/practica/engine";
-import { anotarIntento, HISTORIAL_KEY, HISTORIAL_MAX, leerHistorial, porRA, resumenPorTest, type Intento, type Respuestas } from "@/lib/practica/progress";
-import { applyLinks, CAMPAIGN_LEVELS_BY_RA, CASES_BY_RA, raCode } from "@/lib/progress/links";
+import { anotarIntento, HISTORIAL_KEY, HISTORIAL_MAX, leerHistorial, leerRespuestas, porRA, registrar, resumenPorTest, type Intento, type Respuestas } from "@/lib/practica/progress";
+import { applyLinks, CAMPAIGN_LEVELS_BY_RA, CASES_BY_RA, raCode, raModule } from "@/lib/progress/links";
 import { exportScenario } from "@/lib/learning/export/scenarios";
 import { COMPETENCE_LABELS } from "@/lib/sim/competences";
 
@@ -47,7 +47,7 @@ describe("integración por resultado de aprendizaje", () => {
       const ra = raCode(m.codigo, q.criterio)!;
       expect(map[ra]?.length).toBeGreaterThan(0);
     }
-    for (const xs of Object.values(map)) { expect(xs.length).toBeLessThanOrEqual(3); for (let i = 1; i < xs.length; i++) expect(xs[i - 1].n).toBeGreaterThanOrEqual(xs[i].n); for (const x of xs) expect(x.href).toMatch(/^\/practica\/\d{4}\/[\w.]+$/); }
+    for (const xs of Object.values(map)) { expect(xs.length).toBeLessThanOrEqual(3); for (let i = 1; i < xs.length; i++) expect(xs[i - 1].n).toBeGreaterThanOrEqual(xs[i].n); for (const x of xs) expect(x.href).toMatch(/^\/practica\/[A-Z0-9]+\/[\w.]+$/); }
     // Las competencias de la Campaña de los tres módulos que se cursan tienen test.
     for (const code of Object.keys(CAMPAIGN_LEVELS_BY_RA)) expect(map[code]?.length).toBeGreaterThan(0);
   });
@@ -146,5 +146,25 @@ describe("los tests siguen la numeración del libro (01/12/2026)", () => {
       const primeros = u.tests.map((t) => orden.indexOf(t.apartados[0]));
       expect(primeros).toEqual([...primeros].sort((x, y) => x - y));
     }
+  });
+});
+
+// 02/12/2026: Habilidades comunicativas tiene código COM001, no de cuatro cifras. Antes se sacaba el módulo con
+// slice(0, 4) y sus respuestas se habrían guardado como «COM0-RA1», fuera de su módulo en «Mi progreso».
+describe("módulos con código no numérico (COM001)", () => {
+  it("las respuestas y los enlaces llevan el código completo del módulo", () => {
+    expect(raModule("COM001-RA2")).toBe("COM001");
+    expect(raModule("0622-RA3")).toBe("0622");
+    const m = modulosDisponibles().find((x) => x.codigo === "COM001")!;
+    const q = preguntasDe(m.unidades[0].tests[0])[0];
+    const mem = new Map<string, string>();
+    const g = globalThis as unknown as { window?: unknown };
+    const before = g.window;
+    g.window = { localStorage: { getItem: (k: string) => mem.get(k) ?? null, setItem: (k: string, v: string) => void mem.set(k, v), removeItem: (k: string) => void mem.delete(k) } };
+    try {
+      registrar([{ q, ok: true }]);
+      expect(leerRespuestas()[q.id]).toEqual([1, "COM001-RA1"]);
+    } finally { g.window = before; }
+    expect(m.horas).toBeNull();
   });
 });

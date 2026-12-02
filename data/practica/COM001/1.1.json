@@ -1,0 +1,367 @@
+{
+  "modulo": "COM001",
+  "tema": "1.1",
+  "titulo": "Deducir significados, tipos de texto y comprensión básica",
+  "preguntas": [
+    {
+      "id": "COM001-1.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "You read: «The consignment was delayed because the truck broke down near Lyon.» You don't know «consignment». What is the best strategy?",
+      "opciones": [
+        "Use the context: it is something the truck was carrying",
+        "Stop reading until you can find a paper dictionary",
+        "Skip the whole paragraph because of a single word",
+        "Assume it means the Spanish word that looks most like it"
+      ],
+      "respuesta": 0,
+      "explicacion": "El contexto (el camión se averió y se retrasó) indica que es algo que el camión transportaba: un envío o partida (consignment). Deducir por el contexto evita bloquearse.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "The word «unloading» has the prefix «un-». What does this prefix usually add to a verb?",
+      "opciones": [
+        "The idea of repeating it",
+        "The opposite of the action",
+        "The idea of doing it badly",
+        "The idea of doing it earlier"
+      ],
+      "respuesta": 1,
+      "explicacion": "El prefijo «un-» indica la acción contraria: load (cargar) → unload (descargar); pack → unpack. Conocer prefijos ayuda a deducir palabras nuevas.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "«Reschedule» contains the prefix «re-». What does the verb mean?",
+      "opciones": [
+        "To cancel something completely",
+        "To schedule something badly",
+        "To schedule again, for a new time",
+        "To schedule it for the first time"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Re-» significa «de nuevo»: reschedule es reprogramar, fijar una nueva fecha u hora. Igual que redo, resend o reload.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "«The goods were damaged, so the client refused them.» From the context, what does «refused» mean?",
+      "opciones": [
+        "Paid for",
+        "Repaired",
+        "Counted",
+        "Did not accept"
+      ],
+      "respuesta": 3,
+      "explicacion": "«So» indica consecuencia: como la mercancía estaba dañada, el cliente no la aceptó. «Refuse» es rechazar; no tiene que ver con «refuse» en otros sentidos.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Which clue helps you most to understand an unknown word in a text?",
+      "opciones": [
+        "The words and sentences around it",
+        "The number of letters it has",
+        "The font and the size in which it is printed",
+        "The page where it appears"
+      ],
+      "respuesta": 0,
+      "explicacion": "El contexto (las palabras y frases de alrededor) es la pista más útil para deducir el significado. El tipo de letra o la página no aportan nada.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "«The driver was exhausted after a 10-hour shift.» What does «exhausted» mean?",
+      "opciones": [
+        "Very happy",
+        "Very tired",
+        "Very late",
+        "Very hungry"
+      ],
+      "respuesta": 1,
+      "explicacion": "Después de un turno de 10 horas, lo lógico es estar agotado: exhausted significa muy cansado.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "A text starts «Dear Mr Smith» and ends «Yours sincerely». What type of text is it?",
+      "opciones": [
+        "A text message",
+        "A newspaper article",
+        "A formal letter",
+        "A recipe"
+      ],
+      "respuesta": 2,
+      "explicacion": "El saludo «Dear Mr Smith» y la despedida «Yours sincerely» son propios de una carta o correo formal.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "A text has a headline, a date and a short first paragraph that summarises the news. What is it?",
+      "opciones": [
+        "A business letter",
+        "A delivery note",
+        "A job application",
+        "A news article"
+      ],
+      "respuesta": 3,
+      "explicacion": "El titular (headline) y un primer párrafo que resume lo esencial (lead) son rasgos típicos de una noticia.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Which feature shows that a message is informal?",
+      "opciones": [
+        "Contractions and words such as «Hi» or «Cheers»",
+        "A reference number, the date and the company logo",
+        "Full sentences after «Dear Sir or Madam»",
+        "A formal closing like «Yours faithfully»"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las contracciones (I'm, don't) y saludos como «Hi» o despedidas como «Cheers» marcan un registro informal.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "An email says: «We are extremely disappointed with your service.» What is its tone?",
+      "opciones": [
+        "Happy and grateful",
+        "Angry but polite",
+        "Neutral and informative",
+        "Funny and friendly"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Extremely disappointed» expresa un enfado fuerte, pero sin insultos ni palabras malsonantes: es una queja enérgica y educada.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Which type of text gives step-by-step instructions?",
+      "opciones": [
+        "A postcard",
+        "A poem",
+        "A user manual",
+        "A CV"
+      ],
+      "respuesta": 2,
+      "explicacion": "El manual de usuario explica paso a paso cómo usar o montar algo. Suele usar imperativos y listas numeradas.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "In a formal letter, where do you normally find the reason for writing?",
+      "opciones": [
+        "In the signature",
+        "In the address",
+        "In the postscript",
+        "In the first paragraph"
+      ],
+      "respuesta": 3,
+      "explicacion": "En una carta formal el motivo se explica al principio, en el primer párrafo («I am writing to…»).",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "A message says «Pls call ASAP, thx». What kind of text is it?",
+      "opciones": [
+        "An informal note or text message",
+        "A formal report to the board of directors",
+        "A legal contract",
+        "An official customs form"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las abreviaturas (pls = please, ASAP = as soon as possible, thx = thanks) son propias de notas rápidas o mensajes informales.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Notice: «The warehouse will be closed on Monday for stocktaking.» Why will it be closed?",
+      "opciones": [
+        "To clean the whole building",
+        "To count the goods in stock",
+        "For a public holiday",
+        "To repair the roof"
+      ],
+      "respuesta": 1,
+      "explicacion": "Stocktaking es hacer inventario: contar las existencias. Por eso el almacén cierra ese día.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Announcement: «Flight IB3170 to London is now boarding at gate 12.» What should passengers do?",
+      "opciones": [
+        "Wait because the flight is cancelled",
+        "Collect their luggage at gate 12",
+        "Go to gate 12 to get on the plane",
+        "Buy a ticket at gate 12"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Boarding» es embarque: los pasajeros deben ir a la puerta (gate) 12 para subir al avión.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Message: «Your parcel could not be delivered. We will try again tomorrow.» What happened?",
+      "opciones": [
+        "The parcel was left with a neighbour next door",
+        "The parcel has been lost for good",
+        "The sender cancelled the delivery",
+        "The delivery failed and will be repeated"
+      ],
+      "respuesta": 3,
+      "explicacion": "No se pudo entregar (could not be delivered) y lo volverán a intentar mañana (try again tomorrow).",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "A colleague says: «I'm off sick today.» What does it mean?",
+      "opciones": [
+        "The colleague is ill and not at work",
+        "The colleague is leaving the company",
+        "The colleague is on holiday",
+        "The colleague feels better now"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Off sick» significa estar de baja por enfermedad: no viene a trabajar porque está enfermo.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Sign in a car park: «Pay and display». What must drivers do?",
+      "opciones": [
+        "Pay the attendant when they leave",
+        "Buy a ticket and leave it visible inside the car",
+        "Show their driving licence to the guard at the exit",
+        "Park only cars that are for sale"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Pay and display» significa pagar en la máquina y dejar el tique a la vista (display), normalmente detrás del parabrisas.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Email: «The meeting has been brought forward to 9 a.m.» What has changed?",
+      "opciones": [
+        "The meeting will start later",
+        "The meeting has been cancelled",
+        "The meeting will start earlier",
+        "The meeting will be online"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Bring forward» es adelantar. Retrasar sería «put back» o «postpone».",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Email: «The meeting has been put off until next week.» What does «put off» mean here?",
+      "opciones": [
+        "Cancelled for good",
+        "Moved earlier",
+        "Shortened",
+        "Postponed"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Put off» significa aplazar (postpone): la reunión se hará la semana que viene.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

@@ -20,7 +20,7 @@ export const leerRespuestas = (): Respuestas => loadState(RESPUESTAS_KEY, esResp
 export function registrar(items: { q: Pregunta; ok: boolean }[]) {
   if (!items.length) return;
   const r = leerRespuestas();
-  for (const { q, ok } of items) { const ra = raCode(q.id.slice(0, 4), q.criterio); if (ra) r[q.id] = [ok ? 1 : 0, ra]; }
+  for (const { q, ok } of items) { const ra = raCode(q.id.split("-")[0], q.criterio); if (ra) r[q.id] = [ok ? 1 : 0, ra]; }
   saveState(RESPUESTAS_KEY, r);
 }
 
