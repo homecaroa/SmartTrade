@@ -20,7 +20,7 @@ const SIMILITUD_DUPLICADO = 0.95;
 // las preguntas en 0622 y 0623, 19 % en 0625 y 9 % en 0627. Tras reescribir sus distractores, 0 % en los cuatro. El 3 %
 // es una decisión documentada, no estimada: deja margen para algún caso en que la restricción ES el error típico.
 const MAX_ABSOLUTOS = 0.03;
-const MIN_EXPLICACION = 60, MAX_EXPLICACION_CORTA = 0.25;
+const MIN_EXPLICACION = 60, MAX_EXPLICACION_CORTA = 0.02;
 const ABSOLUTO = /^(solo|sólo|nunca|ninguna?|nada|no hay|siempre|todos? |cualquier)|\b(sin ning[uú]n[ao]?|nunca|siempre|en ning[uú]n caso|no (genera|tiene|necesita|requiere|existe)|ninguna diferencia)\b/i;
 
 const palabras = (s) => new Set((s.toLowerCase().match(/[a-záéíóúñü0-9]+/g) || []));
@@ -70,8 +70,8 @@ for (const mod of catalogo.modulos) {
 
   // 1 ter. Explicaciones escuetas (30/11/2026, petición del dueño: la explicación es lo que enseña al fallar). Medido ese
   // día, con menos de 60 caracteres: 0625 76 %, 0623 46 %, 0627 23 % y 0622 16 %. Se reescribieron todas las de 0623 y
-  // 0625 (quedan en 0 %). El 25 % es una decisión documentada, no estimada: deja pasar a 0622 y 0627 tal como están y
-  // detiene cualquier vuelta atrás de las que ya se trabajaron.
+  // 0625 (quedan en 0 %). El 02/12/2026 se terminaron también 0627 y 0622: los cuatro módulos quedan en 0 %, y el umbral baja
+  // del 25 % al 2 % (decisión documentada, no estimada: margen para alguna explicación breve que no necesite más).
   const cortas = qs.filter(({ q }) => q.explicacion.trim().length < MIN_EXPLICACION).length;
   if (cortas / qs.length > MAX_EXPLICACION_CORTA) ko(`${mod.codigo}: ${cortas} explicaciones (${Math.round(100 * cortas / qs.length)} %) tienen menos de ${MIN_EXPLICACION} caracteres; umbral ${MAX_EXPLICACION_CORTA * 100} %`);
   else if (cortas) aviso(`${mod.codigo}: ${cortas} explicaciones de menos de ${MIN_EXPLICACION} caracteres`);

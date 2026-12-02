@@ -145,6 +145,16 @@ mayor parte. Es una decisión documentada, no estimada. Las 7 unidades de 0622 y
     antes de entrar.
 - **Resultado.** El banco pasa de 1.887 a 2.022 preguntas: oficial 604, secundaria 249, general 1.169.
 
+## Transporte internacional: explicaciones reescritas (02/12/2026)
+
+Las 100 explicaciones escuetas (16 %) de Transporte internacional de mercancías se reescriben, como antes las de las otras
+tres asignaturas. En las preguntas «oficial» se cita el mismo artículo que su fuente (CMR, Ley 15/2009, ADR, Montreal,
+Reglamento 561/2006, Ley de Contrato de Seguro, Ley de Navegación Marítima). Ningún nivel de verificación cambia.
+
+Con esto, los cuatro módulos quedan sin explicaciones de menos de 60 caracteres, y la auditoría baja el umbral del 25 % al 2 %.
+El test 7.2 (seguros) tenía la correcta como opción más larga en el 63 %; se alargan 9 distractores y la auditoría ya no da
+avisos en ningún módulo.
+
 ## Aduanas contrastadas con la Agencia Tributaria (01/12/2026, decisión del dueño)
 
 EUR-Lex rechaza la descarga automática del Código Aduanero de la Unión, y la copia del DOUE en el BOE tiene un control

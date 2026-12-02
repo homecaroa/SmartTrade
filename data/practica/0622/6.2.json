@@ -50,7 +50,7 @@
         "Hitos donde se registra el estado y la posición"
       ],
       "respuesta": 3,
-      "explicacion": "Permiten detectar desvíos pronto.",
+      "explicacion": "Los checkpoints son los hitos del recorrido en los que se comprueba que todo va según lo previsto: recogida, salida, paso por terminales, llegada y entrega. Permiten detectar desviaciones a tiempo.",
       "criterio": "RA6.a",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "El seguro que ha contratado el comprador por su cuenta"
       ],
       "respuesta": 0,
-      "explicacion": "Es la base para anotar reservas (por ejemplo, art. 8 CMR).",
+      "explicacion": "En la recogida se comprueban los bultos, su estado aparente, el embalaje y la documentación, porque es la base para anotar reservas en la carta de porte (art. 8 del CMR). Si no se anota nada, se presume que se recibió en buen estado.",
       "criterio": "RA6.a",
       "fuente": "CMR, art. 8 (leído).",
       "verificacion": "oficial",
@@ -104,7 +104,7 @@
         "Identificar al conductor que realiza cada tramo"
       ],
       "respuesta": 2,
-      "explicacion": "Es prueba clave ante reclamaciones.",
+      "explicacion": "El data logger registra la temperatura durante todo el viaje y permite demostrar que se mantuvo la cadena de frío, o en qué momento se rompió. Es clave para reclamar o para justificar la calidad ante el cliente.",
       "criterio": "RA6.b",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Saber a quién se compra y a quién se vende"
       ],
       "respuesta": 3,
-      "explicacion": "Reglamento (CE) n.º 178/2002, art. 18.",
+      "explicacion": "El Reglamento (CE) n.º 178/2002 (art. 18) exige que cada operador alimentario sepa a quién compró y a quién vendió («un paso atrás, un paso adelante»). Así, ante un problema, se localiza el producto afectado.",
       "criterio": "RA6.a",
       "fuente": "Reglamento (CE) n.º 178/2002, art. 18; contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -140,7 +140,7 @@
         "El código NIMF que se marca en el embalaje de madera"
       ],
       "respuesta": 0,
-      "explicacion": "Se codifica en GS1-128 y permite el seguimiento individual.",
+      "explicacion": "El SSCC (serial shipping container code) de GS1 tiene 18 dígitos e identifica de forma única cada unidad logística, como un palé concreto. Se codifica en GS1-128 y permite seguirla individualmente.",
       "criterio": "RA6.b",
       "fuente": "Especificaciones GS1; contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -194,7 +194,7 @@
         "Reaccionar ante retrasos y reducir pérdidas y robos"
       ],
       "respuesta": 3,
-      "explicacion": "La visibilidad reduce el riesgo y mejora el servicio.",
+      "explicacion": "Saber en todo momento dónde está la mercancía permite reaccionar ante un retraso, avisar al cliente y reducir pérdidas y robos. No exime de pagar el flete ni de asegurar la carga.",
       "criterio": "RA6.a",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -212,7 +212,7 @@
         "Al salir y al llegar, sin hitos intermedios"
       ],
       "respuesta": 0,
-      "explicacion": "La información en tiempo casi real es clave en logística.",
+      "explicacion": "El estado del envío debe actualizarse en cada hito relevante (recogida, salida, llegada a terminal, entrega), para que la información sea útil en tiempo real. Actualizar solo al final no permite reaccionar.",
       "criterio": "RA6.b",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",

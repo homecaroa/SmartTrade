@@ -50,7 +50,7 @@
         "Factura y certificado de origen de la mercancía"
       ],
       "respuesta": 1,
-      "explicacion": "El conjunto acredita la preexistencia, el valor y el daño.",
+      "explicacion": "Para reclamar al asegurador hay que probar que la mercancía estaba cubierta (póliza o certificado), su valor (factura), que viajaba (documento de transporte), qué contenía (packing list) y el daño (informe del comisario de averías).",
       "criterio": "RA7.g",
       "fuente": "Conocimiento general; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Seis meses contados desde la fecha pactada de entrega"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 30.3 CMR.",
+      "explicacion": "Art. 30.3 del CMR: el retraso en la entrega solo da lugar a indemnización si se formula una reserva por escrito en el plazo de 21 días desde que la mercancía se puso a disposición del destinatario.",
       "criterio": "RA7.g",
       "fuente": "CMR, art. 30.3 (leído).",
       "verificacion": "oficial",
@@ -176,7 +176,7 @@
         "Tres meses desde que se conoce el siniestro"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 426 Ley 14/2014.",
+      "explicacion": "Art. 426 de la Ley 14/2014: en el seguro marítimo, el asegurado debe comunicar el siniestro al asegurador o al comisario de averías en un plazo de siete días desde que lo conozca.",
       "criterio": "RA7.g",
       "fuente": "Ley 14/2014 de Navegación Marítima, art. 426, leída.",
       "verificacion": "oficial",
@@ -212,7 +212,7 @@
         "Un mes desde que se notifica el siniestro"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 38 Ley 50/1980.",
+      "explicacion": "Art. 38 de la Ley 50/1980: tras comunicar el siniestro, el asegurado debe presentar en cinco días una relación de los objetos existentes al producirse, los salvados y la estimación de los daños.",
       "criterio": "RA7.g",
       "fuente": "Ley 50/1980 de Contrato de Seguro, art. 38 (BOE-A-1980-22501, texto consolidado), leída.",
       "verificacion": "oficial",

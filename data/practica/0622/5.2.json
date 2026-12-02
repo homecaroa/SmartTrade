@@ -176,7 +176,7 @@
         "El manifiesto TIR de tránsito por carretera"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 4.1 del Convenio de Montreal.",
+      "explicacion": "Art. 4.1 del Convenio de Montreal: en el transporte de carga se expide una carta de porte aéreo (Air Waybill, AWB). El conocimiento de embarque es marítimo, la CIM ferroviaria y el carnet TIR, un régimen de tránsito.",
       "criterio": "RA5.a",
       "fuente": "Convenio de Montreal 1999, art. 4, leído.",
       "verificacion": "oficial",
@@ -230,7 +230,7 @@
         "Sí, pero solo para las mercancías peligrosas"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 4.2 Montreal: base jurídica del e-AWB.",
+      "explicacion": "Art. 4.2 del Convenio de Montreal: la carta de porte puede sustituirse por cualquier otro medio que deje constancia del transporte (por ejemplo, electrónico); si el expedidor lo pide, el transportista le entrega un recibo de carga. Es la base de la e-AWB.",
       "criterio": "RA5.a",
       "fuente": "Convenio de Montreal 1999, art. 4.2, leído.",
       "verificacion": "oficial",
@@ -320,7 +320,7 @@
         "El permiso de circulación del vehículo"
       ],
       "respuesta": 2,
-      "explicacion": "Se presenta ante la aduana de llegada.",
+      "explicacion": "El manifiesto de carga es la relación de todas las mercancías que lleva el buque, avión o vehículo, con sus documentos. Lo presenta el transportista a las autoridades, en especial a la aduana de llegada. No es una factura ni un seguro.",
       "criterio": "RA5.a",
       "fuente": "Conocimiento general de documentación del transporte; no contrastado con fuente primaria.",
       "verificacion": "general",

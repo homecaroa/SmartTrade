@@ -50,7 +50,7 @@
         "96,40 %"
       ],
       "respuesta": 3,
-      "explicacion": "Puntualidad = 482 / 500 × 100 = 96,40 %.",
+      "explicacion": "Puntualidad = entregas en plazo / entregas totales × 100 = 482 / 500 × 100 = 96,40 %. El 3,60 % son las entregas que llegaron tarde.",
       "criterio": "RA6.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "0,12 %"
       ],
       "respuesta": 0,
-      "explicacion": "Tasa = 15 / 1250 × 100 = 1,20 %.",
+      "explicacion": "Tasa de daños = envíos dañados / envíos totales × 100 = 15 / 1.250 × 100 = 1,20 %. 98,80 % son los envíos sin daños.",
       "criterio": "RA6.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "114,29 %"
       ],
       "respuesta": 2,
-      "explicacion": "Factor de carga = 21 / 24 × 100 = 87,50 %.",
+      "explicacion": "Factor de carga = capacidad usada / capacidad total × 100 = 21 / 24 × 100 = 87,50 %. 114,29 % sale al dividir al revés.",
       "criterio": "RA6.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "1,40 €/km"
       ],
       "respuesta": 3,
-      "explicacion": "Coste/km = 5.600 / 4.000 = 1,40 €/km.",
+      "explicacion": "Coste por kilómetro = coste mensual / kilómetros = 5.600 / 4.000 = 1,40 €/km. 0,71 €/km sale al dividir al revés.",
       "criterio": "RA6.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "Una nueva tarifa"
       ],
       "respuesta": 0,
-      "explicacion": "La preventiva actúa antes de que el problema aparezca.",
+      "explicacion": "La acción correctiva actúa sobre la causa de una no conformidad ya ocurrida para que no se repita. La preventiva se adelanta a un problema que aún no ha ocurrido. Castigar u ocultar no corrige nada.",
       "criterio": "RA6.f",
       "fuente": "Conocimiento general de gestión del transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -194,7 +194,7 @@
         "Analizar la causa raíz y aplicar una acción correctiva que modifique el proceso"
       ],
       "respuesta": 3,
-      "explicacion": "Es la actuación que pide el criterio RA6.f.",
+      "explicacion": "Si la misma desviación se repite en un proceso interno, el problema está en el propio proceso. Según el criterio RA6.f del módulo, hay que analizar la causa raíz y aplicar una acción correctiva que cambie el proceso; cambiar el indicador solo lo oculta.",
       "criterio": "RA6.f",
       "fuente": "RD 1574/2011, RA6.f (leído).",
       "verificacion": "oficial",
@@ -266,7 +266,7 @@
         "ISO 39001"
       ],
       "respuesta": 3,
-      "explicacion": "Gestiona los riesgos de siniestralidad de flotas.",
+      "explicacion": "La ISO 39001 regula los sistemas de gestión de la seguridad vial, para reducir accidentes y víctimas en las flotas y en el tráfico. La 9001 es de calidad y la 14001, ambiental.",
       "criterio": "RA6.f",
       "fuente": "Normas ISO; contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -284,7 +284,7 @@
         "Una carta de porte"
       ],
       "respuesta": 0,
-      "explicacion": "Se actualiza periódicamente con datos del TMS.",
+      "explicacion": "El cuadro de mando reúne en una sola vista los indicadores clave (puntualidad, daños, coste por kilómetro, factor de carga) para controlar el rendimiento y detectar desviaciones. Se actualiza periódicamente.",
       "criterio": "RA6.f",
       "fuente": "Conocimiento general de gestión del transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -302,7 +302,7 @@
         "Una póliza flotante"
       ],
       "respuesta": 1,
-      "explicacion": "Está previsto en el Código Aduanero de la Unión.",
+      "explicacion": "El OEA es un estatuto que reconoce a una empresa como fiable y segura en sus operaciones aduaneras, y le da facilidades (menos controles, trámites simplificados). Lo prevé el Código Aduanero de la Unión.",
       "criterio": "RA6.f",
       "fuente": "Reglamento (UE) n.º 952/2013, art. 38 (Código Aduanero de la Unión); contenido conocido, parcialmente leído.",
       "verificacion": "secundaria",
@@ -320,7 +320,7 @@
         "Al terminar cada contrato de transporte"
       ],
       "respuesta": 2,
-      "explicacion": "La medición periódica permite actuar a tiempo.",
+      "explicacion": "Los indicadores sirven si se miden de forma periódica y sistemática, con objetivos y responsables. Medirlos una vez al año o solo cuando hay una queja impide detectar los problemas a tiempo.",
       "criterio": "RA6.f",
       "fuente": "Conocimiento general de gestión del transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -338,7 +338,7 @@
         "El incumplimiento de un requisito del cliente, de la norma o del procedimiento interno"
       ],
       "respuesta": 3,
-      "explicacion": "Se registra y se trata con acciones correctivas.",
+      "explicacion": "Una no conformidad es el incumplimiento de un requisito, sea del cliente, de una norma o de un procedimiento interno. Se registra y se trata con acciones correctivas.",
       "criterio": "RA6.f",
       "fuente": "Conocimiento general de gestión del transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
