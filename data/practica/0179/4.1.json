@@ -1,0 +1,367 @@
+{
+  "modulo": "0179",
+  "tema": "4.1",
+  "titulo": "Registro escrito, avisos, mensajes, informes y facturas",
+  "preguntas": [
+    {
+      "id": "0179-4.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence is appropriate in a formal report?",
+      "opciones": [
+        "Sales increased significantly in the third quarter.",
+        "Sales went up loads in Q3, which was really cool.",
+        "Sales were, like, really really good in Q3.",
+        "Q3 sales? Totally awesome, to be honest, mate!"
+      ],
+      "respuesta": 0,
+      "explicacion": "Un informe formal usa un registro neutro y preciso: «increased significantly». «Loads», «like», «awesome» o «mate» son coloquiales.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Which verb is more formal than «buy»?",
+      "opciones": [
+        "grab",
+        "purchase",
+        "pick up",
+        "get hold of"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Purchase» es la forma formal de comprar. Grab, pick up y get hold of son coloquiales.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Which verb is more formal than «help»?",
+      "opciones": [
+        "back up",
+        "give a hand",
+        "assist",
+        "help out"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Assist» es la forma formal de ayudar. Give a hand, back up y help out son de registro informal.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Which verb is more formal than «need»?",
+      "opciones": [
+        "fancy",
+        "gotta",
+        "wanna",
+        "require"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Require» es la forma formal de necesitar o exigir. Gotta y wanna son formas coloquiales de got to y want to.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase asks for detailed information in a formal message?",
+      "opciones": [
+        "Could you provide further details about the delivery terms?",
+        "Tell me absolutely everything about all your delivery terms right now, please.",
+        "What's the deal with the delivery terms, then?",
+        "Delivery terms? Send whatever you've got."
+      ],
+      "respuesta": 0,
+      "explicacion": "«Could you provide further details about…?» pide información de forma cortés y precisa. Las demás son imperativas o coloquiales.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "On an invoice, «VAT» is…",
+      "opciones": [
+        "variable average tariff",
+        "value added tax",
+        "verified account total",
+        "volume and tonnage"
+      ],
+      "respuesta": 1,
+      "explicacion": "VAT (value added tax) es el IVA, el impuesto sobre el valor añadido.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Which item normally appears on a commercial invoice?",
+      "opciones": [
+        "The driver's mobile number",
+        "The colour of the truck",
+        "The unit price of the goods",
+        "The weather at departure"
+      ],
+      "respuesta": 2,
+      "explicacion": "La factura comercial recoge, entre otros datos, la descripción de la mercancía, la cantidad, el precio unitario y el total.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "On an invoice, «due date» means…",
+      "opciones": [
+        "the date the goods were produced",
+        "the date the invoice was printed",
+        "the date of the customer's next order, if there is one",
+        "the date by which payment must be made"
+      ],
+      "respuesta": 3,
+      "explicacion": "Due date es la fecha de vencimiento: el último día para pagar la factura.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "On an invoice, what does «Total amount payable» show?",
+      "opciones": [
+        "The final sum the customer must pay",
+        "The number of items ordered",
+        "The discount given to the customer",
+        "The amount already paid in advance"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Total amount payable» es el importe total a pagar, con impuestos y descuentos ya aplicados.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "On an invoice, the «Bill to» box refers to…",
+      "opciones": [
+        "the warehouse where goods are stored",
+        "the person or company that will pay",
+        "the carrier that transports the goods",
+        "the bank that has issued the invoice"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Bill to» indica a quién se factura, es decir, quién paga. «Ship to» es la dirección de entrega, que puede ser otra.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence would you write on a safety notice in a warehouse?",
+      "opciones": [
+        "Would you possibly consider wearing a hat today?",
+        "Hats are cool, so why not put one on?",
+        "Hard hats must be worn at all times.",
+        "Some people like to wear hats at work."
+      ],
+      "respuesta": 2,
+      "explicacion": "Un aviso de seguridad es breve e impersonal y usa la pasiva con «must»: el casco es obligatorio en todo momento.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "You leave a message for a colleague about a client's call. Which one is clear and complete?",
+      "opciones": [
+        "Somebody from a company will probably call you later today.",
+        "A client rang about an order, so maybe you should call him.",
+        "Mr Lee called earlier; I didn't ask him what he wanted.",
+        "Mr Lee (ABC Ltd) will call you at 3 p.m. about order 452."
+      ],
+      "respuesta": 3,
+      "explicacion": "Un buen mensaje dice quién, cuándo y para qué: nombre y empresa, hora y número de pedido. Las demás dejan fuera datos clave.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Which part of a report summarises the main findings at the beginning?",
+      "opciones": [
+        "Executive summary",
+        "Appendix",
+        "Bibliography",
+        "Index"
+      ],
+      "respuesta": 0,
+      "explicacion": "El executive summary (resumen ejecutivo) va al principio y resume los hallazgos y recomendaciones. Los anexos (appendix) van al final.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "In a report, where do the recommendations usually appear?",
+      "opciones": [
+        "In the introduction",
+        "In the conclusions",
+        "In the table of contents",
+        "On the cover page"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las recomendaciones suelen ir al final, en las conclusiones (conclusions and recommendations), después de analizar los datos.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "When you summarise an article, what should you do?",
+      "opciones": [
+        "Copy the first paragraph word for word and then add a title",
+        "Add your own opinion on each point",
+        "Keep the main ideas and use your own words",
+        "Include all the examples and details"
+      ],
+      "respuesta": 2,
+      "explicacion": "Resumir es quedarse con las ideas principales y expresarlas con palabras propias, sin opiniones ni detalles secundarios.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "To avoid repeating «important» in a text, which synonym can you use?",
+      "opciones": [
+        "impotent",
+        "imported",
+        "impertinent",
+        "significant"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Significant» es sinónimo de importante. Impotent, imported e impertinent se parecen en la forma pero significan otra cosa.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Which abbreviation is too informal for a formal report?",
+      "opciones": [
+        "asap",
+        "e.g.",
+        "etc.",
+        "i.e."
+      ],
+      "respuesta": 0,
+      "explicacion": "«Asap» es propio de mensajes rápidos; en un informe se escribe «as soon as possible». e.g. (por ejemplo), i.e. (es decir) y etc. se admiten en textos formales.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence in a delivery notice is correct?",
+      "opciones": [
+        "Your order will delivered on 5 June.",
+        "Your order will be delivered on 5 June.",
+        "Your order will be deliver on 5 June.",
+        "Your order be delivered on 5 June."
+      ],
+      "respuesta": 1,
+      "explicacion": "Pasiva en futuro: will + be + participio (delivered). A las demás les falta una pieza o tienen el verbo mal.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Which connector adds a point in a report?",
+      "opciones": [
+        "Nevertheless",
+        "Otherwise",
+        "Furthermore",
+        "Whereas"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Furthermore» (además) añade información. Nevertheless expresa contraste, otherwise alternativa y whereas oposición.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "A «pro forma invoice» is…",
+      "opciones": [
+        "an invoice that has already been paid in full",
+        "an invoice issued by the customs authorities",
+        "an invoice used only for services, not goods",
+        "a preliminary invoice sent before the goods are shipped"
+      ],
+      "respuesta": 3,
+      "explicacion": "La factura proforma es una factura previa: anticipa precio y condiciones antes del envío y sirve, por ejemplo, para pedir un crédito documentario o una licencia.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

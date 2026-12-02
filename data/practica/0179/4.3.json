@@ -1,0 +1,367 @@
+{
+  "modulo": "0179",
+  "tema": "4.3",
+  "titulo": "Currículum, carta de presentación y correspondencia",
+  "preguntas": [
+    {
+      "id": "0179-4.3-001",
+      "tipo": "opcion_unica",
+      "enunciado": "What is usually left out of a CV in the UK?",
+      "opciones": [
+        "A photo",
+        "Work experience",
+        "Education",
+        "Contact details"
+      ],
+      "respuesta": 0,
+      "explicacion": "En Reino Unido y Estados Unidos lo habitual es no poner foto ni edad en el CV, para evitar discriminaciones. En España, en cambio, la foto es frecuente.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-002",
+      "tipo": "opcion_unica",
+      "enunciado": "In a CV, which section lists your previous jobs?",
+      "opciones": [
+        "Personal statement",
+        "Work experience",
+        "Hobbies and interests",
+        "References"
+      ],
+      "respuesta": 1,
+      "explicacion": "Work experience (o employment history) recoge los puestos anteriores, normalmente del más reciente al más antiguo.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Which line best describes an achievement in a CV?",
+      "opciones": [
+        "Was sort of in charge of some people in the warehouse, more or less.",
+        "Did lots of different things in a team.",
+        "Managed a team of five warehouse operators.",
+        "Worked a bit with some other workers."
+      ],
+      "respuesta": 2,
+      "explicacion": "En un CV se empieza por un verbo de acción en pasado (managed, organised, reduced) y se concreta con datos. Las demás son vagas.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-004",
+      "tipo": "opcion_unica",
+      "enunciado": "In a CV, «References available on request» means that…",
+      "opciones": [
+        "you have no references from previous jobs",
+        "you want the employer to write you a reference",
+        "your reference letters are attached to the CV",
+        "you will give your referees' contact details if asked"
+      ],
+      "respuesta": 3,
+      "explicacion": "Indica que darás los datos de las personas que pueden recomendarte (referees) cuando la empresa los pida.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-005",
+      "tipo": "opcion_unica",
+      "enunciado": "How do you start a cover letter when you don't know the recruiter's name?",
+      "opciones": [
+        "Dear Sir or Madam,",
+        "Hi there,",
+        "Hey!",
+        "To whoever,"
+      ],
+      "respuesta": 0,
+      "explicacion": "Sin nombre, la fórmula formal es «Dear Sir or Madam,» (y se cierra con «Yours faithfully»). Las demás son informales.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-006",
+      "tipo": "opcion_unica",
+      "enunciado": "In a cover letter, which sentence states your reason for writing?",
+      "opciones": [
+        "I am writing because I have nothing to do at the moment.",
+        "I am writing to apply for the post of logistics assistant advertised on your website.",
+        "I'd like a job, any job really, in your company or in any other company in the sector.",
+        "My friend says your company pays quite well."
+      ],
+      "respuesta": 1,
+      "explicacion": "La carta empieza diciendo a qué puesto se opta y dónde se vio la oferta: «I am writing to apply for…».",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Which closing line suits a cover letter?",
+      "opciones": [
+        "Please let me know very quickly, because I have several other offers from other firms.",
+        "I hope you hire me, as I really need the money.",
+        "I would welcome the chance to discuss my application at interview.",
+        "Write back whenever you like, there's no rush at all."
+      ],
+      "respuesta": 2,
+      "explicacion": "El cierre muestra disposición a una entrevista con cortesía. Las demás presionan, suenan desesperadas o restan interés.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-008",
+      "tipo": "opcion_unica",
+      "enunciado": "In a cover letter, «I am available to start immediately» means…",
+      "opciones": [
+        "you need time before starting",
+        "you are only available part-time",
+        "you want to start next year",
+        "you can begin work at once"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Available to start immediately» significa que puedes incorporarte enseguida.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Which subject line is the most useful for a business email?",
+      "opciones": [
+        "Order 4521 – delivery delayed to 12 May",
+        "Quick question about something",
+        "URGENT – please read now!!!",
+        "Message from the logistics office"
+      ],
+      "respuesta": 0,
+      "explicacion": "Un buen asunto dice de qué trata el correo con datos concretos (número de pedido, novedad). Los genéricos o alarmistas no ayudan.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Which greeting suits an email to a client you know well?",
+      "opciones": [
+        "Dear Sir or Madam,",
+        "Dear John,",
+        "To whom it may concern,",
+        "Yo John!"
+      ],
+      "respuesta": 1,
+      "explicacion": "Con un cliente de confianza se usa «Dear» + nombre de pila (o «Hello John,»). «Dear Sir or Madam» es para desconocidos y «Yo» es jerga.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase introduces an attachment in an email?",
+      "opciones": [
+        "Please look up attached…",
+        "Please found attached…",
+        "Please find attached…",
+        "Please finding attached…"
+      ],
+      "respuesta": 2,
+      "explicacion": "La fórmula fija es «Please find attached…» (adjunto le remito…). En una carta en papel se dice «Please find enclosed…».",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-012",
+      "tipo": "opcion_unica",
+      "enunciado": "You must apologise in writing for a delay. Which sentence is best?",
+      "opciones": [
+        "Delays happen all the time, so there is nothing we can really do about it.",
+        "The delay was the carrier's fault, not ours at all.",
+        "Sorry for being late again, as usual with us.",
+        "Please accept our apologies for the delay in delivery."
+      ],
+      "respuesta": 3,
+      "explicacion": "«Please accept our apologies for…» es la disculpa formal. Las demás quitan importancia al problema o culpan a otros.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence asks politely for a prompt reply in an email?",
+      "opciones": [
+        "I would appreciate a reply at your earliest convenience.",
+        "You have to answer me before the end of today.",
+        "Reply now, or we will take all our business elsewhere from next month.",
+        "Why haven't you answered my last email yet?"
+      ],
+      "respuesta": 0,
+      "explicacion": "«At your earliest convenience» (en cuanto le sea posible) pide rapidez con cortesía. Las demás exigen o amenazan.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Which closing is suitable for a formal email?",
+      "opciones": [
+        "Love,",
+        "Kind regards,",
+        "Cheers mate,",
+        "XOXO,"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Kind regards» o «Best regards» cierran un correo profesional. Love, cheers mate o XOXO son íntimos o coloquiales.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "On a fax cover sheet, what does «No. of pages (including this one)» ask for?",
+      "opciones": [
+        "The number of pages, leaving out the cover sheet",
+        "The page number where the invoice appears",
+        "The total number of pages, counting the cover sheet",
+        "The number of copies that must be printed"
+      ],
+      "respuesta": 2,
+      "explicacion": "Pide el total de páginas contando la portada, para que el receptor compruebe que le han llegado todas.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence confirms an order in writing?",
+      "opciones": [
+        "We are sorry to cancel your order no. 783 for 20 pallets.",
+        "We would like to place an order for 20 pallets.",
+        "We are writing to ask for a quotation for 20 pallets.",
+        "We are pleased to confirm your order no. 783 for 20 pallets."
+      ],
+      "respuesta": 3,
+      "explicacion": "«We are pleased to confirm your order…» confirma el pedido. Las otras lo cancelan, lo hacen o piden presupuesto.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence asks for a quotation?",
+      "opciones": [
+        "Could you send us a quotation for shipping two containers to Dubai?",
+        "We confirm the shipment of two containers to Dubai yesterday.",
+        "We are pleased to accept your quotation for two containers.",
+        "We regret that we cannot ship two containers to Dubai this month or next."
+      ],
+      "respuesta": 0,
+      "explicacion": "Pedir presupuesto (quotation) es una petición: «Could you send us a quotation for…?». Las demás confirman, aceptan o rechazan.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Which abbreviation at the end of a letter shows that documents are included?",
+      "opciones": [
+        "Re:",
+        "Enc.",
+        "PS",
+        "Attn:"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Enc.» (enclosure) indica que se adjuntan documentos a la carta. Re: es el asunto, PS una posdata y Attn: el destinatario.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "In a business letter, what does «Re:» before the subject mean?",
+      "opciones": [
+        "Reply urgently",
+        "Received",
+        "Regarding, about",
+        "Return to sender"
+      ],
+      "respuesta": 2,
+      "explicacion": "En cartas, «Re:» significa «referente a» y presenta el asunto. En el correo electrónico también aparece al responder un mensaje.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «Attn:» mean on a letter or fax?",
+      "opciones": [
+        "Attached note",
+        "Attention: danger",
+        "Attendance list",
+        "For the attention of"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Attn:» (for the attention of) indica la persona concreta a la que va dirigida la carta o el fax dentro de la empresa.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

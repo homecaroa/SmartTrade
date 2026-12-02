@@ -1,0 +1,367 @@
+{
+  "modulo": "0179",
+  "tema": "2.9",
+  "titulo": "Recursos gramaticales y lingüísticos para hablar",
+  "preguntas": [
+    {
+      "id": "0179-2.9-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «The driver ___ for the company since 2020.»",
+      "opciones": [
+        "has worked",
+        "works",
+        "worked",
+        "is working"
+      ],
+      "respuesta": 0,
+      "explicacion": "Con «since» para una acción que empezó en el pasado y sigue ahora se usa el presente perfecto: has worked.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «Right now the operators ___ the truck.»",
+      "opciones": [
+        "load",
+        "are loading",
+        "loaded",
+        "have load"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Right now» indica una acción en curso: presente continuo, are loading. «Have load» no es una forma correcta.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «Last week we ___ 300 pallets to Germany.»",
+      "opciones": [
+        "have sent",
+        "send",
+        "sent",
+        "are sending"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Last week» es un momento terminado del pasado, así que va con pasado simple: sent. El presente perfecto no se combina con esas expresiones.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «Look at those clouds! It ___ rain.»",
+      "opciones": [
+        "will to",
+        "goes to",
+        "is going",
+        "is going to"
+      ],
+      "respuesta": 3,
+      "explicacion": "Para una predicción basada en lo que se ve ahora se usa «be going to». «Will to» y «goes to» no existen como futuro.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-005",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «set up» mean in «We set up a new office in Porto»?",
+      "opciones": [
+        "Established",
+        "Closed",
+        "Moved out of",
+        "Sold"
+      ],
+      "respuesta": 0,
+      "explicacion": "El phrasal verb «set up» significa crear o establecer. Cerrar sería «close down» y mudarse fuera, «move out».",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-006",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «look into» mean in «We'll look into the problem»?",
+      "opciones": [
+        "Ignore",
+        "Investigate",
+        "Cause",
+        "Solve at once"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Look into» significa investigar o estudiar algo. No implica que se resuelva de inmediato.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-007",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «run out of» mean in «We've run out of labels»?",
+      "opciones": [
+        "To have too many",
+        "To have ordered",
+        "To have none left",
+        "To have lost some"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Run out of» es quedarse sin algo: se han acabado las etiquetas.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Which modal expresses obligation in «Drivers ___ wear a high-visibility vest»?",
+      "opciones": [
+        "might",
+        "could",
+        "would",
+        "must"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Must» expresa obligación. Might y could expresan posibilidad y would, condicional o hábito pasado.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence expresses possibility?",
+      "opciones": [
+        "The ship may arrive late.",
+        "The ship must arrive late.",
+        "The ship has arrived late.",
+        "The ship arrives late every day."
+      ],
+      "respuesta": 0,
+      "explicacion": "«May» (o might) expresa posibilidad. «Must» expresaría obligación o deducción y las otras dos describen hechos.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence gives advice?",
+      "opciones": [
+        "You needn't check the forecast before you leave.",
+        "You should check the forecast before you leave.",
+        "You can't check the forecast before you leave.",
+        "You mustn't check the forecast before you leave."
+      ],
+      "respuesta": 1,
+      "explicacion": "«Should» da un consejo. Needn't indica que no es necesario, can't imposibilidad y mustn't prohibición.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-011",
+      "tipo": "opcion_unica",
+      "enunciado": "«I will send the invoice», she said. Which is the correct reported speech?",
+      "opciones": [
+        "She said she will sent the invoice.",
+        "She said I would send the invoice.",
+        "She said she would send the invoice.",
+        "She said she sends the invoice yesterday."
+      ],
+      "respuesta": 2,
+      "explicacion": "En estilo indirecto, «will» retrocede a «would» y el pronombre se adapta: «I» pasa a «she».",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «The company ___ ships our goods is in Rotterdam.»",
+      "opciones": [
+        "who",
+        "what",
+        "whose",
+        "that"
+      ],
+      "respuesta": 3,
+      "explicacion": "Para una cosa o empresa se usa el relativo «that» o «which». «Who» es para personas, «whose» indica posesión y «what» no es relativo aquí.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Which is the passive of «They load the containers at night»?",
+      "opciones": [
+        "The containers are loaded at night.",
+        "The containers are loading at night.",
+        "The containers were load at night.",
+        "The containers loaded at night."
+      ],
+      "respuesta": 0,
+      "explicacion": "Pasiva en presente: am/is/are + participio. Como «they load» está en presente, queda «are loaded».",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «If we had more trucks, we ___ more orders.»",
+      "opciones": [
+        "will accept",
+        "would accept",
+        "accepted",
+        "accept"
+      ],
+      "respuesta": 1,
+      "explicacion": "Segundo condicional (situación hipotética): if + pasado, would + infinitivo.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence expresses doubt?",
+      "opciones": [
+        "I know for certain the truck will arrive today.",
+        "The truck arrives today at ten, as planned.",
+        "I'm not sure whether the truck will arrive today.",
+        "I'm completely certain the truck will arrive today."
+      ],
+      "respuesta": 2,
+      "explicacion": "«I'm not sure whether…» expresa duda. Las otras expresan certeza o dan un dato.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence is a warning?",
+      "opciones": [
+        "Why don't you take a break?",
+        "I think the floor looks nice.",
+        "Could you clean the floor?",
+        "Watch out! The floor is wet."
+      ],
+      "respuesta": 3,
+      "explicacion": "«Watch out!» (¡cuidado!) avisa de un peligro. «Why don't you…?» es un consejo y «Could you…?» una petición.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence tries to persuade a client?",
+      "opciones": [
+        "Just think how much time you'd save with our express service.",
+        "Our express service is available on weekdays only.",
+        "Express shipping is listed on page four of our catalogue.",
+        "You probably won't need our express service anyway."
+      ],
+      "respuesta": 0,
+      "explicacion": "Persuadir es mostrar el beneficio al cliente: «Just think how much time you'd save…». Las demás solo informan o desaniman.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence speculates about the past?",
+      "opciones": [
+        "The truck gets stuck in traffic every day.",
+        "The truck might have got stuck in traffic.",
+        "The truck will get stuck in traffic later.",
+        "The truck is getting stuck in traffic now."
+      ],
+      "respuesta": 1,
+      "explicacion": "«Might have + participio» expresa una hipótesis sobre algo pasado: puede que se haya quedado atascado.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Which expression shows partial agreement?",
+      "opciones": [
+        "Absolutely right.",
+        "Exactly!",
+        "You have a point, but…",
+        "I totally disagree."
+      ],
+      "respuesta": 2,
+      "explicacion": "«You have a point, but…» reconoce parte del argumento y matiza. «Absolutely right» y «Exactly» son acuerdo total; la última, desacuerdo.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.9-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence makes a recommendation in a meeting?",
+      "opciones": [
+        "I switched to rail freight last year.",
+        "Rail freight was cheaper back in 2010.",
+        "Rail freight is one kind of transport.",
+        "I'd recommend switching to rail freight."
+      ],
+      "respuesta": 3,
+      "explicacion": "«I'd recommend + -ing» introduce una recomendación. Las demás cuentan hechos pasados o dan una definición.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

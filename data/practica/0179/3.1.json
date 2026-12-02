@@ -1,0 +1,367 @@
+{
+  "modulo": "0179",
+  "tema": "3.1",
+  "titulo": "Terminología del sector, informes, formularios, folletos y prensa",
+  "preguntas": [
+    {
+      "id": "0179-3.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "In a shipping document, «gross weight» means…",
+      "opciones": [
+        "the weight of the goods including packaging",
+        "the weight of the goods without packaging",
+        "the weight of the empty truck or trailer",
+        "the maximum weight allowed on the road"
+      ],
+      "respuesta": 0,
+      "explicacion": "Gross weight es el peso bruto: mercancía más embalaje. El peso de la mercancía sola es el net weight (peso neto).",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "In a packing list, «net weight» is…",
+      "opciones": [
+        "the weight of the goods plus the pallet",
+        "the weight of the goods alone",
+        "the weight of the loaded vehicle",
+        "the weight shown on the delivery van"
+      ],
+      "respuesta": 1,
+      "explicacion": "Net weight es el peso neto, sin embalaje ni palé. Bruto (gross) incluye el embalaje.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "On a packing list, «qty» is the abbreviation of…",
+      "opciones": [
+        "quality",
+        "quote",
+        "quantity",
+        "quarterly"
+      ],
+      "respuesta": 2,
+      "explicacion": "Qty = quantity (cantidad). Es una abreviatura habitual en albaranes, facturas y listas de bultos.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «tare» mean in transport?",
+      "opciones": [
+        "The cost of loading a container at the port",
+        "A tax charged on imported goods",
+        "A tear in the packaging of the goods",
+        "The weight of an empty container or vehicle"
+      ],
+      "respuesta": 3,
+      "explicacion": "La tara (tare) es el peso del contenedor o vehículo vacío. Peso bruto menos tara da el peso de la carga.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "The term «hazardous goods» refers to…",
+      "opciones": [
+        "dangerous goods that need special handling",
+        "goods that have been damaged in transit",
+        "goods that are not covered by insurance",
+        "goods sold at a discount at the end of season"
+      ],
+      "respuesta": 0,
+      "explicacion": "Hazardous (o dangerous) goods son mercancías peligrosas: inflamables, tóxicas, corrosivas… y requieren etiquetado y manipulación especiales.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "In British English, what is a «haulier»?",
+      "opciones": [
+        "A port worker",
+        "A road transport company",
+        "A customs agent",
+        "An airline pilot"
+      ],
+      "respuesta": 1,
+      "explicacion": "Haulier (en americano, trucking company) es la empresa de transporte de mercancías por carretera.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «FCL» mean in sea transport?",
+      "opciones": [
+        "Free carrier location",
+        "Fixed cargo limit",
+        "Full container load",
+        "Freight cost list"
+      ],
+      "respuesta": 2,
+      "explicacion": "FCL (full container load) es el contenedor completo para un solo cargador. Su contrario es LCL (less than container load), carga consolidada.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "If your goods are shipped «LCL», it means that…",
+      "opciones": [
+        "they travel in a refrigerated container",
+        "they travel on the deck of the ship",
+        "they are loaded only by crane",
+        "they share a container with other shippers' goods"
+      ],
+      "respuesta": 3,
+      "explicacion": "LCL (less than container load) es grupaje: tu mercancía no llena un contenedor y viaja junto a la de otros cargadores.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «actually» mean?",
+      "opciones": [
+        "In fact",
+        "Currently",
+        "At present",
+        "Recently"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Actually» es un falso amigo: significa «en realidad», no «actualmente». Actualmente se dice currently o at present.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "The English word «carpet» means…",
+      "opciones": [
+        "carpeta",
+        "alfombra",
+        "cartera",
+        "carpa"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Carpet» es alfombra o moqueta. La carpeta es folder o file, la cartera wallet y la carpa tent.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "«Eventually» means…",
+      "opciones": [
+        "eventualmente, quizás",
+        "de vez en cuando",
+        "finalmente, al final",
+        "de forma temporal"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Eventually» es un falso amigo: significa «al final, con el tiempo». Para «eventualmente, quizás» se usaría possibly.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Translate: «The warehouse is fully booked.»",
+      "opciones": [
+        "El almacén está lleno de libros que nadie ha leído.",
+        "El almacén ha sido reservado por una sola persona.",
+        "El almacén tiene todos sus libros ya catalogados.",
+        "El almacén está completo: no queda espacio por reservar."
+      ],
+      "respuesta": 3,
+      "explicacion": "«Fully booked» significa completo, sin plazas o espacio disponible para reservar. Aquí «book» es reservar, no libro.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Headline: «Port strike set to cripple exports». What does it suggest?",
+      "opciones": [
+        "A strike may seriously damage exports",
+        "Exports have grown thanks to a strike",
+        "The port has been sold to exporters",
+        "Exporters are on strike for higher pay"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Set to» indica que algo va a ocurrir y «cripple» (paralizar, lisiar) significa dañar gravemente. La huelga es del puerto, no de los exportadores.",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Headline: «Freight rates soar as demand rebounds». What happened to freight rates?",
+      "opciones": [
+        "They fell sharply",
+        "They rose sharply",
+        "They stayed the same",
+        "They were abolished"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Soar» significa dispararse o subir mucho. «Rebound» es recuperarse: la demanda se recupera y los fletes suben.",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "A report says: «Deliveries rose by 12% compared with last year, while costs remained stable.» Which statement is true?",
+      "opciones": [
+        "Deliveries fell and costs rose by 12%",
+        "Both deliveries and costs rose by 12%",
+        "Deliveries increased and costs did not change",
+        "Costs fell by 12% and deliveries stayed level"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Rose by 12%» = subieron un 12 % y «remained stable» = se mantuvieron estables. Solo suben las entregas.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "A form asks for your «surname». What should you write?",
+      "opciones": [
+        "Your first name",
+        "Your nickname",
+        "Your title",
+        "Your family name"
+      ],
+      "respuesta": 3,
+      "explicacion": "Surname (o last name, family name) es el apellido. El nombre de pila es first name y el tratamiento (Mr, Ms), title.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "A form says «Tick as appropriate». What must you do?",
+      "opciones": [
+        "Mark the boxes that apply with ✓",
+        "Sign your name at the bottom",
+        "Write in capital letters only",
+        "Leave all the boxes blank"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Tick» es marcar con una señal (✓) y «as appropriate» significa «según corresponda»: se marcan las casillas que se apliquen.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "On a form, «D.O.B.» means…",
+      "opciones": [
+        "date of booking",
+        "date of birth",
+        "day of billing",
+        "driver on board"
+      ],
+      "respuesta": 1,
+      "explicacion": "D.O.B. es date of birth, la fecha de nacimiento. Es una abreviatura muy habitual en formularios.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "A brochure says: «Door-to-door service with real-time tracking». What does the company offer?",
+      "opciones": [
+        "Delivery to the port only, with a weekly written report",
+        "A shop that sells doors, with free home delivery",
+        "Collection and delivery, with live location of the goods",
+        "Storage of goods, with a monthly stock inventory"
+      ],
+      "respuesta": 2,
+      "explicacion": "Door-to-door es puerta a puerta: recogen en origen y entregan en destino. Real-time tracking es el seguimiento en tiempo real.",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "A report states: «Despite rising fuel prices, profits increased.» What does it mean?",
+      "opciones": [
+        "Profits rose because fuel became more expensive",
+        "Fuel became cheaper, so profits went up",
+        "Profits fell as a result of fuel prices",
+        "Profits rose even though fuel became more expensive"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Despite» (a pesar de) introduce un obstáculo: los beneficios subieron aunque el combustible se encareció, no gracias a ello.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

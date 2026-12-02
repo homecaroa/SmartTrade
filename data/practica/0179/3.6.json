@@ -1,0 +1,367 @@
+{
+  "modulo": "0179",
+  "tema": "3.6",
+  "titulo": "Recursos gramaticales y lingüísticos para leer",
+  "preguntas": [
+    {
+      "id": "0179-3.6-001",
+      "tipo": "opcion_unica",
+      "enunciado": "«I wish we had chosen another supplier.» What does the writer mean?",
+      "opciones": [
+        "The writer regrets the choice of supplier",
+        "The writer is happy with the supplier",
+        "The writer will choose another supplier tomorrow",
+        "The writer has never had a supplier"
+      ],
+      "respuesta": 0,
+      "explicacion": "«I wish + pasado perfecto» expresa arrepentimiento por algo pasado: ojalá hubiéramos elegido otro proveedor.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «I wish the supplier ___ answer our emails.» (it is annoying)",
+      "opciones": [
+        "will",
+        "would",
+        "is",
+        "has"
+      ],
+      "respuesta": 1,
+      "explicacion": "«I wish + would» expresa fastidio por lo que otro hace o no hace y deseo de que cambie: ojalá el proveedor contestara.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-003",
+      "tipo": "opcion_unica",
+      "enunciado": "«If only we had insured the cargo!» What does it express?",
+      "opciones": [
+        "A plan for the future",
+        "An order to a worker",
+        "Regret about the past",
+        "A promise to a client"
+      ],
+      "respuesta": 2,
+      "explicacion": "«If only + pasado perfecto» es arrepentimiento por el pasado, como «I wish…»: ¡ojalá hubiéramos asegurado la carga!",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «I wish I ___ more time to finish the report.» (now)",
+      "opciones": [
+        "have",
+        "will have",
+        "am having",
+        "had"
+      ],
+      "respuesta": 3,
+      "explicacion": "Para un deseo sobre el presente se usa «I wish + pasado simple»: I wish I had more time (ojalá tuviera más tiempo).",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «The client ___ order was lost has called again.»",
+      "opciones": [
+        "whose",
+        "who",
+        "which",
+        "what"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Whose» es el relativo de posesión: el cliente cuyo pedido se perdió.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-006",
+      "tipo": "opcion_unica",
+      "enunciado": "«The goods are being inspected.» What is happening?",
+      "opciones": [
+        "The goods are inspecting someone",
+        "Someone is inspecting the goods now",
+        "The goods were inspected last year",
+        "The goods will be inspected next week"
+      ],
+      "respuesta": 1,
+      "explicacion": "Pasiva en presente continuo (are being + participio): la acción está ocurriendo ahora y no se dice quién la hace.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-007",
+      "tipo": "opcion_unica",
+      "enunciado": "An email says: «The manager told us not to accept late deliveries.» What did the manager say?",
+      "opciones": [
+        "«Accept late deliveries.»",
+        "«I won't accept any deliveries.»",
+        "«Don't accept late deliveries.»",
+        "«Did you accept late deliveries?»"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Tell somebody not to + infinitivo» es el estilo indirecto de una orden negativa: «Don't…».",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-008",
+      "tipo": "opcion_unica",
+      "enunciado": "A notice says «Visitors needn't wear a helmet in the office area.» What does it mean?",
+      "opciones": [
+        "Wearing a helmet there is forbidden",
+        "Wearing a helmet there is compulsory",
+        "Helmets can be bought in the office",
+        "Wearing a helmet there is not necessary"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Needn't» indica que no es necesario. Prohibido sería «mustn't» y obligatorio, «must».",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-009",
+      "tipo": "opcion_unica",
+      "enunciado": "«The invoice must have been lost.» What does the writer think?",
+      "opciones": [
+        "It is almost certain the invoice was lost",
+        "Someone has to lose the invoice on purpose",
+        "The invoice will be lost next time",
+        "The invoice was never actually sent"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Must have + participio» es una deducción casi segura sobre el pasado: seguro que se ha perdido.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «The parcel ___ by tomorrow.»",
+      "opciones": [
+        "will deliver",
+        "will be delivered",
+        "is delivering",
+        "delivers"
+      ],
+      "respuesta": 1,
+      "explicacion": "El paquete no entrega nada: lo entregan. Hace falta la pasiva en futuro, will be + participio.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the connector: «___ the delay, the client was satisfied.»",
+      "opciones": [
+        "Because of",
+        "Due to",
+        "Despite",
+        "Thanks to"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Despite» (a pesar de) expresa concesión: el cliente quedó satisfecho aun con el retraso. Las demás expresan causa.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «We use rail ___ reduce emissions.» (purpose)",
+      "opciones": [
+        "for",
+        "so",
+        "because",
+        "to"
+      ],
+      "respuesta": 3,
+      "explicacion": "La finalidad con verbo se expresa con «to» + infinitivo (o «in order to»). «For» va con sustantivos o con -ing.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the connector: «The road was closed; ___, the delivery was late.»",
+      "opciones": [
+        "as a result",
+        "in contrast",
+        "even though",
+        "in order to"
+      ],
+      "respuesta": 0,
+      "explicacion": "«As a result» introduce la consecuencia: la carretera estaba cortada y, por eso, la entrega se retrasó.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the connector: «___ it rains, outdoor loading will stop.»",
+      "opciones": [
+        "Although",
+        "If",
+        "Whereas",
+        "Despite"
+      ],
+      "respuesta": 1,
+      "explicacion": "«If» introduce la condición. Although y whereas expresan contraste y despite no puede ir seguido de una oración con verbo conjugado.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Which connector expresses cause?",
+      "opciones": [
+        "in spite of",
+        "in order to",
+        "because of",
+        "in addition to"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Because of» (debido a) expresa causa. In spite of es concesión, in order to finalidad e in addition to adición.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the connector: «Please check the documents ___ you sign the contract.»",
+      "opciones": [
+        "after",
+        "while",
+        "since",
+        "before"
+      ],
+      "respuesta": 3,
+      "explicacion": "Revisar va antes de firmar: «before» expresa anterioridad. «After» sería posterioridad y «while», simultaneidad.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the connector: «___ the goods were being unloaded, the inspector checked the papers.»",
+      "opciones": [
+        "While",
+        "Before",
+        "After",
+        "Until"
+      ],
+      "respuesta": 0,
+      "explicacion": "«While» expresa simultaneidad: mientras se descargaba, el inspector revisaba los papeles.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «Once the payment ___, we will release the goods.»",
+      "opciones": [
+        "will receive",
+        "is received",
+        "received",
+        "receives"
+      ],
+      "respuesta": 1,
+      "explicacion": "Tras «once» (en cuanto), con sentido futuro, se usa el presente; y como el pago se recibe, va en pasiva: is received.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «Sea freight is not ___ fast ___ air freight.»",
+      "opciones": [
+        "so / than",
+        "more / as",
+        "as / as",
+        "as / than"
+      ],
+      "respuesta": 2,
+      "explicacion": "La comparación de igualdad es «as… as»; en negativa, not as (o not so) fast as. «Than» solo va con comparativos de superioridad.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.6-020",
+      "tipo": "opcion_unica",
+      "enunciado": "What does the English word «library» mean?",
+      "opciones": [
+        "librería",
+        "librero",
+        "libreta",
+        "biblioteca"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Library» es un falso amigo: significa biblioteca. La librería es bookshop (o bookstore).",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

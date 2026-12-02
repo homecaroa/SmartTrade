@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Inglés profesional: temas 2 a 4 (02/12/2026)
+La asignatura queda completa según el índice del libro: 4 temas, 12 tests, 240 preguntas (producción oral, comprensión escrita y redacción). Sigue pendiente Habilidades comunicativas (COM001), sin currículo oficial localizado. Banco: 2.339 preguntas.
+
 ## Inglés profesional: alta y tema 1 (02/12/2026)
 Nueva asignatura en `/practica` con los resultados de aprendizaje y criterios del RD 1574/2011 (leídos) y el índice del libro. Tema 1 (comprensión oral): 3 tests, 60 preguntas en inglés con explicación en español, nivel «general». Pendientes los temas 2 a 4 y la asignatura Habilidades comunicativas (COM001), que no tiene currículo oficial localizado. Banco: 2.159 preguntas.
 

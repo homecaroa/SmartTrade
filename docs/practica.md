@@ -336,3 +336,15 @@ corregida para decir exactamente qué se leyó y qué no.
     EFP/628/2022, y el documento autonómico que parece recogerla no se pudo descargar. Hace falta su programación o sus
     resultados de aprendizaje.
 - **Banco:** 2.159 preguntas.
+
+## Inglés profesional (0179): temas 2 a 4 (02/12/2026)
+
+- **Tema 2, producción oral** (RA3; RA5 en protocolo y variedades): 3 tests.
+- **Tema 3, comprensión escrita** (RA2): 3 tests. Incluye falsos amigos («actually», «library») y conectores lógicos
+  y temporales, que el RD cita expresamente.
+- **Tema 4, redacción** (RA4): 3 tests. Incluye facturas, CV, carta de presentación y fórmulas de correspondencia.
+- **Total de la asignatura:** 12 tests y 240 preguntas, todas «general». Con esto se completan los cuatro temas del libro.
+- **Sesgo de longitud:** en estas 180 preguntas la correcta era la opción más larga en el 41 %; tras alargar 19 distractores,
+  el 30 %. En toda la asignatura queda en el 30 %.
+- **Comprobado:** un criterio de otro RA en el tema 4 hace fallar `validar` (mutación revertida).
+- **Banco:** 2.339 preguntas.

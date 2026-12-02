@@ -1,0 +1,367 @@
+{
+  "modulo": "0179",
+  "tema": "4.5",
+  "titulo": "Recursos gramaticales y lingüísticos para escribir",
+  "preguntas": [
+    {
+      "id": "0179-4.5-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «We have received your letter ___ 3 March.»",
+      "opciones": [
+        "dated",
+        "date",
+        "dating",
+        "dates"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Your letter dated 3 March» (su carta de fecha 3 de marzo) es la fórmula fija para citar una carta recibida.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «We look forward to ___ from you.»",
+      "opciones": [
+        "hear",
+        "hearing",
+        "heard",
+        "be hearing"
+      ],
+      "respuesta": 1,
+      "explicacion": "En «look forward to», el «to» es preposición, así que va seguido de -ing: look forward to hearing.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «Thank you for ___ us so quickly.»",
+      "opciones": [
+        "contact",
+        "to contact",
+        "contacting",
+        "contacted"
+      ],
+      "respuesta": 2,
+      "explicacion": "Después de una preposición (for) el verbo va en -ing: thank you for contacting us.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «Please let us know ___ you need any further information.»",
+      "opciones": [
+        "that",
+        "what",
+        "unless",
+        "if"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Let us know if…» (avísenos si…) es la fórmula habitual. «Unless» cambiaría el sentido (a menos que).",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «The goods ___ yesterday, but they have not arrived yet.»",
+      "opciones": [
+        "were shipped",
+        "have shipped",
+        "are shipped",
+        "was shipped"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Yesterday» pide pasado y la mercancía recibe la acción: pasiva en pasado. Goods es plural, así que va con were.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «We apologise ___ the inconvenience.»",
+      "opciones": [
+        "of",
+        "for",
+        "about to",
+        "to"
+      ],
+      "respuesta": 1,
+      "explicacion": "Se dice «apologise for something» (disculparse por algo) y «apologise to someone» (a alguien).",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «We are writing ___ enquire about your rates.»",
+      "opciones": [
+        "for",
+        "in",
+        "to",
+        "by"
+      ],
+      "respuesta": 2,
+      "explicacion": "Finalidad con verbo: to + infinitivo. «We are writing to enquire about…» es la apertura clásica para pedir información.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Which spelling is correct?",
+      "opciones": [
+        "recieve",
+        "receeve",
+        "resieve",
+        "receive"
+      ],
+      "respuesta": 3,
+      "explicacion": "Se escribe «receive»: tras la c va «ei» (regla «i before e, except after c»). Igual en receipt.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «Enclosed ___ a copy of the contract.»",
+      "opciones": [
+        "is",
+        "are",
+        "be",
+        "being"
+      ],
+      "respuesta": 0,
+      "explicacion": "La oración está invertida: el sujeto es «a copy» (singular), así que el verbo es «is». Equivale a «A copy of the contract is enclosed».",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «Should you have any questions, please do not hesitate ___ us.»",
+      "opciones": [
+        "contacting",
+        "to contact",
+        "contact",
+        "contacted"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Hesitate» va seguido de to + infinitivo. «Should you have…» es una forma formal de «If you have…».",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Which linker introduces an example in a written text?",
+      "opciones": [
+        "In conclusion",
+        "However",
+        "For example",
+        "Therefore"
+      ],
+      "respuesta": 2,
+      "explicacion": "«For example» (o for instance) introduce un ejemplo. In conclusion cierra, however contrasta y therefore da una consecuencia.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Which word can replace «but» in a formal text?",
+      "opciones": [
+        "Moreover",
+        "Hence",
+        "Likewise",
+        "However"
+      ],
+      "respuesta": 3,
+      "explicacion": "«However» (sin embargo) expresa contraste como «but», en registro más formal. Moreover añade, hence da consecuencia y likewise compara.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Which expression can replace «also» at the start of a formal sentence?",
+      "opciones": [
+        "In addition",
+        "In contrast",
+        "Instead",
+        "Nonetheless"
+      ],
+      "respuesta": 0,
+      "explicacion": "«In addition» (además) añade información al comienzo de la frase. Las demás expresan contraste o sustitución.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence uses «whereas» correctly?",
+      "opciones": [
+        "Whereas the truck arrived, so we unloaded it at the main gate.",
+        "Road transport is flexible, whereas rail is cheaper over long distances.",
+        "We use rail whereas to cut our emissions on long routes.",
+        "Whereas you need any help, please call our office."
+      ],
+      "respuesta": 1,
+      "explicacion": "«Whereas» (mientras que) contrapone dos ideas: la carretera es flexible, mientras que el tren es más barato en largas distancias.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence expresses purpose in a formal text?",
+      "opciones": [
+        "We have opened a new depot, although delivery times rose.",
+        "We have opened a new depot, so delivery times rose.",
+        "We have opened a new depot so as to reduce delivery times.",
+        "We have opened a new depot since last year."
+      ],
+      "respuesta": 2,
+      "explicacion": "«So as to» (o in order to) + infinitivo expresa finalidad. «So» sin «as to» expresa consecuencia y «although», concesión.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Complete the report: «It is recommended that the company ___ a second warehouse.»",
+      "opciones": [
+        "opens",
+        "opened",
+        "to open",
+        "open"
+      ],
+      "respuesta": 3,
+      "explicacion": "Tras «It is recommended that…» se usa el subjuntivo, que en inglés es la forma base sin -s: the company open.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «The figures ___ in the table below show a clear increase.»",
+      "opciones": [
+        "shown",
+        "showing that",
+        "which show it",
+        "shows"
+      ],
+      "respuesta": 0,
+      "explicacion": "«The figures shown in the table» = las cifras que se muestran en la tabla. Es una relativa reducida con participio.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-018",
+      "tipo": "opcion_unica",
+      "enunciado": "What is the passive of «We will close the office on Monday»?",
+      "opciones": [
+        "The office will close by us on Monday.",
+        "The office will be closed on Monday.",
+        "The office is closing us on Monday.",
+        "The office will be close on Monday."
+      ],
+      "respuesta": 1,
+      "explicacion": "Pasiva en futuro: will + be + participio (closed). «Will be close» confunde el participio con el adjetivo «close» (cerca).",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «Neither the invoice nor the packing list ___ been received.»",
+      "opciones": [
+        "have",
+        "are",
+        "has",
+        "were"
+      ],
+      "respuesta": 2,
+      "explicacion": "Con «neither… nor», el verbo concuerda con el sujeto más cercano: the packing list, singular, así que has been received.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0179-4.5-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Which word avoids repeating «goods» in a text?",
+      "opciones": [
+        "merchant",
+        "marketing",
+        "mercy",
+        "merchandise"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Merchandise» es sinónimo de goods (mercancía). Merchant es el comerciante, marketing la mercadotecnia y mercy la compasión.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}
