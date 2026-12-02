@@ -1,0 +1,367 @@
+{
+  "modulo": "COM001",
+  "tema": "2.1",
+  "titulo": "Organizar el mensaje, comprobar la comprensión y cortesía",
+  "preguntas": [
+    {
+      "id": "COM001-2.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "You are giving a short talk. Which order is the most logical?",
+      "opciones": [
+        "Introduction, main points, conclusion",
+        "Conclusion, introduction, main points",
+        "Main points, conclusion, introduction",
+        "Introduction, conclusion, main points"
+      ],
+      "respuesta": 0,
+      "explicacion": "Una exposición se organiza en introducción (qué vas a contar), desarrollo (los puntos principales) y conclusión (resumen o propuesta).",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Which word helps you list ideas in order?",
+      "opciones": [
+        "Unless",
+        "Secondly",
+        "Although",
+        "Despite"
+      ],
+      "respuesta": 1,
+      "explicacion": "Firstly, secondly, thirdly… ordenan las ideas. Unless expresa condición y although y despite, concesión.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Which expression introduces the last point of a list?",
+      "opciones": [
+        "To begin with,",
+        "In the first place,",
+        "Last but not least,",
+        "First of all,"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Last but not least» (por último, pero no menos importante) presenta el último punto. Las demás abren la lista.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Which expression helps you add one more idea?",
+      "opciones": [
+        "On the contrary,",
+        "Instead,",
+        "Yet,",
+        "What's more,"
+      ],
+      "respuesta": 3,
+      "explicacion": "«What's more» (además, es más) añade una idea. On the contrary y yet contrastan e instead sustituye.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Before writing an email, what is a good first step?",
+      "opciones": [
+        "Decide its purpose and the key points to include",
+        "Choose a nice colour and font for the text",
+        "Write it quickly without thinking and send it at once",
+        "Copy an email written by another company"
+      ],
+      "respuesta": 0,
+      "explicacion": "Antes de escribir conviene tener claro para qué se escribe y qué puntos clave hay que incluir. Así el mensaje sale ordenado.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence clearly states the topic of a message?",
+      "opciones": [
+        "I'm writing because, well, you probably know why.",
+        "I'm writing about the delay to order 309.",
+        "Something happened; maybe you heard.",
+        "This is about the stuff from last week."
+      ],
+      "respuesta": 1,
+      "explicacion": "Un buen mensaje dice desde el principio de qué trata y con datos concretos (el retraso del pedido 309).",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "You want to check that a client has understood the delivery date. What do you ask?",
+      "opciones": [
+        "Do you like Tuesdays more than other days of the week?",
+        "Why do you always want your things on a Tuesday?",
+        "Just to confirm, the delivery is on Tuesday, isn't it?",
+        "Tuesday or never, so is that OK with you?"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Just to confirm…» con una coletilla (isn't it?) comprueba que ambos han entendido lo mismo.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Which question checks whether the listener is following you?",
+      "opciones": [
+        "Are you hungry yet?",
+        "What time is it now?",
+        "Where do you live?",
+        "Does that make sense so far?"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Does that make sense?» o «Is that clear?» comprueban si el oyente te sigue antes de continuar.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase asks someone to repeat a number?",
+      "opciones": [
+        "Sorry, could you repeat the number, please?",
+        "Sorry, could you talk about numbers?",
+        "Sorry, do you like numbers?",
+        "Sorry, is that number yours?"
+      ],
+      "respuesta": 0,
+      "explicacion": "Pedir que repitan un número es clave al teléfono para evitar errores en pedidos, precios o referencias.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase checks your own understanding?",
+      "opciones": [
+        "So, you think I'm wrong about absolutely everything I said?",
+        "So, what you mean is that the truck will arrive late?",
+        "So, can we finish the meeting now, please?",
+        "So, who exactly is speaking now, then?"
+      ],
+      "respuesta": 1,
+      "explicacion": "Reformular lo que has entendido («So, what you mean is…») permite que el otro confirme o corrija.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase asks someone to spell a word?",
+      "opciones": [
+        "Could you spill that, please?",
+        "Could you spend that, please?",
+        "Could you spell that, please?",
+        "Could you speak that, please?"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Spell» es deletrear. Spill es derramar y spend, gastar. Pedir que deletreen es útil con nombres y direcciones.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase asks someone to speak more slowly?",
+      "opciones": [
+        "Could you speak up a little, please?",
+        "Could you hold on a little, please?",
+        "Could you hurry up a little bit, please?",
+        "Could you slow down a little, please?"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Slow down» es ir más despacio. «Speak up» es hablar más alto, «hold on» esperar y «hurry up» darse prisa.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Which word makes a request more polite?",
+      "opciones": [
+        "please",
+        "now",
+        "quick",
+        "must"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Please» suaviza cualquier petición. «Now», «quick» o «must» la hacen sonar como una orden.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Which request for a document is the most polite?",
+      "opciones": [
+        "I want a copy of the report.",
+        "Could I have a copy of the report, please?",
+        "Give me a copy of the report.",
+        "A copy of the report, now."
+      ],
+      "respuesta": 1,
+      "explicacion": "«Could I have…, please?» es la forma cortés de pedir algo. «I want» o el imperativo suenan bruscos en inglés.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Which closing is appropriate in a text message to a close colleague?",
+      "opciones": [
+        "Yours faithfully,",
+        "Respectfully submitted,",
+        "See you tomorrow!",
+        "I remain, Sir, your obedient servant,"
+      ],
+      "respuesta": 2,
+      "explicacion": "Con un compañero de confianza basta una despedida informal. Las demás son fórmulas de cartas muy formales o anticuadas.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Which greeting is too informal for an email to a new client?",
+      "opciones": [
+        "Dear Ms Taylor,",
+        "Good morning, Ms Taylor,",
+        "Hello Ms Taylor,",
+        "Hey dude, what's up?"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Hey dude, what's up?» es jerga entre amigos. Con un cliente nuevo se usa «Dear» o «Hello» + Ms/Mr + apellido.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "How do you address a woman formally if you don't know whether she is married?",
+      "opciones": [
+        "Ms",
+        "Mrs",
+        "Miss",
+        "Madam Miss"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Ms» es neutro: no indica estado civil y es el más usado en el trabajo. Mrs es para casadas y Miss para solteras.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence politely disagrees with a client?",
+      "opciones": [
+        "You're completely wrong about that, and I'm sure of it.",
+        "I understand your point, but I see it differently.",
+        "That's a silly idea, if you ask me honestly.",
+        "Don't be ridiculous, nobody would do that."
+      ],
+      "respuesta": 1,
+      "explicacion": "Reconocer el punto de vista del otro antes de discrepar («I understand your point, but…») mantiene la cortesía.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Which word is the neutral, polite form of «yeah»?",
+      "opciones": [
+        "Yep",
+        "Yup",
+        "Yes",
+        "Uh-huh"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Yes» es la forma neutra y válida en cualquier registro. Yeah, yep, yup y uh-huh son coloquiales.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-2.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence thanks someone formally?",
+      "opciones": [
+        "Thanks a bunch, mate!",
+        "Cheers for that!",
+        "Ta very much!",
+        "We are very grateful for your help."
+      ],
+      "respuesta": 3,
+      "explicacion": "«We are very grateful for…» es un agradecimiento formal. «Cheers», «ta» o «thanks a bunch» son coloquiales británicos.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

@@ -348,3 +348,27 @@ corregida para decir exactamente qué se leyó y qué no.
   el 30 %. En toda la asignatura queda en el 30 %.
 - **Comprobado:** un criterio de otro RA en el tema 4 hace fallar `validar` (mutación revertida).
 - **Banco:** 2.339 preguntas.
+
+## Habilidades comunicativas en lengua extranjera profesional (COM001) (02/12/2026)
+
+- **Sin currículo oficial.** El módulo no está en el RD 1574/2011 ni en la Orden EFP/628/2022, y el documento autonómico
+  que parece recogerlo no se pudo descargar. El dueño decidió hacer los tests con el índice del libro (Academia del
+  Transportista).
+- **Criterios no oficiales.** Un resultado de aprendizaje por tema y un criterio por apartado (RA1.a = apartado 1.1…).
+  - Todos dicen «No oficial» en su texto, que es lo que se ve en «Mi progreso».
+  - La fuente de cada pregunta lo repite.
+  - Si aparece la programación del profesor, se sustituyen por los reales y se reasignan los criterios.
+- **Horas:** no constan. `horas` pasa a admitir `null` en el esquema, en lugar de escribir un 0 que no se sabe.
+- **Código no numérico.** Hasta ahora el módulo se deducía de los 4 primeros caracteres del id de la pregunta.
+  - Con `COM001`, las respuestas se habrían guardado como «COM0-RA1».
+  - Ahora se toma lo que hay antes del primer guion: `progress.ts`, `raModule`, el patrón del id en el esquema y una
+    etiqueta de «Mi progreso».
+  - Una prueba lo vigila: con el `slice(0, 4)` antiguo, falla (mutación comprobada).
+- **Contenido:** 3 temas, 6 tests de 20 preguntas.
+  - Nivel más básico que Inglés profesional y sin repetir sus enunciados.
+  - Todas son «general». Incluyen las sedes de la OMC (Ginebra) y de la OMA (Bruselas), el SA de la OMA y las
+    Incoterms de la ICC, de conocimiento general no contrastado con fuente primaria.
+  - Sesgo de longitud: 52 % al redactarlas; tras alargar 29 distractores, 29 %.
+- **Un fallo del validador cazado al escribir:** las opciones se comparan sin mayúsculas, así que «con-TAIN-er» y
+  «CON-tain-er» contaban como repetidas. Las preguntas de acentuación nombran ahora la sílaba («The second: …»).
+- **Banco:** 2.459 preguntas.

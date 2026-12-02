@@ -66,7 +66,7 @@ export function ProgressView({ modulos, raTests }: Props) {
                   <p><b>{r.code.replace(`${m.codigo}-`, "")}</b> <span className="text-slate-700">{r.texto}</span></p>
                   <div className="grid grid-cols-2 gap-3"><Bar label="Tests" stat={p.tests[r.code]} color="bg-indigo-500" /><Bar label="Campaña" stat={p.campaign[r.code]} color="bg-violet-500" /></div>
                   <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs">
-                    {tests[0] && <Link href={tests[0].href} className="text-indigo-800 underline">Practicar: {tests[0].label.replace(/^Test \d{4} · /, "")}</Link>}
+                    {tests[0] && <Link href={tests[0].href} className="text-indigo-800 underline">Practicar: {tests[0].label.replace(/^Test [A-Z0-9]+ · /, "")}</Link>}
                     {apply.map((x) => <Link key={x.href + x.label} href={x.href} className="text-emerald-800 underline">{x.label}</Link>)}
                     {!tests[0] && !apply.length && <span className="text-slate-500">Aún sin tests ni simulación para este resultado.</span>}
                   </div>

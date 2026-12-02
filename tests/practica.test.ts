@@ -9,10 +9,10 @@ const sinComentarios = (s: string) => s.replace(/\/\*[\s\S]*?\*\//g, "").replace
 describe("banco de tests (data/practica)", () => {
   const todas = modulosDisponibles().flatMap((m) => m.unidades.flatMap((u) => u.tests.map((t) => ({ m, t, qs: preguntasDe(t) }))));
 
-  it("carga y valida los 5 módulos con todas sus preguntas", () => {
-    expect(modulosDisponibles().map((m) => m.codigo)).toEqual(["0622", "0627", "0623", "0625", "0179"]);
-    expect(todas.length).toBe(130);
-    expect(todas.reduce((s, x) => s + x.qs.length, 0)).toBe(2339);
+  it("carga y valida los 6 módulos con todas sus preguntas", () => {
+    expect(modulosDisponibles().map((m) => m.codigo)).toEqual(["0622", "0627", "0623", "0625", "0179", "COM001"]);
+    expect(todas.length).toBe(136);
+    expect(todas.reduce((s, x) => s + x.qs.length, 0)).toBe(2459);
   });
 
   it("ids y enunciados únicos en todo el banco; cada id empieza por su módulo y su test", () => {
@@ -99,7 +99,7 @@ describe("motor de los tests", () => {
 describe("auditorías del banco (scripts/practica)", () => {
   const ejecutar = (f: string) => execFileSync("node", [`scripts/practica/${f}`], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
   it("validar.mjs: esquema, criterios, ids únicos y comprobación de cálculo de cada ejercicio", () => {
-    expect(ejecutar("validar.mjs")).toMatch(/✅ 2339 preguntas y 10 ejercicios válidos/);
+    expect(ejecutar("validar.mjs")).toMatch(/✅ 2459 preguntas y 10 ejercicios válidos/);
   });
   it("auditar.mjs: sesgo de longitud, duplicados casi literales y coherencia verificación/fuente", () => {
     expect(ejecutar("auditar.mjs")).toMatch(/✅ Auditoría de calidad superada/);

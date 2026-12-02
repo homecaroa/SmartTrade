@@ -1,0 +1,367 @@
+{
+  "modulo": "COM001",
+  "tema": "1.4",
+  "titulo": "Fuentes de información, lenguaje técnico y argumentos",
+  "preguntas": [
+    {
+      "id": "COM001-1.4-001",
+      "tipo": "opcion_unica",
+      "enunciado": "You find an unknown word in a technical text. Which source is the most reliable to check it?",
+      "opciones": [
+        "A specialised bilingual dictionary",
+        "A random comment on social media",
+        "A guess based on how it sounds",
+        "A friend who doesn't speak English"
+      ],
+      "respuesta": 0,
+      "explicacion": "Un diccionario especializado (técnico o del sector) da el significado preciso en ese ámbito. Los comentarios anónimos o las suposiciones no son fiables.",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-002",
+      "tipo": "opcion_unica",
+      "enunciado": "In a dictionary entry, what does «n.» next to a word indicate?",
+      "opciones": [
+        "It is negative",
+        "It is a noun",
+        "It is new",
+        "It is not used"
+      ],
+      "respuesta": 1,
+      "explicacion": "«n.» es la abreviatura de noun (sustantivo). Otras habituales: v. (verbo), adj. (adjetivo), adv. (adverbio).",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-003",
+      "tipo": "opcion_unica",
+      "enunciado": "In a dictionary, «v.» after a word means that it is…",
+      "opciones": [
+        "a vowel",
+        "a variant",
+        "a verb",
+        "a vocabulary list"
+      ],
+      "respuesta": 2,
+      "explicacion": "«v.» indica que la palabra es un verbo (verb). A veces se distingue entre vt (transitivo) y vi (intransitivo).",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-004",
+      "tipo": "opcion_unica",
+      "enunciado": "What do you find for each word in a monolingual English dictionary?",
+      "opciones": [
+        "Its translation into Spanish",
+        "Its price in shops",
+        "Its use in Spanish sentences",
+        "Its meaning explained in English"
+      ],
+      "respuesta": 3,
+      "explicacion": "Un diccionario monolingüe explica el significado en el mismo idioma, con ejemplos. El bilingüe da la traducción.",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Why is it useful to check a word in more than one source?",
+      "opciones": [
+        "To confirm its meaning in the right context",
+        "Because the first source usually costs money",
+        "To learn how to spell the dictionary's name",
+        "Because a second source adds more pages to read"
+      ],
+      "respuesta": 0,
+      "explicacion": "Una palabra puede tener varios significados; contrastar fuentes ayuda a elegir el que encaja en el contexto del texto.",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-006",
+      "tipo": "opcion_unica",
+      "enunciado": "What is a «glossary» at the end of a technical manual?",
+      "opciones": [
+        "A list of the people who wrote and checked it",
+        "A list of terms with their meanings",
+        "A summary of each chapter",
+        "A list of the product's prices"
+      ],
+      "respuesta": 1,
+      "explicacion": "Un glosario es una lista de términos especializados con su definición. Es una fuente rápida para entender el vocabulario técnico del texto.",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-007",
+      "tipo": "opcion_unica",
+      "enunciado": "In the workplace, what is a «shift»?",
+      "opciones": [
+        "A type of forklift truck",
+        "A break for lunch",
+        "A period of work, such as the night shift",
+        "A meeting with the boss"
+      ],
+      "respuesta": 2,
+      "explicacion": "Shift es turno de trabajo: morning shift, night shift. Trabajar a turnos es «to work shifts».",
+      "criterio": "RA1.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-008",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «overtime» mean?",
+      "opciones": [
+        "A time when the office is closed",
+        "The time a truck spends waiting",
+        "A delay in a delivery",
+        "Hours worked beyond the normal working day"
+      ],
+      "respuesta": 3,
+      "explicacion": "Overtime son las horas extra, las trabajadas por encima de la jornada normal.",
+      "criterio": "RA1.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-009",
+      "tipo": "opcion_unica",
+      "enunciado": "What is a «loading dock»?",
+      "opciones": [
+        "The place where trucks are loaded and unloaded",
+        "A room where broken wooden pallets are repaired",
+        "A port where new ships are built",
+        "An office where loads are paid for"
+      ],
+      "respuesta": 0,
+      "explicacion": "El loading dock (o loading bay) es el muelle de carga del almacén, donde los camiones cargan y descargan.",
+      "criterio": "RA1.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-010",
+      "tipo": "opcion_unica",
+      "enunciado": "In a warehouse, what is «stock»?",
+      "opciones": [
+        "The money of the company",
+        "The goods kept in store",
+        "The list of employees",
+        "The delivery trucks"
+      ],
+      "respuesta": 1,
+      "explicacion": "Stock son las existencias: la mercancía almacenada. «Out of stock» significa agotado.",
+      "criterio": "RA1.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-011",
+      "tipo": "opcion_unica",
+      "enunciado": "What is a «supplier»?",
+      "opciones": [
+        "A company that buys goods from other companies",
+        "A worker who loads trucks",
+        "A company that provides goods or services",
+        "A document listing supplies"
+      ],
+      "respuesta": 2,
+      "explicacion": "El supplier es el proveedor: la empresa que suministra bienes o servicios. Quien compra es el customer o buyer.",
+      "criterio": "RA1.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-012",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «PPE» mean in workplace safety?",
+      "opciones": [
+        "Public parking entrance",
+        "Product price estimate",
+        "Pallet packing equipment",
+        "Personal protective equipment"
+      ],
+      "respuesta": 3,
+      "explicacion": "PPE son los equipos de protección individual (EPI): casco, guantes, chaleco reflectante, calzado de seguridad…",
+      "criterio": "RA1.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-013",
+      "tipo": "opcion_unica",
+      "enunciado": "What is a «pallet jack»?",
+      "opciones": [
+        "A hand tool for moving pallets",
+        "A person who checks pallets",
+        "A wooden box for liquids",
+        "A jacket for warehouse workers"
+      ],
+      "respuesta": 0,
+      "explicacion": "El pallet jack es la transpaleta: una herramienta (manual o eléctrica) para levantar y mover palés a poca altura.",
+      "criterio": "RA1.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Read: «Rail transport produces fewer emissions than road transport. Therefore, companies should use it more.» What is the main argument?",
+      "opciones": [
+        "Road transport is cheaper than rail transport",
+        "Companies should use rail more because it pollutes less",
+        "Rail transport is slower than road transport",
+        "Companies already use rail transport far too much these days"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Therefore» introduce la conclusión (usar más el tren) y la frase anterior da el motivo (menos emisiones).",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Read: «Although the new software is expensive, it will save us time and reduce errors.» What does the writer think?",
+      "opciones": [
+        "The software is far too expensive to buy this year",
+        "The software causes a lot of errors",
+        "The software is worth buying despite its price",
+        "The software takes more time to use"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Although» reconoce un inconveniente (es caro), pero la idea principal es positiva: ahorra tiempo y errores. El autor defiende comprarlo.",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "A memo says: «Due to rising costs, we will increase our prices by 5% from January.» What is the reason for the change?",
+      "opciones": [
+        "Sales have gone down",
+        "Clients have complained",
+        "The company has moved",
+        "Costs have gone up"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Due to» (debido a) introduce la causa: el aumento de costes (rising costs).",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence gives the writer's conclusion?",
+      "opciones": [
+        "So, we recommend hiring two more drivers.",
+        "We have ten drivers at the moment.",
+        "Drivers work eight hours a day.",
+        "Last year two drivers retired."
+      ],
+      "respuesta": 0,
+      "explicacion": "«So» y «we recommend» marcan la conclusión. Las demás frases son datos que apoyan el argumento.",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "In an argument, which word introduces a reason?",
+      "opciones": [
+        "however",
+        "because",
+        "for example",
+        "finally"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Because» introduce la causa o razón. However introduce un contraste, for example un ejemplo y finally el último punto.",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Read: «Many clients prefer email. On the other hand, some still like phone calls.» What does «on the other hand» introduce?",
+      "opciones": [
+        "A conclusion",
+        "An example",
+        "A contrasting idea",
+        "A cause"
+      ],
+      "respuesta": 2,
+      "explicacion": "«On the other hand» (por otro lado) presenta una idea que contrasta con la anterior.",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-1.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "An advert says: «Our trucks are the newest in Spain, so your goods travel safely.» What is the argument?",
+      "opciones": [
+        "Spain has many old trucks on its roads",
+        "The company sells brand-new trucks to its clients",
+        "The goods are made in a factory in Spain",
+        "New trucks mean safer transport for your goods"
+      ],
+      "respuesta": 3,
+      "explicacion": "El anuncio une un dato (camiones nuevos) con un beneficio para el cliente (transporte seguro) mediante «so».",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "modulo": "COM001",
+  "tema": "3.4",
+  "titulo": "Organizaciones internacionales, entonación y gramática básica",
+  "preguntas": [
+    {
+      "id": "COM001-3.4-001",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «WTO» stand for?",
+      "opciones": [
+        "World Trade Organization",
+        "World Transport Office",
+        "World Tax Organization",
+        "Western Trade Office"
+      ],
+      "respuesta": 0,
+      "explicacion": "WTO es la World Trade Organization, la OMC (Organización Mundial del Comercio).",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Which organisation publishes the Incoterms rules?",
+      "opciones": [
+        "The International Maritime Organization (IMO)",
+        "The International Chamber of Commerce (ICC)",
+        "The World Health Organization",
+        "The International Monetary Fund"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las reglas Incoterms las publica la Cámara de Comercio Internacional (ICC); la versión vigente es Incoterms 2020.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-003",
+      "tipo": "opcion_unica",
+      "enunciado": "The IMO (International Maritime Organization) deals with…",
+      "opciones": [
+        "air traffic control",
+        "road tolls in Europe",
+        "safety and pollution in shipping",
+        "postal services"
+      ],
+      "respuesta": 2,
+      "explicacion": "La OMI (IMO) es el organismo de la ONU para la seguridad del transporte marítimo y la prevención de la contaminación por buques.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Which organisation maintains the Harmonized System (HS) for classifying goods?",
+      "opciones": [
+        "The World Trade Organization (WTO)",
+        "The International Air Transport Association",
+        "The International Road Transport Union",
+        "The World Customs Organization (WCO)"
+      ],
+      "respuesta": 3,
+      "explicacion": "El Sistema Armonizado (SA/HS) de clasificación de mercancías lo elabora y mantiene la Organización Mundial de Aduanas (OMA/WCO).",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-005",
+      "tipo": "opcion_unica",
+      "enunciado": "IATA is an association of…",
+      "opciones": [
+        "airlines",
+        "shipping lines",
+        "railway companies",
+        "road hauliers"
+      ],
+      "respuesta": 0,
+      "explicacion": "IATA es la International Air Transport Association, que agrupa a compañías aéreas.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Where are the headquarters of the World Trade Organization?",
+      "opciones": [
+        "New York",
+        "Geneva",
+        "Brussels",
+        "Paris"
+      ],
+      "respuesta": 1,
+      "explicacion": "La OMC tiene su sede en Ginebra (Suiza). Ojo: no es un organismo especializado de la ONU, aunque colabora con ella.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Where are the headquarters of the World Customs Organization?",
+      "opciones": [
+        "Geneva",
+        "London",
+        "Brussels",
+        "Rome"
+      ],
+      "respuesta": 2,
+      "explicacion": "La Organización Mundial de Aduanas (OMA, en inglés WCO) tiene su sede en Bruselas (Bélgica).",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-008",
+      "tipo": "opcion_unica",
+      "enunciado": "What is the best source to check official information about an international organisation?",
+      "opciones": [
+        "An anonymous forum",
+        "A video with no author",
+        "An old printed advert",
+        "Its official website"
+      ],
+      "respuesta": 3,
+      "explicacion": "La web oficial del organismo es la fuente primaria. Foros o vídeos sin autor pueden estar desactualizados o ser erróneos.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-009",
+      "tipo": "opcion_unica",
+      "enunciado": "How does your voice usually move at the end of a yes/no question like «Is the truck here?»?",
+      "opciones": [
+        "It rises",
+        "It falls",
+        "It stays flat",
+        "It stops suddenly"
+      ],
+      "respuesta": 0,
+      "explicacion": "En las preguntas de sí o no la entonación suele subir al final. Así el oyente sabe que se espera una respuesta.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-010",
+      "tipo": "opcion_unica",
+      "enunciado": "In a wh- question like «Where is the truck?», the intonation usually…",
+      "opciones": [
+        "rises at the end",
+        "falls at the end",
+        "rises on every word",
+        "stays exactly the same"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las preguntas con where, what, when… suelen terminar con entonación descendente, como una afirmación.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Which syllable is stressed in «container»?",
+      "opciones": [
+        "The first: CON-tain-er",
+        "The third: con-tain-ER",
+        "The second: con-TAIN-er",
+        "All three equally"
+      ],
+      "respuesta": 2,
+      "explicacion": "Container se acentúa en la segunda sílaba: con-TAIN-er. Acentuar mal una palabra puede hacer que no te entiendan.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Which syllable is stressed in «logistics»?",
+      "opciones": [
+        "The first: LO-gis-tics",
+        "The third: lo-gis-TICS",
+        "All three equally",
+        "The second: lo-GIS-tics"
+      ],
+      "respuesta": 3,
+      "explicacion": "Logistics lleva el acento en la segunda sílaba: lo-GIS-tics.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-013",
+      "tipo": "opcion_unica",
+      "enunciado": "How is the noun «export» stressed, compared with the verb?",
+      "opciones": [
+        "Noun on the first syllable, verb on the second",
+        "Noun on the second syllable, verb on the first",
+        "Both on the first syllable",
+        "Both on the second syllable"
+      ],
+      "respuesta": 0,
+      "explicacion": "En muchos pares de dos sílabas el sustantivo se acentúa en la primera y el verbo en la segunda: EXport/exPORT, REcord/reCORD, IMport/imPORT.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Which words are usually stressed in an English sentence?",
+      "opciones": [
+        "Articles, like «a» and «the»",
+        "Content words, like nouns and main verbs",
+        "Prepositions, like «of» and «to»",
+        "Auxiliaries, like «do», «does», «did» and «have»"
+      ],
+      "respuesta": 1,
+      "explicacion": "Se acentúan las palabras con contenido (sustantivos, verbos principales, adjetivos). Artículos, preposiciones y auxiliares suelen pronunciarse débiles.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Why does intonation matter in a phone call with a client?",
+      "opciones": [
+        "It changes the spelling of the words you say",
+        "It only matters when you are singing",
+        "It shows your attitude: interest, politeness or doubt",
+        "It makes the phone call cheaper"
+      ],
+      "respuesta": 2,
+      "explicacion": "La entonación transmite actitud: el mismo «Yes» puede sonar amable, cortante o dudoso. Al teléfono, sin gestos, pesa todavía más.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «She ___ in the export department.»",
+      "opciones": [
+        "work",
+        "working",
+        "are work",
+        "works"
+      ],
+      "respuesta": 3,
+      "explicacion": "Presente simple con he/she/it: el verbo lleva -s. She works.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «___ you speak English?»",
+      "opciones": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las preguntas en presente simple con you llevan el auxiliar do: Do you speak English? «Does» es para he/she/it.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «There ___ three trucks in the yard.»",
+      "opciones": [
+        "is",
+        "are",
+        "be",
+        "has"
+      ],
+      "respuesta": 1,
+      "explicacion": "«There is» va con singular y «there are» con plural: three trucks es plural.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «I ___ to Germany last year.»",
+      "opciones": [
+        "go",
+        "have gone",
+        "went",
+        "going"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Last year» pide pasado simple: went (pasado irregular de go).",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "COM001-3.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «We ___ the client tomorrow at ten.»",
+      "opciones": [
+        "met",
+        "have already met",
+        "meeting",
+        "are meeting"
+      ],
+      "respuesta": 3,
+      "explicacion": "Para un plan ya acordado en el futuro se usa el presente continuo: We are meeting the client tomorrow.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa según el índice del libro de texto (COM001). Módulo sin currículo oficial localizado: el criterio es no oficial. No contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

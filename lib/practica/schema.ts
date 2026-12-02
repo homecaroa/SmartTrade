@@ -16,7 +16,8 @@ export const VERIFICACION_TEXTO: Record<Verificacion, string> = {
 };
 
 export const preguntaSchema = z.object({
-  id: z.string().regex(/^\d{4}-[\d.]+[a-z]?-\d{3}$/),
+  // Código de módulo: cuatro cifras (RD 1574/2011) o el de un módulo autonómico como COM001 (02/12/2026).
+  id: z.string().regex(/^(\d{4}|[A-Z]{3}\d{3})-[\d.]+[a-z]?-\d{3}$/),
   tipo: z.literal("opcion_unica"),
   enunciado: z.string().min(5),
   opciones: z.array(z.string().min(1)).length(4),
@@ -44,7 +45,8 @@ const unidadSchema = z.object({
 });
 export const catalogoSchema = z.object({
   modulos: z.array(z.object({
-    codigo: z.string(), nombre: z.string(), horas: z.number(), disponible: z.boolean(),
+    // horas: null si no consta (COM001: ni el libro ni un currículo oficial localizado la dan; 02/12/2026). Ausente ≠ 0.
+    codigo: z.string(), nombre: z.string(), horas: z.number().nullable(), disponible: z.boolean(),
     /** Texto oficial de cada RA (RD 1574/2011, anexo I), por número. */
     resultados_aprendizaje: z.record(z.string(), z.string()).optional(),
     unidades: z.array(unidadSchema),

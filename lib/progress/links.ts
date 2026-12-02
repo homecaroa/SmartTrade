@@ -13,8 +13,8 @@ export function raCode(modulo: string, criterio: string): string | null {
   return m ? `${modulo}-RA${m[1]}` : null;
 }
 
-/** Módulo de un código de RA («0622-RA3» → «0622»). */
-export const raModule = (code: string) => code.slice(0, 4);
+/** Módulo de un código de RA («0622-RA3» → «0622»; «COM001-RA1» → «COM001»: hay módulos de código no numérico). */
+export const raModule = (code: string) => code.split("-")[0];
 
 export interface Link { href: string; label: string }
 
