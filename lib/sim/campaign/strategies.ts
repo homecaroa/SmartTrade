@@ -5,6 +5,7 @@ import { specBlocked, specById } from "./growth/specs";
 import { freeKmAt, LATER, segmentById } from "./growth/market";
 import { activeDeals } from "./helpers";
 import { OFFERS, storeRoom } from "./offers";
+import { has, upgradeById } from "./upgrades";
 
 /**
  * Estrategias automáticas de la campaña (23/11/2026). Sirven para comprobar el diseño: cada nivel tiene que poder
@@ -37,6 +38,8 @@ export interface GrowthPolicy {
   replace?: boolean;
   /** Opción preferida en cada episodio de las historias (si no está disponible, la primera). */
   story?: Record<string, string>;
+  /** Mejoras que compra en la sede en cuanto puede (02/12/2026: la tienda online necesita la «Web» para el canal digital). */
+  upgrades?: string[];
 }
 
 /** Reglas 2: la estrategia buena acepta lo que cabe, subcontrata lo que deja margen y hace bien los trámites; la mala, al revés. */
@@ -163,6 +166,7 @@ export function playCampaign(seed: number, plan: Plan, rescue = false, version?:
     const acts: Action[] = [];
     const run = (a: Action) => { acts.push(a); s = apply(s, a); };
     if (rescue && rescueAvailable(s)) run({ t: "rescate" });
+    for (const id of gp?.upgrades ?? []) { const u = upgradeById(id); if (u && !has(s.company, id) && u.unlockAfter <= s.level && s.company.cash >= u.cost + 1_500) { try { run({ t: "mejora", id }); } catch { /* aún no se puede */ } } }
     run({ t: "empezar" });
     if (gp && s.version >= 3 && lv >= 3) growthMoves(s, gp, run);
     for (let guard = 0; guard < 300 && s.status === "jugando"; guard++) {
@@ -192,7 +196,9 @@ function growthMoves(s: CampaignState, gp: GrowthPolicy, run: (a: Action) => voi
   // Captar solo tiene sentido si puedes servir lo que captas: con la capacidad llena, el canal se apaga.
   const free = capacityKm(s.company) - transportKm(s.company, s.abs) - Number(s.data.spotKm ?? 0);
   const open = (s.company.growth?.leads ?? []).filter((l) => l.stage !== "perdido" && l.stage !== "ganado").reduce((a, l) => a + l.km, 0);
-  const room = free - open >= 300;
+  // Y solo si ya puedes servir al segmento: captar tiendas online sin la última milla es pagar por clientes que se pierden.
+  const canServe = (seg?.needs?.specs ?? []).every((x) => s.company.growth?.specs.includes(x));
+  const room = free - open >= 300 && canServe;
   for (const ch of gp.channels) { const on = !!s.company.growth?.channels.includes(ch); if (room && !on) tryRun({ t: "estrategia", accion: "canal", id: ch }); if (!room && on) tryRun({ t: "estrategia", accion: "canal", id: ch, opcion: "off" }); }
 }
 

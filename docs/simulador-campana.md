@@ -356,6 +356,38 @@ Cómo se conectan:
 
 **Corrección del 29/11/2026.** La primera versión de esta tabla se midió **antes** de corregir el estudio de «1 semana» que tardaba 2. Daba a las tiendas online 68.139 €, a distribución 70.380 € y al agente 63.296 €. Medido de nuevo con el código final, **las tiendas online quedan por debajo de no hacer marketing**. Pierden capacidad por la última milla (un 10 % menos de km) y consiguen pocos clientes, y 5 de 12 campañas no superan el nivel 7. Es un desequilibrio pendiente para la fase 3, no un resultado aceptado.
 
+**Revisión del 02/12/2026: lo de las tiendas online era sobre todo del bot.** La estrategia automática de «tiendas
+online» jugaba mal en dos cosas:
+
+- **Canal equivocado:** captaba por prospección, que encaja poco con ese segmento (0,6). Nunca compraba la «Web», así que
+  no podía abrir el canal digital (1,3).
+- **Captar sin poder servir:** encendía la captación antes de tener la última milla, y 26 de sus 64 interesados se
+  perdían por «pide reparto a domicilio y no lo ofreces».
+
+El bot ahora puede comprar mejoras (`GrowthPolicy.upgrades`) y no capta un segmento hasta poder servirlo. Ninguna regla
+del juego cambia, así que las campañas guardadas no se ven afectadas. Medido con las reglas 4 (12 campañas):
+
+| Estrategia | Caja más activo | Sin superar el nivel 7 | Clientes de marketing por campaña |
+|---|---|---|---|
+| Sin estrategia comercial | 53.483 € | 3 | 0 |
+| Distribución | 71.101 € | 2 | 1,1 |
+| Agente comercial | 70.007 € | 2 | 1,7 |
+| Tiendas online, como jugaba el bot | 50.487 € | 5 | 0,5 |
+| Tiendas online coherente (web, marca digital, última milla, digital y prospección) | 57.077 € | 4 | 0,5 |
+
+**Las tiendas online ya superan a no hacer marketing, pero quedan lejos de distribución.** Pruebas hechas sin cambiar
+nada (cambios temporales, revertidos):
+
+- **Pérdida de km de la última milla:** con un 5 %, 57.582 €; sin pérdida, 57.792 €. No es la causa.
+- **Última milla a 1.500 € en vez de 2.500 €:** 0,8 clientes, pero 55.962 €.
+- **La diferencia es estructural:** hacen falta tres inversiones (unos 4.500 € y 80 € a la semana) antes del primer
+  cliente, y el canal digital convierte poco (25 % de interés).
+
+Ajustarlo es una decisión de diseño pendiente del dueño.
+
+**Constante duplicada:** `URBAN_KM_LOSS` (specs.ts) solo se usa en el texto; `capacityKm` aplica un 0,9 escrito a mano.
+Hoy coinciden; si se cambia uno, hay que cambiar el otro.
+
 **Recuperación del 29/11/2026.** Este trabajo se perdió al reiniciarse el entorno (estaba sin commit a la espera de revisión) y se reconstruyó reaplicando, en orden, las operaciones del historial de la sesión. Comprobación: deshaciendo la corrección del estudio, el calibrado reproduce exactamente las cinco cifras originales.
 
 La mala no gana clientes y pierde algo de dinero; sus errores se califican como graves en el aprendizaje.
