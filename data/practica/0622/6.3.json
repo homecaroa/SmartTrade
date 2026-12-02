@@ -50,7 +50,7 @@
         "A la compañía de seguros"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 15.1 CMR.",
+      "explicacion": "Art. 15.1 del CMR: si una vez llegada la mercancía surgen impedimentos para la entrega, el transportista pide instrucciones al remitente. Al destinatario solo se las pide en los casos que prevé el propio convenio.",
       "criterio": "RA6.e",
       "fuente": "CMR, art. 15 (leído).",
       "verificacion": "oficial",
@@ -68,7 +68,7 @@
         "Quien dispone de la mercancía, que debe pagarlo"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 16.1 CMR.",
+      "explicacion": "Art. 16.1 del CMR: el transportista tiene derecho a que se le reembolsen los gastos de pedir instrucciones o de ejecutarlas, salvo que se deban a su culpa. Los paga quien tiene derecho a disponer de la mercancía.",
       "criterio": "RA6.e",
       "fuente": "CMR, art. 16.1 (leído).",
       "verificacion": "oficial",
@@ -122,7 +122,7 @@
         "Cambiar la carta de porte para justificarlo"
       ],
       "respuesta": 2,
-      "explicacion": "La comunicación temprana reduce costes y reclamaciones.",
+      "explicacion": "Ante un retraso previsible, se avisa cuanto antes al cliente, se proponen alternativas (otra ruta, otro vehículo) y se documenta la causa. Ocultarlo o modificar la carta de porte agrava el problema.",
       "criterio": "RA6.e",
       "fuente": "Conocimiento general de gestión del transporte; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Como máximo cuatro veces"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 6.1 Reglamento (CE) n.º 561/2006.",
+      "explicacion": "Art. 6.1 del Reglamento (CE) n.º 561/2006: el tiempo diario de conducción de nueve horas puede ampliarse a diez horas como máximo dos veces por semana.",
       "criterio": "RA6.d",
       "fuente": "Reglamento (CE) n.º 561/2006, art. 6.1 (texto original de 2006, leído en el BOE; posteriormente modificado por el Reglamento (UE) 2020/1054).",
       "verificacion": "oficial",
@@ -212,7 +212,7 @@
         "90 horas"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 6.3 Reglamento (CE) n.º 561/2006.",
+      "explicacion": "Art. 6.3 del Reglamento (CE) n.º 561/2006: el tiempo total de conducción acumulado en dos semanas consecutivas no puede superar las 90 horas. Las 56 horas son el máximo de una sola semana.",
       "criterio": "RA6.d",
       "fuente": "Reglamento (CE) n.º 561/2006, art. 6.3 (texto original de 2006, leído en el BOE; posteriormente modificado por el Reglamento (UE) 2020/1054).",
       "verificacion": "oficial",
@@ -248,7 +248,7 @@
         "No puede fraccionarse bajo ningún concepto"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 7: el orden 15 + 30 es obligatorio.",
+      "explicacion": "Art. 7 del Reglamento (CE) n.º 561/2006: la pausa de 45 minutos tras 4 h 30 de conducción puede sustituirse por una de al menos 15 minutos seguida de otra de al menos 30, en ese orden. Al revés no vale.",
       "criterio": "RA6.d",
       "fuente": "Reglamento (CE) n.º 561/2006, art. 7 (texto original de 2006, leído en el BOE; posteriormente modificado por el Reglamento (UE) 2020/1054).",
       "verificacion": "oficial",
@@ -266,7 +266,7 @@
         "Ninguno"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 8.4 Reglamento (CE) n.º 561/2006.",
+      "explicacion": "Art. 8.4 del Reglamento (CE) n.º 561/2006: entre dos descansos semanales, el conductor puede tomar como máximo tres descansos diarios reducidos (de al menos 9 horas, en lugar de 11).",
       "criterio": "RA6.d",
       "fuente": "Reglamento (CE) n.º 561/2006, art. 8.4 (texto original de 2006, leído en el BOE; posteriormente modificado por el Reglamento (UE) 2020/1054).",
       "verificacion": "oficial",

@@ -32,7 +32,7 @@
         "El 90 % del precio del contrato"
       ],
       "respuesta": 1,
-      "explicacion": "El 10 % adicional cubre gastos y beneficio esperado.",
+      "explicacion": "En CIF y CIP, salvo pacto, el seguro debe cubrir como mínimo el precio del contrato más un 10 %, es decir, el 110 %. Ese 10 % adicional cubre los gastos y el beneficio que el comprador espera obtener.",
       "criterio": "RA7.f",
       "fuente": "Incoterms 2020 (ICC), reglas A5/B5 de CIF y CIP; contenido conocido, no leído en el texto oficial (de pago).",
       "verificacion": "secundaria",
@@ -86,7 +86,7 @@
         "El valor del flete que haya pagado"
       ],
       "respuesta": 0,
-      "explicacion": "El seguro sigue el riesgo: debe asegurar quien lo soporta.",
+      "explicacion": "El exportador tiene interés asegurable mientras soporta el riesgo. En FCA el riesgo pasa al comprador cuando la mercancía se entrega al transportista, así que hasta entonces debe asegurarla el vendedor y después, el comprador.",
       "criterio": "RA7.f",
       "fuente": "Incoterms 2020 (ICC), reglas A5/B5 de CIF y CIP; contenido conocido, no leído en el texto oficial (de pago).",
       "verificacion": "secundaria",
@@ -104,7 +104,7 @@
         "51.000,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "Valor asegurado mínimo = 42.500,00 × 110 % = 46.750,00 €.",
+      "explicacion": "Valor asegurado mínimo = precio CIF × 110 % = 42.500 × 1,10 = 46.750 €. 42.500 € olvida el 10 % adicional que exigen los Incoterms CIF y CIP.",
       "criterio": "RA7.f",
       "fuente": "Incoterms 2020 (ICC), reglas A5/B5 de CIF y CIP; contenido conocido, no leído en el texto oficial (de pago).",
       "verificacion": "secundaria",
@@ -122,7 +122,7 @@
         "16.362,50 €"
       ],
       "respuesta": 2,
-      "explicacion": "Prima = 46.750,00 × 0,35 % = 163,63 €.",
+      "explicacion": "Prima = valor asegurado × tasa = 46.750 × 0,35 % = 163,63 €. 1.636,25 € sale al usar un 3,5 % y 148,75 € al aplicar la tasa sobre 42.500 €.",
       "criterio": "RA7.f",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -140,7 +140,7 @@
         "2.700,00 €"
       ],
       "respuesta": 3,
-      "explicacion": "Indemnización = 3.200 − 500 = 2.700 €.",
+      "explicacion": "Indemnización = daño − franquicia = 3.200 − 500 = 2.700 €. La franquicia se resta, no se suma (3.700 € sería al revés).",
       "criterio": "RA7.g",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -302,7 +302,7 @@
         "El contrato se anula de inmediato por ley"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 30 de la Ley 50/1980.",
+      "explicacion": "Art. 30 de la Ley 50/1980: si se declara un valor inferior al real, hay infraseguro y, ante un siniestro, el asegurador aplica la regla proporcional: indemniza solo la parte del daño que corresponde a lo asegurado. Ahorrar prima sale caro.",
       "criterio": "RA7.f",
       "fuente": "Ley 50/1980 de Contrato de Seguro, art. 30 (BOE-A-1980-22501, texto consolidado), leída.",
       "verificacion": "oficial",

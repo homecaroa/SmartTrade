@@ -32,7 +32,7 @@
         "Cómo manipular y estibar, con símbolos universales"
       ],
       "respuesta": 3,
-      "explicacion": "Están normalizados por la ISO 780.",
+      "explicacion": "Los pictogramas de manipulación (copa = frágil, flechas = este lado arriba, paraguas = proteger de la humedad) indican cómo tratar el bulto, en un lenguaje gráfico que entiende cualquier manipulador. Están normalizados por la ISO 780.",
       "criterio": "RA4.c",
       "fuente": "ISO 780 (pictogramas de manipulación); contenido conocido, no leído en el texto de la norma.",
       "verificacion": "secundaria",
@@ -68,7 +68,7 @@
         "El peso máximo que admite el contenedor"
       ],
       "respuesta": 1,
-      "explicacion": "Las tres primeras letras son el código del propietario.",
+      "explicacion": "En el código ISO 6346, las tres primeras letras identifican al propietario y la cuarta, la categoría del equipo: «U» es contenedor de carga. Después vienen el número de serie de seis cifras y un dígito de control.",
       "criterio": "RA4.c",
       "fuente": "ISO 6346; contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -176,7 +176,7 @@
         "ITF-14 (o GS1-128), con el GTIN-14 de la caja"
       ],
       "respuesta": 3,
-      "explicacion": "Es más tolerante a la impresión sobre cartón ondulado.",
+      "explicacion": "Las cajas que agrupan varias unidades se identifican con el GTIN-14, que se imprime con un código ITF-14 (o GS1-128). El ITF-14 tolera mejor la impresión directa sobre cartón ondulado. El EAN-8 es para envases pequeños de venta.",
       "criterio": "RA4.c",
       "fuente": "Especificaciones GS1; contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",

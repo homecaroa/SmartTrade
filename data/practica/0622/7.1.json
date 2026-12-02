@@ -122,7 +122,7 @@
         "Esperar a que el asegurador inspeccione la mercancía"
       ],
       "respuesta": 2,
-      "explicacion": "Es el deber de declaración del riesgo (art. 10).",
+      "explicacion": "Art. 10 de la Ley de Contrato de Seguro: antes de concluir el contrato, el tomador debe declarar al asegurador todas las circunstancias que conozca que puedan influir en la valoración del riesgo, según el cuestionario que este le presente.",
       "criterio": "RA7.a",
       "fuente": "Ley 50/1980 de Contrato de Seguro, art. 10 (BOE-A-1980-22501, texto consolidado), leída.",
       "verificacion": "oficial",
@@ -248,7 +248,7 @@
         "El del puerto de destino de la mercancía"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 24 de la Ley de Contrato de Seguro.",
+      "explicacion": "Art. 24 de la Ley de Contrato de Seguro: es competente el juez del domicilio del asegurado, y es nulo cualquier pacto en contrario. No lo eligen las partes.",
       "criterio": "RA7.a",
       "fuente": "Ley 50/1980 de Contrato de Seguro, art. 24 (BOE-A-1980-22501, texto consolidado), leída.",
       "verificacion": "oficial",
@@ -302,7 +302,7 @@
         "Paga el daño íntegro y reclama la diferencia de prima"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 30. Se puede excluir la regla proporcional por pacto.",
+      "explicacion": "Art. 30 de la Ley de Contrato de Seguro: si la suma asegurada es inferior al valor del interés al ocurrir el siniestro, el asegurador indemniza el daño en la misma proporción en que la suma cubre el valor (regla proporcional), salvo pacto en contrario.",
       "criterio": "RA7.a",
       "fuente": "Ley 50/1980 de Contrato de Seguro, art. 30 (BOE-A-1980-22501, texto consolidado), leída.",
       "verificacion": "oficial",
@@ -356,7 +356,7 @@
         "Daños materiales a mercancías o medio"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 54 de la Ley de Contrato de Seguro.",
+      "explicacion": "Art. 54 de la Ley de Contrato de Seguro: el seguro de transporte terrestre cubre los daños materiales que sufran las mercancías transportadas o el medio de transporte. La responsabilidad civil del transportista es otro seguro.",
       "criterio": "RA7.c",
       "fuente": "Ley 50/1980 de Contrato de Seguro, art. 54 (BOE-A-1980-22501, texto consolidado), leída.",
       "verificacion": "oficial",
@@ -410,7 +410,7 @@
         "La Ley 15/2009; en lo no previsto, la Ley 14/2014"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 406 de la Ley 14/2014.",
+      "explicacion": "Art. 406 de la Ley 14/2014: el seguro de los daños de la navegación marítima se rige por esa ley y, en lo no previsto, por la Ley de Contrato de Seguro. El CMR es para la carretera.",
       "criterio": "RA7.c",
       "fuente": "Ley 14/2014 de Navegación Marítima, art. 406, leída.",
       "verificacion": "oficial",

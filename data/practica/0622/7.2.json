@@ -29,7 +29,7 @@
         "Cubre un único embarque que ya ha sido realizado",
         "Solo cubre el buque y no la carga que transporta",
         "Cobertura automática de los embarques definidos en ella",
-        "Se cancela por completo tras cada expedición"
+        "Se cancela por completo tras cada expedición que se declara"
       ],
       "respuesta": 2,
       "explicacion": "Art. 458.1 de la Ley 14/2014. Es la modalidad idónea para exportadores con embarques frecuentes.",
@@ -50,7 +50,7 @@
         "El capital máximo por cada expedición"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 458.2.",
+      "explicacion": "Art. 458.2 de la Ley 14/2014: la póliza flotante debe expresar el capital máximo asegurado por cada expedición, ya que cubre envíos que se irán declarando durante su vigencia.",
       "criterio": "RA7.c",
       "fuente": "Ley 14/2014 de Navegación Marítima, art. 458, leída.",
       "verificacion": "oficial",
@@ -101,7 +101,7 @@
         "Un informe de averías que redacta el perito",
         "El certificado de origen de la mercancía asegurada",
         "El documento que acredita la cobertura de una expedición",
-        "Una factura por la prima de la póliza"
+        "Una factura por la prima de la póliza que emite el corredor de seguros"
       ],
       "respuesta": 2,
       "explicacion": "En operaciones documentarias (p. ej. CIF) el certificado acompaña al resto de documentos.",
@@ -116,13 +116,13 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué efecto tiene el certificado de cobertura para el comprador de buena fe?",
       "opciones": [
-        "Anula la póliza general del vendedor",
+        "Anula la póliza general del vendedor desde ese momento",
         "Obliga al comprador a pagar la prima atrasada",
         "Solo es válido frente al transportista",
         "El asegurador no puede oponerle el impago de la prima"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 425.3 de la Ley 14/2014 (seguros de mercancías).",
+      "explicacion": "Art. 425.3 de la Ley 14/2014: frente al tercero de buena fe que tenga el certificado de cobertura (por ejemplo, el comprador), el asegurador no puede oponer el impago de la prima.",
       "criterio": "RA7.c",
       "fuente": "Ley 14/2014 de Navegación Marítima, art. 425.3, leída.",
       "verificacion": "oficial",
@@ -155,10 +155,10 @@
         "Siempre que ocurra un siniestro cubierto",
         "Si hubo violencia, intimidación, dolo o error notable",
         "Cuando la prima resulte alta para el riesgo",
-        "Cuando el asegurado cambie de transportista"
+        "Cuando el asegurado cambie de transportista durante el viaje"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 28.",
+      "explicacion": "Art. 28 de la Ley de Contrato de Seguro: en la póliza estimada, el valor pactado vincula, y el asegurador solo puede impugnarlo si hubo violencia, intimidación, dolo o un error notable que lo hubiera viciado.",
       "criterio": "RA7.c",
       "fuente": "Ley 50/1980 de Contrato de Seguro, art. 28 (BOE-A-1980-22501, texto consolidado), leída.",
       "verificacion": "oficial",
@@ -190,7 +190,7 @@
       "opciones": [
         "El valor en origen, sin gastos ni beneficio",
         "El precio de venta al cliente final",
-        "El valor que figure en la factura proforma",
+        "El valor que figure en la factura proforma de la operación",
         "Valor en origen, transporte, aduana y beneficio"
       ],
       "respuesta": 3,
@@ -230,7 +230,7 @@
         "Desde la firma del contrato de compraventa internacional"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 455.",
+      "explicacion": "Art. 455 de la Ley 14/2014: salvo pacto, la cobertura empieza cuando las mercancías se dejan en tierra para embarcarlas y termina cuando se ponen en tierra en el lugar de destino. No va de almacén a almacén.",
       "criterio": "RA7.d",
       "fuente": "Ley 14/2014 de Navegación Marítima, art. 455, leída.",
       "verificacion": "oficial",
@@ -262,11 +262,11 @@
       "opciones": [
         "No, el asegurador queda liberado",
         "Sí, sin comunicarlo ni pagar sobreprima",
-        "Solo si el cambio de ruta dura menos de un día",
+        "Solo si el cambio de ruta dura menos de un día y lo autoriza el capitán",
         "Sí, comunicándolo al asegurador y pagando sobreprima si procede"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 460 Ley 14/2014.",
+      "explicacion": "Art. 460 de la Ley 14/2014: los transbordos y cambios de ruta ajenos a la voluntad del asegurado siguen cubiertos, pero debe comunicarlos al asegurador y pagar la sobreprima si procede.",
       "criterio": "RA7.d",
       "fuente": "Ley 14/2014 de Navegación Marítima, art. 460, leída.",
       "verificacion": "oficial",
@@ -299,7 +299,7 @@
         "La (A) solo se aplica al transporte aéreo",
         "La (A) cubre todo riesgo; (B) y (C), los enumerados",
         "Las (B) y (C) cubren más riesgos que la (A)",
-        "No hay diferencia alguna, solo cambia el nombre"
+        "No hay diferencia alguna entre ellas, solo cambia su nombre"
       ],
       "respuesta": 1,
       "explicacion": "Lo que no esté listado en (B) o (C) no está cubierto, aunque no esté excluido.",
@@ -387,7 +387,7 @@
       "enunciado": "En la avería gruesa, ¿quién soporta los daños o gastos ocasionados?",
       "opciones": [
         "El armador, propietario del buque",
-        "El propietario de la mercancía sacrificada",
+        "El propietario de la mercancía que se ha sacrificado para salvar el buque",
         "Los titulares de los intereses en riesgo, proporcionalmente",
         "El asegurador del buque que se salvó"
       ],
@@ -406,11 +406,11 @@
       "opciones": [
         "La comisión que cobra el corredor de seguros",
         "La prima de recargo que se aplica al asegurado",
-        "El plazo de espera hasta cobrar la indemnización",
+        "El plazo de espera que pasa hasta cobrar la indemnización de cada siniestro",
         "La parte del daño que queda a cargo del asegurado en cada siniestro"
       ],
       "respuesta": 3,
-      "explicacion": "Se pacta en la póliza; reduce la prima.",
+      "explicacion": "La franquicia es la parte de cada siniestro que asume el propio asegurado: el asegurador paga el daño menos la franquicia. Abarata la prima y se pacta en la póliza.",
       "criterio": "RA7.d",
       "fuente": "Conocimiento general del seguro de transporte (Institute Cargo Clauses, Lloyd's); no contrastado con el texto de las cláusulas.",
       "verificacion": "general",

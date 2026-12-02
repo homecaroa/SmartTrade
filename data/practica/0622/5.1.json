@@ -140,7 +140,7 @@
         "De los perjuicios del transportista por indicaciones inexactas"
       ],
       "respuesta": 3,
-      "explicacion": "Art. 7.1.",
+      "explicacion": "Art. 7.1 del CMR: el remitente responde de los gastos y perjuicios que sufra el transportista por indicaciones inexactas o incompletas en la carta de porte. Que la revise el transportista no le exime.",
       "criterio": "RA5.a",
       "fuente": "CMR (Convenio relativo al contrato de transporte internacional de mercancías por carretera), art. 7, leído.",
       "verificacion": "oficial",
@@ -176,7 +176,7 @@
         "Solo si el remitente es una empresa y no un particular"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 8.2.",
+      "explicacion": "Art. 8.2 del CMR: las reservas del transportista sobre el estado de la mercancía o su embalaje no comprometen al remitente salvo que este las haya aceptado expresamente en la carta de porte.",
       "criterio": "RA5.d",
       "fuente": "CMR (Convenio relativo al contrato de transporte internacional de mercancías por carretera), art. 8.2, leído.",
       "verificacion": "oficial",
@@ -230,7 +230,7 @@
         "Obligarla judicialmente a firmar en el acto"
       ],
       "respuesta": 0,
-      "explicacion": "Art. 10.6 Ley 15/2009.",
+      "explicacion": "Art. 10.6 de la Ley 15/2009: si una parte se niega a formalizar la carta de porte, la otra puede considerarla desistida del contrato. El contrato no sigue adelante sin documento.",
       "criterio": "RA5.a",
       "fuente": "Ley 15/2009 del contrato de transporte terrestre de mercancías, art. 10.6, leída.",
       "verificacion": "oficial",
@@ -374,7 +374,7 @@
         "Para evitar que se aplique el Convenio CMR"
       ],
       "respuesta": 1,
-      "explicacion": "Art. 5.2 CMR y art. 10.4 de la Ley 15/2009.",
+      "explicacion": "Art. 5.2 del CMR (y art. 10.4 de la Ley 15/2009): si la mercancía se reparte en varios vehículos, cada uno puede exigir su propia carta de porte, porque cada vehículo lleva una parte y responde de ella.",
       "criterio": "RA5.a",
       "fuente": "CMR (Convenio relativo al contrato de transporte internacional de mercancías por carretera), art. 5.2, leído.",
       "verificacion": "oficial",

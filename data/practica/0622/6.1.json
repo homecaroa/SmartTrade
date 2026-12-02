@@ -14,7 +14,7 @@
         "Un tipo de contenedor para carga especial"
       ],
       "respuesta": 0,
-      "explicacion": "Un estándar EDI muy utilizado es UN/EDIFACT.",
+      "explicacion": "El EDI es la transmisión automática, de ordenador a ordenador, de documentos estructurados con un formato estándar (por ejemplo, EDIFACT), sin reteclear datos. Enviar documentos escaneados por correo no es EDI.",
       "criterio": "RA6.c",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -50,7 +50,7 @@
         "Sustituye por completo al seguro de transporte"
       ],
       "respuesta": 2,
-      "explicacion": "Además mejora la trazabilidad y el cumplimiento de plazos.",
+      "explicacion": "Al no tener que volver a teclear los datos, el EDI reduce errores, tiempo y coste administrativo, y acelera el intercambio con clientes, transportistas y aduanas. No elimina ni el transporte ni los impuestos.",
       "criterio": "RA6.c",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -68,7 +68,7 @@
         "Sistema que planifica y controla el transporte"
       ],
       "respuesta": 3,
-      "explicacion": "El WMS, en cambio, gestiona el almacén.",
+      "explicacion": "El TMS (transport management system) planifica y controla el transporte: rutas, cargas, transportistas, seguimiento y costes. El que gestiona el almacén y sus existencias es el WMS.",
       "criterio": "RA6.c",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "El carnet TIR que acompaña al vehículo"
       ],
       "respuesta": 1,
-      "explicacion": "Se integra en el TMS o en plataformas de seguimiento.",
+      "explicacion": "El GPS (o cualquier sistema GNSS) da la posición, y la telemática del vehículo la transmite en tiempo real al sistema de la empresa (TMS o plataforma de flota). Un código de barras o un albarán no dicen dónde está el camión.",
       "criterio": "RA6.b",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -122,7 +122,7 @@
         "Funciona sin energía en el lector ni en la etiqueta"
       ],
       "respuesta": 2,
-      "explicacion": "Se usa en palés, contenedores y trazabilidad de activos.",
+      "explicacion": "La RFID lee las etiquetas por radiofrecuencia, a distancia, sin verlas y muchas a la vez, lo que acelera el control de palés y contenedores. El lector sí necesita energía, y las etiquetas suelen ser más caras que un código impreso.",
       "criterio": "RA6.b",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -176,7 +176,7 @@
         "Un contenedor refrigerado de uso portuario"
       ],
       "respuesta": 1,
-      "explicacion": "Agiliza el despacho y reduce tiempos de espera.",
+      "explicacion": "Una Port Community System es una plataforma electrónica neutral que conecta a todos los que intervienen en un puerto (navieras, transitarios, aduana, terminales, transportistas) para intercambiar información. Agiliza el despacho y reduce esperas.",
       "criterio": "RA6.c",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -230,7 +230,7 @@
         "Elimina la necesidad de contratar un seguro"
       ],
       "respuesta": 0,
-      "explicacion": "Se logra con EDI, API o plataformas de seguimiento.",
+      "explicacion": "Si el cliente recibe automáticamente cada hito (recogida, salida, llegada), sabe dónde está su mercancía y puede reaccionar antes ante un retraso. No sustituye a la carta de porte ni exime de pagar el flete.",
       "criterio": "RA6.c",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -248,7 +248,7 @@
         "El pedido de compra del cliente"
       ],
       "respuesta": 1,
-      "explicacion": "Suele incluir firma, fecha, hora y estado de la mercancía.",
+      "explicacion": "La prueba de entrega (POD, proof of delivery) acredita que la mercancía se entregó y se recibió. Suele incluir la firma de quien recibe, la fecha, la hora y el estado de la mercancía, con las reservas si las hay.",
       "criterio": "RA6.a",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -338,7 +338,7 @@
         "El peso del conductor que lleva el camión"
       ],
       "respuesta": 2,
-      "explicacion": "Se identifica el contenedor por su código ISO 6346.",
+      "explicacion": "Estas plataformas muestran la posición y el estado del contenedor, las fechas estimadas de salida y llegada (ETD/ETA) y los eventos (carga, transbordo, descarga). No muestran datos bancarios ni el precio del flete.",
       "criterio": "RA6.b",
       "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
       "verificacion": "general",

@@ -32,7 +32,7 @@
         "Con el prefijo «UN» y cuatro cifras"
       ],
       "respuesta": 3,
-      "explicacion": "Ejemplo: UN 1203.",
+      "explicacion": "ADR 5.4.1.1.1 a): el número ONU se indica con el prefijo «UN» seguido de las cuatro cifras, por ejemplo «UN 1203» (gasolina). Sin prefijo o con tres cifras no es válido.",
       "criterio": "RA5.a",
       "fuente": "ADR 2025 (BOE-A-2025-77), 5.4.1.1.1.a, leído.",
       "verificacion": "oficial",
@@ -140,7 +140,7 @@
         "El certificado ATP del vehículo isotermo"
       ],
       "respuesta": 1,
-      "explicacion": "Debe entregarse con la AWB y firmarla el expedidor formado.",
+      "explicacion": "En el transporte aéreo, el cargador de mercancías peligrosas firma la declaración del expedidor según las normas IATA (DGR). Debe entregarse con la carta de porte aéreo y firmarla una persona formada.",
       "criterio": "RA5.a",
       "fuente": "IATA DGR; contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -158,7 +158,7 @@
         "El certificado de origen"
       ],
       "respuesta": 2,
-      "explicacion": "Se emite tras ensayo y se renueva periódicamente.",
+      "explicacion": "El certificado ATP acredita que el vehículo (isotermo, refrigerado o frigorífico) cumple el Acuerdo ATP para transportar mercancías perecederas. Se emite tras un ensayo del vehículo y se renueva periódicamente. El fitosanitario certifica plantas, no vehículos.",
       "criterio": "RA5.b",
       "fuente": "Acuerdo ATP; contenido conocido, no leído en texto oficial.",
       "verificacion": "secundaria",
@@ -212,7 +212,7 @@
         "Los impuestos especiales sobre ciertos productos"
       ],
       "respuesta": 1,
-      "explicacion": "Depende del Ministerio de Sanidad.",
+      "explicacion": "Sanidad Exterior controla en frontera los productos de uso y consumo humano (alimentos, cosméticos, medicamentos…) y la sanidad de las personas que viajan. Depende del Ministerio de Sanidad. Los aranceles y los impuestos son de la aduana.",
       "criterio": "RA5.e",
       "fuente": "Conocimiento general; no contrastado con la norma vigente.",
       "verificacion": "secundaria",
@@ -320,7 +320,7 @@
         "Reducir papel, reutilizar y reciclar, con firma electrónica"
       ],
       "respuesta": 3,
-      "explicacion": "Es un criterio de evaluación (RA5.i) del módulo.",
+      "explicacion": "El criterio de evaluación RA5.i del módulo (RD 1574/2011) pide aplicar las técnicas de las 3R a la documentación: reducir el papel (documentos electrónicos), reutilizar lo que se pueda y reciclar el resto.",
       "criterio": "RA5.i",
       "fuente": "RD 1574/2011, criterio de evaluación RA5.i (leído).",
       "verificacion": "oficial",

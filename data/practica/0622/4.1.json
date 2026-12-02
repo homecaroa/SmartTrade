@@ -266,7 +266,7 @@
         "Un viaje internacional de cualquier duración"
       ],
       "respuesta": 2,
-      "explicacion": "Art. 2, letra m.",
+      "explicacion": "Art. 2.m del Reglamento (CE) n.º 1/2005: «viaje largo» es el que supera las ocho horas, contadas desde que se carga el primer animal. Por encima de ese límite se exigen requisitos adicionales de bienestar animal.",
       "criterio": "RA4.a",
       "fuente": "Reglamento (CE) n.º 1/2005, art. 2.m (leído).",
       "verificacion": "oficial",
@@ -356,7 +356,7 @@
         "Una caja de cartón"
       ],
       "respuesta": 3,
-      "explicacion": "4 = caja; G = cartón.",
+      "explicacion": "ADR 6.1.2: el código del embalaje empieza por una cifra que indica el tipo (4 = caja) y una letra que indica el material (G = cartón). Un bidón sería 1, un jerricán 3 y un saco 5.",
       "criterio": "RA4.b",
       "fuente": "ADR 2025 (BOE-A-2025-77), 6.1.2.5-6.1.2.6 (leído).",
       "verificacion": "oficial",
@@ -374,7 +374,7 @@
         "Un jerricán de acero con tapa fija"
       ],
       "respuesta": 0,
-      "explicacion": "1 = bidón; A = acero; 1 = tapa fija.",
+      "explicacion": "ADR 6.1.2.7: 1 = bidón; A = acero; la última cifra indica la categoría, y 1 es tapa fija (no desmontable). Con tapa móvil sería 1A2, y si fuera de aluminio, 1B.",
       "criterio": "RA4.b",
       "fuente": "ADR 2025 (BOE-A-2025-77), 6.1.2.7 (leído).",
       "verificacion": "oficial",
@@ -392,7 +392,7 @@
         "Un saco de plástico"
       ],
       "respuesta": 1,
-      "explicacion": "3 = jerricán; H = plástico; 1 = tapa fija.",
+      "explicacion": "ADR 6.1.2: 3 = jerricán; H = plástico; 1 = tapa fija. Un bidón de plástico sería 1H y una caja de plástico, 4H.",
       "criterio": "RA4.b",
       "fuente": "ADR 2025 (BOE-A-2025-77), 6.1.2.5-6.1.2.7 (leído).",
       "verificacion": "oficial",

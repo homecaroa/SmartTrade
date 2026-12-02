@@ -68,7 +68,7 @@
         "20 °C durante 24 horas seguidas en la superficie"
       ],
       "respuesta": 2,
-      "explicacion": "La temperatura se mide en el núcleo de la madera.",
+      "explicacion": "La NIMF 15 exige, en el tratamiento térmico convencional (HT), alcanzar al menos 56 °C durante 30 minutos continuos en todo el perfil de la madera, núcleo incluido. Medir solo la superficie no basta.",
       "criterio": "RA4.b",
       "fuente": "NIMF 15 (FAO/CIPF, 2018), leída (mb160e.pdf).",
       "verificacion": "oficial",
