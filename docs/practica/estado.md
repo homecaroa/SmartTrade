@@ -128,8 +128,12 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 6.2 Costes de las devoluciones y reutilización de unidades y embalajes | 6.3, 6.4, 6.5 | 30 | 5 | 0 | 25 | 0 |
 | 7.1 Sistemas de calidad, seguridad y trazabilidad en el almacén | 7.1, 7.2 | 30 | 0 | 5 | 25 | 0 |
 | 7.2 Formación del equipo y nuevas tecnologías en el almacén | 7.3, 7.4 | 30 | 2 | 0 | 28 | 0 |
+| **0179 Inglés profesional** | | | | | | |
+| 1.1 Mensajes orales: idea principal, acentos, registros e instrucciones | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 | 20 | 0 | 0 | 20 | 0 |
+| 1.7 Horarios, fechas, cantidades, opiniones, solicitudes y terminología del sector | 1.7, 1.8, 1.9, 1.10 | 20 | 0 | 0 | 20 | 0 |
+| 1.11 Protocolo, cortesía, saludos y recursos gramaticales | 1.11, 1.12, 1.13, 1.14, 1.15 | 20 | 0 | 0 | 20 | 0 |
 
-**Total:** 2099 preguntas y 10 ejercicios. Oficial 665 (32 %), secundaria 248, general 1186.
+**Total:** 2159 preguntas y 10 ejercicios. Oficial 665 (31 %), secundaria 248, general 1246.
 
 ## Preguntas con fuente secundaria (revisar contra la fuente primaria)
 

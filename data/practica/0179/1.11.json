@@ -1,0 +1,367 @@
+{
+  "modulo": "0179",
+  "tema": "1.11",
+  "titulo": "Protocolo, cortesía, saludos y recursos gramaticales",
+  "preguntas": [
+    {
+      "id": "0179-1.11-001",
+      "tipo": "opcion_unica",
+      "enunciado": "At a formal business meeting in the UK, how do you usually greet someone for the first time?",
+      "opciones": [
+        "Shake hands and say «Pleased to meet you»",
+        "Kiss them on both cheeks",
+        "Bow deeply without saying anything",
+        "Hug them and use a nickname"
+      ],
+      "respuesta": 0,
+      "explicacion": "En el Reino Unido, en un primer encuentro profesional lo habitual es estrechar la mano y decir «Pleased to meet you» o «Nice to meet you». Los besos o abrazos son demasiado familiares en ese contexto.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-002",
+      "tipo": "opcion_unica",
+      "enunciado": "In British business culture, arriving late to a meeting without warning is usually seen as…",
+      "opciones": [
+        "a sign of importance",
+        "impolite and unprofessional",
+        "perfectly normal",
+        "a way to show interest"
+      ],
+      "respuesta": 1,
+      "explicacion": "La puntualidad se valora mucho en el mundo profesional británico. Si vas a llegar tarde, lo correcto es avisar y disculparse.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Which is the most polite request?",
+      "opciones": [
+        "Send the invoice again.",
+        "I want the invoice again.",
+        "Would you mind sending the invoice again?",
+        "Invoice again, please, right now."
+      ],
+      "respuesta": 2,
+      "explicacion": "«Would you mind + -ing…?» (¿le importaría…?) es una de las fórmulas más corteses para pedir algo. El imperativo o «I want» suenan bruscos.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-004",
+      "tipo": "opcion_unica",
+      "enunciado": "What is the usual reply to «Thank you for your help»?",
+      "opciones": [
+        "Yes, please, go ahead.",
+        "Excuse me.",
+        "Bless you.",
+        "You're welcome."
+      ],
+      "respuesta": 3,
+      "explicacion": "«You're welcome» (de nada) es la respuesta habitual a un agradecimiento. «Bless you» se dice cuando alguien estornuda y «Excuse me» sirve para llamar la atención o pedir paso.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Which expression do you use to interrupt someone politely?",
+      "opciones": [
+        "Sorry to interrupt, but…",
+        "Stop talking, I…",
+        "Listen to me now…",
+        "Wait, it's my turn…"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Sorry to interrupt, but…» o «Excuse me for interrupting…» permiten intervenir sin ser maleducado. Las otras expresiones resultan bruscas.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Which greeting is appropriate when answering the phone at work?",
+      "opciones": [
+        "Hello? Who's this?",
+        "Good morning, Atlas Logistics. How can I help you?",
+        "Yeah, what do you want?",
+        "Hi mate, what's up?"
+      ],
+      "respuesta": 1,
+      "explicacion": "Al teléfono en el trabajo se saluda, se dice el nombre de la empresa y se ofrece ayuda. «Who's this?» o «What do you want?» son bruscos, y «mate» es demasiado informal.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-007",
+      "tipo": "opcion_unica",
+      "enunciado": "How do you end a formal letter or email to someone whose name you know?",
+      "opciones": [
+        "Yours faithfully",
+        "Cheers",
+        "Yours sincerely",
+        "Love"
+      ],
+      "respuesta": 2,
+      "explicacion": "En inglés británico, si empiezas con «Dear Mr Smith» (conoces el nombre), terminas con «Yours sincerely». Si empiezas con «Dear Sir or Madam», terminas con «Yours faithfully».",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-008",
+      "tipo": "opcion_unica",
+      "enunciado": "When do you use «Yours faithfully» in British English?",
+      "opciones": [
+        "When you know the person's name",
+        "In informal messages to friends",
+        "When writing a quick note to a close colleague",
+        "When the letter starts with «Dear Sir or Madam»"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Yours faithfully» cierra las cartas formales a un destinatario cuyo nombre no conoces (Dear Sir or Madam). Si conoces el nombre, se usa «Yours sincerely».",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-009",
+      "tipo": "opcion_unica",
+      "enunciado": "In formal British English, what is «How do you do?»?",
+      "opciones": [
+        "A formal greeting on first meeting someone, not a real question",
+        "A question about someone's health",
+        "A way of saying goodbye",
+        "A request for help with a task"
+      ],
+      "respuesta": 0,
+      "explicacion": "«How do you do?» es un saludo formal al conocer a alguien y se responde con el mismo «How do you do?». No pregunta por la salud, como sí hace «How are you?».",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Which is an appropriate way to welcome a visitor to the office?",
+      "opciones": [
+        "Why are you here so early?",
+        "Welcome to our company. Did you have a good trip?",
+        "Sit over there and wait.",
+        "We're very busy today, sorry."
+      ],
+      "respuesta": 1,
+      "explicacion": "Una buena acogida combina la bienvenida con una pregunta amable sobre el viaje (small talk). Las otras opciones hacen sentir al visitante que molesta.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «The goods ___ delivered yesterday.»",
+      "opciones": [
+        "are",
+        "have",
+        "were",
+        "was been"
+      ],
+      "respuesta": 2,
+      "explicacion": "Es una pasiva en pasado: sujeto plural (the goods) + were + participio (delivered). «Yesterday» exige pasado; «was been» no existe.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «If the truck ___ late, we will call the customer.»",
+      "opciones": [
+        "will arrive",
+        "arrived",
+        "would arrive",
+        "arrives"
+      ],
+      "respuesta": 3,
+      "explicacion": "Primer condicional: if + presente simple, will + infinitivo. Después de «if» no se usa «will» en este tipo de oraciones.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «We have worked with this supplier ___ 2019.»",
+      "opciones": [
+        "since",
+        "for",
+        "from",
+        "during"
+      ],
+      "respuesta": 0,
+      "explicacion": "Con el presente perfecto, «since» indica el momento de inicio (since 2019) y «for» la duración (for five years).",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «The container is ___ than the pallet.»",
+      "opciones": [
+        "more heavy",
+        "heavier",
+        "heaviest",
+        "most heavier"
+      ],
+      "respuesta": 1,
+      "explicacion": "Los adjetivos cortos forman el comparativo con -er + than: heavy → heavier than. «Heaviest» es el superlativo y «more heavy» es incorrecto.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «Neither the driver ___ the manager knew the address.»",
+      "opciones": [
+        "or",
+        "and",
+        "nor",
+        "but"
+      ],
+      "respuesta": 2,
+      "explicacion": "La estructura es «neither… nor…» (ni… ni…). «Either… or…» es la correspondiente afirmativa (o… o…).",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence is in the passive voice?",
+      "opciones": [
+        "We shipped the order on Monday morning.",
+        "They are shipping the order.",
+        "She will ship the order.",
+        "The order was shipped on Monday."
+      ],
+      "respuesta": 3,
+      "explicacion": "La pasiva se forma con to be + participio (was shipped) y el foco está en lo que se hace, no en quién lo hace. Las otras frases están en activa.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct question tag: «The invoice has been paid, ___?»",
+      "opciones": [
+        "hasn't it",
+        "isn't it",
+        "doesn't it",
+        "wasn't it"
+      ],
+      "respuesta": 0,
+      "explicacion": "La coletilla repite el auxiliar de la frase en forma negativa: has been paid → hasn't it? Con «is» sería «isn't it?» y con un verbo sin auxiliar, «doesn't it?».",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Which connector expresses contrast?",
+      "opciones": [
+        "Moreover",
+        "However",
+        "Therefore",
+        "Firstly"
+      ],
+      "respuesta": 1,
+      "explicacion": "«However» (sin embargo) introduce un contraste. «Moreover» añade información, «therefore» expresa consecuencia y «firstly» ordena.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Which connector expresses a consequence?",
+      "opciones": [
+        "Although",
+        "Meanwhile",
+        "Therefore",
+        "Instead"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Therefore» (por tanto) introduce una consecuencia. «Although» expresa concesión, «meanwhile» simultaneidad e «instead» sustitución.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.11-020",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «pick up» mean in «The driver will pick up the goods at 8»?",
+      "opciones": [
+        "Deliver",
+        "Refuse",
+        "Pay for",
+        "Collect"
+      ],
+      "respuesta": 3,
+      "explicacion": "«To pick up» significa recoger: el conductor pasará a recoger la mercancía a las 8. Entregar es «to deliver» o «drop off».",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

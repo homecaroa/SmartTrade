@@ -2950,6 +2950,193 @@
      "en_alcance": true
     }
    ]
+  },
+  {
+   "codigo": "0179",
+   "nombre": "Inglés profesional",
+   "horas": 70,
+   "fuente": "RD 1574/2011 (BOE-A-2011-19439), módulo profesional «Inglés», código 0179: resultados de aprendizaje y criterios leídos en el texto del BOE el 02/12/2026; índice del libro de texto del alumno (Academia del Transportista, COM_B_0179; fotos del dueño del 02/12/2026; el índice numera dos veces «1.5» y el segundo, «Horarios, fechas y cantidades», es el 1.7). Por ahora solo el tema 1; los temas 2 a 4 se añaden después.",
+   "disponible": true,
+   "resultados_aprendizaje": {
+    "1": "Reconoce información profesional y cotidiana contenida en todo tipo de discursos orales emitidos por cualquier medio de comunicación en lengua estándar, interpretando con precisión el contenido del mensaje.",
+    "2": "Interpreta información profesional contenida en textos escritos complejos, analizando de forma comprensiva sus contenidos.",
+    "3": "Emite mensajes orales claros y bien estructurados, analizando el contenido de la situación y adaptándose al registro lingüístico del interlocutor.",
+    "4": "Elabora documentos e informes propios de la actividad profesional o de la vida académica y cotidiana, relacionando los recursos lingüísticos con el propósito del escrito.",
+    "5": "Aplica actitudes y comportamientos profesionales en situaciones de comunicación, describiendo las relaciones típicas y características del país de la lengua extranjera."
+   },
+   "criterios": {
+    "RA1.a": "Se ha identificado la idea principal del mensaje.",
+    "RA1.b": "Se ha reconocido la finalidad de mensajes radiofónicos y de otro material grabado o retransmitido pronunciado en lengua estándar identificando el estado de ánimo y el tono del hablante.",
+    "RA1.c": "Se ha extraído información de grabaciones en lengua estándar, relacionadas con la vida social, profesional o académica.",
+    "RA1.d": "Se han identificado los puntos de vista y las actitudes del hablante.",
+    "RA1.e": "Se han identificado las ideas principales de declaraciones y mensajes sobre temas concretos y abstractos, en lengua estándar y con un ritmo normal.",
+    "RA1.f": "Se ha comprendido con todo detalle lo que se le dice en lengua estándar, incluso en un ambiente con ruido de fondo.",
+    "RA1.g": "Se han extraído las ideas principales de conferencias, charlas e informes, y otras formas de presentación académica y profesional lingüísticamente complejas.",
+    "RA1.h": "Se ha tomado conciencia de la importancia de comprender globalmente un mensaje, sin entender todos y cada uno de los elementos del mismo.",
+    "RA2.a": "Se ha leído con un alto grado de independencia, adaptando el estilo y la velocidad de la lectura a distintos textos y finalidades y utilizando fuentes de referencia apropiadas de forma selectiva.",
+    "RA2.b": "Se ha interpretado la correspondencia relativa a su especialidad, captando fácilmente el significado esencial.",
+    "RA2.c": "Se han interpretado, con todo detalle, textos extensos y de relativa complejidad, relacionados o no con su especialidad, pudiendo releer las secciones más difíciles de los mismos.",
+    "RA2.d": "Se ha relacionado el texto con el ámbito de la actividad profesional a que se refiere.",
+    "RA2.e": "Se ha identificado con rapidez el contenido y la importancia de noticias, artículos e informes sobre una amplia serie de temas profesionales y se ha decidido si es oportuno un análisis más profundo.",
+    "RA2.f": "Se han realizado traducciones de textos complejos utilizando material de apoyo en caso necesario.",
+    "RA2.g": "Se han interpretado mensajes técnicos recibidos a través de soportes telemáticos: e-mail y fax.",
+    "RA2.h": "Se han interpretado instrucciones extensas y complejas, que estén dentro de su especialidad.",
+    "RA3.a": "Se han identificado los registros utilizados para la emisión del mensaje.",
+    "RA3.b": "Se ha expresado con fluidez, precisión y eficacia sobre una amplia serie de temas generales, académicos, profesionales o de ocio, marcando con claridad la relación entre las ideas.",
+    "RA3.c": "Se ha comunicado espontáneamente, adoptando un nivel de formalidad adecuado a las circunstancias.",
+    "RA3.d": "Se han utilizado normas de protocolo en presentaciones formales e informales.",
+    "RA3.e": "Se ha utilizado correctamente la terminología de la profesión.",
+    "RA3.f": "Se han expresado y defendido puntos de vista con claridad, proporcionando explicaciones y argumentos adecuados.",
+    "RA3.g": "Se ha descrito y secuenciado un proceso de trabajo de su competencia.",
+    "RA3.h": "Se ha argumentado con todo detalle la elección de una determinada opción o procedimiento de trabajo elegido.",
+    "RA3.i": "Se ha solicitado la reformulación del discurso o parte del mismo cuando se ha considerado necesario.",
+    "RA4.a": "Se han redactado textos claros y detallados sobre una variedad de temas relacionados con su especialidad, sintetizando y evaluando información y argumentos procedentes de varias fuentes.",
+    "RA4.b": "Se ha organizado la información con corrección, precisión y coherencia, solicitando y/ o facilitando información de tipo general o detallada.",
+    "RA4.c": "Se han redactado informes, destacando los aspectos significativos y ofreciendo detalles relevantes que sirvan de apoyo.",
+    "RA4.d": "Se ha cumplimentado documentación específica de su campo profesional.",
+    "RA4.e": "Se han aplicado las fórmulas establecidas y el vocabulario específico en la cumplimentación de documentos.",
+    "RA4.f": "Se han resumido artículos, manuales de instrucciones y otros documentos escritos, utilizando un vocabulario amplio para evitar la repetición frecuente.",
+    "RA4.g": "Se han utilizado las fórmulas de cortesía propias del documento que se ha de elaborar.",
+    "RA5.a": "Se han definido los rasgos más significativos de las costumbres y usos de la comunidad donde se habla la lengua extranjera.",
+    "RA5.b": "Se han descrito los protocolos y normas de relación social propios del país.",
+    "RA5.c": "Se han identificado los valores y creencias propios de la comunidad donde se habla la lengua extranjera.",
+    "RA5.d": "Se ha identificado los aspectos socio-profesionales propios de la actividad profesional, en cualquier tipo de texto.",
+    "RA5.e": "Se han aplicado los protocolos y normas de relación social propios del país de la lengua extranjera.",
+    "RA5.f": "Se han reconocido los marcadores lingüísticos de la procedencia regional."
+   },
+   "unidades": [
+    {
+     "num": 1,
+     "titulo": "Comprensión oral precisa",
+     "ra": [
+      1
+     ],
+     "pagina": 5,
+     "apartados": [
+      {
+       "id": "1.1",
+       "titulo": "Discursos y mensajes generales y profesionales del sector",
+       "pagina": 7
+      },
+      {
+       "id": "1.2",
+       "titulo": "Distintos acentos de los hablantes",
+       "pagina": 15
+      },
+      {
+       "id": "1.3",
+       "titulo": "Diferentes registros de formalidad",
+       "pagina": 18
+      },
+      {
+       "id": "1.4",
+       "titulo": "Mensajes directos, telefónicos, radiofónicos, televisivos, grabados",
+       "pagina": 23
+      },
+      {
+       "id": "1.5",
+       "titulo": "Idea principal y secundaria en presentaciones y debates",
+       "pagina": 27
+      },
+      {
+       "id": "1.6",
+       "titulo": "Instrucciones sobre operaciones y tareas propias del puesto de trabajo",
+       "pagina": 29
+      },
+      {
+       "id": "1.7",
+       "titulo": "Horarios, fechas y cantidades",
+       "pagina": 38
+      },
+      {
+       "id": "1.8",
+       "titulo": "Expresiones de opinión, preferencia, gusto y reclamaciones",
+       "pagina": 56
+      },
+      {
+       "id": "1.9",
+       "titulo": "Solicitud de información general y específica del sector",
+       "pagina": 59
+      },
+      {
+       "id": "1.10",
+       "titulo": "Terminología específica de la actividad profesional",
+       "pagina": 62
+      },
+      {
+       "id": "1.11",
+       "titulo": "Normas de convivencia y protocolo",
+       "pagina": 66
+      },
+      {
+       "id": "1.12",
+       "titulo": "Fórmulas de cortesía",
+       "pagina": 68
+      },
+      {
+       "id": "1.13",
+       "titulo": "Fórmulas de saludo, acogida y despedida",
+       "pagina": 69
+      },
+      {
+       "id": "1.14",
+       "titulo": "Recursos gramaticales",
+       "pagina": 74
+      },
+      {
+       "id": "1.15",
+       "titulo": "Recursos lingüísticos",
+       "pagina": 84
+      }
+     ],
+     "tests": [
+      {
+       "id": "1.1",
+       "titulo": "Mensajes orales: idea principal, acentos, registros e instrucciones",
+       "apartados": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+       ],
+       "archivo": "0179/1.1",
+       "ra_extra": [
+        5
+       ]
+      },
+      {
+       "id": "1.7",
+       "titulo": "Horarios, fechas, cantidades, opiniones, solicitudes y terminología del sector",
+       "apartados": [
+        "1.7",
+        "1.8",
+        "1.9",
+        "1.10"
+       ],
+       "archivo": "0179/1.7"
+      },
+      {
+       "id": "1.11",
+       "titulo": "Protocolo, cortesía, saludos y recursos gramaticales",
+       "apartados": [
+        "1.11",
+        "1.12",
+        "1.13",
+        "1.14",
+        "1.15"
+       ],
+       "archivo": "0179/1.11",
+       "ra_extra": [
+        3,
+        5
+       ]
+      }
+     ],
+     "en_alcance": true
+    }
+   ]
   }
  ],
  "convocatorias_madrid": [

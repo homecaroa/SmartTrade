@@ -1,0 +1,367 @@
+{
+  "modulo": "0179",
+  "tema": "1.1",
+  "titulo": "Mensajes orales: idea principal, acentos, registros e instrucciones",
+  "preguntas": [
+    {
+      "id": "0179-1.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Listen: «Good morning, this is Anna from Delta Freight. I'm calling because your shipment to Lyon will be delayed until Thursday due to a strike at the port.» What is the main idea of the message?",
+      "opciones": [
+        "The shipment to Lyon will arrive later than planned",
+        "Delta Freight is opening a new office in Lyon",
+        "The port of Lyon has closed down for good",
+        "Anna wants to cancel the order planned for next Thursday"
+      ],
+      "respuesta": 0,
+      "explicacion": "La idea principal es el retraso: «will be delayed until Thursday» (se retrasará hasta el jueves) por una huelga en el puerto. No se habla de abrir oficinas ni de cancelar el pedido.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Listen: «I'm terribly sorry, but I'm afraid we've lost your documents.» What is the speaker's attitude?",
+      "opciones": [
+        "Enthusiastic",
+        "Apologetic",
+        "Indifferent",
+        "Angry"
+      ],
+      "respuesta": 1,
+      "explicacion": "«I'm terribly sorry» e «I'm afraid…» son fórmulas de disculpa y de dar malas noticias: el hablante se disculpa (apologetic). Enthusiastic sería entusiasta e indifferent, indiferente.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "A recorded message says: «Please hold the line; your call is important to us.» What is the purpose of the message?",
+      "opciones": [
+        "To end the call because the office is closed",
+        "To transfer the caller to another company",
+        "To ask the caller to wait to be attended",
+        "To ask the caller to send a written complaint"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Hold the line» significa «no cuelgue, espere». Es el típico mensaje de espera: pide que aguardes a que te atiendan. No dice que la oficina esté cerrada.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "A speaker uses the words «lorry», «flat» and «queue». Which variety of English is he most likely using?",
+      "opciones": [
+        "American English",
+        "Canadian English",
+        "Caribbean English",
+        "British English"
+      ],
+      "respuesta": 3,
+      "explicacion": "Lorry (camión), flat (piso) y queue (cola) son palabras británicas. En inglés americano se diría truck, apartment y line. Reconocer estas marcas ayuda a identificar la procedencia del hablante.",
+      "criterio": "RA5.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Which American English word corresponds to the British «lorry»?",
+      "opciones": [
+        "Truck",
+        "Van",
+        "Trailer",
+        "Wagon"
+      ],
+      "respuesta": 0,
+      "explicacion": "Lorry (británico) = truck (americano): el camión. Van es una furgoneta, trailer un remolque y wagon un vagón o carro.",
+      "criterio": "RA5.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Which pair shows the same word in British and in American spelling?",
+      "opciones": [
+        "travel / traveller",
+        "colour / color",
+        "cheque / checking",
+        "programme / programmer"
+      ],
+      "respuesta": 1,
+      "explicacion": "Colour (británico) y color (americano) son la misma palabra con distinta ortografía; igual que centre/center u organise/organize. Los otros pares son palabras diferentes.",
+      "criterio": "RA5.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Which is the most formal way to ask someone to repeat what they said?",
+      "opciones": [
+        "What? Say that again.",
+        "Eh? Come again?",
+        "I beg your pardon, could you repeat that, please?",
+        "Huh? Repeat it."
+      ],
+      "respuesta": 2,
+      "explicacion": "«I beg your pardon» y «could you…, please?» son fórmulas formales y corteses. «What?», «Eh?» o «Huh?» son coloquiales y pueden sonar bruscas en un contexto profesional.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Words like «gonna», «wanna» and «yeah» are typical of…",
+      "opciones": [
+        "formal business letters",
+        "legal contracts",
+        "official customs forms",
+        "informal spoken English"
+      ],
+      "respuesta": 3,
+      "explicacion": "Gonna (going to), wanna (want to) y yeah (yes) son formas coloquiales de la lengua hablada. No se usan en cartas formales, contratos ni formularios oficiales.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Radio traffic report: «Heavy congestion on the M25 near junction 10 after an accident; expect delays of around 40 minutes.» What should a driver going that way expect?",
+      "opciones": [
+        "Delays of about 40 minutes",
+        "A motorway closed for 10 hours",
+        "An accident at junction 40",
+        "Clear roads after junction 10"
+      ],
+      "respuesta": 0,
+      "explicacion": "El mensaje dice «expect delays of around 40 minutes»: unos 40 minutos de retraso por la congestión. El 10 es el número del cruce (junction), no de horas.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Voicemail: «Hi, it's Tom. The container number is MSCU 4521873. Please call me back before 5 p.m.» What does Tom want?",
+      "opciones": [
+        "The container to be sent at 5 p.m.",
+        "A call back before 5 p.m.",
+        "A new container number",
+        "An email with the invoice"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Call me back before 5 p.m.» = devuélveme la llamada antes de las cinco de la tarde. El número de contenedor es información, no lo que pide.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "In a presentation, the speaker says: «First, I'll talk about costs; then, about delivery times; finally, about our new warehouse.» What is this part of the talk?",
+      "opciones": [
+        "The conclusion of the presentation",
+        "A question from the audience",
+        "An outline of the presentation",
+        "A summary of the costs"
+      ],
+      "respuesta": 2,
+      "explicacion": "First…, then…, finally… anuncian los puntos que se van a tratar: es la introducción o el esquema (outline) de la presentación. La conclusión llega al final y suele empezar con «To sum up» o «In conclusion».",
+      "criterio": "RA1.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase usually introduces the main conclusion of a talk?",
+      "opciones": [
+        "For instance, …",
+        "By the way, …",
+        "On the other hand, …",
+        "To sum up, …"
+      ],
+      "respuesta": 3,
+      "explicacion": "«To sum up» (en resumen) introduce la conclusión. «For instance» da un ejemplo, «by the way» cambia de tema de pasada y «on the other hand» introduce un contraste.",
+      "criterio": "RA1.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "In a debate, someone says: «I see your point, but I'm not entirely convinced.» What is the speaker doing?",
+      "opciones": [
+        "Politely disagreeing",
+        "Fully agreeing",
+        "Changing the subject",
+        "Asking for information"
+      ],
+      "respuesta": 0,
+      "explicacion": "«I see your point, but…» reconoce el argumento del otro antes de discrepar: es un desacuerdo cortés. «Not entirely convinced» = no del todo convencido.",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "You don't understand every word of a phone message from a client. What is the best strategy?",
+      "opciones": [
+        "Hang up and wait for the client to send an email",
+        "Focus on the key information and ask about the rest",
+        "Pretend you understood everything to save time",
+        "Ask the client to switch to Spanish for the rest of the call"
+      ],
+      "respuesta": 1,
+      "explicacion": "No hace falta entender todas las palabras para captar el mensaje: se identifica la información clave y se pide que repitan o aclaren lo dudoso. Fingir que se ha entendido provoca errores.",
+      "criterio": "RA1.h",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Instruction: «Make sure the pallet is wrapped before you load it onto the truck.» What must be done first?",
+      "opciones": [
+        "Load the truck",
+        "Unload the pallet",
+        "Wrap the pallet",
+        "Check the truck"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Before you load it» indica el orden: primero se envuelve (wrap) el palé con film y después se carga en el camión.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Instruction: «Don't stack more than three pallets high.» What is the maximum height allowed?",
+      "opciones": [
+        "Two pallets",
+        "Four pallets",
+        "Thirteen pallets",
+        "Three pallets"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Don't stack more than three pallets high» = no apiles más de tres palés de altura. El máximo permitido es, por tanto, tres.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "The warehouse manager says: «Forklifts must not exceed 10 km/h inside the building.» What does «must not» express here?",
+      "opciones": [
+        "A prohibition",
+        "A suggestion",
+        "A possibility",
+        "A past habit"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Must not» (mustn't) expresa prohibición: no se debe superar esa velocidad. Para una sugerencia se usaría «should» y para una posibilidad, «may» o «might».",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Directions: «Turn left at the gate; the loading bay is then on your right.» Where is the loading bay?",
+      "opciones": [
+        "On the left, straight after the gate",
+        "On the right, after turning left at the gate",
+        "Straight ahead, behind the gate",
+        "On the right, before you reach the gate"
+      ],
+      "respuesta": 1,
+      "explicacion": "Primero se gira a la izquierda en la puerta (gate) y después el muelle de carga (loading bay) queda a la derecha. Seguir el orden de las instrucciones es clave.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "A TV advert says: «Order now and get free shipping!» What is its purpose?",
+      "opciones": [
+        "To inform about a strike",
+        "To give safety instructions",
+        "To persuade viewers to buy",
+        "To apologise for a delay"
+      ],
+      "respuesta": 2,
+      "explicacion": "El imperativo «Order now» y la oferta «free shipping» (envío gratis) buscan convencer al espectador de que compre. Es la finalidad típica de un anuncio.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Listen: «Although sales fell in March, we expect a strong recovery in the second half of the year.» What is the main message?",
+      "opciones": [
+        "Sales have fallen all year long",
+        "The company will close in March",
+        "Sales doubled in March",
+        "Sales should improve later in the year"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Although» presenta un dato negativo (las ventas bajaron en marzo), pero la idea principal va después: se espera una fuerte recuperación (strong recovery) en la segunda mitad del año.",
+      "criterio": "RA1.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

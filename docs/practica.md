@@ -317,3 +317,22 @@ corregida para decir exactamente qué se leyó y qué no.
 - Ejercicios de cálculo para 0623, 0625 y 0627 (hoy solo 0622 tiene 10, con su comprobación en `scripts/practica/calculos.mjs`).
 - Módulos restantes de 1.º y 2.º (0825, 0826, 0824…) y el test final con ejercicios.
 - Enlazar cada test con el caso práctico del Modo Aprendizaje que trabaja el mismo RA (`docs/curriculo.md`).
+
+## Inglés profesional (0179): alta y tema 1 (02/12/2026)
+
+- **Currículo:** resultados de aprendizaje y criterios del módulo «Inglés» (código 0179, 70 h) leídos en el texto del RD
+  1574/2011 en el BOE. Las preguntas citan esos criterios.
+- **Estructura:** la del libro del alumno (Academia del Transportista, COM_B_0179). Su índice numera dos veces «1.5»: el
+  segundo («Horarios, fechas y cantidades», p. 38) es el 1.7, y así se registra.
+- **Tema 1, comprensión oral** (RA1, con RA5 para acentos y protocolo y RA3 para gramática): 3 tests de 20 preguntas.
+  - Enunciados y opciones en inglés; explicación en español, porque es lo que enseña al fallar.
+  - Nivel «general»: es conocimiento de la lengua, sin una fuente primaria que citar.
+  - La correcta es la opción más larga en el 28 % (tras alargar 10 distractores; antes, 43 %).
+- **Comprobado:** un criterio de otro RA en el tema 1 hace fallar `validar` (mutación revertida).
+- **Pendiente:**
+  - temas 2 a 4. Solo se dan de alta en el catálogo cuando tengan preguntas: el validador exige que cada apartado de una
+    unidad en alcance esté cubierto, y una unidad vacía saldría en la página sin nada que hacer;
+  - Habilidades comunicativas en lengua extranjera profesional (COM001): no figura en el RD del título ni en la Orden
+    EFP/628/2022, y el documento autonómico que parece recogerla no se pudo descargar. Hace falta su programación o sus
+    resultados de aprendizaje.
+- **Banco:** 2.159 preguntas.
