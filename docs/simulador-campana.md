@@ -227,9 +227,8 @@ Además, en el nivel 7, si un conductor temporal del nivel 4 termina su contrato
 | 9 | Variable con aval | ★★ |
 | 9 | La mala | no lo supera |
 
-**Pendiente, anterior a esta entrega:**
-- El temporal del pico del nivel 4 se va sin cobrar los 12 días por año del art. 49.1.c. Son unos 90 €. Corregirlo cambiaría las campañas guardadas, así que queda anotado.
-- Dos clientes nuevos pueden salir con el mismo nombre ficticio.
+**Pendiente, anterior a esta entrega:** los dos fallos que se anotaban aquí (el temporal del pico sin indemnización y
+dos clientes con el mismo nombre) se corrigieron en las reglas 4 (§4 sexies).
 
 ### Verificación de la tercera entrega
 
@@ -380,6 +379,35 @@ La mala no gana clientes y pierde algo de dinero; sus errores se califican como 
 - **Especialización:** contenido de las otras cuatro líneas.
 - **Historias:** más (oportunidad de internacionalización, competidor que amenaza, socio que propone expandirse, crisis por una decisión anterior).
 - **Bots:** las estrategias automáticas solo usan la historia de forma sencilla.
+
+## 4 sexies. Reglas 4 (02/12/2026): dos fallos antiguos
+
+Solo para campañas nuevas; las guardadas se reproducen con sus reglas.
+
+- **Fin de un contrato temporal sin indemnización.**
+  - **Causa:** el motor daba de baja a quien acababa su contrato sin pagar nada. Los 12 días por año del art. 49.1.c
+    solo se cargaban al decidir «no renovar» en el nivel 7.
+  - **Quiénes se iban sin cobrar:**
+    - el temporal del pico del nivel 4;
+    - el temporal de la historia «Crecer demasiado rápido»;
+    - un junior temporal cuyo contrato acabara fuera de la ventana del nivel 7.
+  - **Corrección:** ahora se paga cuando acaba de verdad cualquier contrato temporal, y el nivel 7 deja de cargarla por
+    adelantado.
+  - **Cuánto es:** el temporal del pico (3 semanas, 1.500 € al mes) cobra 34,62 €. Aquí se anotaban «unos 90 €», que no
+    salía de la fórmula.
+  - **Un fallo evitado al corregirlo:** cargarla donde se da de baja a la persona la habría pasado a la semana siguiente,
+    porque los gastos de la semana ya se habían sumado (el mismo fallo que tuvo la multa del cártel). Se carga antes.
+- **Dos clientes fijos nuevos con el mismo nombre ficticio.**
+  - **Corrección:** el nombre se sortea entre los que no lleva ya un cliente tuyo, consumiendo el mismo número del
+    sorteo, así que el resto de la partida no cambia.
+  - **Si no queda ninguno libre:** «…, segunda sede».
+  - El marketing ya evitaba repetir nombres desde las reglas 3.
+- **Comprobado:**
+  - **Pruebas nuevas** en `tests/campaign.test.ts`. Con las reglas 4 se paga la indemnización la misma semana y el
+    balance cuadra; con las 3, no se paga. Con las reglas 4 nunca sale un nombre ocupado; con las 3, sí salía.
+  - **Mutaciones:** dos, una por corrección, y las dos ponen la prueba en rojo.
+  - **Reproducción:** 576 campañas con las reglas 1–3 (12 semillas, 4 planes, con y sin rescate, y las políticas de
+    crecimiento de las reglas 3) dan un resultado idéntico, byte a byte, con el código de `main` y con el nuevo.
 
 ## 5. Conservación de los modos actuales
 

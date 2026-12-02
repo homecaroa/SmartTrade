@@ -1,6 +1,6 @@
 import { round2 } from "../../learning/money";
 import { intIn, stream } from "../rng";
-import { capacityKm, charge, learn, palletCapacity, registerClients, transportKm, unlock, variablePerKm } from "./helpers";
+import { capacityKm, charge, clientName, learn, palletCapacity, registerClients, transportKm, unlock, variablePerKm } from "./helpers";
 import type { CampaignState, Decision, Grade, Option } from "./model";
 import { LEAD } from "./leads";
 import { SPOT, SUB_RATE } from "./params";
@@ -148,15 +148,20 @@ export function decideSpotV2(s: CampaignState, d: Decision, op: string) {
 export function leadDecisionsV2(s: CampaignState, NAMES: string[]): Decision[] {
   const r = stream(s.seed, s.abs, "campana-clientes");
   if (r() >= LEAD.chance * (s.company.reputation.fiabilidad >= 70 ? 1 : 0.5)) return [];
-  const i = Math.floor(r() * NAMES.length), id = `nuevo-${s.abs}`;
-  registerClients({ [id]: NAMES[i] });
+  // Reglas 4 (02/12/2026): el nombre se sortea entre los que no tiene ya un cliente tuyo; antes podían salir dos clientes
+  // distintos con el mismo nombre ficticio. Se consume el mismo número del sorteo, así que el resto de la partida no cambia.
+  const taken = new Set(s.company.deals.map((x) => clientName(x.client)));
+  const pool = s.version >= 4 ? NAMES.filter((x) => !taken.has(x)) : NAMES;
+  const u = r(), id = `nuevo-${s.abs}`;
+  const name = pool.length ? pool[Math.floor(u * pool.length)] : `${NAMES[Math.floor(u * NAMES.length)].replace(" (ficticia)", "")}, segunda sede (ficticia)`;
+  registerClients({ [id]: name });
   const km = intIn(r, LEAD.km.min, LEAD.km.max, 10), rate = round2(LEAD.rate.min + r() * (LEAD.rate.max - LEAD.rate.min));
   const free = freeKm(s);
   if (free < km) { pass(s, km * rate, true); return []; }
   const c = stream(s.seed, s.abs, "campana-cliente-caso");
   const limit = round2(c() * 0.12), kc = c();
   const kase: LeadCase | null = s.level >= 1 && kc < OFFERS.caseChance ? (c() < 0.5 ? "pago90" : "combustible") : null;
-  const head = `${NAMES[i]} te propone un reparto fijo de ${km} km a la semana a ${r2(rate)} €/km (${eur(km * rate)} a la semana). Te quedan unos ${free.toLocaleString("es-ES")} km libres.`;
+  const head = `${name} te propone un reparto fijo de ${km} km a la semana a ${r2(rate)} €/km (${eur(km * rate)} a la semana). Te quedan unos ${free.toLocaleString("es-ES")} km libres.`;
   const base = { id: `cliente-${s.abs}`, key: false, data: { km, rate, client: id, limit, mode: kase ?? "normal" } };
   if (kase === "pago90") return [{ ...base, title: "Un cliente fijo que quiere pagar a 90 días", prompt: `${head} Pero quiere pagar a 90 días.`, hint: "¿Cuánto puede tardar en pagar un cargador en el transporte por carretera? ¿Y por pacto entre empresas?",
     options: [{ id: "30", label: "Aceptar el cliente y decirle que el plazo es de 30 días" }, { id: "90", label: "Aceptar los 90 días" }, { id: "rechazar", label: "Rechazarlo" }] }];

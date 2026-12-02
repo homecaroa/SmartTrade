@@ -7,7 +7,7 @@ import { decideLead } from "./leads";
 import { decideQuiz, decideStore, quizDecision } from "./offers";
 import { applyStrategy, decideGrowth, growthCharges, growthDecisions, growthWeek, isGrowthCard } from "./growth";
 import { has, upgradeById, UPGRADES } from "./upgrades";
-import { activeDeals, capacityKm, charge, clientName, invest, learn, palletCapacity, relate, remember, staffWeekly, transportKm, unlock, variablePerKm, weeklyFixed } from "./helpers";
+import { activeDeals, capacityKm, charge, clientName, invest, learn, palletCapacity, relate, remember, endOfTemporaryPay, staffWeekly, transportKm, unlock, variablePerKm, weeklyFixed } from "./helpers";
 export * from "./helpers";
 
 /**
@@ -194,6 +194,12 @@ function resolveWeek(s: CampaignState, def: LevelDef) {
     loanInterest += interest; loanPrincipal += paid;
     notes.push(`Cuota de ${l.label}: ${round2(interest + paid).toLocaleString("es-ES")} € (${interest.toLocaleString("es-ES")} € de intereses).`);
   }
+  // Reglas 4 (02/12/2026): al acabar un contrato temporal se deben 12 días de salario por año trabajado, en proporción
+  // (Estatuto de los Trabajadores, art. 49.1.c). Hasta las reglas 3 solo se pagaba al decidir «no renovar» en el nivel 7;
+  // el temporal del pico (nivel 4), el de la historia y un junior temporal que acabara fuera de esa ventana se iban sin
+  // cobrarla. Se carga aquí, antes de sumar los gastos, para que salga la semana en que acaba el contrato (unas líneas
+  // más abajo se le da de baja: cargarla allí la habría pasado a la semana siguiente, o perdido al acabar el nivel).
+  if (s.version >= 4) for (const p of c.staff ?? []) if (!p.left && p.contract === "temporal" && p.endAbs !== undefined && p.endAbs <= w) charge(s, `Indemnización por fin de contrato de ${p.name} (12 días por año)`, endOfTemporaryPay(p));
   const financial = round2(creditInterest + loanInterest);
   const other = round2(sum(s.charges.map((x) => x.amount)));
   for (const x of s.charges) if (x.amount && x.label) notes.push(`${x.label}: ${x.amount > 0 ? "−" : "+"}${Math.abs(x.amount).toLocaleString("es-ES")} €.`);
