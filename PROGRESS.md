@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Business Simulator: tiendas online revisadas (02/12/2026)
+Que las tiendas online quedaran por debajo de no hacer marketing era sobre todo del bot: no compraba la web (sin canal digital) y captaba antes de poder servir. Corregido el bot (sin tocar reglas): 57.077 € frente a 53.483 € sin marketing, pero lejos de distribución (71.101 €). La diferencia que queda es de diseño y está pendiente del dueño (`docs/simulador-campana.md`, revisión del 02/12/2026).
+
 ## Business Simulator: reglas 4 de la Campaña (02/12/2026)
 Dos fallos antiguos corregidos para las campañas nuevas: todo contrato temporal que acaba cobra los 12 días por año (art. 49.1.c), no solo el que no se renueva en el nivel 7; y dos clientes fijos nuevos ya no salen con el mismo nombre. Las 576 campañas de prueba con reglas 1–3 se reproducen idénticas. Detalle: `docs/simulador-campana.md` §4 sexies.
 

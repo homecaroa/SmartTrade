@@ -278,3 +278,19 @@ describe("equilibrio y contabilidad (estrategias automáticas)", () => {
     expect(freeKmAt(s, s.abs + LATER.weeks + 1)).toBeGreaterThanOrEqual(capacityKm(s.company) - 5_000);
   }, 60_000);
 });
+
+// 02/12/2026: el bot de «tiendas online» captaba antes de tener la última milla y perdía a los interesados por «pide
+// reparto a domicilio y no lo ofreces»; por eso esa estrategia parecía peor que no hacer marketing. Ahora no capta un
+// segmento hasta poder servirlo, y puede comprar la web para abrir el canal digital.
+describe("bot de tiendas online", () => {
+  it("no pierde interesados por no ofrecer la última milla, y consigue clientes por el canal digital", () => {
+    const ON: GrowthPolicy = { ...DIST, segment: "ecommerce", channels: ["digital", "prospeccion"], specs: ["ultima-milla", "marca-digital"], study: "secundaria", price: "ref", upgrades: ["web"] };
+    let ganados = 0;
+    for (let i = 1; i <= 12; i++) { const sd = i * 7919; // las 12 campañas de la medición (docs/simulador-campana.md)
+      const g = playCampaign(sd, P9, false, CAMPAIGN_VERSION, ON).state.company.growth!;
+      expect(g.leads.filter((l) => l.why?.includes("no lo ofreces"))).toEqual([]);
+      ganados += g.leads.filter((l) => l.stage === "ganado").length;
+    }
+    expect(ganados).toBeGreaterThan(0);
+  }, 300_000);
+});
