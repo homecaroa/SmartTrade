@@ -2955,7 +2955,7 @@
    "codigo": "0179",
    "nombre": "Inglés profesional",
    "horas": 70,
-   "fuente": "RD 1574/2011 (BOE-A-2011-19439), módulo profesional «Inglés», código 0179: resultados de aprendizaje y criterios leídos en el texto del BOE el 02/12/2026; índice del libro de texto del alumno (Academia del Transportista, COM_B_0179; fotos del dueño del 02/12/2026; el índice numera dos veces «1.5» y el segundo, «Horarios, fechas y cantidades», es el 1.7). Por ahora solo el tema 1; los temas 2 a 4 se añaden después.",
+   "fuente": "RD 1574/2011 (BOE-A-2011-19439), módulo profesional «Inglés», código 0179: resultados de aprendizaje y criterios leídos en el texto del BOE el 02/12/2026; índice del libro de texto del alumno (Academia del Transportista, COM_B_0179; fotos del dueño del 02/12/2026; el índice numera dos veces «1.5» y el segundo, «Horarios, fechas y cantidades», es el 1.7).",
    "disponible": true,
    "resultados_aprendizaje": {
     "1": "Reconoce información profesional y cotidiana contenida en todo tipo de discursos orales emitidos por cualquier medio de comunicación en lengua estándar, interpretando con precisión el contenido del mensaje.",
@@ -3132,6 +3132,252 @@
         3,
         5
        ]
+      }
+     ],
+     "en_alcance": true
+    },
+    {
+     "num": 2,
+     "titulo": "Producción oral precisa",
+     "ra": [
+      3
+     ],
+     "pagina": 102,
+     "apartados": [
+      {
+       "id": "2.1",
+       "titulo": "Mensajes en el registro apropiado y con la terminología específica del sector",
+       "pagina": 107
+      },
+      {
+       "id": "2.2",
+       "titulo": "Fórmulas de cortesía",
+       "pagina": 110
+      },
+      {
+       "id": "2.3",
+       "titulo": "Fórmulas de saludo, acogida y despedida",
+       "pagina": 111
+      },
+      {
+       "id": "2.4",
+       "titulo": "Normas de convivencia y protocolo",
+       "pagina": 114
+      },
+      {
+       "id": "2.5",
+       "titulo": "Horas, fechas, estaciones y cantidades",
+       "pagina": 116
+      },
+      {
+       "id": "2.6",
+       "titulo": "Toma, mantenimiento y cesión del turno de palabra en debates y mesas redondas",
+       "pagina": 119
+      },
+      {
+       "id": "2.7",
+       "titulo": "Opiniones, gustos y preferencias",
+       "pagina": 120
+      },
+      {
+       "id": "2.8",
+       "titulo": "Tratamiento de quejas y reclamaciones",
+       "pagina": 120
+      },
+      {
+       "id": "2.9",
+       "titulo": "Recursos gramaticales",
+       "pagina": 122
+      },
+      {
+       "id": "2.10",
+       "titulo": "Recursos lingüísticos",
+       "pagina": 141
+      }
+     ],
+     "tests": [
+      {
+       "id": "2.1",
+       "titulo": "Registro, terminología, cortesía, saludos y protocolo",
+       "apartados": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4"
+       ],
+       "archivo": "0179/2.1",
+       "ra_extra": [
+        5
+       ]
+      },
+      {
+       "id": "2.5",
+       "titulo": "Horas y cantidades, turno de palabra, opiniones y quejas",
+       "apartados": [
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8"
+       ],
+       "archivo": "0179/2.5",
+       "ra_extra": [
+        5
+       ]
+      },
+      {
+       "id": "2.9",
+       "titulo": "Recursos gramaticales y lingüísticos para hablar",
+       "apartados": [
+        "2.9",
+        "2.10"
+       ],
+       "archivo": "0179/2.9"
+      }
+     ],
+     "en_alcance": true
+    },
+    {
+     "num": 3,
+     "titulo": "Interpretación de mensajes escritos en soporte papel y telemático",
+     "ra": [
+      2
+     ],
+     "pagina": 154,
+     "apartados": [
+      {
+       "id": "3.1",
+       "titulo": "Interpretación exacta de la terminología específica del sector",
+       "pagina": 159
+      },
+      {
+       "id": "3.2",
+       "titulo": "Comprensión detallada de la información contenida en informes, formularios, folletos y prensa especializada del sector",
+       "pagina": 160
+      },
+      {
+       "id": "3.3",
+       "titulo": "Comprensión detallada de ofertas de trabajo en el sector",
+       "pagina": 162
+      },
+      {
+       "id": "3.4",
+       "titulo": "Comprensión detallada de instrucciones, memos y avisos",
+       "pagina": 163
+      },
+      {
+       "id": "3.5",
+       "titulo": "Comprensión detallada de correspondencia, e-mail, fax, burofax",
+       "pagina": 164
+      },
+      {
+       "id": "3.6",
+       "titulo": "Recursos gramaticales",
+       "pagina": 169
+      },
+      {
+       "id": "3.7",
+       "titulo": "Recursos lingüísticos",
+       "pagina": 177
+      }
+     ],
+     "tests": [
+      {
+       "id": "3.1",
+       "titulo": "Terminología del sector, informes, formularios, folletos y prensa",
+       "apartados": [
+        "3.1",
+        "3.2"
+       ],
+       "archivo": "0179/3.1"
+      },
+      {
+       "id": "3.3",
+       "titulo": "Ofertas de trabajo, instrucciones, avisos y correspondencia",
+       "apartados": [
+        "3.3",
+        "3.4",
+        "3.5"
+       ],
+       "archivo": "0179/3.3"
+      },
+      {
+       "id": "3.6",
+       "titulo": "Recursos gramaticales y lingüísticos para leer",
+       "apartados": [
+        "3.6",
+        "3.7"
+       ],
+       "archivo": "0179/3.6"
+      }
+     ],
+     "en_alcance": true
+    },
+    {
+     "num": 4,
+     "titulo": "Emisión de textos escritos",
+     "ra": [
+      4
+     ],
+     "pagina": 180,
+     "apartados": [
+      {
+       "id": "4.1",
+       "titulo": "Producción de textos cotidianos y profesionales del sector, usando los registros adecuados al contexto de comunicación",
+       "pagina": 185
+      },
+      {
+       "id": "4.2",
+       "titulo": "Redacción de avisos, mensajes y facturas profesionales",
+       "pagina": 188
+      },
+      {
+       "id": "4.3",
+       "titulo": "Redacción de «currículum vítae» y cartas de presentación",
+       "pagina": 191
+      },
+      {
+       "id": "4.4",
+       "titulo": "Redacción de correspondencia, fax, e-mail",
+       "pagina": 195
+      },
+      {
+       "id": "4.5",
+       "titulo": "Recursos gramaticales",
+       "pagina": 196
+      },
+      {
+       "id": "4.6",
+       "titulo": "Recursos lingüísticos",
+       "pagina": 204
+      }
+     ],
+     "tests": [
+      {
+       "id": "4.1",
+       "titulo": "Registro escrito, avisos, mensajes, informes y facturas",
+       "apartados": [
+        "4.1",
+        "4.2"
+       ],
+       "archivo": "0179/4.1"
+      },
+      {
+       "id": "4.3",
+       "titulo": "Currículum, carta de presentación y correspondencia",
+       "apartados": [
+        "4.3",
+        "4.4"
+       ],
+       "archivo": "0179/4.3"
+      },
+      {
+       "id": "4.5",
+       "titulo": "Recursos gramaticales y lingüísticos para escribir",
+       "apartados": [
+        "4.5",
+        "4.6"
+       ],
+       "archivo": "0179/4.5"
       }
      ],
      "en_alcance": true

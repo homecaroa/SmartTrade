@@ -1,0 +1,367 @@
+{
+  "modulo": "0179",
+  "tema": "2.5",
+  "titulo": "Horas y cantidades, turno de palabra, opiniones y quejas",
+  "preguntas": [
+    {
+      "id": "0179-2.5-001",
+      "tipo": "opcion_unica",
+      "enunciado": "How do you say 15:30 in conversation?",
+      "opciones": [
+        "Half past three in the afternoon",
+        "Quarter past three in the afternoon",
+        "Half past five in the afternoon",
+        "Three fifteen in the morning"
+      ],
+      "respuesta": 0,
+      "explicacion": "15:30 son las tres y media de la tarde: «half past three» (o «three thirty») «in the afternoon» o «p.m.». Quarter past three serían las 3:15.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-002",
+      "tipo": "opcion_unica",
+      "enunciado": "How do you say the date 21/03 in British English?",
+      "opciones": [
+        "The twenty-one of March",
+        "The twenty-first of March",
+        "The twentieth-first of March",
+        "The twenty March first"
+      ],
+      "respuesta": 1,
+      "explicacion": "En las fechas se usan ordinales: twenty-first, no twenty-one. En británico se dice «the twenty-first of March» (o «March the twenty-first»).",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Which season comes after summer?",
+      "opciones": [
+        "Spring",
+        "Winter",
+        "Autumn",
+        "Easter"
+      ],
+      "respuesta": 2,
+      "explicacion": "Después del verano viene el otoño: autumn en británico y fall en americano. Easter es la Semana Santa, no una estación.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-004",
+      "tipo": "opcion_unica",
+      "enunciado": "What is the American English word for «autumn»?",
+      "opciones": [
+        "Leaf",
+        "Drop",
+        "Down",
+        "Fall"
+      ],
+      "respuesta": 3,
+      "explicacion": "En Estados Unidos el otoño es «fall», por la caída de las hojas. Usarlo es una marca de inglés americano.",
+      "criterio": "RA5.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-005",
+      "tipo": "opcion_unica",
+      "enunciado": "How do you read 0.75 m aloud?",
+      "opciones": [
+        "Nought point seven five metres",
+        "Zero comma seventy-five metres",
+        "Seventy-five metres",
+        "Seven point five metres"
+      ],
+      "respuesta": 0,
+      "explicacion": "El decimal se lee «point» y las cifras después del punto se dicen una a una: nought (o zero) point seven five. «Comma» no se usa para decimales en inglés.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-006",
+      "tipo": "opcion_unica",
+      "enunciado": "How do you usually say the year 2026?",
+      "opciones": [
+        "Twenty hundred twenty-six",
+        "Twenty twenty-six",
+        "Two zero two six",
+        "Two thousands twenty-six"
+      ],
+      "respuesta": 1,
+      "explicacion": "Los años se leen en parejas: twenty twenty-six. También vale «two thousand and twenty-six», pero nunca «thousands» en plural.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Which question asks about the number of a countable noun?",
+      "opciones": [
+        "How much pallets do you need?",
+        "How long pallets do you need?",
+        "How many pallets do you need?",
+        "How far pallets do you need?"
+      ],
+      "respuesta": 2,
+      "explicacion": "Con sustantivos contables en plural (pallets) se usa «how many». «How much» es para incontables (how much space) o para precios.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «There isn't ___ space left in the container.»",
+      "opciones": [
+        "many",
+        "a few",
+        "several",
+        "much"
+      ],
+      "respuesta": 3,
+      "explicacion": "Space es incontable, así que en negativa va con «much». Many, a few y several acompañan a sustantivos contables en plural.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-009",
+      "tipo": "opcion_unica",
+      "enunciado": "In a round table, which phrase do you use to take the floor politely?",
+      "opciones": [
+        "If I could just come in here…",
+        "Be quiet, it's my time now…",
+        "You've talked enough already…",
+        "Stop, I'm going to speak…"
+      ],
+      "respuesta": 0,
+      "explicacion": "«If I could just come in here» es la forma cortés de pedir la palabra en un debate. Las demás interrumpen con brusquedad.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase helps you keep the floor when someone tries to interrupt?",
+      "opciones": [
+        "Could I just come in here?",
+        "Could I just finish my point?",
+        "What do you think, Peter?",
+        "Over to you, Peter."
+      ],
+      "respuesta": 1,
+      "explicacion": "«Could I just finish my point?» sirve para mantener el turno. «Could I come in here?» es para tomarlo y las otras dos ceden la palabra.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase gives the floor to another speaker?",
+      "opciones": [
+        "Hang on, I haven't finished yet.",
+        "If I may add something here…",
+        "What's your view on this, Maria?",
+        "Let me make one more point."
+      ],
+      "respuesta": 2,
+      "explicacion": "Preguntar a otra persona su opinión («What's your view…?») le cede el turno. Las demás sirven para mantenerlo o tomarlo.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-012",
+      "tipo": "opcion_unica",
+      "enunciado": "You didn't understand a point in a debate. Which phrase asks the speaker to rephrase it?",
+      "opciones": [
+        "Sorry, I totally agree with you there.",
+        "Sorry, that's all from me for now.",
+        "Sorry, let me add one more point.",
+        "Sorry, could you put that another way?"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Could you put that another way?» pide que reformulen la idea. También sirven «Could you rephrase that?» o «What do you mean by…?».",
+      "criterio": "RA3.i",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence expresses strong agreement?",
+      "opciones": [
+        "I couldn't agree more.",
+        "I'm not so sure about that.",
+        "I see things differently.",
+        "That's partly true, but…"
+      ],
+      "respuesta": 0,
+      "explicacion": "«I couldn't agree more» significa «no podría estar más de acuerdo». Las demás expresan duda, desacuerdo o acuerdo parcial.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence argues for a choice?",
+      "opciones": [
+        "I'd choose rail, but I can't really say why.",
+        "The main reason I'd choose rail is that it's cheaper.",
+        "Rail or road, it makes no difference to me at all.",
+        "Let's just flip a coin to decide between the two."
+      ],
+      "respuesta": 1,
+      "explicacion": "Argumentar una elección es dar el motivo: «The main reason… is that…». Las demás eligen sin razones o renuncian a decidir.",
+      "criterio": "RA3.h",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «I prefer road transport ___ rail.»",
+      "opciones": [
+        "than",
+        "that",
+        "to",
+        "from"
+      ],
+      "respuesta": 2,
+      "explicacion": "La estructura es «prefer A to B»: I prefer road transport to rail. «Than» va con «would rather» (I'd rather go by road than by rail).",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct option: «I'd rather ___ by plane.»",
+      "opciones": [
+        "to travel",
+        "travelling",
+        "travelled",
+        "travel"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Would rather» va seguido de infinitivo sin «to»: I'd rather travel by plane (preferiría ir en avión).",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-017",
+      "tipo": "opcion_unica",
+      "enunciado": "A customer complains on the phone. What should you say first?",
+      "opciones": [
+        "I'm very sorry to hear that. Let me look into it.",
+        "That isn't my department, so I can't do anything.",
+        "I think you must have made a mistake yourself.",
+        "Please call back tomorrow when my boss is here."
+      ],
+      "respuesta": 0,
+      "explicacion": "Ante una queja, primero se muestra empatía y se asume la gestión: «I'm sorry to hear that» y «Let me look into it» (déjeme investigarlo).",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence offers a solution to a complaint?",
+      "opciones": [
+        "We'll think about it one day, maybe.",
+        "We'll send you a replacement free of charge.",
+        "Complaints are not accepted by phone.",
+        "It's the carrier's fault, not ours."
+      ],
+      "respuesta": 1,
+      "explicacion": "Ofrecer una sustitución gratuita (replacement free of charge) resuelve la queja. Las demás la aplazan, la rechazan o culpan a otro.",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-019",
+      "tipo": "opcion_unica",
+      "enunciado": "A client reports that some boxes arrived «crushed». What happened to them?",
+      "opciones": [
+        "They were stolen on the way",
+        "They arrived wet and stained",
+        "They were damaged by pressure",
+        "They arrived too early"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Crushed» significa aplastado: las cajas se dañaron por presión, por ejemplo por apilar demasiado peso encima.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.5-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Complete the description of the process: «___, we check the order; then we pick the items; finally, we pack them.»",
+      "opciones": [
+        "Finally",
+        "Then",
+        "After",
+        "First"
+      ],
+      "respuesta": 3,
+      "explicacion": "Para secuenciar un proceso se usa First…, then…, finally… «After» solo no sirve para empezar; habría que decir «after that».",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

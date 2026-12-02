@@ -1,0 +1,367 @@
+{
+  "modulo": "0179",
+  "tema": "3.3",
+  "titulo": "Ofertas de trabajo, instrucciones, avisos y correspondencia",
+  "preguntas": [
+    {
+      "id": "0179-3.3-001",
+      "tipo": "opcion_unica",
+      "enunciado": "A job advert says: «Fluent English essential; French desirable.» Which is true?",
+      "opciones": [
+        "English is required; French is an advantage",
+        "French is required; English is an advantage",
+        "Both languages are required to apply",
+        "Neither language is needed for the job"
+      ],
+      "respuesta": 0,
+      "explicacion": "En los anuncios, «essential» es requisito y «desirable», un mérito que se valora pero no se exige.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-002",
+      "tipo": "opcion_unica",
+      "enunciado": "A job advert offers a «full-time, permanent position». What does it mean?",
+      "opciones": [
+        "A part-time job for a limited period",
+        "A job with full working hours and no end date",
+        "A job that is offered only in summer",
+        "An unpaid period of training"
+      ],
+      "respuesta": 1,
+      "explicacion": "Full-time es a jornada completa y permanent, indefinido. Lo contrario serían part-time (parcial) y temporary (temporal).",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-003",
+      "tipo": "opcion_unica",
+      "enunciado": "In a job advert, «salary negotiable» means…",
+      "opciones": [
+        "there is no salary at all",
+        "the salary is fixed by law",
+        "the pay can be discussed",
+        "the pay is given in shares"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Negotiable» significa que se puede negociar: el sueldo se acuerda con el candidato.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-004",
+      "tipo": "opcion_unica",
+      "enunciado": "A job advert asks you to send your CV «by 15 May at the latest». What does it mean?",
+      "opciones": [
+        "Only on 15 May",
+        "After 15 May",
+        "Around 15 May",
+        "No later than 15 May"
+      ],
+      "respuesta": 3,
+      "explicacion": "«By» + fecha significa «como muy tarde ese día» y «at the latest» lo refuerza. Se puede enviar antes, pero no después.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-005",
+      "tipo": "opcion_unica",
+      "enunciado": "What is a «cover letter» in a job application?",
+      "opciones": [
+        "A letter that introduces you and explains your interest in the job",
+        "A list of all your references, with their phone numbers and their job titles",
+        "A letter from the company rejecting a candidate",
+        "The envelope in which the application is posted"
+      ],
+      "respuesta": 0,
+      "explicacion": "La cover letter es la carta de presentación que acompaña al CV: explica quién eres y por qué te interesa el puesto.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-006",
+      "tipo": "opcion_unica",
+      "enunciado": "A notice says: «No unauthorised personnel beyond this point.» What does it mean?",
+      "opciones": [
+        "Everyone must stop here and wait until somebody comes to collect them",
+        "Only people with permission can go further",
+        "Staff must show their ID cards here",
+        "The area ahead is closed for repairs"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Unauthorised personnel» es el personal no autorizado: a partir de ahí solo pueden pasar quienes tengan permiso.",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-007",
+      "tipo": "opcion_unica",
+      "enunciado": "A label on a box reads «This side up». What does it mean?",
+      "opciones": [
+        "Open the box on this side only",
+        "Lift the box from this side",
+        "Keep the box with this side on top",
+        "Print the address on this side"
+      ],
+      "respuesta": 2,
+      "explicacion": "«This side up» indica la posición correcta: esa cara debe quedar arriba. Suele ir con flechas.",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-008",
+      "tipo": "opcion_unica",
+      "enunciado": "A label reads «Keep dry». What must you do?",
+      "opciones": [
+        "Store the goods in a freezer",
+        "Leave the goods in the sun",
+        "Add water to the goods",
+        "Protect the goods from water"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Keep dry» significa mantener en lugar seco: proteger de la lluvia y la humedad. Se representa con un paraguas.",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Instruction: «Ensure the engine is switched off prior to refuelling.» When must the engine be switched off?",
+      "opciones": [
+        "Before refuelling",
+        "After refuelling",
+        "During the trip",
+        "When the tank is empty"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Prior to» es una forma formal de decir «before»: el motor se apaga antes de repostar.",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-010",
+      "tipo": "opcion_unica",
+      "enunciado": "A memo says: «All staff are reminded that the canteen will be closed on Friday.» What is its purpose?",
+      "opciones": [
+        "To invite staff to a party",
+        "To inform staff about a closure",
+        "To ask staff to clean the canteen",
+        "To announce new canteen prices"
+      ],
+      "respuesta": 1,
+      "explicacion": "El memo recuerda (remind) un cierre: su finalidad es informar. No invita ni pide nada.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-011",
+      "tipo": "opcion_unica",
+      "enunciado": "In an internal memo, «FYI» means…",
+      "opciones": [
+        "for your interest",
+        "file your invoice",
+        "for your information",
+        "finish your inventory"
+      ],
+      "respuesta": 2,
+      "explicacion": "FYI = for your information (para tu información). Indica que el mensaje es informativo y no exige acción.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-012",
+      "tipo": "opcion_unica",
+      "enunciado": "An email ends: «I look forward to hearing from you.» What does the writer expect?",
+      "opciones": [
+        "A visit",
+        "A payment",
+        "A parcel",
+        "A reply"
+      ],
+      "respuesta": 3,
+      "explicacion": "«I look forward to hearing from you» significa «quedo a la espera de sus noticias»: se espera una respuesta.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-013",
+      "tipo": "opcion_unica",
+      "enunciado": "An email says «Please find attached the invoice». Where is the invoice?",
+      "opciones": [
+        "In a file sent with the email",
+        "Written out in the body of the email itself, below the signature",
+        "In a letter sent by post",
+        "On the company website"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Attached» significa adjunto: la factura va en un archivo enviado con el correo. En una carta en papel se diría «enclosed».",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «cc» mean in an email?",
+      "opciones": [
+        "The message has been cancelled",
+        "A copy is sent to other people",
+        "The content has been confirmed",
+        "The contact has been changed"
+      ],
+      "respuesta": 1,
+      "explicacion": "Cc (carbon copy) es «con copia»: otras personas reciben el mensaje para estar informadas. Bcc es copia oculta.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "A supplier writes: «We regret to inform you that the goods are out of stock.» What is the message?",
+      "opciones": [
+        "The goods have been sent today",
+        "The price of the goods has gone down",
+        "The goods are not available at the moment",
+        "The goods were damaged in transit"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Out of stock» es agotado. «We regret to inform you» es la fórmula formal para dar una mala noticia.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "A letter begins: «Further to our telephone conversation…». What does the writer do?",
+      "opciones": [
+        "Ask for a phone call",
+        "Cancel a phone call",
+        "Complain about a phone call",
+        "Refer to a previous phone call"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Further to…» (en relación con, a raíz de) remite a un contacto anterior; aquí, a una llamada.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Why would a Spanish company send a «burofax» instead of an ordinary email?",
+      "opciones": [
+        "To have legal proof of the content and its delivery",
+        "Because it is faster and cheaper than email",
+        "Because it allows very large files and photos to be attached to it",
+        "Because the receiver can reply immediately"
+      ],
+      "respuesta": 0,
+      "explicacion": "El burofax con certificación de texto y acuse de recibo deja prueba fehaciente de qué se envió y de que se entregó. Por eso se usa en reclamaciones y requerimientos.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "An email reads: «Kindly confirm receipt of this message.» What should you do?",
+      "opciones": [
+        "Forward it to a colleague in the accounts department",
+        "Reply to say you have received it",
+        "Print it and file it",
+        "Delete it after reading"
+      ],
+      "respuesta": 1,
+      "explicacion": "«Confirm receipt» es acusar recibo: responder diciendo que lo has recibido. «Kindly» es una forma formal de «please».",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "An email says «Your order is due to arrive on Monday». What does «due to» mean here?",
+      "opciones": [
+        "Because of",
+        "Owed to",
+        "Expected to",
+        "Unable to"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Be due to + infinitivo» significa estar previsto. Ojo: «due to + sustantivo» significa «debido a» (due to the strike).",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-3.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "A client writes: «Unless we receive the goods by Friday, we will cancel the order.» What happens if the goods arrive on Thursday?",
+      "opciones": [
+        "The order will be cancelled",
+        "The client will pay twice",
+        "The client will return the goods",
+        "The order will not be cancelled"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Unless» significa «a menos que»: solo se cancela si no llegan antes del viernes. Si llegan el jueves, el pedido sigue.",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

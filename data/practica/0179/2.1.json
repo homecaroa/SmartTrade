@@ -1,0 +1,367 @@
+{
+  "modulo": "0179",
+  "tema": "2.1",
+  "titulo": "Registro, terminología, cortesía, saludos y protocolo",
+  "preguntas": [
+    {
+      "id": "0179-2.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "You are phoning a client you have never spoken to. Which opening uses the right register?",
+      "opciones": [
+        "Good afternoon, this is Laura Pérez from Iberlog. Is that Mr Hill?",
+        "Hey, it's Laura here. Is that Hill on the phone, or someone else, then?",
+        "Hi there, who am I talking to right now, then?",
+        "Laura here. Put Mr Hill on the line for me, quick."
+      ],
+      "respuesta": 0,
+      "explicacion": "Con alguien a quien no conoces se usa un registro formal: saludo, nombre y empresa, y «Mr» + apellido. «Hey», «quick» o pedir que «pongan» a alguien suenan bruscos.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Which term do you use to tell a client the price of carrying goods by sea?",
+      "opciones": [
+        "Fare",
+        "Freight rate",
+        "Luggage fee",
+        "Ticket price"
+      ],
+      "respuesta": 1,
+      "explicacion": "Freight rate es la tarifa del flete, el precio de transportar mercancía. Fare es el billete de un pasajero, y luggage fee, el recargo por equipaje.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Which expression names the date by which goods must be delivered?",
+      "opciones": [
+        "Delivery note",
+        "Delivery van",
+        "Delivery deadline",
+        "Delivery address"
+      ],
+      "respuesta": 2,
+      "explicacion": "Deadline es la fecha límite. Delivery note es el albarán, delivery van la furgoneta de reparto y delivery address la dirección de entrega.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence suits an informal chat with a colleague you know well?",
+      "opciones": [
+        "Would you be so kind as to join me for a coffee, sir?",
+        "I hereby invite you to a coffee before the meeting.",
+        "We request the pleasure of your company for coffee.",
+        "Fancy a coffee before the meeting?"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Fancy a…?» es una invitación coloquial británica, adecuada con un compañero de confianza. Las otras son tan formales que resultan raras o incluso irónicas en ese contexto.",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Which is the most appropriate way to ask your manager for a day off?",
+      "opciones": [
+        "Would it be possible for me to take Friday off?",
+        "Give me Friday off, I need a rest.",
+        "I'm taking Friday off this week, so that's OK with you, yeah?",
+        "Friday off for me this week, right?"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Would it be possible for me to…?» es una petición cortés, adecuada con un superior. Las demás imponen o dan por hecha la decisión.",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "You must refuse a client's request. Which sentence is the most polite?",
+      "opciones": [
+        "No way, we can't do that for you, so please stop asking us.",
+        "I'm afraid we won't be able to do that this time.",
+        "Forget it, it's completely impossible.",
+        "That's not really our problem, sorry."
+      ],
+      "respuesta": 1,
+      "explicacion": "«I'm afraid…» suaviza una mala noticia y «this time» deja la puerta abierta. Las otras opciones rechazan de forma brusca o se desentienden del cliente.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase offers help politely?",
+      "opciones": [
+        "You will book a taxi now.",
+        "Book a taxi yourself, please.",
+        "Shall I book a taxi for you?",
+        "Did you book a taxi yesterday?"
+      ],
+      "respuesta": 2,
+      "explicacion": "«Shall I…?» sirve para ofrecerse a hacer algo (¿quiere que…?). Las demás ordenan, se desentienden o preguntan por el pasado.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "A visitor thanks you for a pleasant meeting. Which reply is suitable?",
+      "opciones": [
+        "Yes, it's finally over, thank goodness.",
+        "No problem. Bye, then, see you never.",
+        "Whatever. Close the door when you go.",
+        "It was a pleasure. Have a safe trip back."
+      ],
+      "respuesta": 3,
+      "explicacion": "«It was a pleasure» responde con cortesía al agradecimiento y desear buen viaje de vuelta es la despedida habitual con un visitante.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "How do you introduce a colleague formally?",
+      "opciones": [
+        "May I introduce Mr Jones, our sales manager?",
+        "This is Jones. He sells stuff, OK?",
+        "Jones, the sales guy, is over there.",
+        "Here you have to Mr Jones, the boss of sales."
+      ],
+      "respuesta": 0,
+      "explicacion": "«May I introduce…?» seguido del nombre y el cargo es la presentación formal. «Here you have to» es un calco incorrecto del español «aquí tienes a».",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "What is the correct reply when someone says «Nice to meet you»?",
+      "opciones": [
+        "I'm fine, thanks.",
+        "Nice to meet you too.",
+        "Me too nice.",
+        "Yes, it is a nice meeting."
+      ],
+      "respuesta": 1,
+      "explicacion": "A «Nice to meet you» se responde «Nice to meet you too» (o «You too»). «I'm fine, thanks» es la respuesta a «How are you?».",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Which phrase is a polite way to close a business meeting?",
+      "opciones": [
+        "OK, that's it for today, so everybody just go away now, please.",
+        "Right, out you go, everyone, the room is booked.",
+        "Thank you all for coming; I'll send the minutes tomorrow.",
+        "We are done here, so leave now, please, quickly."
+      ],
+      "respuesta": 2,
+      "explicacion": "Agradecer la asistencia y anunciar el envío del acta (minutes) es un cierre cortés y profesional. Las demás echan a los asistentes.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "How do you greet a group of clients when you arrive at a formal dinner at 8 p.m.?",
+      "opciones": [
+        "Good night, everyone.",
+        "Good afternoon, everyone.",
+        "Good morning, everyone.",
+        "Good evening, everyone."
+      ],
+      "respuesta": 3,
+      "explicacion": "Por la tarde-noche se saluda con «Good evening». «Good night» es una despedida (al irse o antes de dormir), no un saludo.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «See you later» express?",
+      "opciones": [
+        "A friendly goodbye",
+        "A formal greeting",
+        "An apology",
+        "A complaint"
+      ],
+      "respuesta": 0,
+      "explicacion": "«See you later» es una despedida informal y amable (hasta luego). No es un saludo ni una disculpa.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "In the UK, someone you have just met asks «How are you?». What is the expected answer?",
+      "opciones": [
+        "A detailed account of your health problems",
+        "A short reply such as «Fine, thanks. And you?»",
+        "Silence, because it is a very personal question",
+        "A question about how much money they earn"
+      ],
+      "respuesta": 1,
+      "explicacion": "En el trato social británico «How are you?» es casi un saludo: se espera una respuesta breve y devolver la pregunta, no un informe de salud.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Which topic is usually best avoided in small talk with a new British client?",
+      "opciones": [
+        "The weather",
+        "Their journey",
+        "Their salary",
+        "The hotel"
+      ],
+      "respuesta": 2,
+      "explicacion": "El sueldo, la religión o la política se consideran temas delicados. El tiempo, el viaje o el hotel son los temas típicos de una charla trivial (small talk).",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «to be on first-name terms» with someone mean?",
+      "opciones": [
+        "To meet each other for the first time",
+        "To be the first person in a queue",
+        "To sign the first contract together",
+        "To call each other by your first names"
+      ],
+      "respuesta": 3,
+      "explicacion": "Estar «on first-name terms» es tratarse por el nombre de pila, señal de confianza. Con alguien nuevo se suele empezar con Mr/Ms + apellido hasta que te invite a tutearlo.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "A British colleague says «Let's grab a bite after work». What are they suggesting?",
+      "opciones": [
+        "Having something to eat together",
+        "Buying a new bag together",
+        "Catching a train together",
+        "Working late together"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Grab a bite» es una expresión coloquial para comer algo rápido. Es una invitación informal entre compañeros.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence opens a formal presentation?",
+      "opciones": [
+        "So, routes. Let's get going with this, shall we, guys?",
+        "Good morning. Today I'd like to talk about our new routes.",
+        "Er… hello? Can I start? Is this thing even on?",
+        "Quiet, please, everybody, I'm talking now, OK?"
+      ],
+      "respuesta": 1,
+      "explicacion": "Una presentación formal empieza saludando y anunciando el tema: «Today I'd like to talk about…». Las demás opciones son demasiado coloquiales o descorteses.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Which verb is the formal equivalent of «get» in «We'll get the goods on Monday»?",
+      "opciones": [
+        "grab",
+        "catch",
+        "receive",
+        "nab"
+      ],
+      "respuesta": 2,
+      "explicacion": "En un contexto formal, «get» (en el sentido de recibir) se sustituye por «receive». Grab y nab son coloquiales y significan agarrar o pillar.",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-2.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Which verb is the formal equivalent of «ask for» in business?",
+      "opciones": [
+        "beg",
+        "shout for",
+        "nag",
+        "request"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Request» es la forma formal de pedir algo. Beg es suplicar, shout for es pedir a gritos y nag es dar la lata.",
+      "criterio": "RA3.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

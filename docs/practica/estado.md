@@ -132,8 +132,17 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 1.1 Mensajes orales: idea principal, acentos, registros e instrucciones | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 | 20 | 0 | 0 | 20 | 0 |
 | 1.7 Horarios, fechas, cantidades, opiniones, solicitudes y terminología del sector | 1.7, 1.8, 1.9, 1.10 | 20 | 0 | 0 | 20 | 0 |
 | 1.11 Protocolo, cortesía, saludos y recursos gramaticales | 1.11, 1.12, 1.13, 1.14, 1.15 | 20 | 0 | 0 | 20 | 0 |
+| 2.1 Registro, terminología, cortesía, saludos y protocolo | 2.1, 2.2, 2.3, 2.4 | 20 | 0 | 0 | 20 | 0 |
+| 2.5 Horas y cantidades, turno de palabra, opiniones y quejas | 2.5, 2.6, 2.7, 2.8 | 20 | 0 | 0 | 20 | 0 |
+| 2.9 Recursos gramaticales y lingüísticos para hablar | 2.9, 2.10 | 20 | 0 | 0 | 20 | 0 |
+| 3.1 Terminología del sector, informes, formularios, folletos y prensa | 3.1, 3.2 | 20 | 0 | 0 | 20 | 0 |
+| 3.3 Ofertas de trabajo, instrucciones, avisos y correspondencia | 3.3, 3.4, 3.5 | 20 | 0 | 0 | 20 | 0 |
+| 3.6 Recursos gramaticales y lingüísticos para leer | 3.6, 3.7 | 20 | 0 | 0 | 20 | 0 |
+| 4.1 Registro escrito, avisos, mensajes, informes y facturas | 4.1, 4.2 | 20 | 0 | 0 | 20 | 0 |
+| 4.3 Currículum, carta de presentación y correspondencia | 4.3, 4.4 | 20 | 0 | 0 | 20 | 0 |
+| 4.5 Recursos gramaticales y lingüísticos para escribir | 4.5, 4.6 | 20 | 0 | 0 | 20 | 0 |
 
-**Total:** 2159 preguntas y 10 ejercicios. Oficial 665 (31 %), secundaria 248, general 1246.
+**Total:** 2339 preguntas y 10 ejercicios. Oficial 665 (28 %), secundaria 248, general 1426.
 
 ## Preguntas con fuente secundaria (revisar contra la fuente primaria)
 
