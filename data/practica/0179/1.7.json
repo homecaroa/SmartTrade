@@ -1,0 +1,367 @@
+{
+  "modulo": "0179",
+  "tema": "1.7",
+  "titulo": "Horarios, fechas, cantidades, opiniones, solicitudes y terminología del sector",
+  "preguntas": [
+    {
+      "id": "0179-1.7-001",
+      "tipo": "opcion_unica",
+      "enunciado": "«The truck will arrive at quarter to three.» What time will it arrive?",
+      "opciones": [
+        "2:45",
+        "3:15",
+        "3:45",
+        "2:15"
+      ],
+      "respuesta": 0,
+      "explicacion": "«Quarter to three» = un cuarto para las tres, es decir, las 2:45. Las 3:15 serían «quarter past three».",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-002",
+      "tipo": "opcion_unica",
+      "enunciado": "In American English, how is the date «08/04» usually read?",
+      "opciones": [
+        "April 8th",
+        "August 4th",
+        "August 8th",
+        "April 4th"
+      ],
+      "respuesta": 1,
+      "explicacion": "En Estados Unidos las fechas se escriben mes/día: 08/04 es el 4 de agosto. En Reino Unido se escriben día/mes, así que la misma fecha sería el 8 de abril. Conviene escribir el mes con letras para evitar errores.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-003",
+      "tipo": "opcion_unica",
+      "enunciado": "In British English, «08/04» usually means…",
+      "opciones": [
+        "4 August",
+        "8 August",
+        "8 April",
+        "4 April"
+      ],
+      "respuesta": 2,
+      "explicacion": "En inglés británico, como en español, va primero el día y después el mes: 08/04 es el 8 de abril. En inglés americano sería el 4 de agosto.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-004",
+      "tipo": "opcion_unica",
+      "enunciado": "How is «two point five tonnes» written in figures?",
+      "opciones": [
+        "25 t",
+        "2,500 t",
+        "0.25 t",
+        "2.5 t"
+      ],
+      "respuesta": 3,
+      "explicacion": "En inglés el decimal se marca con punto: two point five = 2.5. La coma separa los miles (2,500 = dos mil quinientos), justo al revés que en español.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-005",
+      "tipo": "opcion_unica",
+      "enunciado": "How is «1,500 kg» read in English?",
+      "opciones": [
+        "One thousand five hundred kilograms",
+        "One point five kilograms",
+        "Fifteen kilograms",
+        "One hundred fifty kilograms"
+      ],
+      "respuesta": 0,
+      "explicacion": "En inglés la coma separa los miles: 1,500 = one thousand five hundred (o fifteen hundred). «One point five» sería 1.5.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-006",
+      "tipo": "opcion_unica",
+      "enunciado": "«Our office is open from Monday to Friday, nine to five.» When can you call?",
+      "opciones": [
+        "Every day, from 9 p.m. to 5 a.m.",
+        "On weekdays, from 9 a.m. to 5 p.m.",
+        "At weekends, from 9 a.m. to 5 p.m.",
+        "On Mondays, from 9 a.m. to 5 p.m."
+      ],
+      "respuesta": 1,
+      "explicacion": "Monday to Friday son los días laborables (weekdays) y «nine to five» es el horario de oficina, de 9 de la mañana a 5 de la tarde.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Choose the correct prepositions: «The shipment leaves ___ Monday ___ 10 a.m.»",
+      "opciones": [
+        "in / on",
+        "at / in",
+        "on / at",
+        "on / in"
+      ],
+      "respuesta": 2,
+      "explicacion": "Con los días de la semana se usa «on» (on Monday) y con las horas, «at» (at 10 a.m.). «In» se usa con meses, años y partes del día (in May, in the morning).",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence expresses a preference?",
+      "opciones": [
+        "I've already sent it by sea.",
+        "I can't send it by sea.",
+        "I'm sending it by sea now.",
+        "I'd rather send it by sea."
+      ],
+      "respuesta": 3,
+      "explicacion": "«I'd rather…» (preferiría) expresa preferencia, igual que «I prefer…». Las otras frases describen acciones hechas, imposibles o en curso.",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-009",
+      "tipo": "opcion_unica",
+      "enunciado": "A client says: «I'm afraid I'm not happy with your service.» What is the client doing?",
+      "opciones": [
+        "Making a complaint",
+        "Placing an order",
+        "Asking for a discount",
+        "Thanking the company"
+      ],
+      "respuesta": 0,
+      "explicacion": "«I'm afraid…» introduce una mala noticia y «not happy with your service» muestra insatisfacción: el cliente está presentando una queja (complaint).",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Which sentence expresses an opinion?",
+      "opciones": [
+        "The train leaves at 8 o'clock.",
+        "In my view, rail transport is more sustainable.",
+        "The container weighs 20 tonnes.",
+        "The invoice was sent yesterday."
+      ],
+      "respuesta": 1,
+      "explicacion": "«In my view» (en mi opinión) introduce una valoración personal. Las demás frases dan hechos comprobables: un horario, un peso, una fecha.",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-011",
+      "tipo": "opcion_unica",
+      "enunciado": "A candidate says: «I'm keen on working in logistics.» What does the speaker mean?",
+      "opciones": [
+        "The speaker dislikes logistics",
+        "The speaker works in logistics now",
+        "The speaker is enthusiastic about logistics",
+        "The speaker has never heard of the logistics sector"
+      ],
+      "respuesta": 2,
+      "explicacion": "«To be keen on» significa estar muy interesado o entusiasmado con algo. El candidato muestra interés por trabajar en logística.",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Which is the most appropriate way to ask a supplier for information?",
+      "opciones": [
+        "Send us your prices now.",
+        "Give me the prices.",
+        "You must send the prices.",
+        "Could you send us your price list, please?"
+      ],
+      "respuesta": 3,
+      "explicacion": "«Could you…, please?» es la forma cortés de pedir algo en un contexto profesional. Los imperativos o «you must» suenan bruscos con un proveedor.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-013",
+      "tipo": "opcion_unica",
+      "enunciado": "A customer asks: «Could you tell me when the goods will be dispatched?» What does the customer want to know?",
+      "opciones": [
+        "The date the goods will be sent",
+        "The price of the goods",
+        "The name of the driver",
+        "The weight of the goods in kilograms"
+      ],
+      "respuesta": 0,
+      "explicacion": "«To dispatch» significa enviar o expedir. El cliente quiere saber cuándo saldrá la mercancía.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-014",
+      "tipo": "opcion_unica",
+      "enunciado": "«Do you happen to know the ETA of the vessel?» What is being asked?",
+      "opciones": [
+        "The name of the ship's captain",
+        "The estimated time of arrival of the ship",
+        "The port where the ship was loaded",
+        "The cost of the sea freight"
+      ],
+      "respuesta": 1,
+      "explicacion": "ETA es la hora o fecha estimada de llegada (estimated time of arrival) y vessel es buque. «Do you happen to know…?» es una forma cortés de preguntar.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-015",
+      "tipo": "opcion_unica",
+      "enunciado": "In shipping, the «consignee» is…",
+      "opciones": [
+        "the person or company that sends the goods",
+        "the company that insures the goods during transport",
+        "the person or company that receives the goods",
+        "the bank that pays for the goods"
+      ],
+      "respuesta": 2,
+      "explicacion": "El consignee es el destinatario o consignatario, a quien se entrega la mercancía. Quien la envía es el shipper o consignor.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-016",
+      "tipo": "opcion_unica",
+      "enunciado": "A «bill of lading» is…",
+      "opciones": [
+        "a tax charged on imported goods",
+        "an insurance policy for the cargo",
+        "a type of pallet used in ports",
+        "a document issued by a carrier for goods shipped by sea"
+      ],
+      "respuesta": 3,
+      "explicacion": "El bill of lading (B/L) es el conocimiento de embarque: el documento que emite el transportista marítimo por la mercancía embarcada. Prueba el contrato y la recepción de la carga.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-017",
+      "tipo": "opcion_unica",
+      "enunciado": "What does «warehouse» mean?",
+      "opciones": [
+        "A building where goods are stored",
+        "A ship that carries containers",
+        "An office where customs officers work",
+        "A shop that sells goods to the public"
+      ],
+      "respuesta": 0,
+      "explicacion": "Warehouse es almacén: el edificio donde se guardan mercancías. Un buque portacontenedores es un container ship y una tienda, un shop o store.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-018",
+      "tipo": "opcion_unica",
+      "enunciado": "What is a «forklift»?",
+      "opciones": [
+        "A crane that loads containers onto ships in port",
+        "A vehicle used to lift and move pallets",
+        "A tool used to cut packaging",
+        "A truck that carries liquids"
+      ],
+      "respuesta": 1,
+      "explicacion": "El forklift (o forklift truck) es la carretilla elevadora, que levanta y mueve palés con sus horquillas (forks). La grúa portuaria es un crane.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-019",
+      "tipo": "opcion_unica",
+      "enunciado": "In logistics, «freight» refers to…",
+      "opciones": [
+        "the fear some people have of flying",
+        "a discount for paying in cash",
+        "goods transported, or the price paid to transport them",
+        "the office of a shipping company"
+      ],
+      "respuesta": 2,
+      "explicacion": "Freight son las mercancías transportadas y también el flete, el precio del transporte (freight charges). No hay que confundirlo con fright, que significa miedo.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0179-1.7-020",
+      "tipo": "opcion_unica",
+      "enunciado": "What is «lead time»?",
+      "opciones": [
+        "The maximum time a driver can drive without a break",
+        "The time it takes to load a truck",
+        "The time a ship waits at anchor before entering port",
+        "The time between placing an order and receiving it"
+      ],
+      "respuesta": 3,
+      "explicacion": "Lead time es el plazo de entrega o aprovisionamiento: el tiempo que pasa desde que se hace el pedido hasta que llega. Es clave para calcular cuándo reponer el stock.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de la lengua inglesa (gramática, vocabulario profesional y usos sociales) según el índice del libro de texto; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

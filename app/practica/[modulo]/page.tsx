@@ -20,7 +20,7 @@ export default async function ModuloPage({ params }: { params: Promise<{ modulo:
     <div className="space-y-5">
       <header className="space-y-1">
         <h1 className="text-2xl font-bold">{m.codigo} · {m.nombre}</h1>
-        <p className="text-sm text-slate-600">{m.unidades.length} unidades didácticas · {total.toLocaleString("es-ES")} preguntas · <Link href="/progreso" className="underline">Mi progreso</Link></p>
+        <p className="text-sm text-slate-600">{m.unidades.length} {m.unidades.length === 1 ? "unidad didáctica" : "unidades didácticas"} · {total.toLocaleString("es-ES")} preguntas · <Link href="/progreso" className="underline">Mi progreso</Link></p>
       </header>
       <ol className="space-y-4">
         {m.unidades.map((u) => {
