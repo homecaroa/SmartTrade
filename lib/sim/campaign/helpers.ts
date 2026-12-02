@@ -40,6 +40,8 @@ export const activeStaff = (c: Company) => (c.staff ?? []).filter((p) => !p.left
 /** Coste para la empresa de una persona a la semana: sueldo bruto más cotizaciones (LABOR). Un mes de juego = 4 semanas. */
 export const personWeekly = (p: Person) => round2(p.salaryMonthly * (1 + LABOR.employerRate[p.contract] + LABOR.accidentRate) / WEEKS_PER_MONTH);
 export const staffWeekly = (c: Company) => round2(sum(activeStaff(c).map(personWeekly)));
+/** Indemnización al acabar un contrato temporal: 12 días de salario por año, en proporción a las semanas (art. 49.1.c). */
+export const endOfTemporaryPay = (p: Person) => round2(p.salaryMonthly / 30 * LABOR.endOfTemporaryDays * (((p.endAbs ?? p.startAbs) - p.startAbs + 1) / 52)); // mismo orden de operaciones que antes: no cambia ni un céntimo en las reglas 1–3
 
 
 /** Nombres de los clientes (los registra cada nivel). */

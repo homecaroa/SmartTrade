@@ -7,7 +7,8 @@ import type { Action, CampaignState } from "@/lib/sim/campaign/model";
 import { L1_STRATEGIES, playCampaign, type Plan } from "@/lib/sim/campaign/strategies";
 import { UPGRADES } from "@/lib/sim/campaign/upgrades";
 import { ACHIEVEMENTS, achieved } from "@/lib/sim/campaign/achievements";
-import { personWeekly } from "@/lib/sim/campaign/helpers";
+import { personWeekly, registerClients } from "@/lib/sim/campaign/helpers";
+import { LEAD_NAMES, leadDecisions } from "@/lib/sim/campaign/leads";
 import { LABOR } from "@/lib/sim/campaign/params";
 import { incidentChance, resolveIncident } from "@/lib/sim/campaign/levels/l6";
 import { COMPETENCE_LABELS } from "@/lib/sim/competences";
@@ -493,5 +494,43 @@ describe("guardado propio de la campaña", () => {
     const r = restore({ seed: 3, levels: [acts] });
     expect(r.dropped).toBe(1);
     expect(r.levels[0]).toHaveLength(1);
+  });
+});
+
+// Reglas 4 (02/12/2026): dos fallos antiguos anotados en docs/simulador-campana.md.
+describe("reglas 4: fin de contrato temporal y nombres de clientes", () => {
+  const enJuego = (v: number) => {
+    let s = apply(newCampaign(7919, v), { t: "empezar" });
+    for (let g = 0; g < 20 && s.pending.length; g++) s = apply(s, { t: "decidir", id: s.pending[0].id, opcion: s.pending[0].options[0].id });
+    return s;
+  };
+  it("un temporal que acaba cobra 12 días por año la misma semana (art. 49.1.c); con las reglas 3, no", () => {
+    for (const v of [3, 4]) {
+      const s0 = enJuego(v);
+      s0.company.staff = [{ id: "t", name: "Conductor temporal", role: "temporal", contract: "temporal", salaryMonthly: 1_500, startAbs: s0.abs - 2, endAbs: s0.abs, trialUntilAbs: s0.abs - 2, satisfaction: 50 }];
+      const s = apply(s0, { t: "cerrar" });
+      const log = s.logs[s.logs.length - 1];
+      const pago = log.notes.find((n) => n.startsWith("Indemnización por fin de contrato"));
+      if (v === 4) { expect(pago).toBe(`Indemnización por fin de contrato de Conductor temporal (12 días por año): −${(34.62).toLocaleString("es-ES")} €.`); expect(log.other).toBeGreaterThanOrEqual(34.62); }
+      else expect(pago).toBeUndefined();
+      expect(s.company.staff![0].left).toBe(true);
+      expect(Math.abs(balanceGap(s))).toBeLessThan(0.01);
+    }
+  });
+  it("un cliente fijo nuevo no sale con el nombre de uno que ya tienes; con las reglas 3, sí podía", () => {
+    const libre = LEAD_NAMES[5];
+    const salen = (v: number) => {
+      const s = enJuego(v);
+      s.company.reputation.fiabilidad = 90;
+      s.company.deals = []; s.data.spotKm = 0; // capacidad libre: así cada sorteo con éxito acaba en una oferta
+      LEAD_NAMES.forEach((n, i) => { if (n !== libre) { registerClients({ [`ya-${i}`]: n }); s.company.deals.push({ id: `ya-${i}`, client: `ya-${i}`, kind: "transporte", km: 0, rate: 1, payWeeks: 4, fromAbs: 0, missed: 0 }); } });
+      const out: string[] = [];
+      for (let a = 1; a < 400; a++) { s.abs = a; for (const d of leadDecisions(s)) out.push(d.prompt); }
+      return out;
+    };
+    const v4 = salen(4), v3 = salen(3);
+    expect(v4.length).toBeGreaterThan(20);
+    expect(v4.every((p) => p.startsWith(libre))).toBe(true);
+    expect(v3.some((p) => !p.startsWith(libre))).toBe(true);
   });
 });

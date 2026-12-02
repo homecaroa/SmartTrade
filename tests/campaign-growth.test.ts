@@ -34,8 +34,10 @@ const closeWeek = (x: CampaignState) => { const w = x.abs; while (x.abs === w &&
 const lead = (over: Partial<Lead>): Lead => ({ id: "T1", name: "Cliente de prueba (ficticio)", segment: "distribucion", channel: "prospeccion", km: 200, rate: 1.05, limit: 1.04, stage: "interes", nextAbs: 0, ...over });
 
 describe("versión, persistencia y migración", () => {
-  it("las campañas nuevas usan las reglas 3; el crecimiento solo se abre en el nivel 4", () => {
-    expect(CAMPAIGN_VERSION).toBe(3);
+  // Hasta el 02/12/2026 las campañas nuevas usaban las reglas 3; las 4 solo corrigen dos fallos (indemnización del
+  // temporal y nombres repetidos) y mantienen el crecimiento, que sigue abriéndose en el nivel 4.
+  it("las campañas nuevas usan las reglas 4; el crecimiento solo se abre en el nivel 4", () => {
+    expect(CAMPAIGN_VERSION).toBe(4);
     const s = apply(newCampaign(1), { t: "empezar" });
     expect(growthOn(s)).toBe(false);
     expect(() => apply(s, { t: "estrategia", accion: "segmento", id: "distribucion" })).toThrow(/nivel 4/);

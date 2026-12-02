@@ -11,8 +11,10 @@
  *   trámites, hay encargos sueltos de almacenaje y preguntas de los módulos en las semanas tranquilas.
  * - 3 (25/11/2026): marketing (investigación, segmentos, canales y embudo), árbol de especialización e historias
  *   ramificadas, conectados entre sí, desde el nivel 4 (docs/simulador-campana.md §4 quinquies).
+ * - 4 (02/12/2026): todo contrato temporal que acaba paga los 12 días por año (art. 49.1.c), no solo el que no se
+ *   renueva en el nivel 7, y dos clientes fijos nuevos ya no pueden salir con el mismo nombre ficticio.
  */
-export const CAMPAIGN_VERSION = 3;
+export const CAMPAIGN_VERSION = 4;
 
 /** Semana de juego = 1 semana; el mes son 4 semanas, como en el resto del simulador. */
 export const WEEKS_PER_MONTH = 4;

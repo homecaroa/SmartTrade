@@ -1,9 +1,8 @@
 import { round2, sum } from "../../../learning/money";
 import { stream } from "../../rng";
-import { activeDeals, activeStaff, charge, clientName, learn, personWeekly, relate, remember, variablePerKm } from "../helpers";
+import { activeDeals, activeStaff, charge, clientName, endOfTemporaryPay, learn, personWeekly, relate, remember, variablePerKm } from "../helpers";
 import { leadDecisions } from "../leads";
 import type { CampaignState, Deal, Decision, Grade } from "../model";
-import { LABOR } from "../params";
 import { spotDecisions } from "../spot";
 import type { DebriefQ, LevelDef } from "./index";
 
@@ -141,7 +140,7 @@ export const LEVEL7: LevelDef = {
     if (d.id.startsWith("renovar-")) {
       const p = (c.staff ?? []).find((x) => x.id === d.data!.person)!;
       if (op === "indefinido") { p.contract = "indefinido"; delete p.endAbs; }
-      else { const years = (p.endAbs! - p.startAbs + 1) / 52; charge(s, `Indemnización por fin de contrato de ${p.name} (12 días por año)`, round2(p.salaryMonthly / 30 * LABOR.endOfTemporaryDays * years)); }
+      else if (s.version < 4) charge(s, `Indemnización por fin de contrato de ${p.name} (12 días por año)`, endOfTemporaryPay(p)); // reglas 4: se paga al acabar (engine.ts)
       learn(s, { id: d.id, what: d.title, answer: d.options.find((o) => o.id === op)!.label, grade: op === "indefinido" ? "correcta" : "razonable", competences: ["0625-RA2"], key: false,
         feedback: op === "indefinido" ? "El contrato por circunstancias de la producción dura como mucho 6 meses (Estatuto de los Trabajadores, art. 15.2): si el trabajo sigue, la necesidad no era temporal y lo que toca es un indefinido. Además cotiza menos por desempleo." : `Al acabar le pagas 12 días de salario por año trabajado (art. 49.1.c) y pierdes ${p.kmBonus ?? 0} km de capacidad a la semana: comprueba que no fallas a ningún cliente.` });
       return;
