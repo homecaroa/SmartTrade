@@ -16,6 +16,7 @@ const ActionSchema = z.discriminatedUnion("t", [
   z.object({ t: z.literal("rescate") }),
   z.object({ t: z.literal("pregunta"), id, opcion: id }),
   z.object({ t: z.literal("estrategia"), accion: z.enum(["investigar", "segmento", "canal", "especializar", "cartera"]), id, opcion: id.optional() }),
+  z.object({ t: z.literal("subcontratacion"), opcion: z.enum(["sub", "sub-margen", "semana", "rechazar"]) }),
 ]);
 const SaveSchema = z.object({
   app: z.literal("smartrade-campana"),
@@ -25,7 +26,7 @@ const SaveSchema = z.object({
   savedAt: z.string().optional(),
 });
 
-export const SUPPORTED_CAMPAIGN_VERSIONS = [1, 2, 3, 4] as const;
+export const SUPPORTED_CAMPAIGN_VERSIONS = [1, 2, 3, 4, 5] as const;
 
 /**
  * Comprueba un archivo de campaña. Sin `version` (archivos muy antiguos): reglas 1. Una versión que esta aplicación no

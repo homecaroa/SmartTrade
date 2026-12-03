@@ -13,8 +13,11 @@
  *   ramificadas, conectados entre sí, desde el nivel 4 (docs/simulador-campana.md §4 quinquies).
  * - 4 (02/12/2026): todo contrato temporal que acaba paga los 12 días por año (art. 49.1.c), no solo el que no se
  *   renueva en el nivel 7, y dos clientes fijos nuevos ya no pueden salir con el mismo nombre ficticio.
+ * - 5 (03/12/2026): los urgentes que no caben se resuelven con una política de subcontratación que se decide una vez,
+ *   y como mucho uno por nivel llega como dilema entre subcontratistas (autorización, precio y forma de pago)
+ *   (docs/simulador-campana.md §4 septies; lib/sim/campaign/subcontract.ts).
  */
-export const CAMPAIGN_VERSION = 4;
+export const CAMPAIGN_VERSION = 5;
 
 /** Semana de juego = 1 semana; el mes son 4 semanas, como en el resto del simulador. */
 export const WEEKS_PER_MONTH = 4;

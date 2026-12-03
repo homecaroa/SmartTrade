@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Business Simulator: reglas 5, subcontratar (03/12/2026)
+«Encargo urgente que no te cabe» salía unas 36 veces por campaña, siempre con la misma respuesta. Ahora decides una vez una política para esos urgentes (se aplica sola y se cambia en la misión) y, como mucho una vez por nivel, llega un dilema entre tres subcontratistas: uno sin autorización de transporte (infracción grave, LOTT art. 141.27), uno al contado y otro a 30 días, más caro. De 36 a 8 cartas por campaña. Las tiendas online, sin cambios. Solo partidas nuevas; las 960 de prueba con reglas 1–4 se reproducen idénticas. Detalle: `docs/simulador-campana.md` §4 septies.
+
 ## Monográfico de Incoterms® 2020 (03/12/2026)
 Nuevo bloque en `/practica` que cuenta en el progreso de Transporte internacional (0622) y de Gestión administrativa (0627): cada pregunta lleva el criterio oficial de su asignatura. Hechos los niveles 1 y 2: 13 tests, 141 preguntas (conceptos y un test por regla), más una tabla de costes y riesgos etapa a etapa. La tabla corrige la de los apuntes del dueño, que daba la importación de DAP al vendedor: según la ICC, la despacha el comprador. Pendientes los niveles 3 a 5 (trampas, casos y cálculo). Banco: 2.600 preguntas. Detalle en `docs/practica.md`.
 

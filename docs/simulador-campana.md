@@ -441,6 +441,48 @@ Solo para campañas nuevas; las guardadas se reproducen con sus reglas.
   - **Reproducción:** 576 campañas con las reglas 1–3 (12 semillas, 4 planes, con y sin rescate, y las políticas de
     crecimiento de las reglas 3) dan un resultado idéntico, byte a byte, con el código de `main` y con el nuevo.
 
+## 4 septies. Reglas 5 (03/12/2026): subcontratar deja de ser una carta repetida
+
+Solo para campañas nuevas; las guardadas se reproducen con sus reglas. Código: `lib/sim/campaign/subcontract.ts`.
+
+- **Problema (lo dijo el dueño jugando, y se midió):** «la mayoría de transportes los tengo que subcontratar, aburre
+  mucho y no se aprende nada». Con las reglas 4, en 12 campañas, «Encargo urgente que no te cabe» salía 32-36 veces por
+  campaña (26-33 % de todas las decisiones), siempre con la misma respuesta buena y la misma explicación. Causa: los
+  urgentes se sortean sin mirar si tienes sitio, y los clientes fijos llenan la furgoneta.
+- **Cambio 1, política:** la primera vez que un urgente no cabe (y deja margen), eliges qué haces con todos:
+  subcontratar si deja margen, solo si deja al menos 0,15 €/km (decisión de diseño, no medida), proponer la semana
+  siguiente o rechazar. Desde entonces se aplica sola, sale en el informe de cada semana y se cambia en la misión
+  (acción `subcontratacion`). «Semana siguiente» solo se aplica si la semana que viene hay sitio; si no, pasa de largo
+  en vez de aceptarse y fallar con penalización.
+- **Cambio 2, dilema:** como mucho una vez por nivel, desde el 2.º, un urgente que no cabe llega con tres
+  subcontratistas (nombres ficticios, precios simulados): uno sin autorización de transporte, normalmente el más
+  barato; uno autorizado que cobra al contado; uno autorizado que cobra a 30 días, más caro por km. Contratar con el que
+  no tiene autorización es infracción grave (LOTT, art. 141.27, leído en el BOE; la inspección y la sanción del juego
+  son simuladas). Entre los autorizados, la buena es el más barato que puedas pagar con tu caja y tu póliza. La póliza
+  cuenta porque sus intereses son mucho menores que el recargo de pagar a 30 días; la primera versión solo miraba la
+  caja y calificaba de grave tirar de una póliza que lo cubría. El dilema usa su propio sorteo, así que las demás
+  secuencias no cambian.
+- **Cambio 3:** lo que no enseña nada ya no interrumpe: lo resuelve la política.
+- **Tiendas online:** sin cambios, por decisión del dueño.
+- **Medido** (12 semillas, la estrategia de 9 niveles):
+
+  | | Reglas 4 | Reglas 5 |
+  |---|---|---|
+  | Cartas de subcontratar por campaña | 35,9 | 8,4 (1 de política, 7,4 dilemas) |
+  | Decisiones por campaña (sin estrategia comercial) | 109 | 85 |
+  | Decisiones por campaña (distribución) | 124 | 104 |
+
+  En 30 semillas, la buena del dilema fue pagar al contado en el 72 % de los casos y a 30 días en el 28 %: no es
+  siempre la misma respuesta. Caja final media de la estrategia buena: −2.167 € con las reglas 4 y −1.934 € con las 5;
+  niveles superados, 8,13 y 8,20.
+- **Comprobado:**
+  - **Pruebas nuevas** en `tests/campaign-subcontract.test.ts` (13).
+  - **Mutaciones:** seis, y las seis ponen las pruebas en rojo: quitar el límite de un dilema por nivel, no contar la
+    póliza, aplazar sin mirar el sitio de la semana siguiente, quitar la versión, quitar la nota semanal y dar
+    autorización a los tres subcontratistas.
+  - **Reproducción:** 960 campañas con las reglas 1–4 dan un resultado idéntico, byte a byte, con el código de `main` y
+    con el nuevo.
+
 ## 5. Conservación de los modos actuales
 
 - **`/simulador`** es ahora el menú. La **Temporada** se ha movido a `/simulador/temporada` y lee **la misma clave** de siempre (`smartrade:simulador:partida`). La **Carrera** sigue en `/simulador/carrera` con su clave.

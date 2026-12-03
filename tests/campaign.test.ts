@@ -82,7 +82,7 @@ describe("continuidad entre niveles", () => {
     const s = nextLevel(s2);
     if (rescueAvailable(s)) {
       const r = apply(s, { t: "rescate" });
-      expect(r.company.cash).toBe(s.company.cash + RESCUE.amount);
+      expect(r.company.cash).toBeCloseTo(s.company.cash + RESCUE.amount, 2); // el motor redondea a céntimos; la suma de la prueba, no
       expect(r.company.partnerShare).toBe(RESCUE.share);
       expect(balanceGap(r)).toBe(0);
     }
@@ -384,10 +384,12 @@ describe("niveles 7 a 9 (24/11/2026)", () => {
 describe("reglas 2 (24/11/2026): menos rechazos, más oficio", () => {
   const P9 = ["equilibrio", "urbana", "poliza", "experta", "cruzado", "prevencion", "servicio", "leasing", "fijo"] as unknown as Plan;
   /** Recorre una campaña acción a acción y devuelve el primer estado con una carta que cumpla `pick`. */
-  function find(pick: (d: Decision, s: CampaignState) => boolean, seeds = SEEDS): { s: CampaignState; d: Decision } {
+  // `version`: la carta «no te cabe» con subcontratar, aplazar o rechazar es de las reglas 2–4; con las 5 la sustituyen
+  // la política y el dilema (tests/campaign-subcontract.test.ts).
+  function find(pick: (d: Decision, s: CampaignState) => boolean, seeds = SEEDS, version?: number): { s: CampaignState; d: Decision } {
     for (const sd of seeds) {
-      const { levels } = playCampaign(sd, P9);
-      let s = newCampaign(sd);
+      const { levels } = playCampaign(sd, P9, false, version);
+      let s = newCampaign(sd, version);
       for (let i = 0; i < levels.length; i++) { if (i > 0) s = nextLevel(s); for (const a of levels[i]) { const d = s.pending.find((x) => pick(x, s)); if (d && s.status === "jugando") return { s, d }; s = apply(s, a); } }
     }
     throw new Error("no se encontró la carta");
@@ -416,7 +418,7 @@ describe("reglas 2 (24/11/2026): menos rechazos, más oficio", () => {
       levels.forEach((acts, i) => { if (i > 0) s = nextLevel(s); for (const a of acts) { for (const d of s.pending) if (d.data?.mode === "lleno") expect(Number(d.data.rate)).toBeGreaterThanOrEqual(SUB_RATE + OFFERS.subMargin); s = apply(s, a); } }); }
   }, 120_000);
   it("subcontratar un urgente: se factura entero, se paga al subcontratista y la contabilidad cuadra (Ley 15/2009, art. 6.1)", () => {
-    const { s, d } = find((x) => x.data?.mode === "lleno");
+    const { s, d } = find((x) => x.data?.mode === "lleno", SEEDS, 4);
     const km = Number(d.data!.km), rate = Number(d.data!.rate);
     const yes = closeWeek(apply(s, { t: "decidir", id: d.id, opcion: "sub" })), no = closeWeek(apply(s, { t: "decidir", id: d.id, opcion: "rechazar" }));
     const a = yes.logs.at(-1)!, b = no.logs.at(-1)!;
@@ -427,7 +429,7 @@ describe("reglas 2 (24/11/2026): menos rechazos, más oficio", () => {
     expect(yes.learning.find((l) => l.id === d.id)!.feedback).toMatch(/art\. 6\.1/);
   }, 60_000);
   it("aplazar a la semana siguiente: si el cliente acepta, esos km entran en la semana que viene", () => {
-    const { s, d } = find((x) => x.data?.mode === "lleno" && Number(x.data.later) === 1);
+    const { s, d } = find((x) => x.data?.mode === "lleno" && Number(x.data.later) === 1, SEEDS, 4);
     const km = Number(d.data!.km);
     const yes = closeWeek(closeWeek(apply(s, { t: "decidir", id: d.id, opcion: "semana" }))), no = closeWeek(closeWeek(apply(s, { t: "decidir", id: d.id, opcion: "rechazar" })));
     expect(yes.logs.at(-1)!.kmDemand - no.logs.at(-1)!.kmDemand).toBe(km);

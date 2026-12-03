@@ -136,9 +136,13 @@ export interface Company {
   upgrades: string[];
   /** Plantilla (desde el nivel 4; ausente antes, para que las campañas guardadas no cambien). */
   staff?: Person[];
+  /** Reglas 5: qué haces con los urgentes que no te caben (se decide una vez; ausente antes, para que las campañas guardadas no cambien). */
+  subPolicy?: SubPolicy;
   /** Lo que decidiste y tiene consecuencias más adelante (p. ej. «aplazaste el pago al taller sin pactarlo»). */
   memory: string[];
 }
+
+export type SubPolicy = "sub" | "sub-margen" | "semana" | "rechazar";
 
 export interface Option { id: string; label: string; detail?: string }
 
@@ -272,6 +276,8 @@ export type Action =
   | { t: "rescate" }
   | { t: "pregunta"; id: string; opcion: string }
   /** Reglas 3: decisiones que toma el jugador por iniciativa propia (no esperan a una carta). */
-  | { t: "estrategia"; accion: "investigar" | "segmento" | "canal" | "especializar" | "cartera"; id: string; opcion?: string };
+  | { t: "estrategia"; accion: "investigar" | "segmento" | "canal" | "especializar" | "cartera"; id: string; opcion?: string }
+  /** Reglas 5: cambiar la política de subcontratación de los urgentes que no caben. */
+  | { t: "subcontratacion"; opcion: SubPolicy };
 
 export interface CampaignSave { app: "smartrade-campana"; version: number; seed: number; levels: Action[][]; savedAt: string }
