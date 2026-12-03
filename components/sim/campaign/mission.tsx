@@ -3,7 +3,8 @@
 import { useState } from "react";
 import { activeDeals, capacityKm, levelDef, levelResult, palletCapacity, RESCUE, rescueAvailable, transportKm, upgradesFor, whatIf, type SaveRef } from "@/lib/sim/campaign/engine";
 import { LEVELS } from "@/lib/sim/campaign/levels";
-import type { Action, CampaignState, Decision } from "@/lib/sim/campaign/model";
+import type { Action, CampaignState, Decision, SubPolicy } from "@/lib/sim/campaign/model";
+import { POLICIES, POLICY_LABEL } from "@/lib/sim/campaign/subcontract";
 import { has } from "@/lib/sim/campaign/upgrades";
 import { growthOn } from "@/lib/sim/campaign/growth/core";
 import { displayOrder } from "@/lib/learning/order";
@@ -95,6 +96,14 @@ function Weeks({ s, onAction }: { s: CampaignState; onAction: (a: Action) => voi
       <section className="grid gap-2 rounded-lg bg-white p-3 text-sm shadow-sm sm:grid-cols-2" aria-label="Capacidad">
         <Meter label={`Furgoneta: ${used.toLocaleString("es-ES")} de ${cap.toLocaleString("es-ES")} km esta semana`} value={used} max={cap} />
         {c.facility && <Meter label={pc ? `Nave: ${pu} de ${pc} palés` : `Nave en obras: lista en la semana ${c.facility.readyAbs - s.abs + s.week} del nivel`} value={pu} max={pc || 1} />}
+        {s.version >= 5 && c.subPolicy && (
+          <label className="text-xs sm:col-span-2">
+            <span className="font-semibold">Urgentes que no te caben:</span>{" "}
+            <select value={c.subPolicy} onChange={(e) => onAction({ t: "subcontratacion", opcion: e.target.value as SubPolicy })} className="mt-1 w-full rounded border border-slate-300 bg-white p-1 text-xs sm:mt-0 sm:w-auto">
+              {POLICIES.map((p) => <option key={p} value={p}>{POLICY_LABEL[p]}</option>)}
+            </select>
+          </label>
+        )}
       </section>
       {s.pending.length > 0 ? (
         <section className="space-y-3" aria-labelledby="bandeja">

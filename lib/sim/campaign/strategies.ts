@@ -1,4 +1,5 @@
 import { apply, capacityKm, nextLevel, newCampaign, rescueAvailable, transportKm } from "./engine";
+import { dilemmaChoice } from "./subcontract";
 import type { Action, CampaignState, Decision } from "./model";
 import { QUIZ } from "./quiz";
 import { specBlocked, specById } from "./growth/specs";
@@ -47,6 +48,9 @@ function offerChoice(s: CampaignState, d: Decision, bad: boolean): string {
   const good: Record<string, string> = { lleno: "sub", documentos: "doc", estiba: "ellos", valor: "declarar", pago90: "30", combustible: "aviso" };
   const wrong: Record<string, string> = { lleno: "rechazar", documentos: "sin", estiba: "indicar", valor: "normal", pago90: "90", combustible: "renuncia" };
   const mode = String(d.data?.mode ?? "normal");
+  // Reglas 5: la buena fija «subcontratar si deja margen» y en el dilema elige bien; la mala rechaza y elige al que no tiene autorización.
+  if (mode === "politica") return bad ? "rechazar" : "sub";
+  if (mode === "dilema") return dilemmaChoice(s, d, bad);
   if (mode === "normal") return bad || fits(s, d) ? "aceptar" : "rechazar";
   // Una carta con caso que ya no cabe (otra decisión de la semana ocupó el sitio): la buena la rechaza.
   if (!bad && mode !== "lleno" && !fits(s, d)) return "rechazar";

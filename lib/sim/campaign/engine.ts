@@ -3,6 +3,7 @@ import { LEVELS, type LevelDef } from "./levels";
 import type { Action, CampaignSave, CampaignState, Company, Decision, LearningRec, WeekLog } from "./model";
 import { BANKRUPT_WEEKS, CAMPAIGN_VERSION, REPUTATION, START, SUB_RATE, VAN, WEEKS_PER_MONTH } from "./params";
 import { decideSpot } from "./spot";
+import { policyNotes } from "./subcontract";
 import { decideLead } from "./leads";
 import { decideQuiz, decideStore, quizDecision } from "./offers";
 import { applyStrategy, decideGrowth, growthCharges, growthDecisions, growthWeek, isGrowthCard } from "./growth";
@@ -56,6 +57,12 @@ export function apply(prev: CampaignState, a: Action): CampaignState {
   if (a.t === "estrategia") {
     if (s.version < 3) throw new Error("Esta partida usa unas reglas sin estrategia comercial.");
     applyStrategy(s, a);
+    return s;
+  }
+  if (a.t === "subcontratacion") {
+    if (s.version < 5) throw new Error("Esta partida usa unas reglas sin política de subcontratación.");
+    if (!s.company.subPolicy) throw new Error("Aún no has fijado una política de subcontratación.");
+    s.company.subPolicy = a.opcion;
     return s;
   }
   if (a.t === "rescate") {
@@ -225,6 +232,7 @@ function resolveWeek(s: CampaignState, def: LevelDef) {
     const leads = Number(s.data.passedLeads ?? 0);
     notes.push(`Por falta de sitio pasaron de largo ${passedN === 1 ? "una oferta" : `${passedN} ofertas`}${leads ? ` (${leads === 1 ? "un cliente fijo" : `${leads} clientes fijos`})` : ""}: ${Math.round(Number(s.data.passedRev)).toLocaleString("es-ES")} € que no facturaste.`);
   }
+  if (s.version >= 5) policyNotes(s, notes);
   if (s.data.nextSpotKm) { s.data.spotKm = Number(s.data.nextSpotKm); s.data.spotRev = Number(s.data.nextSpotRev); s.data.nextSpotKm = 0; s.data.nextSpotRev = 0; }
   const log: WeekLog = { abs: w, week: s.week, level: s.level, revenue, variable, fixed, financial, other, amortization, result, ...(staff ? { staff } : {}), kmDemand: transportKm(c, w) + spotKm, kmCapacity: capacityKm(c), kmServed, pallets, palletCapacity: cap, collections: round2(collections), payments: round2(payments), cashEnd: c.cash, notes, ...(passedN ? { passed: { n: passedN, revenue: round2(Number(s.data.passedRev)) } } : {}) };
   if (passedN) { s.data.passedN = 0; s.data.passedRev = 0; s.data.passedLeads = 0; }

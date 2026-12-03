@@ -5,6 +5,7 @@ import type { CampaignState, Decision, Grade, Option } from "./model";
 import { LEAD } from "./leads";
 import { SPOT, SUB_RATE } from "./params";
 import { QUIZ } from "./quiz";
+import { decideSubcontract, subcontractCard } from "./subcontract";
 import { has } from "./upgrades";
 
 /**
@@ -48,6 +49,7 @@ function spotCard(s: CampaignState, i: number, km: number, rate: number): Decisi
   const base = { id: `urgente-${s.abs}-${i + 1}`, key: false, data: { km, rate, limit, later, hit } as Record<string, string | number> };
   if (!fits) {
     if (rate < SUB_RATE + OFFERS.subMargin) { pass(s, money); return null; }
+    if (s.version >= 5) return subcontractCard(s, base, km, rate, later === 1, free);
     return { ...base, title: "Encargo urgente que no te cabe", data: { ...base.data, mode: "lleno" },
       prompt: `Un cliente necesita ${km} km esta semana a ${r2(rate)} €/km (${eur(money)}). Solo te quedan ${Math.max(0, free).toLocaleString("es-ES")} km libres.`,
       hint: `Un subcontratista te cobra ${r2(SUB_RATE)} €/km. ¿Te deja margen? Si algo sale mal en el viaje de tu subcontratista, ¿a quién reclama el cliente?`,
@@ -100,6 +102,7 @@ export function decideSpotV2(s: CampaignState, d: Decision, op: string) {
   const say = (grade: Grade, feedback: string, competences = ["0622-RA2"]) => learn(s, { id: d.id, what: d.title, answer: answer(d, op), grade, feedback, competences, key: false });
   const margin = (r: number) => eur(km * (r - variablePerKm(s.company)));
   unlock(s, "capacidad");
+  if (mode === "politica" || mode === "dilema") { decideSubcontract(s, d, op); return; }
   if (op === "rechazar") { say(mode === "lleno" ? "razonable" : fits ? "razonable" : "correcta", mode === "lleno" ? `Podías haberlo subcontratado ganando ${eur(km * (rate - SUB_RATE))}, respondiendo tú del servicio.` : fits ? `Te cabía: dejas pasar ${margin(rate)} de margen (coste de oportunidad).` : "Ya no te cabía: bien visto."); return; }
   if (mode === "lleno") {
     if (op === "sub") { s.data.subSpotRev = round2(Number(s.data.subSpotRev ?? 0) + km * rate); charge(s, "Subcontratista para un urgente", km * SUB_RATE); unlock(s, "subcontratar");
