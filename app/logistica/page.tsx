@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { INCOTERMS, QUOTE_CHECKLIST, TRANSPORT_MODES } from "@/lib/logistics/incoterms";
 
 export const metadata = { title: "Transporte e Incoterms · SmarTrade" };
@@ -48,6 +49,10 @@ export default function Logistics() {
           </tbody>
         </table>
       </div>
+
+      <p className="text-sm">
+        Para estudiarlas: <Link href="/practica/INCOTERMS/tabla" className="font-semibold text-indigo-800 underline">tabla de costes y riesgos etapa a etapa</Link> y <Link href="/practica/INCOTERMS" className="font-semibold text-indigo-800 underline">tests de Incoterms regla a regla</Link>.
+      </p>
 
       <h2 className={h}>Cómo elegir (preguntas útiles)</h2>
       <ul className="list-disc space-y-1 pl-5">

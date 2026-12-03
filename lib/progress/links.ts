@@ -7,10 +7,14 @@
  * Este módulo no lee ficheros ni el navegador: lo pueden usar el servidor, la Campaña y los tests.
  */
 
-/** «RA3.b» de un módulo → «0622-RA3». Devuelve null si el criterio no tiene forma de RA. */
+/**
+ * «RA3.b» de un módulo → «0622-RA3». Devuelve null si el criterio no tiene forma de RA. Un criterio con su asignatura
+ * delante («0627-RA5.a», el de las preguntas del monográfico de Incoterms, 03/12/2026) manda sobre el módulo que lo
+ * contiene: esa pregunta cuenta en el RA de la asignatura que nombra, no en el monográfico, que no tiene RA.
+ */
 export function raCode(modulo: string, criterio: string): string | null {
-  const m = /^RA(\d+)/.exec(criterio.trim());
-  return m ? `${modulo}-RA${m[1]}` : null;
+  const m = /^(?:([A-Z0-9]+)-)?RA(\d+)/.exec(criterio.trim());
+  return m ? `${m[1] ?? modulo}-RA${m[2]}` : null;
 }
 
 /** Módulo de un código de RA («0622-RA3» → «0622»; «COM001-RA1» → «COM001»: hay módulos de código no numérico). */

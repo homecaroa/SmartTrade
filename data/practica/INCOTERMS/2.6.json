@@ -1,0 +1,187 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "2.6",
+  "titulo": "DPU · Entregado en lugar descargado",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-2.6-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué tiene de particular DPU frente a las demás reglas?",
+      "opciones": [
+        "Es la única en que el vendedor descarga en destino",
+        "Es la única en que el vendedor paga el arancel",
+        "Es la única que obliga a contratar un seguro",
+        "Es la única pensada para el transporte marítimo"
+      ],
+      "respuesta": 0,
+      "explicacion": "La ICC lo resume: en DAP el vendedor no descarga y en DPU sí. DPU es la única regla que obliga al vendedor a descargar la mercancía en el lugar de destino.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.6-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿De qué regla de los Incoterms 2010 procede DPU?",
+      "opciones": [
+        "De DAF (Entregado en frontera)",
+        "De DAT (Entregado en terminal)",
+        "De DDU (Derechos no pagados)",
+        "De DEQ (Entregado en muelle)"
+      ],
+      "respuesta": 1,
+      "explicacion": "La ICC aclara que DPU no es una regla nueva, sino la antigua DAT con otro nombre. DAF, DDU y DEQ desaparecieron ya en 2010.",
+      "criterio": "0627-RA5.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.6-003",
+      "tipo": "opcion_unica",
+      "enunciado": "En DPU, ¿cuándo pasa el riesgo al comprador?",
+      "opciones": [
+        "Cuando llega a destino, antes de descargarla",
+        "Cuando se carga en el transporte principal",
+        "Cuando la mercancía está descargada en el destino",
+        "Cuando se despacha de importación"
+      ],
+      "respuesta": 2,
+      "explicacion": "En DPU la entrega, y con ella el riesgo, se produce cuando la mercancía está descargada en el lugar de destino convenido. Todo el viaje y la descarga son a riesgo del vendedor.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.6-004",
+      "tipo": "opcion_unica",
+      "enunciado": "En DPU, ¿quién despacha la importación?",
+      "opciones": [
+        "El vendedor, que ya descarga",
+        "El vendedor, como en DDP",
+        "El transportista",
+        "El comprador"
+      ],
+      "respuesta": 3,
+      "explicacion": "En la tabla de la ICC, en DPU el comprador despacha la importación y paga los aranceles. Que el vendedor descargue no le hace responsable de importar.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.6-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Desde 2020, ¿dónde puede estar el lugar de entrega en DPU?",
+      "opciones": [
+        "En cualquier lugar convenido de destino",
+        "En una terminal, como la antigua DAT",
+        "En el almacén del comprador, siempre",
+        "En un puerto o aeropuerto de llegada"
+      ],
+      "respuesta": 0,
+      "explicacion": "Al pasar de DAT a DPU se quitó la exigencia de que el lugar fuera una terminal: puede ser cualquier lugar convenido de destino donde se pueda descargar.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.6-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué debe comprobar el vendedor antes de vender en DPU?",
+      "opciones": [
+        "Que el comprador tiene asegurada la mercancía",
+        "Que puede organizar la descarga en el destino",
+        "Que el lugar de destino tiene aduana interior",
+        "Que el transporte principal va a ser marítimo"
+      ],
+      "respuesta": 1,
+      "explicacion": "En DPU el vendedor tiene que descargar en el lugar de destino. Si no puede organizar esa descarga, debe usar DAP, en la que descarga el comprador.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.6-007",
+      "tipo": "opcion_unica",
+      "enunciado": "En DPU, ¿quién soporta el riesgo si la mercancía se daña durante la descarga en destino?",
+      "opciones": [
+        "El comprador",
+        "El transportista",
+        "El vendedor",
+        "El comprador, si descarga su personal"
+      ],
+      "respuesta": 2,
+      "explicacion": "En DPU la entrega se produce una vez descargada la mercancía, así que un daño durante la descarga es todavía riesgo del vendedor.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.6-008",
+      "tipo": "opcion_unica",
+      "enunciado": "En DPU, ¿quién paga los aranceles?",
+      "opciones": [
+        "El vendedor",
+        "Mitad cada parte",
+        "El transportista",
+        "El comprador"
+      ],
+      "respuesta": 3,
+      "explicacion": "En la tabla de la ICC, en DPU los aranceles los paga el comprador. Solo en DDP los paga el vendedor.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.6-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Con qué modos de transporte puede usarse DPU?",
+      "opciones": [
+        "Con cualquiera",
+        "Con el marítimo",
+        "Con el aéreo",
+        "Con la carretera"
+      ],
+      "respuesta": 0,
+      "explicacion": "DPU está entre las siete reglas para cualquier modo o modos de transporte.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.6-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor no tiene medios para descargar en el almacén del comprador. ¿Qué regla de llegada debe elegir y por qué?",
+      "opciones": [
+        "DPU, porque en DPU descarga el comprador",
+        "DAP, porque en DAP descarga el comprador",
+        "DPU, porque descarga el transportista",
+        "DAP, porque descarga el transportista"
+      ],
+      "respuesta": 1,
+      "explicacion": "Según la ICC, en DAP el vendedor no descarga y en DPU sí. Si el vendedor no puede descargar, DAP es la adecuada: entrega lista para descargar y descarga el comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "2.10",
+  "titulo": "CFR · Coste y flete",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-2.10-001",
+      "tipo": "opcion_unica",
+      "enunciado": "En CFR, ¿cuándo pasa el riesgo al comprador?",
+      "opciones": [
+        "Cuando la mercancía está a bordo en el puerto de embarque",
+        "Cuando la mercancía llega al puerto de destino que se ha convenido",
+        "Cuando la mercancía ya se ha descargado en el puerto de destino",
+        "Cuando el vendedor paga el flete al naviero"
+      ],
+      "respuesta": 0,
+      "explicacion": "CFR es una regla C: el vendedor paga el flete hasta destino, pero entrega a bordo en origen. Desde ese momento el riesgo del viaje es del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-002",
+      "tipo": "opcion_unica",
+      "enunciado": "En CFR, ¿qué paga el vendedor?",
+      "opciones": [
+        "La mercancía a bordo, el flete y el seguro del viaje",
+        "La mercancía puesta a bordo y el flete hasta destino",
+        "La mercancía puesta a bordo, sin pagar el flete",
+        "El flete y los aranceles de importación en destino"
+      ],
+      "respuesta": 1,
+      "explicacion": "CFR (Coste y flete) incluye el coste de la mercancía puesta a bordo y el flete hasta el puerto de destino. El seguro no: si se quiere que lo pague el vendedor, la regla es CIF.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CFR Shanghái. El buque se hunde a mitad de viaje. Entre las partes, ¿quién soporta la pérdida?",
+      "opciones": [
+        "El vendedor, porque pagó el flete hasta el puerto de Shanghái",
+        "El naviero, que responde del valor total",
+        "El comprador, aunque el vendedor haya pagado el flete",
+        "Las dos partes a medias, salvo pacto"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CFR el riesgo pasó al comprador cuando la mercancía quedó a bordo en origen. Haber pagado el flete no hace al vendedor responsable de la pérdida en el viaje.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-004",
+      "tipo": "opcion_unica",
+      "enunciado": "En CFR, ¿quién contrata el seguro de la mercancía?",
+      "opciones": [
+        "El vendedor, con las cláusulas C del Instituto",
+        "El vendedor, con las cláusulas A del Instituto",
+        "El naviero, incluido en el precio del flete",
+        "Nadie está obligado; suele hacerlo el comprador"
+      ],
+      "respuesta": 3,
+      "explicacion": "CFR no obliga a ninguna parte a asegurar. Como el riesgo del viaje es del comprador, es él quien suele contratar el seguro. Si debe hacerlo el vendedor, la regla es CIF.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-005",
+      "tipo": "opcion_unica",
+      "enunciado": "En CFR, ¿qué puerto se nombra junto a las siglas?",
+      "opciones": [
+        "El puerto de destino",
+        "El puerto de embarque",
+        "El puerto de transbordo",
+        "El puerto del vendedor"
+      ],
+      "respuesta": 0,
+      "explicacion": "En CFR y CIF se nombra el puerto de destino, hasta el que el vendedor paga el flete, aunque la entrega y el riesgo se queden en el puerto de embarque.",
+      "criterio": "0622-RA3.a",
+      "fuente": "International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.",
+      "verificacion": "secundaria",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-006",
+      "tipo": "opcion_unica",
+      "enunciado": "En CFR, ¿quién despacha la importación?",
+      "opciones": [
+        "El vendedor",
+        "El comprador",
+        "El naviero",
+        "El vendedor, a costa del comprador"
+      ],
+      "respuesta": 1,
+      "explicacion": "En la tabla de la ICC, en CFR el vendedor despacha la exportación y el comprador la importación, pagando los aranceles.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué regla para cualquier modo de transporte se recomienda en lugar de CFR para mercancía en contenedor?",
+      "opciones": [
+        "CIF",
+        "FAS",
+        "CPT",
+        "DPU"
+      ],
+      "respuesta": 2,
+      "explicacion": "CPT reparte igual coste y riesgo que CFR, pero el riesgo pasa al entregar al porteador, por ejemplo en la terminal de contenedores, y no a bordo.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-008",
+      "tipo": "opcion_unica",
+      "enunciado": "En CFR, ¿quién paga la descarga en el puerto de destino?",
+      "opciones": [
+        "El vendedor, porque paga el flete hasta el puerto de destino",
+        "El naviero, porque la descarga no se cobra en CFR",
+        "El vendedor, porque el riesgo es suyo hasta la descarga",
+        "El comprador, salvo que la incluya el contrato de transporte"
+      ],
+      "respuesta": 3,
+      "explicacion": "En CFR la descarga en destino es del comprador, salvo que el contrato de transporte que contrató el vendedor ya la incluya en el flete.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Valor FOB 25.000 € y flete marítimo hasta destino 2.200 €. ¿Cuál es el precio CFR?",
+      "opciones": [
+        "27.200 €",
+        "25.000 €",
+        "27.475 €",
+        "22.800 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "CFR = FOB + flete principal: 25.000 + 2.200 = 27.200 €. 27.475 € sumaría además un seguro, que en CFR no paga el vendedor.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significan las siglas CFR?",
+      "opciones": [
+        "Cost For Risk: coste por riesgo",
+        "Cost and Freight: coste y flete",
+        "Carriage Free: transporte franco",
+        "Cost, Freight and Return"
+      ],
+      "respuesta": 1,
+      "explicacion": "CFR significa Cost and Freight, en español «Coste y flete». Es CIF sin el seguro.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

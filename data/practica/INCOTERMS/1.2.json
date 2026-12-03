@@ -1,0 +1,277 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "1.2",
+  "titulo": "Las once reglas: grupos, modos de transporte y cómo se citan",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-1.2-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Los Incoterms 2020 dividen sus once reglas en dos grupos. ¿Con qué criterio?",
+      "opciones": [
+        "El modo de transporte: 7 para cualquiera y 4 marítimas",
+        "Quién paga el flete principal: 7 el vendedor y 4 el comprador",
+        "El lugar de entrega: 7 en origen y 4 en el destino",
+        "La mercancía: 7 para contenedores y 4 para granel"
+      ],
+      "respuesta": 0,
+      "explicacion": "La ICC separa siete reglas para cualquier modo o modos de transporte (EXW, FCA, CPT, CIP, DAP, DPU, DDP) y cuatro solo para transporte marítimo y por vías navegables interiores (FAS, FOB, CFR, CIF).",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuáles son las cuatro reglas para transporte marítimo y por vías navegables interiores?",
+      "opciones": [
+        "FCA, FOB, CFR y CIF",
+        "FAS, FOB, CFR y CIF",
+        "FAS, FOB, CPT y CIP",
+        "EXW, FAS, FOB y DPU"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las cuatro reglas marítimas son FAS, FOB, CFR y CIF. FCA, CPT y CIP son sus equivalentes para cualquier modo de transporte, incluido el contenedor multimodal.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál de estas reglas puede usarse con cualquier modo de transporte, también el marítimo?",
+      "opciones": [
+        "CIF",
+        "FAS",
+        "CIP",
+        "CFR"
+      ],
+      "respuesta": 2,
+      "explicacion": "CIP pertenece al grupo de reglas para cualquier modo de transporte. CIF, FAS y CFR son reglas solo para transporte marítimo y por vías navegables interiores.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-004",
+      "tipo": "opcion_unica",
+      "enunciado": "En la clasificación clásica por letras, ¿qué tienen en común FCA, FAS y FOB (grupo F)?",
+      "opciones": [
+        "El vendedor paga el flete y el riesgo del viaje pasa en origen",
+        "Se entrega en destino y el vendedor asume el riesgo del viaje",
+        "El vendedor deja la mercancía en su propio almacén",
+        "Se entrega en origen y el comprador contrata y paga el flete"
+      ],
+      "respuesta": 3,
+      "explicacion": "En el grupo F el vendedor entrega en origen al transporte que ha organizado el comprador: el transporte principal (el flete) no lo paga el vendedor.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué caracteriza a las reglas del grupo C (CPT, CIP, CFR, CIF)?",
+      "opciones": [
+        "El vendedor paga el flete, pero el riesgo pasa en origen",
+        "El vendedor asume el riesgo hasta el destino",
+        "El comprador paga el flete y el vendedor el seguro",
+        "El vendedor paga el flete y los aranceles de importación"
+      ],
+      "respuesta": 0,
+      "explicacion": "En las reglas C el vendedor contrata y paga el transporte principal, pero entrega en origen: el riesgo del viaje es del comprador. Por eso se dice que tienen dos puntos críticos.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué reglas forman el grupo D, en el que el vendedor asume el riesgo hasta el destino?",
+      "opciones": [
+        "DAP, DPU y CIP",
+        "DAP, DPU y DDP",
+        "DDP, CIF y CIP",
+        "DAP, DDP y FCA"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las reglas D (DAP, DPU y DDP) son de llegada: el vendedor entrega en el lugar de destino y soporta el riesgo hasta allí. CIF y CIP, aunque incluyen seguro, entregan en origen.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-007",
+      "tipo": "opcion_unica",
+      "enunciado": "En las reglas C, ¿qué lugar se escribe junto a las siglas (por ejemplo, «CIF ___ Incoterms® 2020»)?",
+      "opciones": [
+        "El puerto o lugar de embarque, donde se hace la entrega",
+        "El domicilio del vendedor, que es donde se emite la factura",
+        "El puerto o lugar de destino, aunque la entrega es en origen",
+        "La aduana de exportación por la que sale la mercancía"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CPT y CIP se nombra el lugar de destino, y en CFR y CIF el puerto de destino: es hasta donde paga el vendedor el transporte. La entrega y el riesgo, sin embargo, se quedan en origen.",
+      "criterio": "0622-RA3.a",
+      "fuente": "International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.",
+      "verificacion": "secundaria",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-008",
+      "tipo": "opcion_unica",
+      "enunciado": "En FOB y en FAS, ¿qué puerto se nombra en el contrato?",
+      "opciones": [
+        "El puerto de destino",
+        "El puerto de transbordo",
+        "El puerto del comprador",
+        "El puerto de embarque"
+      ],
+      "respuesta": 3,
+      "explicacion": "En FAS y FOB se nombra el puerto de embarque, que es donde el vendedor entrega (al costado del buque o a bordo). En CFR y CIF, en cambio, se nombra el de destino.",
+      "criterio": "0622-RA3.a",
+      "fuente": "International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.",
+      "verificacion": "secundaria",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué regla supone la mínima obligación para el vendedor?",
+      "opciones": [
+        "EXW",
+        "FCA",
+        "FAS",
+        "CPT"
+      ],
+      "respuesta": 0,
+      "explicacion": "En EXW (En fábrica) el vendedor solo pone la mercancía a disposición del comprador en el lugar convenido, sin cargarla ni despacharla de exportación. Es el extremo de mínima obligación.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué regla supone la máxima obligación para el vendedor?",
+      "opciones": [
+        "DPU",
+        "DDP",
+        "DAP",
+        "CIP"
+      ],
+      "respuesta": 1,
+      "explicacion": "En DDP el vendedor lleva la mercancía hasta destino asumiendo el riesgo y además despacha la importación y paga sus derechos e impuestos. Es el extremo opuesto a EXW.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué reglas está obligado el vendedor a contratar un seguro a favor del comprador?",
+      "opciones": [
+        "CIF, CIP y DDP",
+        "CFR y CPT",
+        "CIF y CIP",
+        "DAP, DPU y DDP"
+      ],
+      "respuesta": 2,
+      "explicacion": "Solo CIF y CIP obligan al vendedor a asegurar la mercancía: CIF con la cobertura mínima de las cláusulas C y CIP, desde 2020, con la cobertura amplia de las cláusulas A.",
+      "criterio": "0622-RA7.f",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En cuántas de las once reglas despacha el comprador la importación?",
+      "opciones": [
+        "En siete: las de cualquier modo",
+        "En cuatro: las marítimas",
+        "En tres: EXW, FCA y FAS",
+        "En diez: en todas menos DDP"
+      ],
+      "respuesta": 3,
+      "explicacion": "Según la ICC, DDP es la única regla en que el vendedor despacha la importación y paga los aranceles. En las otras diez, la importación es cosa del comprador.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué regla despacha el comprador también la exportación?",
+      "opciones": [
+        "EXW",
+        "FCA",
+        "FAS",
+        "FOB"
+      ],
+      "respuesta": 0,
+      "explicacion": "En la tabla de la ICC, EXW es la única regla en la que el comprador despacha la exportación. En las otras diez la despacha el vendedor.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué no se recomienda FOB para la mercancía en contenedor?",
+      "opciones": [
+        "Porque un contenedor no puede despacharse de exportación en puerto",
+        "Porque el contenedor se entrega en la terminal antes de cargarse",
+        "Porque el flete de un contenedor lo contrata siempre el vendedor",
+        "Porque FOB está pensada para el transporte aéreo"
+      ],
+      "respuesta": 1,
+      "explicacion": "En FOB el riesgo pasa cuando la mercancía está a bordo, pero un contenedor se deja en la terminal días antes de cargarse. Durante ese tiempo el vendedor arriesga algo que ya no controla.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué regla se recomienda en lugar de FOB cuando la mercancía va en contenedor?",
+      "opciones": [
+        "FAS",
+        "EXW",
+        "FCA",
+        "DPU"
+      ],
+      "respuesta": 2,
+      "explicacion": "FCA permite entregar el contenedor al porteador en la terminal, y el riesgo pasa en ese momento. Es la equivalente de FOB para cualquier modo de transporte.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

@@ -3606,6 +3606,194 @@
      "en_alcance": true
     }
    ]
+  },
+  {
+   "codigo": "INCOTERMS",
+   "nombre": "Incoterms® 2020",
+   "horas": null,
+   "fuente": "Monográfico creado a petición del dueño (03/12/2026): los Incoterms son criterio oficial en 0622 (RA3.a; seguro en RA7) y en 0627 (UD1, RA5.a). No es una asignatura: no tiene RA propios y cada pregunta lleva el criterio oficial de la asignatura en la que cuenta («0622-RA3.a»). Fuentes leídas: nota de orientación de la ICC sobre Incoterms 2020 y riesgo arancelario (abril de 2025) y página de Incoterms 2020 de la ICC; el texto de las reglas es de pago y no se ha leído.",
+   "disponible": true,
+   "monografico": true,
+   "resultados_aprendizaje": {},
+   "criterios": {},
+   "unidades": [
+    {
+     "num": 1,
+     "titulo": "Qué son los Incoterms y cómo se usan",
+     "ra": [],
+     "apartados": [
+      {
+       "id": "1.1",
+       "titulo": "Qué son los Incoterms, qué regulan y qué no"
+      },
+      {
+       "id": "1.2",
+       "titulo": "Las once reglas: grupos, modos de transporte y cómo se citan"
+      }
+     ],
+     "tests": [
+      {
+       "id": "1.1",
+       "titulo": "Qué son los Incoterms, qué regulan y qué no",
+       "apartados": [
+        "1.1"
+       ],
+       "archivo": "INCOTERMS/1.1"
+      },
+      {
+       "id": "1.2",
+       "titulo": "Las once reglas: grupos, modos de transporte y cómo se citan",
+       "apartados": [
+        "1.2"
+       ],
+       "archivo": "INCOTERMS/1.2"
+      }
+     ],
+     "en_alcance": true
+    },
+    {
+     "num": 2,
+     "titulo": "Las once reglas, una a una",
+     "ra": [],
+     "apartados": [
+      {
+       "id": "2.1",
+       "titulo": "EXW · En fábrica"
+      },
+      {
+       "id": "2.2",
+       "titulo": "FCA · Franco porteador"
+      },
+      {
+       "id": "2.3",
+       "titulo": "CPT · Transporte pagado hasta"
+      },
+      {
+       "id": "2.4",
+       "titulo": "CIP · Transporte y seguro pagados hasta"
+      },
+      {
+       "id": "2.5",
+       "titulo": "DAP · Entregado en lugar"
+      },
+      {
+       "id": "2.6",
+       "titulo": "DPU · Entregado en lugar descargado"
+      },
+      {
+       "id": "2.7",
+       "titulo": "DDP · Entregado con derechos pagados"
+      },
+      {
+       "id": "2.8",
+       "titulo": "FAS · Franco al costado del buque"
+      },
+      {
+       "id": "2.9",
+       "titulo": "FOB · Franco a bordo"
+      },
+      {
+       "id": "2.10",
+       "titulo": "CFR · Coste y flete"
+      },
+      {
+       "id": "2.11",
+       "titulo": "CIF · Coste, seguro y flete"
+      }
+     ],
+     "tests": [
+      {
+       "id": "2.1",
+       "titulo": "EXW · En fábrica",
+       "apartados": [
+        "2.1"
+       ],
+       "archivo": "INCOTERMS/2.1"
+      },
+      {
+       "id": "2.2",
+       "titulo": "FCA · Franco porteador",
+       "apartados": [
+        "2.2"
+       ],
+       "archivo": "INCOTERMS/2.2"
+      },
+      {
+       "id": "2.3",
+       "titulo": "CPT · Transporte pagado hasta",
+       "apartados": [
+        "2.3"
+       ],
+       "archivo": "INCOTERMS/2.3"
+      },
+      {
+       "id": "2.4",
+       "titulo": "CIP · Transporte y seguro pagados hasta",
+       "apartados": [
+        "2.4"
+       ],
+       "archivo": "INCOTERMS/2.4"
+      },
+      {
+       "id": "2.5",
+       "titulo": "DAP · Entregado en lugar",
+       "apartados": [
+        "2.5"
+       ],
+       "archivo": "INCOTERMS/2.5"
+      },
+      {
+       "id": "2.6",
+       "titulo": "DPU · Entregado en lugar descargado",
+       "apartados": [
+        "2.6"
+       ],
+       "archivo": "INCOTERMS/2.6"
+      },
+      {
+       "id": "2.7",
+       "titulo": "DDP · Entregado con derechos pagados",
+       "apartados": [
+        "2.7"
+       ],
+       "archivo": "INCOTERMS/2.7"
+      },
+      {
+       "id": "2.8",
+       "titulo": "FAS · Franco al costado del buque",
+       "apartados": [
+        "2.8"
+       ],
+       "archivo": "INCOTERMS/2.8"
+      },
+      {
+       "id": "2.9",
+       "titulo": "FOB · Franco a bordo",
+       "apartados": [
+        "2.9"
+       ],
+       "archivo": "INCOTERMS/2.9"
+      },
+      {
+       "id": "2.10",
+       "titulo": "CFR · Coste y flete",
+       "apartados": [
+        "2.10"
+       ],
+       "archivo": "INCOTERMS/2.10"
+      },
+      {
+       "id": "2.11",
+       "titulo": "CIF · Coste, seguro y flete",
+       "apartados": [
+        "2.11"
+       ],
+       "archivo": "INCOTERMS/2.11"
+      }
+     ],
+     "en_alcance": true
+    }
+   ]
   }
  ],
  "convocatorias_madrid": [

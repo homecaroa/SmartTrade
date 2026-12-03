@@ -4,7 +4,8 @@ import { modulosDisponibles, totalPreguntas } from "@/lib/practica/catalog";
 export const metadata = { title: "Tests de estudio · SmarTrade" };
 
 export default function PracticaIndex() {
-  const modulos = modulosDisponibles();
+  const modulos = modulosDisponibles().filter((m) => !m.monografico);
+  const monograficos = modulosDisponibles().filter((m) => m.monografico);
   return (
     <div className="space-y-4">
       <h1 className="text-2xl font-bold">Tests de estudio</h1>
@@ -22,6 +23,12 @@ export default function PracticaIndex() {
           </li>
         ))}
       </ul>
+      {monograficos.map((m) => (
+        <div key={m.codigo} className="rounded-lg border-2 border-amber-400 bg-amber-50 p-4">
+          <Link href={`/practica/${m.codigo}`} className="font-semibold text-amber-900 underline">Monográfico · {m.nombre}</Link>
+          <p className="text-sm text-slate-700">{m.unidades.length} niveles · {totalPreguntas(m)} preguntas · cuenta en el progreso de Transporte internacional (0622) y Gestión administrativa (0627)</p>
+        </div>
+      ))}
     </div>
   );
 }

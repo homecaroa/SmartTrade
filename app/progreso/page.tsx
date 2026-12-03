@@ -8,6 +8,7 @@ export const metadata = { title: "Mi progreso · SmarTrade" };
  * Campaña del simulador y los casos prácticos. El progreso vive en este navegador; la página solo lo lee.
  */
 export default function ProgresoPage() {
-  const modulos = modulosDisponibles().map((m) => ({ codigo: m.codigo, nombre: m.nombre, ras: Object.entries(m.resultados_aprendizaje ?? {}).map(([n, texto]) => ({ code: `${m.codigo}-RA${n}`, texto })) }));
+  // El monográfico de Incoterms no es una asignatura: sus preguntas se apuntan en los RA de 0622 y 0627 (ver raCode).
+  const modulos = modulosDisponibles().filter((m) => !m.monografico).map((m) => ({ codigo: m.codigo, nombre: m.nombre, ras: Object.entries(m.resultados_aprendizaje ?? {}).map(([n, texto]) => ({ code: `${m.codigo}-RA${n}`, texto })) }));
   return <ProgressView modulos={modulos} raTests={testsPorRA()} />;
 }

@@ -148,8 +148,22 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 2.4 Participar, improvisar y documentos con estándares internacionales | 2.4, 2.5, 2.6 | 20 | 0 | 0 | 20 | 0 |
 | 3.1 Expresiones de uso común, saludos y actividades profesionales | 3.1, 3.2, 3.3 | 20 | 0 | 0 | 20 | 0 |
 | 3.4 Organizaciones internacionales, entonación y gramática básica | 3.4, 3.5, 3.6 | 20 | 0 | 0 | 20 | 0 |
+| **INCOTERMS Incoterms® 2020** | | | | | | |
+| 1.1 Qué son los Incoterms, qué regulan y qué no | 1.1 | 16 | 5 | 3 | 8 | 0 |
+| 1.2 Las once reglas: grupos, modos de transporte y cómo se citan | 1.2 | 15 | 6 | 2 | 7 | 0 |
+| 2.1 EXW · En fábrica | 2.1 | 10 | 2 | 0 | 8 | 0 |
+| 2.2 FCA · Franco porteador | 2.2 | 10 | 4 | 0 | 6 | 0 |
+| 2.3 CPT · Transporte pagado hasta | 2.3 | 10 | 2 | 0 | 8 | 0 |
+| 2.4 CIP · Transporte y seguro pagados hasta | 2.4 | 10 | 3 | 0 | 7 | 0 |
+| 2.5 DAP · Entregado en lugar | 2.5 | 10 | 6 | 0 | 4 | 0 |
+| 2.6 DPU · Entregado en lugar descargado | 2.6 | 10 | 6 | 0 | 4 | 0 |
+| 2.7 DDP · Entregado con derechos pagados | 2.7 | 10 | 5 | 0 | 5 | 0 |
+| 2.8 FAS · Franco al costado del buque | 2.8 | 10 | 4 | 0 | 6 | 0 |
+| 2.9 FOB · Franco a bordo | 2.9 | 10 | 3 | 0 | 7 | 0 |
+| 2.10 CFR · Coste y flete | 2.10 | 10 | 1 | 1 | 8 | 0 |
+| 2.11 CIF · Coste, seguro y flete | 2.11 | 10 | 3 | 0 | 7 | 0 |
 
-**Total:** 2459 preguntas y 10 ejercicios. Oficial 665 (27 %), secundaria 248, general 1546.
+**Total:** 2600 preguntas y 10 ejercicios. Oficial 715 (28 %), secundaria 254, general 1631.
 
 ## Preguntas con fuente secundaria (revisar contra la fuente primaria)
 
@@ -649,3 +663,15 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
   _Fuente:_ Normas ISO; contenido conocido, no leído en el texto oficial.
 - **0625-7.1-006** — ¿Qué norma ISO regula la seguridad de la información?  
   _Fuente:_ Normas ISO; contenido conocido, no leído en el texto oficial.
+- **INCOTERMS-1.1-004** — ¿Cuál de estos aspectos de una compraventa NO lo regulan los Incoterms?  
+  _Fuente:_ International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.
+- **INCOTERMS-1.1-005** — Una venta se pacta FOB y el comprador no paga la factura. ¿Qué dicen los Incoterms sobre el plazo y la forma de pago?  
+  _Fuente:_ International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.
+- **INCOTERMS-1.1-009** — ¿Pueden las partes usar los Incoterms 2010 en un contrato firmado hoy?  
+  _Fuente:_ International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.
+- **INCOTERMS-1.2-007** — En las reglas C, ¿qué lugar se escribe junto a las siglas (por ejemplo, «CIF ___ Incoterms® 2020»)?  
+  _Fuente:_ International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.
+- **INCOTERMS-1.2-008** — En FOB y en FAS, ¿qué puerto se nombra en el contrato?  
+  _Fuente:_ International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.
+- **INCOTERMS-2.10-005** — En CFR, ¿qué puerto se nombra junto a las siglas?  
+  _Fuente:_ International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.

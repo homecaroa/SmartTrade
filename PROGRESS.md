@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Monográfico de Incoterms® 2020 (03/12/2026)
+Nuevo bloque en `/practica` que cuenta en el progreso de Transporte internacional (0622) y de Gestión administrativa (0627): cada pregunta lleva el criterio oficial de su asignatura. Hechos los niveles 1 y 2: 13 tests, 141 preguntas (conceptos y un test por regla), más una tabla de costes y riesgos etapa a etapa. La tabla corrige la de los apuntes del dueño, que daba la importación de DAP al vendedor: según la ICC, la despacha el comprador. Pendientes los niveles 3 a 5 (trampas, casos y cálculo). Banco: 2.600 preguntas. Detalle en `docs/practica.md`.
+
 ## Business Simulator: tiendas online revisadas (02/12/2026)
 Que las tiendas online quedaran por debajo de no hacer marketing era sobre todo del bot: no compraba la web (sin canal digital) y captaba antes de poder servir. Corregido el bot (sin tocar reglas): 57.077 € frente a 53.483 € sin marketing, pero lejos de distribución (71.101 €). La diferencia que queda es de diseño y está pendiente del dueño (`docs/simulador-campana.md`, revisión del 02/12/2026).
 

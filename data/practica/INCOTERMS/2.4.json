@@ -1,0 +1,187 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "2.4",
+  "titulo": "CIP · Transporte y seguro pagados hasta",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-2.4-001",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIP, ¿qué cobertura mínima de seguro debe contratar el vendedor?",
+      "opciones": [
+        "La amplia, conforme a las cláusulas A del Instituto",
+        "La mínima, conforme a las cláusulas C del Instituto",
+        "La que exija la aduana del país de destino",
+        "La que elija el transportista para su vehículo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Según la ICC, desde 2020 CIP exige una cobertura más alta, conforme a las cláusulas A del Instituto o similares, mientras CIF mantiene por defecto las cláusulas C.",
+      "criterio": "0622-RA7.f",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-002",
+      "tipo": "opcion_unica",
+      "enunciado": "En una venta CIP el contrato no dice nada del valor asegurado. ¿Por cuánto debe asegurarse como mínimo?",
+      "opciones": [
+        "Por el precio del contrato, sin recargo",
+        "Por el precio del contrato más un 10 %",
+        "Por el precio más el flete y el arancel",
+        "Por el precio del contrato más un 50 %"
+      ],
+      "respuesta": 1,
+      "explicacion": "Salvo pacto, el seguro de CIP y de CIF cubre como mínimo el 110 % del precio del contrato: el 10 % adicional compensa el beneficio esperado y los gastos del comprador.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-003",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIP, ¿a favor de quién contrata el vendedor el seguro?",
+      "opciones": [
+        "Del propio vendedor, que es quien paga la prima",
+        "Del transportista, que custodia la mercancía",
+        "Del comprador, que soporta el riesgo del viaje",
+        "Del banco que financia la operación de venta"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CIP el vendedor paga el seguro, pero el riesgo del transporte principal es del comprador desde la entrega en origen. Por eso el seguro se contrata para que pueda reclamar el comprador.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-004",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIP, ¿cuándo pasa el riesgo al comprador?",
+      "opciones": [
+        "Al llegar a destino, porque está asegurada",
+        "Cuando el comprador recibe la póliza",
+        "Cuando se descarga en el lugar de destino",
+        "Al entregar la mercancía al primer porteador"
+      ],
+      "respuesta": 3,
+      "explicacion": "CIP reparte el riesgo igual que CPT: pasa al comprador en la entrega al primer porteador. Que el vendedor contrate el seguro no le hace asumir el riesgo del viaje.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-005",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIP, ¿pueden las partes pactar una cobertura de seguro menor que la que fija la regla?",
+      "opciones": [
+        "Sí, si lo acuerdan expresamente en el contrato",
+        "No, las cláusulas A son obligatorias por ley",
+        "Si la mercancía viaja por mar, como en CIF",
+        "Si lo autoriza la aseguradora del comprador"
+      ],
+      "respuesta": 0,
+      "explicacion": "La cobertura de las cláusulas A es la que fija la regla, pero no es una ley: comprador y vendedor pueden pactar expresamente una cobertura distinta, mayor o menor.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué cambió en 2020 en el seguro de CIP respecto a los Incoterms 2010?",
+      "opciones": [
+        "Dejó de ser obligatorio contratar el seguro",
+        "Pasó a exigir cláusulas A en lugar de las C",
+        "Pasó a exigir asegurar el 120 % del valor",
+        "El seguro pasó a contratarlo el comprador"
+      ],
+      "respuesta": 1,
+      "explicacion": "La ICC destaca como cambio de 2020 que CIP exige ahora una cobertura conforme a las cláusulas A del Instituto. En 2010 bastaban las C, que es lo que sigue valiendo por defecto en CIF.",
+      "criterio": "0622-RA7.f",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-007",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIP, ¿quién paga el arancel de importación?",
+      "opciones": [
+        "El vendedor, que paga transporte y seguro",
+        "El asegurador",
+        "El comprador",
+        "El vendedor, si lo indica la póliza"
+      ],
+      "respuesta": 2,
+      "explicacion": "En la tabla de la ICC, en CIP el comprador despacha la importación y paga los aranceles. El vendedor paga transporte y seguro, pero no la importación.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-008",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIP, ¿qué tramo debe cubrir el seguro como mínimo?",
+      "opciones": [
+        "Desde el almacén del vendedor hasta la frontera",
+        "El transporte principal, sin los tramos terrestres",
+        "Desde la llegada a destino hasta la descarga",
+        "Desde la entrega hasta el lugar de destino convenido"
+      ],
+      "respuesta": 3,
+      "explicacion": "El seguro cubre el riesgo del comprador, que empieza con la entrega al primer porteador, y debe llegar al menos hasta el lugar de destino nombrado en la regla.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Una mercancía se vende CIP por 40.000 €. ¿Cuál es el valor asegurado mínimo?",
+      "opciones": [
+        "44.000 €",
+        "40.000 €",
+        "48.000 €",
+        "40.400 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "Salvo pacto, el mínimo es el 110 % del precio del contrato: 40.000 × 1,10 = 44.000 €. 40.400 € sería un 101 %, un error frecuente al calcular el 10 %.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-010",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIP, ¿qué debe entregar el vendedor al comprador sobre el seguro?",
+      "opciones": [
+        "La factura de la prima que ha pagado",
+        "La póliza o el certificado de seguro",
+        "Una declaración sin documento adjunto",
+        "El justificante del pago del flete"
+      ],
+      "respuesta": 1,
+      "explicacion": "El vendedor debe entregar al comprador la póliza o el certificado de seguro, porque es el comprador quien tendrá que reclamar a la aseguradora si la mercancía se daña en el viaje.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}
