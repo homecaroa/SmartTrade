@@ -372,3 +372,47 @@ corregida para decir exactamente qué se leyó y qué no.
 - **Un fallo del validador cazado al escribir:** las opciones se comparan sin mayúsculas, así que «con-TAIN-er» y
   «CON-tain-er» contaban como repetidas. Las preguntas de acentuación nombran ahora la sílaba («The second: …»).
 - **Banco:** 2.459 preguntas.
+
+## Monográfico de Incoterms® 2020 (03/12/2026)
+
+- **Por qué un monográfico.** Los Incoterms son criterio oficial en dos asignaturas: Transporte internacional (0622,
+  RA3.a y el seguro en RA7) y Gestión administrativa (0627, UD1, RA5.a). Ya había unas 55 preguntas repartidas en tres
+  tests. El dueño eligió un bloque propio que cuente en las dos asignaturas, en lugar de ampliar esos tests.
+- **Cómo cuenta en el progreso.** El monográfico es una entrada de `modulos.json` con `monografico: true`, sin RA
+  propios.
+  - Cada pregunta lleva el criterio oficial con su asignatura delante (`0622-RA3.a`, `0627-RA5.a`).
+  - `raCode` da prioridad a esa asignatura sobre el módulo que contiene la pregunta, así que el acierto se apunta en el
+    RA de 0622 o 0627.
+  - El validador exige que el criterio tenga asignatura y exista en ella.
+  - «Mi progreso» no lista el monográfico como asignatura.
+  - Comprobado en el navegador: una respuesta del test de DAP queda guardada como `0622-RA3`.
+- **Contenido, niveles 1 y 2:** 13 tests, 141 preguntas.
+  - Nivel 1: qué son y qué no regulan; las once reglas, sus grupos y cómo se citan.
+  - Nivel 2: un test de 10 preguntas por regla (entrega, riesgo, flete, despachos, carga y descarga, seguro y un
+    cálculo de precio).
+- **Pendientes:** niveles 3 (comparar reglas y trampas), 4 (casos prácticos) y 5 (ejercicios de cálculo).
+- **Fuentes y verificación:** 50 preguntas oficiales, 6 de fuente secundaria y 85 generales.
+  - **Oficial:** solo lo leído de la ICC el 03/12/2026. La nota de orientación sobre Incoterms 2020 y riesgo
+    arancelario (abril de 2025) da, regla a regla, quién despacha la exportación, quién despacha la importación y quién
+    paga los aranceles. La página de Incoterms 2020 de la ICC da los cambios de 2020 (cláusulas C en CIF y A en CIP,
+    conocimiento «a bordo» en FCA, DAT que pasa a DPU, descarga en DPU y no en DAP, costes reunidos en A9/B9).
+  - **Secundaria:** trade.gov («Know your Incoterms»).
+  - **General:** el resto, incluidos el punto de entrega, la transmisión del riesgo y el seguro por el 110 %. El texto
+    de las reglas es de pago y no se ha leído.
+  - Las guías de ICEX, DHL y UPS no se pudieron leer: límite de descargas, error 503 y acceso denegado.
+- **Tabla de costes y riesgos** (`/practica/INCOTERMS/tabla`; datos en `lib/practica/incoterms.ts`).
+  - Sigue el modelo de diez etapas de la tabla de los apuntes del dueño, pero con las celdas rehechas.
+  - **Error de los apuntes:** daban la importación de DAP al vendedor, y así DAP y DDP quedaban iguales. Según la ICC, la
+    despacha el comprador.
+  - Otras tres diferencias, explicadas en la propia página: descarga a la llegada en las reglas C «según contrato»,
+    riesgo durante la importación en DAP y DPU, y desde dónde cubre el seguro.
+  - Una prueba contrasta la tabla con la nota de la ICC y otra con la guía de `/logistica`, que ahora enlaza al
+    monográfico.
+- **Sesgo de longitud:** 40 % al redactarlas (justo en el límite). Tras reescribir 35 distractores, 26 %.
+- **Mutaciones:** se pusieron en rojo las cinco:
+  - DAP con importación del vendedor en la tabla;
+  - la misma en la guía de `/logistica`;
+  - `raCode` sin la asignatura;
+  - criterio sin asignatura;
+  - criterio inexistente.
+- **Banco:** 2.600 preguntas.

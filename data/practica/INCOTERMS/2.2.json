@@ -1,0 +1,187 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "2.2",
+  "titulo": "FCA · Franco porteador",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-2.2-001",
+      "tipo": "opcion_unica",
+      "enunciado": "En FCA con entrega en las instalaciones del vendedor, ¿cuándo se produce la entrega?",
+      "opciones": [
+        "Cuando la mercancía está cargada en el vehículo del comprador",
+        "Cuando el vendedor la deja en su muelle, todavía sin cargar",
+        "Cuando la mercancía llega a la terminal de salida del país",
+        "Cuando la mercancía está a bordo del buque en el puerto"
+      ],
+      "respuesta": 0,
+      "explicacion": "Si el lugar convenido son las instalaciones del vendedor, en FCA este debe cargar la mercancía en el medio de transporte que aporta el comprador. La entrega, y el riesgo, pasan con la carga.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-002",
+      "tipo": "opcion_unica",
+      "enunciado": "En FCA con entrega en otro lugar, por ejemplo la terminal del transportista, ¿cuándo entrega el vendedor?",
+      "opciones": [
+        "Cuando la mercancía ya está descargada y almacenada en la terminal del porteador",
+        "Cuando la pone a disposición del porteador en su propio vehículo, lista para descargar",
+        "Cuando la mercancía ya está cargada en el vehículo que hará el transporte principal",
+        "Cuando el porteador firma el conocimiento de embarque a bordo en el puerto"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si la entrega no es en sus instalaciones, en FCA el vendedor lleva la mercancía al lugar convenido y la pone a disposición del porteador sin descargarla. La descarga ya corre a cargo del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-003",
+      "tipo": "opcion_unica",
+      "enunciado": "En FCA, ¿quién despacha la exportación?",
+      "opciones": [
+        "El comprador",
+        "El porteador del comprador",
+        "El vendedor",
+        "El comprador, a costa del vendedor"
+      ],
+      "respuesta": 2,
+      "explicacion": "Según la tabla de la ICC, en FCA el vendedor despacha la exportación y el comprador despacha la importación y paga los aranceles.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-004",
+      "tipo": "opcion_unica",
+      "enunciado": "En FCA, ¿quién contrata el transporte principal?",
+      "opciones": [
+        "El vendedor, que elige al porteador",
+        "El transitario del vendedor, que fija la ruta",
+        "El porteador, por cuenta de las dos partes",
+        "El comprador, que designa al porteador"
+      ],
+      "respuesta": 3,
+      "explicacion": "FCA es una regla F: el comprador contrata y paga el transporte principal y comunica al vendedor qué porteador recogerá la mercancía y dónde.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué novedad introdujeron los Incoterms 2020 en FCA sobre el conocimiento de embarque?",
+      "opciones": [
+        "Pactar que el comprador ordene al transportista emitir al vendedor un conocimiento «a bordo»",
+        "Que el vendedor tenga que entregar siempre un conocimiento de embarque marítimo original",
+        "Que el conocimiento de embarque pase a ser obligatorio en cualquier modo de transporte",
+        "Que el comprador deje de necesitar documento de transporte para retirar la mercancía"
+      ],
+      "respuesta": 0,
+      "explicacion": "La ICC señala que en 2020 el apartado A6/B6 de FCA permite pactar que el comprador ordene al transportista emitir al vendedor un conocimiento de embarque «a bordo» una vez cargada la mercancía.",
+      "criterio": "0627-RA5.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor en FCA cobra con crédito documentario. ¿Por qué le interesa un conocimiento de embarque «a bordo»?",
+      "opciones": [
+        "Porque sin él el riesgo no pasa nunca al comprador",
+        "Porque los bancos suelen exigirlo para pagar el crédito",
+        "Porque la aduana de exportación lo pide para despachar",
+        "Porque le permite cobrar el flete al transportista"
+      ],
+      "respuesta": 1,
+      "explicacion": "En FCA la entrega se produce antes de la carga a bordo, así que el vendedor no tendría ese documento. Pero el crédito documentario suele exigirlo; por eso 2020 permite pactar que se le emita.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué modos de transporte puede usarse FCA?",
+      "opciones": [
+        "Para el marítimo y el fluvial",
+        "Para el aéreo y por carretera",
+        "Para cualquiera, también el multimodal",
+        "Para el ferroviario y por carretera"
+      ],
+      "respuesta": 2,
+      "explicacion": "FCA está entre las siete reglas para cualquier modo o modos de transporte. Por eso es la alternativa recomendada a FOB cuando la mercancía viaja en contenedor.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-008",
+      "tipo": "opcion_unica",
+      "enunciado": "En FCA, ¿quién paga los aranceles de importación?",
+      "opciones": [
+        "El vendedor",
+        "El porteador",
+        "El agente del vendedor",
+        "El comprador"
+      ],
+      "respuesta": 3,
+      "explicacion": "En la tabla de la ICC, el comprador paga los aranceles en todas las reglas salvo DDP. En FCA, el vendedor solo se ocupa de la exportación.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-009",
+      "tipo": "opcion_unica",
+      "enunciado": "En FCA, la mercancía se daña en el buque durante el transporte principal. Entre comprador y vendedor, ¿quién soporta el daño?",
+      "opciones": [
+        "El comprador, porque el riesgo pasó al entregarla al porteador",
+        "El vendedor, porque el daño ocurrió antes de llegar a destino",
+        "El vendedor, salvo que el comprador la hubiera asegurado",
+        "Las dos partes a medias, porque ninguna lo ha causado"
+      ],
+      "respuesta": 0,
+      "explicacion": "En FCA el riesgo pasa en la entrega al porteador. Desde ese momento, frente al vendedor, el daño es del comprador, que podrá reclamar al transportista o a su aseguradora si contrató seguro.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-010",
+      "tipo": "opcion_unica",
+      "enunciado": "En los Incoterms 2020, ¿qué se permite en FCA respecto al transporte?",
+      "opciones": [
+        "Que el transporte principal se haga en todo caso por mar y con conocimiento de embarque",
+        "Que las partes lleven la mercancía con sus propios medios, sin contratar a un tercero",
+        "Que el vendedor elija al porteador sin consultar al comprador, aunque no lo paga",
+        "Que el porteador despache la exportación en nombre del comprador sin autorización"
+      ],
+      "respuesta": 1,
+      "explicacion": "Los Incoterms 2020 admiten que, en FCA y en las reglas D, el transporte se haga con medios propios del vendedor o del comprador, sin contratar a un transportista.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    }
+  ]
+}

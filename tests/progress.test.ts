@@ -16,9 +16,16 @@ describe("integración por resultado de aprendizaje", () => {
     expect(raCode("0622", "RA3.b")).toBe("0622-RA3");
     expect(raCode("0625", " RA6.a")).toBe("0625-RA6");
     expect(raCode("0622", "sin criterio")).toBeNull();
+    // Criterio con su asignatura delante (monográfico de Incoterms, 03/12/2026): manda la asignatura que nombra.
+    expect(raCode("INCOTERMS", "0627-RA5.a")).toBe("0627-RA5");
+    expect(raCode("INCOTERMS", "0622-RA3.a")).toBe("0622-RA3");
     let total = 0, conRA = 0;
-    for (const m of modulosDisponibles()) for (const u of m.unidades) for (const t of u.tests) for (const q of preguntasDe(t)) { total++; const c = raCode(m.codigo, q.criterio); if (c) { conRA++; expect(m.resultados_aprendizaje?.[c.split("RA")[1]]).toBeDefined(); } }
-    // Todas las preguntas del banco llevan un criterio con RA existente en su módulo.
+    for (const m of modulosDisponibles()) for (const u of m.unidades) for (const t of u.tests) for (const q of preguntasDe(t)) {
+      total++;
+      const c = raCode(m.codigo, q.criterio);
+      if (c) { conRA++; expect(modulosDisponibles().find((x) => x.codigo === raModule(c))?.resultados_aprendizaje?.[c.split("RA")[1]], q.id).toBeDefined(); }
+    }
+    // Todas las preguntas del banco llevan un criterio con RA existente en su asignatura (la suya o, en un monográfico, la que nombra).
     expect(conRA).toBe(total);
   });
   it("la tabla RA → niveles de la Campaña coincide con lo que califica el código de cada nivel", () => {

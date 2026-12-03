@@ -1,0 +1,187 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "2.3",
+  "titulo": "CPT · Transporte pagado hasta",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-2.3-001",
+      "tipo": "opcion_unica",
+      "enunciado": "En CPT, ¿cuándo pasa el riesgo al comprador?",
+      "opciones": [
+        "Al entregar la mercancía al primer porteador",
+        "Cuando la mercancía llega al lugar de destino convenido",
+        "Cuando la mercancía se descarga en el lugar de destino",
+        "Cuando el comprador paga el transporte al vendedor"
+      ],
+      "respuesta": 0,
+      "explicacion": "CPT es una regla C: el vendedor paga el transporte hasta destino, pero entrega en origen, al primer porteador. Desde ese momento el riesgo del viaje es del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-002",
+      "tipo": "opcion_unica",
+      "enunciado": "En CPT, ¿hasta dónde paga el vendedor el transporte?",
+      "opciones": [
+        "Hasta la entrega al primer porteador",
+        "Hasta el lugar de destino convenido",
+        "Hasta la frontera del país de salida",
+        "Hasta el puerto donde se transborda"
+      ],
+      "respuesta": 1,
+      "explicacion": "En CPT (Transporte pagado hasta) el vendedor contrata y paga el transporte hasta el lugar de destino que se nombra junto a las siglas.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué se dice que CPT tiene dos puntos críticos?",
+      "opciones": [
+        "Porque hay dos despachos de aduana que corren a cargo del vendedor",
+        "Porque el seguro y el flete los pagan siempre partes distintas",
+        "Porque el riesgo pasa en origen y el transporte se paga hasta destino",
+        "Porque exige contratar a dos transportistas distintos en la ruta"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CPT el punto del riesgo (entrega al primer porteador) y el del coste (destino) no coinciden. Es la trampa típica de las reglas C: quien paga el viaje no es quien lo arriesga.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-004",
+      "tipo": "opcion_unica",
+      "enunciado": "En CPT, ¿está obligado alguien a asegurar la mercancía?",
+      "opciones": [
+        "Sí, el vendedor, con las cláusulas C del Instituto",
+        "Sí, el vendedor, con las cláusulas A del Instituto",
+        "Sí, el comprador, por el 110 % del valor del contrato",
+        "No; el comprador suele hacerlo, porque el riesgo es suyo"
+      ],
+      "respuesta": 3,
+      "explicacion": "CPT no obliga a ninguna parte a contratar seguro. Como el riesgo del transporte principal es del comprador, es él quien tiene interés en asegurarse. Si se quiere seguro a cargo del vendedor, la regla es CIP.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-005",
+      "tipo": "opcion_unica",
+      "enunciado": "En CPT, ¿quién despacha la importación?",
+      "opciones": [
+        "El comprador",
+        "El vendedor",
+        "El porteador",
+        "El vendedor, a su costa"
+      ],
+      "respuesta": 0,
+      "explicacion": "En la tabla de la ICC, en CPT el vendedor despacha la exportación y el comprador la importación, pagando él los aranceles.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CPT Lyon. El camión tiene un accidente en Francia y la mercancía se pierde. Entre las partes, ¿quién soporta la pérdida?",
+      "opciones": [
+        "El vendedor, porque pagó el transporte hasta Lyon",
+        "El comprador, aunque el vendedor pagase el transporte",
+        "El vendedor, porque la mercancía no llegó a entregarse en Lyon",
+        "Las dos partes a medias, salvo que se pacte otra cosa"
+      ],
+      "respuesta": 1,
+      "explicacion": "En CPT el riesgo pasó al comprador cuando el vendedor entregó al porteador en origen. Que el vendedor haya pagado el transporte hasta Lyon no cambia quién soporta la pérdida.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-007",
+      "tipo": "opcion_unica",
+      "enunciado": "En CPT, ¿quién paga la descarga en el lugar de destino?",
+      "opciones": [
+        "El vendedor, porque paga el transporte hasta ese destino",
+        "El transportista, porque está incluida siempre en el flete",
+        "El comprador, salvo que el contrato de transporte la incluya",
+        "El vendedor, porque el riesgo es suyo hasta descargar"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CPT la descarga en destino es del comprador, salvo que el contrato de transporte que pagó el vendedor ya la incluya. Por eso conviene revisar qué cubre el flete contratado.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-008",
+      "tipo": "opcion_unica",
+      "enunciado": "En CPT hay varios porteadores y las partes no han dicho nada. ¿Cuándo pasa el riesgo?",
+      "opciones": [
+        "Al entregar la mercancía al último porteador",
+        "Al cruzar la frontera del país del vendedor",
+        "Al cargarla en el transporte principal",
+        "Al entregar la mercancía al primer porteador"
+      ],
+      "respuesta": 3,
+      "explicacion": "Si no se pacta otra cosa, en CPT y CIP el riesgo pasa con la entrega al primer porteador. Si el comprador quiere que pase más tarde (por ejemplo, en el puerto), debe precisarlo en el contrato.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre CPT y CFR?",
+      "opciones": [
+        "CPT sirve para cualquier modo y CFR para marítimo y fluvial",
+        "CPT incluye el seguro de la mercancía y CFR no lo incluye",
+        "En CPT el riesgo pasa en destino y en CFR pasa en origen",
+        "En CPT paga el flete el comprador y en CFR el vendedor"
+      ],
+      "respuesta": 0,
+      "explicacion": "CPT y CFR reparten igual coste y riesgo (flete del vendedor, riesgo del comprador desde origen). La diferencia es el modo: CPT sirve para cualquiera, CFR solo para marítimo y fluvial.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CPT por 18.500 €, que incluyen 1.500 € de transporte. El comprador paga 400 € de despacho de importación y 2.000 € de arancel. ¿Cuánto le cuesta la mercancía despachada en destino?",
+      "opciones": [
+        "22.400 €",
+        "20.900 €",
+        "19.000 €",
+        "18.900 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "El precio CPT ya incluye el transporte hasta destino, así que no se suma otra vez: 18.500 + 400 + 2.000 = 20.900 €. Sumar los 1.500 € de nuevo daría 22.400 €, un error típico.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

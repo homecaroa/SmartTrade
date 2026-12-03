@@ -1,0 +1,187 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "2.5",
+  "titulo": "DAP · Entregado en lugar",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-2.5-001",
+      "tipo": "opcion_unica",
+      "enunciado": "En DAP, ¿cuándo entrega el vendedor?",
+      "opciones": [
+        "En destino, a disposición del comprador en el vehículo y lista para descargar",
+        "Cuando la mercancía ya está descargada en destino y despachada de importación",
+        "Al entregarla al primer porteador en el país de origen, ya despachada",
+        "Cuando la mercancía cruza la frontera del país de destino y pasa la aduana"
+      ],
+      "respuesta": 0,
+      "explicacion": "En DAP (Entregado en lugar) el vendedor entrega cuando la mercancía está en el lugar de destino convenido, a disposición del comprador en el medio de transporte, lista para descargar.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-002",
+      "tipo": "opcion_unica",
+      "enunciado": "En DAP, ¿quién despacha la importación y paga los aranceles?",
+      "opciones": [
+        "El vendedor",
+        "El comprador",
+        "El vendedor despacha y el comprador paga",
+        "El transportista, a cuenta del vendedor"
+      ],
+      "respuesta": 1,
+      "explicacion": "La ICC lo dice expresamente: en DAP el vendedor despacha la exportación y el comprador despacha la importación y paga los aranceles. Algunas tablas de apuntes lo ponen mal: si el vendedor importa, la regla es DDP.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-003",
+      "tipo": "opcion_unica",
+      "enunciado": "En una venta DAP, ¿a quién le corresponde descargar la mercancía al llegar al lugar de destino?",
+      "opciones": [
+        "El vendedor",
+        "El vendedor, si es una terminal",
+        "El comprador",
+        "El transportista, a cuenta del vendedor"
+      ],
+      "respuesta": 2,
+      "explicacion": "La ICC lo resume así: en DAP el vendedor no descarga la mercancía y en DPU sí. En DAP la descarga corre a cargo del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-004",
+      "tipo": "opcion_unica",
+      "enunciado": "En DAP, ¿quién soporta el riesgo durante el transporte principal?",
+      "opciones": [
+        "El comprador, desde que sale del almacén",
+        "El comprador, desde que se carga a bordo",
+        "Cada parte, mientras está en su país",
+        "El vendedor, hasta la entrega en destino"
+      ],
+      "respuesta": 3,
+      "explicacion": "DAP es una regla D: el vendedor entrega en destino y soporta el riesgo hasta allí, incluido todo el transporte principal.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor quiere entregar en destino, pero sin asumir el riesgo de que suban los aranceles. ¿Qué le conviene?",
+      "opciones": [
+        "DAP en lugar de DDP",
+        "DDP en lugar de DAP",
+        "CIF en lugar de DAP",
+        "DPU en lugar de CPT"
+      ],
+      "respuesta": 0,
+      "explicacion": "La propia ICC pone este ejemplo: un vendedor puede evitar la exposición a los cambios de aranceles usando DAP en lugar de DDP, porque en DAP el arancel lo paga el comprador.",
+      "criterio": "0627-RA5.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia a DAP de DDP?",
+      "opciones": [
+        "Quién descarga la mercancía en el lugar de destino convenido",
+        "Quién despacha la importación y paga sus derechos e impuestos",
+        "Quién contrata y paga el transporte principal hasta destino",
+        "En qué momento pasa el riesgo de la mercancía al comprador"
+      ],
+      "respuesta": 1,
+      "explicacion": "DAP y DDP entregan en el mismo punto (en destino, lista para descargar) y en las dos descarga el comprador. Solo cambia la importación: del comprador en DAP y del vendedor en DDP.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta DAP en el almacén del comprador en Lima. El comprador no despacha a tiempo la importación y la mercancía genera gastos de almacenaje en la aduana. ¿Quién los soporta?",
+      "opciones": [
+        "El vendedor, porque aún no ha entregado en el almacén",
+        "El transportista, porque todavía no ha terminado el viaje",
+        "El comprador, porque el despacho de importación es suyo",
+        "Las dos partes a medias, salvo pacto en el contrato"
+      ],
+      "respuesta": 2,
+      "explicacion": "En DAP el despacho de importación es obligación del comprador. Si no lo hace, los costes y riesgos que se deriven, como el almacenaje en aduana, corren de su cuenta.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-008",
+      "tipo": "opcion_unica",
+      "enunciado": "En DAP, ¿quién contrata el transporte hasta el lugar de destino?",
+      "opciones": [
+        "El comprador",
+        "El comprador, pagado por el vendedor",
+        "El vendedor, hasta la frontera",
+        "El vendedor"
+      ],
+      "respuesta": 3,
+      "explicacion": "En DAP el vendedor contrata y paga el transporte hasta el lugar de destino convenido, que es donde entrega.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-009",
+      "tipo": "opcion_unica",
+      "enunciado": "En DAP, ¿quién despacha la exportación?",
+      "opciones": [
+        "El vendedor",
+        "El comprador",
+        "El transportista",
+        "El agente del comprador"
+      ],
+      "respuesta": 0,
+      "explicacion": "En la tabla de la ICC, en DAP la exportación la despacha el vendedor y la importación el comprador.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Con qué modos de transporte puede usarse DAP?",
+      "opciones": [
+        "Con el terrestre: carretera y tren",
+        "Con cualquiera, también el marítimo",
+        "Con el marítimo y el fluvial",
+        "Con todos salvo el aéreo"
+      ],
+      "respuesta": 1,
+      "explicacion": "DAP está entre las siete reglas para cualquier modo o modos de transporte, incluido el marítimo y el multimodal.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

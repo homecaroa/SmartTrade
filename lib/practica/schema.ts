@@ -10,14 +10,16 @@ export type Verificacion = (typeof VERIFICACION)[number];
 
 /** Qué significa cada nivel. «general» NO es «falso»: es conocimiento del sector sin fuente oficial leída. */
 export const VERIFICACION_TEXTO: Record<Verificacion, string> = {
-  oficial: "Contrastada con el texto oficial leído (BOE, convenio o reglamento)",
+  // Ampliado el 03/12/2026: en Incoterms lo oficial que se puede leer gratis son publicaciones de la ICC, que dicta las reglas.
+  oficial: "Contrastada con un texto oficial leído (BOE, convenio, reglamento o publicación del organismo que dicta la norma)",
   secundaria: "Basada en una fuente secundaria (libro de texto, guía), sin el texto oficial leído",
   general: "Conocimiento general del sector; no se ha contrastado con una fuente oficial",
 };
 
 export const preguntaSchema = z.object({
-  // Código de módulo: cuatro cifras (RD 1574/2011) o el de un módulo autonómico como COM001 (02/12/2026).
-  id: z.string().regex(/^(\d{4}|[A-Z]{3}\d{3})-[\d.]+[a-z]?-\d{3}$/),
+  // Código de módulo: cuatro cifras (RD 1574/2011), el de un módulo autonómico como COM001 (02/12/2026) o el de un
+  // monográfico como INCOTERMS (03/12/2026).
+  id: z.string().regex(/^(\d{4}|[A-Z]{3}\d{3}|INCOTERMS)-[\d.]+[a-z]?-\d{3}$/),
   tipo: z.literal("opcion_unica"),
   enunciado: z.string().min(5),
   opciones: z.array(z.string().min(1)).length(4),
@@ -47,6 +49,12 @@ export const catalogoSchema = z.object({
   modulos: z.array(z.object({
     // horas: null si no consta (COM001: ni el libro ni un currículo oficial localizado la dan; 02/12/2026). Ausente ≠ 0.
     codigo: z.string(), nombre: z.string(), horas: z.number().nullable(), disponible: z.boolean(),
+    /**
+     * Monográfico (03/12/2026, decisión del dueño: los Incoterms en un bloque propio que cuente en las dos asignaturas
+     * que los tratan). No es una asignatura: no tiene RA propios y sus preguntas llevan el criterio con su asignatura
+     * delante («0622-RA3.a», «0627-RA5.a»), así que el progreso se apunta en el RA oficial de esa asignatura.
+     */
+    monografico: z.boolean().optional(),
     /** Texto oficial de cada RA (RD 1574/2011, anexo I), por número. */
     resultados_aprendizaje: z.record(z.string(), z.string()).optional(),
     unidades: z.array(unidadSchema),

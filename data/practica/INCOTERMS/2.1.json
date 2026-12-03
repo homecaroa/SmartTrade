@@ -1,0 +1,187 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "2.1",
+  "titulo": "EXW · En fábrica",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-2.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "En EXW, ¿cuándo entrega el vendedor?",
+      "opciones": [
+        "Al poner la mercancía a disposición del comprador en el lugar convenido, sin cargarla",
+        "Al cargar la mercancía en el vehículo que el comprador envía a recogerla a su almacén",
+        "Al entregar la mercancía al primer transportista, ya despachada de exportación",
+        "Al poner la mercancía a bordo del buque en el puerto de embarque convenido"
+      ],
+      "respuesta": 0,
+      "explicacion": "En EXW (En fábrica) la entrega se produce cuando el vendedor pone la mercancía a disposición del comprador en el lugar convenido, normalmente sus instalaciones, sin cargarla en ningún vehículo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "En EXW, ¿quién despacha la exportación?",
+      "opciones": [
+        "El vendedor",
+        "El comprador",
+        "El transportista que la recoge",
+        "El vendedor, a costa del comprador"
+      ],
+      "respuesta": 1,
+      "explicacion": "La tabla de la ICC asigna en EXW los dos despachos, exportación e importación, al comprador. Es la única regla en que el comprador despacha la exportación.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "En EXW, el camión del comprador llega al almacén del vendedor. ¿Quién está obligado a cargar la mercancía?",
+      "opciones": [
+        "El vendedor, porque la entrega es en su almacén",
+        "El transportista, que asume el riesgo al llegar",
+        "El comprador: el vendedor no tiene esa obligación",
+        "Quien diga la factura comercial de la operación"
+      ],
+      "respuesta": 2,
+      "explicacion": "En EXW el vendedor no está obligado a cargar. Si lo hace, por costumbre o cortesía, lo hace a riesgo y por cuenta del comprador. Si se quiere que cargue el vendedor, la regla adecuada es FCA.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "En EXW, el personal del vendedor carga la mercancía por cortesía y la daña. Según la regla, ¿quién soporta ese riesgo?",
+      "opciones": [
+        "El vendedor, porque el daño lo causó su personal",
+        "El transportista, porque el camión ya estaba allí",
+        "Las dos partes a medias, salvo pacto en contrario",
+        "El comprador, porque la entrega ya se produjo"
+      ],
+      "respuesta": 3,
+      "explicacion": "En EXW el riesgo pasa cuando la mercancía se pone a disposición del comprador, antes de cargarla. Una carga que haga el vendedor sin estar obligado corre por cuenta y riesgo del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué se desaconseja EXW en las exportaciones desde la UE?",
+      "opciones": [
+        "Porque al comprador extranjero le cuesta actuar como exportador",
+        "Porque la normativa aduanera de la UE prohíbe vender en condiciones EXW",
+        "Porque obliga al vendedor a pagar el flete internacional",
+        "Porque el vendedor tiene que pagar el arancel en el país de destino"
+      ],
+      "respuesta": 0,
+      "explicacion": "En EXW el comprador debe despachar la exportación, pero un comprador sin establecimiento en la UE tiene muchas dificultades para figurar como exportador. Por eso se suele recomendar FCA.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor quiere ofrecer algo parecido a EXW, pero cargando él la mercancía y despachando la exportación. ¿Qué regla refleja mejor lo que quiere?",
+      "opciones": [
+        "FAS en el puerto más cercano",
+        "FCA en sus propias instalaciones",
+        "CPT con destino en su almacén",
+        "DAP en su propio almacén"
+      ],
+      "respuesta": 1,
+      "explicacion": "FCA en las instalaciones del vendedor significa que este carga la mercancía en el vehículo del comprador y la entrega despachada de exportación. Es lo que EXW no incluye.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "En EXW, ¿quién paga los aranceles de importación?",
+      "opciones": [
+        "El vendedor",
+        "Mitad cada parte",
+        "El comprador",
+        "El transportista"
+      ],
+      "respuesta": 2,
+      "explicacion": "Según la ICC, en todas las reglas salvo DDP el comprador asume la importación, incluidos los aranceles. En EXW, además, también despacha la exportación.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "En EXW, ¿quién contrata y paga el transporte principal?",
+      "opciones": [
+        "El vendedor",
+        "El vendedor, que lo repercute en factura",
+        "El transitario del vendedor",
+        "El comprador"
+      ],
+      "respuesta": 3,
+      "explicacion": "En EXW todo lo que ocurre después de poner la mercancía a disposición (carga, transporte, trámites) es del comprador, incluido el transporte principal.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significa la sigla EXW?",
+      "opciones": [
+        "Ex Works, «en fábrica»",
+        "Export Warehouse, «almacén»",
+        "Exit Works, «salida de fábrica»",
+        "Express Works, «entrega urgente»"
+      ],
+      "respuesta": 0,
+      "explicacion": "EXW significa Ex Works, en español «En fábrica». Es la única regla del grupo E en la clasificación clásica por letras.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa vende 1.000 piezas EXW a 20 € la pieza. El comprador paga además 900 € de transporte y 300 € de despacho de exportación. ¿Por qué importe factura el vendedor?",
+      "opciones": [
+        "21.200 €",
+        "20.000 €",
+        "20.900 €",
+        "20.300 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "En EXW el precio solo cubre la mercancía puesta a disposición en origen: 1.000 × 20 = 20.000 €. El transporte y el despacho los contrata y paga el comprador, así que no van en la factura del vendedor.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

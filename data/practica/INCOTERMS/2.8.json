@@ -1,0 +1,187 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "2.8",
+  "titulo": "FAS · Franco al costado del buque",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-2.8-001",
+      "tipo": "opcion_unica",
+      "enunciado": "En FAS, ¿cuándo entrega el vendedor?",
+      "opciones": [
+        "Al dejarla al costado del buque, en el muelle o en una barcaza",
+        "Al cargar la mercancía a bordo del buque en el puerto de embarque",
+        "Al entregar la mercancía al transitario del comprador en el almacén",
+        "Cuando el buque zarpa del puerto de embarque con la mercancía"
+      ],
+      "respuesta": 0,
+      "explicacion": "En FAS (Franco al costado del buque) la entrega se produce cuando la mercancía está junto al buque designado por el comprador, en el muelle o en una barcaza, en el puerto de embarque.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-002",
+      "tipo": "opcion_unica",
+      "enunciado": "En FAS, ¿quién despacha la exportación?",
+      "opciones": [
+        "El comprador",
+        "El vendedor",
+        "El naviero",
+        "El estibador"
+      ],
+      "respuesta": 1,
+      "explicacion": "En la tabla de la ICC, en FAS el vendedor despacha la exportación y el comprador la importación.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-003",
+      "tipo": "opcion_unica",
+      "enunciado": "En FAS, ¿quién paga la carga de la mercancía a bordo del buque?",
+      "opciones": [
+        "El vendedor",
+        "El naviero, a su costa",
+        "El comprador",
+        "El vendedor, si el buque es suyo"
+      ],
+      "respuesta": 2,
+      "explicacion": "En FAS el vendedor entrega antes de la carga, al costado del buque. La operación de carga, y su riesgo, ya son del comprador. En FOB, en cambio, la carga es del vendedor.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué tipo de mercancía se usa típicamente FAS?",
+      "opciones": [
+        "Mercancía en contenedor completo por vía marítima",
+        "Paquetería urgente que viaja en avión de carga",
+        "Mercancía paletizada que viaja en camión",
+        "Granel o carga pesada que se embarca desde el muelle"
+      ],
+      "respuesta": 3,
+      "explicacion": "FAS se usa sobre todo con graneles y cargas pesadas o voluminosas que se dejan en el muelle junto al buque. Para contenedores se recomienda FCA.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Puede usarse FAS para un envío que viaja por carretera de principio a fin?",
+      "opciones": [
+        "No, es una regla para transporte marítimo y fluvial",
+        "Sí, si el camión llega hasta el puerto de embarque",
+        "Sí, si el comprador lo acepta en el contrato",
+        "Sí, si la mercancía es carga pesada o a granel"
+      ],
+      "respuesta": 0,
+      "explicacion": "FAS es una de las cuatro reglas para transporte marítimo y por vías navegables interiores. Para un envío por carretera hay que usar una regla de cualquier modo, como FCA.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta FAS. La mercancía, ya entregada al costado del buque, se daña en el muelle mientras espera a ser cargada. ¿Quién soporta el daño?",
+      "opciones": [
+        "El vendedor",
+        "El comprador",
+        "El naviero",
+        "La autoridad portuaria"
+      ],
+      "respuesta": 1,
+      "explicacion": "En FAS el riesgo pasa cuando la mercancía está al costado del buque. Lo que le ocurra después, incluida la espera en el muelle y la carga, es riesgo del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre FAS y FOB?",
+      "opciones": [
+        "En FAS paga el flete el vendedor; en FOB, el comprador",
+        "FAS sirve para cualquier modo y FOB para el marítimo",
+        "En FAS se entrega al costado del buque; en FOB, a bordo",
+        "En FAS despacha la exportación el comprador; en FOB, no"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las dos son reglas marítimas en las que el comprador contrata el flete y el vendedor despacha la exportación. Cambia el punto de entrega: al costado del buque (FAS) o a bordo (FOB).",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-008",
+      "tipo": "opcion_unica",
+      "enunciado": "En FAS, ¿quién contrata el transporte marítimo?",
+      "opciones": [
+        "El vendedor",
+        "El vendedor, por cuenta del comprador",
+        "El puerto de embarque",
+        "El comprador"
+      ],
+      "respuesta": 3,
+      "explicacion": "FAS es una regla F: el comprador designa el buque y contrata el flete. El vendedor solo lleva la mercancía al costado de ese buque.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-009",
+      "tipo": "opcion_unica",
+      "enunciado": "En FAS, ¿quién paga los aranceles de importación?",
+      "opciones": [
+        "El comprador",
+        "El vendedor",
+        "El naviero",
+        "El vendedor, si lo exige el puerto"
+      ],
+      "respuesta": 0,
+      "explicacion": "En la tabla de la ICC, en FAS los aranceles de importación los paga el comprador, como en todas las reglas salvo DDP.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significan las siglas FAS?",
+      "opciones": [
+        "Free And Safe: franco y con la mercancía asegurada",
+        "Free Alongside Ship: franco al costado del buque",
+        "Freight At Seller: flete a cargo del vendedor",
+        "Free At Station: franco en la estación de origen"
+      ],
+      "respuesta": 1,
+      "explicacion": "FAS significa Free Alongside Ship, en español «Franco al costado del buque»: el vendedor entrega junto al buque, sin cargarla.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

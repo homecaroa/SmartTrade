@@ -1,0 +1,187 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "2.11",
+  "titulo": "CIF · Coste, seguro y flete",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-2.11-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué cobertura mínima de seguro exige CIF?",
+      "opciones": [
+        "La de las cláusulas C, salvo que se pacte más",
+        "La de las cláusulas A, que es la cobertura más amplia",
+        "La que elija el comprador para su carga",
+        "La que exija la aduana de destino"
+      ],
+      "respuesta": 0,
+      "explicacion": "La ICC indica que en CIF las cláusulas C del Instituto siguen siendo la cobertura por defecto, y que las partes pueden pactar una mayor. En CIP, desde 2020, son las A.",
+      "criterio": "0622-RA7.f",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.11-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Una mercancía se vende CIF por 60.000 €. ¿Cuál es el valor asegurado mínimo?",
+      "opciones": [
+        "60.000 €",
+        "66.000 €",
+        "72.000 €",
+        "60.600 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "Salvo pacto, el seguro de CIF cubre como mínimo el 110 % del precio: 60.000 × 1,10 = 66.000 €.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.11-003",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIF, ¿cuándo pasa el riesgo al comprador?",
+      "opciones": [
+        "Cuando llega al puerto de destino, porque está asegurada",
+        "Cuando el comprador recibe la póliza de seguro",
+        "Cuando la mercancía está a bordo en el puerto de embarque",
+        "Cuando se descarga en el puerto de destino"
+      ],
+      "respuesta": 2,
+      "explicacion": "CIF reparte el riesgo como CFR: pasa a bordo en el puerto de embarque. Que el vendedor pague el seguro no traslada el riesgo del viaje al vendedor.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.11-004",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIF, ¿a favor de quién contrata el seguro el vendedor?",
+      "opciones": [
+        "Del vendedor, que es quien paga la prima del seguro",
+        "Del naviero, que transporta la mercancía",
+        "Del banco del vendedor, que lo financia",
+        "Del comprador, que soporta el riesgo del viaje"
+      ],
+      "respuesta": 3,
+      "explicacion": "En CIF el seguro cubre el riesgo del comprador, que empieza a bordo en origen. Por eso se contrata para que pueda reclamar el comprador, aunque la prima la pague el vendedor.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.11-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador en CIF quiere cobertura frente a guerra y huelgas. ¿Qué prevé la regla?",
+      "opciones": [
+        "Puede pedirla, pero el coste extra es del comprador",
+        "El vendedor debe incluirla en la póliza, sin coste adicional",
+        "Esos riesgos no pueden asegurarse en CIF",
+        "Debe cambiar obligatoriamente a CIP"
+      ],
+      "respuesta": 0,
+      "explicacion": "La cobertura mínima de CIF son las cláusulas C. Si el comprador quiere más, como guerra o huelgas, puede pedirla al vendedor, pero el coste adicional lo paga el comprador.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.11-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué se diferencian CIF y CIP?",
+      "opciones": [
+        "CIF incluye el arancel de destino y CIP no lo incluye en el precio",
+        "CIF es marítima y pide cláusulas C; CIP vale para cualquier modo y pide las A",
+        "En CIF el riesgo pasa en el puerto de destino y en CIP pasa en la entrega en origen",
+        "CIF la asegura el comprador y CIP la asegura el vendedor a su favor"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las dos obligan al vendedor a pagar transporte y seguro. CIF es solo marítima y fluvial y pide por defecto cláusulas C; CIP vale para cualquier modo y pide cláusulas A.",
+      "criterio": "0627-RA5.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.11-007",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIF, ¿quién paga los aranceles de importación?",
+      "opciones": [
+        "El vendedor, porque paga hasta destino",
+        "El asegurador",
+        "El comprador",
+        "El naviero"
+      ],
+      "respuesta": 2,
+      "explicacion": "En la tabla de la ICC, en CIF el comprador despacha la importación y paga los aranceles. El vendedor solo paga flete y seguro hasta el puerto de destino.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.11-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Valor FOB 20.000 €, flete marítimo 1.800 € y prima de seguro 120 €. ¿Cuál es el precio CIF?",
+      "opciones": [
+        "21.800 €",
+        "20.120 €",
+        "22.040 €",
+        "21.920 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "CIF = FOB + flete + seguro: 20.000 + 1.800 + 120 = 21.920 €. Sin el seguro sería el precio CFR (21.800 €).",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.11-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué no conviene CIF para un contenedor que se entrega en la terminal?",
+      "opciones": [
+        "Porque el vendedor arriesga hasta que se carga, sin controlarlo",
+        "Porque CIF no permite asegurar mercancía que viaja en contenedor",
+        "Porque el flete marítimo de un contenedor lo paga siempre el comprador",
+        "Porque CIF está pensada para la carga aérea"
+      ],
+      "respuesta": 0,
+      "explicacion": "En CIF el riesgo pasa a bordo, pero el contenedor se entrega antes en la terminal. Para contenedores se recomienda CIP, en la que el riesgo pasa al entregar al porteador.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.11-010",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIF, ¿qué documento de seguro debe entregar el vendedor al comprador?",
+      "opciones": [
+        "La factura de la prima del seguro",
+        "La póliza o el certificado de seguro",
+        "El conocimiento de embarque",
+        "La declaración de exportación"
+      ],
+      "respuesta": 1,
+      "explicacion": "El vendedor entrega la póliza o el certificado de seguro para que el comprador, que soporta el riesgo del viaje, pueda reclamar a la aseguradora si hay un siniestro.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

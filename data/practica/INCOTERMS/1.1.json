@@ -1,0 +1,295 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "1.1",
+  "titulo": "Qué son los Incoterms, qué regulan y qué no",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-1.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Quién elabora y publica las reglas Incoterms?",
+      "opciones": [
+        "La Cámara de Comercio Internacional (ICC)",
+        "La Organización Mundial del Comercio (OMC)",
+        "La Organización Mundial de Aduanas (OMA)",
+        "La Comisión de la ONU para el Derecho Mercantil"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las reglas Incoterms® las desarrolla y mantiene la Cámara de Comercio Internacional (ICC), una organización privada de empresas, no un organismo público ni un tratado entre Estados.",
+      "criterio": "0627-RA5.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Desde cuándo están en vigor los Incoterms® 2020?",
+      "opciones": [
+        "Desde el 1 de enero de 2019",
+        "Desde el 1 de enero de 2020",
+        "Desde el 1 de julio de 2020",
+        "Desde el 1 de enero de 2021"
+      ],
+      "respuesta": 1,
+      "explicacion": "La ICC indica que Incoterms® 2020 es la versión más reciente y que entró en vigor el 1 de enero de 2020. Sustituyó como referencia a los Incoterms 2010.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace falta para que una regla Incoterms se aplique a una compraventa?",
+      "opciones": [
+        "Que la aduana de exportación la autorice para esa operación",
+        "Que la imponga la normativa del país del vendedor",
+        "Que las partes la incorporen a su contrato de compraventa",
+        "Que el transportista la acepte en su contrato de transporte"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los Incoterms no son una ley: son reglas privadas de la ICC que solo obligan si comprador y vendedor las incorporan a su contrato, normalmente escribiendo la regla, el lugar y la versión.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál de estos aspectos de una compraventa NO lo regulan los Incoterms?",
+      "opciones": [
+        "El punto en que se transmite el riesgo",
+        "Quién se encarga del despacho de exportación",
+        "El reparto de los costes entre las partes",
+        "La transmisión de la propiedad de la mercancía"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los Incoterms dicen dónde se entrega, cuándo pasa el riesgo, quién paga cada coste y quién hace los trámites aduaneros. No regulan cuándo pasa la propiedad: eso depende del contrato y de la ley aplicable.",
+      "criterio": "0627-RA5.a",
+      "fuente": "International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.",
+      "verificacion": "secundaria",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Una venta se pacta FOB y el comprador no paga la factura. ¿Qué dicen los Incoterms sobre el plazo y la forma de pago?",
+      "opciones": [
+        "Nada: el pago se pacta en otras cláusulas del contrato",
+        "Que el pago vence cuando la mercancía está a bordo",
+        "Que el pago debe hacerse con crédito documentario",
+        "Que el comprador paga al recibir el conocimiento"
+      ],
+      "respuesta": 0,
+      "explicacion": "Los Incoterms no regulan el precio, la forma ni el plazo de pago, ni lo que ocurre si una parte incumple. Todo eso se pacta en otras cláusulas del contrato de compraventa.",
+      "criterio": "0627-RA5.a",
+      "fuente": "International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.",
+      "verificacion": "secundaria",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué tres cuestiones principales resuelve cada regla Incoterms?",
+      "opciones": [
+        "El precio, la moneda y la forma de pago de la mercancía",
+        "Dónde se entrega, cuándo pasa el riesgo y quién paga cada coste",
+        "La ley aplicable, el tribunal y las sanciones por incumplir",
+        "El transportista, la ruta y el plazo de tránsito del envío"
+      ],
+      "respuesta": 1,
+      "explicacion": "Cada regla fija el punto de entrega, el momento en que el riesgo pasa del vendedor al comprador y el reparto de costes y obligaciones (transporte, seguro, aduanas, documentos).",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué relación tienen los Incoterms con el contrato de transporte?",
+      "opciones": [
+        "Sustituyen al contrato de transporte cuando el vendedor paga",
+        "Fijan las tarifas máximas que puede cobrar el transportista",
+        "Dicen qué parte debe contratarlo, pero no regulan ese contrato",
+        "Determinan la responsabilidad del transportista por daños"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los Incoterms pertenecen a la compraventa. Indican quién contrata y paga el transporte, pero la relación con el transportista se rige por su propio contrato y convenios (CMR, Reglas de La Haya-Visby, etc.).",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es la forma correcta de citar una regla Incoterms en un contrato?",
+      "opciones": [
+        "«FCA», porque el lugar ya figura en la factura",
+        "«FCA España, Incoterms®», con el país del vendedor",
+        "«FCA DHL, Incoterms® 2020», con el transportista",
+        "«FCA Calle Mayor 5, Zaragoza, Incoterms® 2020»"
+      ],
+      "respuesta": 3,
+      "explicacion": "Se escriben las siglas, el lugar o puerto lo más preciso posible y la versión: «regla + lugar + Incoterms® 2020». Sin lugar concreto o sin versión, la cláusula es ambigua y da pie a disputas.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Pueden las partes usar los Incoterms 2010 en un contrato firmado hoy?",
+      "opciones": [
+        "Sí, si lo indican expresamente en el contrato",
+        "No, quedaron derogados el 1 de enero de 2020",
+        "En operaciones dentro de la UE, pero no fuera",
+        "Si lo autoriza antes la Cámara de Comercio Internacional"
+      ],
+      "respuesta": 0,
+      "explicacion": "Como son reglas contractuales, una versión nueva no anula las anteriores: las partes pueden elegir los Incoterms 2010 si lo dicen expresamente. Por eso es importante escribir siempre la versión.",
+      "criterio": "0627-RA5.a",
+      "fuente": "International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.",
+      "verificacion": "secundaria",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Se pueden usar los Incoterms en una compraventa entre dos empresas del mismo país?",
+      "opciones": [
+        "No, están reservados al comercio entre países",
+        "Sí, también sirven para compraventas nacionales",
+        "Si la mercancía viaja por mar o vías navegables",
+        "Si una de las dos empresas tiene sede en el extranjero"
+      ],
+      "respuesta": 1,
+      "explicacion": "Desde la versión 2010 las reglas están pensadas para usarse tanto en compraventas internacionales como nacionales. En una nacional, los trámites de aduana simplemente no se aplican.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "En la estructura de cada regla Incoterms 2020, ¿qué indican los apartados A y B?",
+      "opciones": [
+        "A, los costes de la operación; B, los riesgos",
+        "A, el transporte principal; B, el transporte interior",
+        "A, las obligaciones del vendedor; B, las del comprador",
+        "A, los trámites de exportación; B, los de importación"
+      ],
+      "respuesta": 2,
+      "explicacion": "Cada regla tiene diez apartados para el vendedor (A1 a A10) y diez para el comprador (B1 a B10), enfrentados: entrega, riesgo, transporte, seguro, documentos, aduanas, embalaje, costes y avisos.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "En los Incoterms 2020, ¿en qué apartado de cada regla se reúne el reparto de costes?",
+      "opciones": [
+        "En A1/B1, junto a las obligaciones generales de las partes",
+        "En A3/B3, junto a la transmisión de riesgos",
+        "En A10/B10, junto a las notificaciones",
+        "En A9/B9, que agrupa todos los costes de la regla"
+      ],
+      "respuesta": 3,
+      "explicacion": "Una novedad de 2020, según la ICC, es que todos los costes de cada regla se agrupan en el apartado A9/B9, para que se vea de un vistazo qué paga cada parte.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué momento pasa el riesgo de la mercancía del vendedor al comprador, en cualquier regla?",
+      "opciones": [
+        "Cuando el vendedor entrega en el punto que fija la regla",
+        "Cuando el comprador paga el precio de la mercancía",
+        "Cuando la mercancía llega al país del comprador",
+        "Cuando las dos partes firman el contrato de compraventa"
+      ],
+      "respuesta": 0,
+      "explicacion": "En todas las reglas el riesgo pasa al comprador con la entrega. Lo que cambia de una regla a otra es dónde se entrega: en origen (E, F y C) o en destino (D).",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué pasó en 2020 con la regla DAT de los Incoterms 2010?",
+      "opciones": [
+        "Desapareció y sus operaciones pasaron a hacerse en FCA",
+        "Pasó a llamarse DPU (Entregado en lugar descargado)",
+        "Se fusionó con DAP en una sola regla de entrega en destino",
+        "Quedó reservada al transporte marítimo"
+      ],
+      "respuesta": 1,
+      "explicacion": "La ICC explica que DPU no es una regla nueva: es la antigua DAT (Entregado en terminal) con otro nombre, porque el lugar de entrega ya no tiene que ser una terminal.",
+      "criterio": "0627-RA5.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene usar un Incoterm en lugar de redactar cada obligación en el contrato?",
+      "opciones": [
+        "Evita tener que firmar un contrato de compraventa entre las partes",
+        "Garantiza que el comprador pagará en el plazo acordado",
+        "Un término breve que entienden igual partes, bancos y transportistas",
+        "Rebaja los aranceles que paga la mercancía al llegar al país de destino"
+      ],
+      "respuesta": 2,
+      "explicacion": "Una regla Incoterms resume en tres letras un reparto completo de obligaciones, costes y riesgos que conocen todos los que intervienen. No sustituye al contrato ni garantiza el cobro.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Influyen los Incoterms en el tipo de arancel que paga una mercancía?",
+      "opciones": [
+        "Sí: en DDP el arancel es menor porque lo paga el vendedor",
+        "Sí: las reglas marítimas tienen un arancel reducido",
+        "Sí: en EXW la mercancía queda exenta de aranceles",
+        "No; deciden quién asume el coste del arancel, no su tipo"
+      ],
+      "respuesta": 3,
+      "explicacion": "La ICC recuerda que las reglas no inciden en las tarifas arancelarias ni en los procedimientos aduaneros: solo asignan entre comprador y vendedor quién paga los aranceles y hace los trámites.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

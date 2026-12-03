@@ -9,6 +9,14 @@ const cat = leer('modulos.json');
 const niveles = Object.keys(cat.niveles_verificacion);
 const convs = cat.convocatorias_madrid;
 const idsGlobales = new Set(), enunciados = new Map();
+// Monográfico (03/12/2026): no tiene RA propios. Cada pregunta nombra el criterio OFICIAL de la asignatura en la que cuenta
+// («0622-RA3.a»), y ese criterio tiene que existir en esa asignatura; un criterio sin asignatura no se apuntaría en ninguna.
+const criterioMonografico = (c) => {
+  const m = /^([0-9A-Z]+)-(RA\d+\.[a-z])$/.exec(c);
+  if (!m) return `criterio «${c}» sin asignatura delante (en un monográfico se escribe «0622-RA3.a»)`;
+  const otro = cat.modulos.find((x) => x.codigo === m[1] && !x.monografico);
+  return otro?.criterios[m[2]] ? null : `criterio «${c}» no existe en el catálogo de ${m[1]}`;
+};
 let totalPreg = 0, totalEj = 0;
 const resumen = [];
 
@@ -51,7 +59,8 @@ for (const mod of cat.modulos) {
         else pos[q.respuesta]++;
         if (!q.explicacion?.trim()) err(`${w}: sin explicación`);
         if (!q.fuente?.trim()) err(`${w}: sin fuente`);
-        if (!mod.criterios[q.criterio]) err(`${w}: criterio «${q.criterio}» no está en el catálogo`);
+        if (mod.monografico) { const e = criterioMonografico(q.criterio); if (e) err(`${w}: ${e}`); }
+        else if (!mod.criterios[q.criterio]) err(`${w}: criterio «${q.criterio}» no está en el catálogo`);
         else if (![...u.ra, ...(t.ra_extra || [])].includes(Number(q.criterio.slice(2, 3)))) err(`${w}: criterio ${q.criterio} no corresponde a la unidad ${u.num} (si es intencionado, añade su RA a "ra_extra" del test en modulos.json)`);
         if (!niveles.includes(q.verificacion)) err(`${w}: verificacion inválida`);
         if (![1, 2, 3].includes(q.dificultad)) err(`${w}: dificultad debe ser 1, 2 o 3`);
@@ -67,7 +76,7 @@ for (const mod of cat.modulos) {
           const w = `${f.ejercicios} ${e.id}`;
           const suma = e.partes.reduce((s, p) => s + p.puntos, 0);
           if (Math.abs(suma - e.puntos) > 1e-9) err(`${w}: las partes suman ${suma}, no ${e.puntos}`);
-          for (const c of e.criterios) if (!mod.criterios[c]) err(`${w}: criterio «${c}» desconocido`);
+          for (const c of e.criterios) { const x = mod.monografico ? criterioMonografico(c) : (mod.criterios[c] ? null : `criterio «${c}» desconocido`); if (x) err(`${w}: ${x}`); }
           for (const p of e.partes) if (!p.solucion?.length) err(`${w}.${p.id}: sin solución`);
           if (!niveles.includes(e.verificacion)) err(`${w}: verificacion inválida`);
         });
