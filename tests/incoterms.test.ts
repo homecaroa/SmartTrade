@@ -66,6 +66,13 @@ describe("monográfico INCOTERMS en el banco", () => {
   const m = modulo("INCOTERMS")!;
   const qs = m.unidades.flatMap((u) => u.tests.flatMap(preguntasDe));
 
+  it("nivel 3 (04/12/2026): tres tests de comparar reglas y trampas", () => {
+    const u = m.unidades[2];
+    expect(u.titulo).toBe("Comparar reglas y evitar trampas");
+    expect(u.tests.map((t) => t.id)).toEqual(["3.1", "3.2", "3.3"]);
+    expect(u.tests.flatMap(preguntasDe)).toHaveLength(36);
+  });
+
   it("es un monográfico sin RA propios, con un test por cada regla", () => {
     expect(m.monografico).toBe(true);
     expect(Object.keys(m.resultados_aprendizaje ?? {})).toEqual([]);

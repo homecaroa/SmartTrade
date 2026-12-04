@@ -162,8 +162,11 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 2.9 FOB · Franco a bordo | 2.9 | 10 | 3 | 0 | 7 | 0 |
 | 2.10 CFR · Coste y flete | 2.10 | 10 | 1 | 1 | 8 | 0 |
 | 2.11 CIF · Coste, seguro y flete | 2.11 | 10 | 3 | 0 | 7 | 0 |
+| 3.1 Coste y riesgo no van juntos: las reglas C | 3.1 | 12 | 0 | 0 | 12 | 0 |
+| 3.2 Reglas que se confunden | 3.2 | 12 | 5 | 0 | 7 | 0 |
+| 3.3 Errores frecuentes al elegir y escribir la regla | 3.3 | 12 | 6 | 1 | 5 | 0 |
 
-**Total:** 2600 preguntas y 10 ejercicios. Oficial 715 (28 %), secundaria 254, general 1631.
+**Total:** 2636 preguntas y 10 ejercicios. Oficial 726 (28 %), secundaria 255, general 1655.
 
 ## Preguntas con fuente secundaria (revisar contra la fuente primaria)
 
@@ -674,4 +677,6 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 - **INCOTERMS-1.2-008** — En FOB y en FAS, ¿qué puerto se nombra en el contrato?  
   _Fuente:_ International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.
 - **INCOTERMS-2.10-005** — En CFR, ¿qué puerto se nombra junto a las siglas?  
+  _Fuente:_ International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.
+- **INCOTERMS-3.3-006** — Un comprador dice: «Con FCA la mercancía ya es mía en cuanto se la entregan a mi transportista». ¿Qué falla?  
   _Fuente:_ International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.

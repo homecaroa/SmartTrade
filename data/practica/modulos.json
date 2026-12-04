@@ -3792,6 +3792,52 @@
       }
      ],
      "en_alcance": true
+    },
+    {
+     "num": 3,
+     "titulo": "Comparar reglas y evitar trampas",
+     "ra": [],
+     "apartados": [
+      {
+       "id": "3.1",
+       "titulo": "Coste y riesgo no van juntos: las reglas C"
+      },
+      {
+       "id": "3.2",
+       "titulo": "Reglas que se confunden"
+      },
+      {
+       "id": "3.3",
+       "titulo": "Errores frecuentes al elegir y escribir la regla"
+      }
+     ],
+     "tests": [
+      {
+       "id": "3.1",
+       "titulo": "Coste y riesgo no van juntos: las reglas C",
+       "apartados": [
+        "3.1"
+       ],
+       "archivo": "INCOTERMS/3.1"
+      },
+      {
+       "id": "3.2",
+       "titulo": "Reglas que se confunden",
+       "apartados": [
+        "3.2"
+       ],
+       "archivo": "INCOTERMS/3.2"
+      },
+      {
+       "id": "3.3",
+       "titulo": "Errores frecuentes al elegir y escribir la regla",
+       "apartados": [
+        "3.3"
+       ],
+       "archivo": "INCOTERMS/3.3"
+      }
+     ],
+     "en_alcance": true
     }
    ]
   }
