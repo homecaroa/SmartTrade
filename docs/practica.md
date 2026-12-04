@@ -390,7 +390,21 @@ corregida para decir exactamente qué se leyó y qué no.
   - Nivel 1: qué son y qué no regulan; las once reglas, sus grupos y cómo se citan.
   - Nivel 2: un test de 10 preguntas por regla (entrega, riesgo, flete, despachos, carga y descarga, seguro y un
     cálculo de precio).
-- **Pendientes:** niveles 3 (comparar reglas y trampas), 4 (casos prácticos) y 5 (ejercicios de cálculo).
+- **Nivel 3, comparar reglas y trampas (04/12/2026):** 3 tests, 36 preguntas.
+  - 3.1, coste y riesgo no van juntos: el «doble punto crítico» de las reglas C, qué significa el lugar nombrado en
+    cada grupo y con varios porteadores.
+  - 3.2, reglas que se confunden: FCA frente a FOB y CPT frente a CFR con contenedores, FAS frente a FOB, EXW frente a
+    FCA, DAP frente a DPU y DDP, CIF frente a CIP.
+  - 3.3, errores frecuentes: reglas marítimas en avión, EXW en exportación, DDP sin estudiar el destino, lugar mal
+    nombrado en FOB y CIF, propiedad frente a riesgo, comparar ofertas con reglas distintas.
+  - 11 oficiales, 1 secundaria y 24 generales. Una explicación oficial que mezcla un dato no leído (la carga en FCA) lo
+    dice en el texto.
+  - Sesgo de longitud del nivel: 44 % al redactarlo (el módulo seguía en el 30 %, dentro del límite, pero el nivel
+    delataba la respuesta); tras reescribir 23 opciones, en el nivel ninguna correcta es la más larga ni la más corta.
+    Módulo: 20 % más larga, 7 % más corta.
+  - La auditoría cazó cuatro defectos al escribirlo: una pregunta casi idéntica a otra del test de FAS y tres
+    enunciados que remitían a «el mismo caso» de otra pregunta (el orden se baraja). Corregidos.
+- **Pendientes:** niveles 4 (casos prácticos) y 5 (ejercicios de cálculo).
 - **Fuentes y verificación:** 50 preguntas oficiales, 6 de fuente secundaria y 85 generales.
   - **Oficial:** solo lo leído de la ICC el 03/12/2026. La nota de orientación sobre Incoterms 2020 y riesgo
     arancelario (abril de 2025) da, regla a regla, quién despacha la exportación, quién despacha la importación y quién
@@ -415,4 +429,4 @@ corregida para decir exactamente qué se leyó y qué no.
   - `raCode` sin la asignatura;
   - criterio sin asignatura;
   - criterio inexistente.
-- **Banco:** 2.600 preguntas.
+- **Banco:** 2.600 preguntas (2.636 con el nivel 3).

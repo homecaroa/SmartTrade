@@ -1,0 +1,223 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "3.3",
+  "titulo": "Errores frecuentes al elegir y escribir la regla",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-3.3-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Un envío por avión se pacta «FOB Aeropuerto de Barajas». ¿Qué problema tiene?",
+      "opciones": [
+        "FOB es solo marítima y fluvial: para avión, mejor FCA",
+        "Ninguno: desde 2020 FOB sirve para cualquier modo de transporte, también el aéreo",
+        "Falta indicar el número de vuelo junto al aeropuerto",
+        "En avión el lugar nombrado debe ser el de destino"
+      ],
+      "respuesta": 0,
+      "explicacion": "FOB, FAS, CFR y CIF son solo para transporte marítimo y vías navegables. En aéreo no hay «a bordo» de un buque que marque la entrega; la regla equivalente es FCA.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué EXW suele dar problemas en una venta a un comprador de otro país?",
+      "opciones": [
+        "El vendedor tiene que pagar los aranceles en el país del comprador",
+        "El comprador debe despachar la exportación en el país del vendedor",
+        "El vendedor tiene que contratar el seguro del transporte",
+        "EXW no se puede usar con transporte por carretera"
+      ],
+      "respuesta": 1,
+      "explicacion": "Según la ICC, en EXW el despacho de exportación es del comprador. Un comprador extranjero a menudo no puede hacer ese trámite en el país del vendedor; por eso suele recomendarse FCA, en la que lo hace el vendedor.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador acepta DDP sin estudiar el país de destino. ¿Qué asume?",
+      "opciones": [
+        "Solo el flete hasta el puerto de destino y el seguro de la mercancía durante el viaje",
+        "Los trámites de exportación, pero no los de importación",
+        "Los derechos, impuestos y trámites de importación de ese país",
+        "Lo mismo que en DAP, porque las dos son reglas D"
+      ],
+      "respuesta": 2,
+      "explicacion": "La ICC recuerda que en DDP el vendedor asume todos los derechos, impuestos y formalidades de importación en destino, incluidas las subidas de aranceles mientras dure el contrato. Hay que conocer el país antes de aceptarlo.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador español escribe en el pedido «FOB Nueva York» para una mercancía que sale de ese puerto hacia Valencia. ¿Está bien escrito?",
+      "opciones": [
+        "No: en FOB se nombra el puerto de destino, que es Valencia",
+        "No: en FOB se nombra la sede del vendedor",
+        "No: en FOB no se nombra ningún lugar",
+        "Sí: en FOB se nombra el puerto de embarque"
+      ],
+      "respuesta": 3,
+      "explicacion": "En las reglas F se nombra el lugar o puerto de entrega, que está en origen: «FOB Nueva York» es correcto si se carga allí. El error frecuente es el contrario: escribir el puerto de destino.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de Valencia vende a Nueva York y escribe «CIF Valencia». ¿Qué error comete?",
+      "opciones": [
+        "En CIF se nombra el puerto de destino: «CIF Nueva York»",
+        "CIF no se puede usar en ventas que salen desde puertos españoles hacia América",
+        "En CIF hay que nombrar el buque además del puerto",
+        "Ninguno: en CIF se nombra el puerto de embarque"
+      ],
+      "respuesta": 0,
+      "explicacion": "En las reglas C el lugar es el destino del flete. «CIF Valencia» diría que el vendedor paga el flete y el seguro hasta su propio puerto, es decir, nada del viaje.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador dice: «Con FCA la mercancía ya es mía en cuanto se la entregan a mi transportista». ¿Qué falla?",
+      "opciones": [
+        "Con FCA la propiedad pasa al llegar al destino",
+        "Los Incoterms no regulan cuándo pasa la propiedad",
+        "La propiedad pasa cuando el vendedor cobra la factura",
+        "La propiedad pasa al despachar la importación"
+      ],
+      "respuesta": 1,
+      "explicacion": "Con la entrega pasa el riesgo, no la propiedad. Los Incoterms no dicen cuándo se transmite la propiedad: depende del contrato y de la ley aplicable.",
+      "criterio": "0627-RA5.a",
+      "fuente": "International Trade Administration (Gobierno de EE. UU.), «Know Your Incoterms», trade.gov. Leída el 03/12/2026. Es un resumen de una administración pública, no el texto de la ICC.",
+      "verificacion": "secundaria",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor CIF piensa que el seguro que contrata le protege a él. ¿Qué falla?",
+      "opciones": [
+        "Nada: en CIF el seguro protege al vendedor hasta que la mercancía llega a destino",
+        "En CIF el seguro lo contrata el comprador, no el vendedor",
+        "Lo contrata a favor del comprador, que es quien soporta el riesgo",
+        "El seguro de CIF solo cubre el transporte por carretera"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CIF el riesgo del viaje es del comprador, y el seguro se contrata para cubrirle a él. El vendedor solo paga la prima y entrega la póliza o el certificado.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Se vende en CIF maquinaria de mucho valor. ¿Qué le conviene al comprador?",
+      "opciones": [
+        "Nada: CIF exige siempre una cobertura de todo riesgo para cualquier mercancía",
+        "Pedir que se cambie CIF por CFR para estar mejor cubierto",
+        "Reclamar al vendedor cualquier daño en el viaje",
+        "Pactar una cobertura más amplia o completarla por su cuenta"
+      ],
+      "respuesta": 3,
+      "explicacion": "CIF solo obliga a la cobertura mínima (cláusulas C), según la ICC. Para mercancía valiosa, el comprador puede pactar con el vendedor una cobertura mayor o contratar él un seguro complementario.",
+      "criterio": "0622-RA7.f",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor DAP cree que debe pagar los aranceles de importación porque entrega en el país del comprador. ¿Tiene razón?",
+      "opciones": [
+        "No: en DAP los aranceles los paga el comprador",
+        "Sí: en todas las reglas D los paga el vendedor",
+        "Sí, pero solo si la mercancía viaja por mar",
+        "Solo si el contrato no nombra el lugar de entrega"
+      ],
+      "respuesta": 0,
+      "explicacion": "Entregar en destino no supone importar. Según la ICC, en DAP el comprador despacha la importación y paga los aranceles; solo en DDP lo hace el vendedor.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Una mercancía vendida DAP llega a destino y el comprador no ha conseguido la licencia de importación. ¿De quién era ese trámite?",
+      "opciones": [
+        "Del vendedor, porque entrega en el destino",
+        "Del comprador, que despacha la importación",
+        "Del transportista que lleva la mercancía",
+        "De los dos, porque la regla D obliga a ambos"
+      ],
+      "respuesta": 1,
+      "explicacion": "En DAP el despacho de importación es del comprador (nota de la ICC de 2025). Si no lo tiene listo, los retrasos y costes que cause son cosa suya.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-011",
+      "tipo": "opcion_unica",
+      "enunciado": "En una venta CFR, el comprador recibe una factura por la descarga en el puerto de destino y cree que es un error. ¿Lo es?",
+      "opciones": [
+        "Sí: en CFR el vendedor paga siempre la descarga en el puerto de destino",
+        "Sí: la descarga va a cargo del transportista que llevó la mercancía",
+        "No, salvo que el flete pagado por el vendedor ya la incluyera",
+        "No, y además el comprador debe pagar también el flete"
+      ],
+      "respuesta": 2,
+      "explicacion": "En las reglas C la descarga en destino es del comprador, salvo que el contrato de transporte que contrató el vendedor la incluya en el flete. Conviene aclararlo al negociar.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Un proveedor ofrece 10.000 € EXW y otro 10.600 € CIF Valencia por la misma mercancía. ¿Cómo se comparan?",
+      "opciones": [
+        "Eligiendo el EXW, porque su precio es más bajo",
+        "Restando al precio CIF los aranceles de importación",
+        "No se pueden comparar: dos ofertas con reglas distintas no son comparables entre sí",
+        "Sumando al precio EXW lo que costaría llevarla hasta Valencia"
+      ],
+      "respuesta": 3,
+      "explicacion": "Dos precios con reglas distintas no incluyen lo mismo. Al EXW hay que sumarle carga, despacho de exportación, transporte hasta el puerto, flete y seguro hasta Valencia; solo entonces se ve cuál es más barato.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

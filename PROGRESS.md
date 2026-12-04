@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Monográfico de Incoterms: nivel 3, trampas (04/12/2026)
+Tres tests, 36 preguntas: coste y riesgo en las reglas C, reglas que se confunden (FCA/FOB con contenedores, DAP/DDP y el riesgo arancelario, CIF/CIP…) y errores frecuentes al elegir y escribir la regla. 11 oficiales (nota y página de la ICC), 1 secundaria y 24 generales. Banco: 2.636 preguntas. Pendientes los niveles 4 y 5. Detalle en `docs/practica.md`.
+
 ## Business Simulator: reglas 5, subcontratar (03/12/2026)
 «Encargo urgente que no te cabe» salía unas 36 veces por campaña, siempre con la misma respuesta. Ahora decides una vez una política para esos urgentes (se aplica sola y se cambia en la misión) y, como mucho una vez por nivel, llega un dilema entre tres subcontratistas: uno sin autorización de transporte (infracción grave, LOTT art. 141.27), uno al contado y otro a 30 días, más caro. De 36 a 8 cartas por campaña. Las tiendas online, sin cambios. Solo partidas nuevas; las 960 de prueba con reglas 1–4 se reproducen idénticas. Detalle: `docs/simulador-campana.md` §4 septies. Reglas 6 (04/12/2026): la pregunta del oficio sobre subcontratar ya no coincide en la misma semana con la política o el dilema.
 
