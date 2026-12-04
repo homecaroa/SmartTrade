@@ -133,3 +133,22 @@ describe("política «semana» y cambio de política", () => {
     expect(parseCampaignSave({ app: "smartrade-campana", version: 5, seed: 1, levels: [[{ t: "subcontratacion", opcion: "siempre" }]] }).ok).toBe(false);
   }, 60_000);
 });
+
+describe("sin pregunta repetida (reglas 6, 04/12/2026)", () => {
+  // La semana de la carta de política o del dilema ya no sale la pregunta del oficio «subcontratar un transporte».
+  const clash = (v: number) => {
+    let checked = 0, n = 0;
+    for (const sd of Array.from({ length: 30 }, (_, i) => (i + 1) * 7919)) {
+      const s = playCampaign(sd, P9, false, v).state;
+      const weeks = new Set(s.learning.filter((r) => isPolicy(r.what) || isDilemma(r.what)).map((r) => `${r.level}-${r.week}`));
+      checked += weeks.size;
+      for (const r of s.learning) if (r.id.startsWith("pregunta-") && r.what === "subcontratar un transporte" && weeks.has(`${r.level}-${r.week}`)) n++;
+    }
+    expect(checked).toBeGreaterThan(100);
+    return n;
+  };
+  it("con las reglas 6 nunca coinciden; con las 5 sí (se reproducen como se jugaron)", () => {
+    expect(clash(6)).toBe(0);
+    expect(clash(5)).toBeGreaterThan(0);
+  }, 240_000);
+});

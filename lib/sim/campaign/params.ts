@@ -16,8 +16,10 @@
  * - 5 (03/12/2026): los urgentes que no caben se resuelven con una política de subcontratación que se decide una vez,
  *   y como mucho uno por nivel llega como dilema entre subcontratistas (autorización, precio y forma de pago)
  *   (docs/simulador-campana.md §4 septies; lib/sim/campaign/subcontract.ts).
+ * - 6 (04/12/2026): la semana de la carta de política o del dilema de subcontratación no sale la pregunta del oficio
+ *   sobre subcontratar, que repetía lo mismo (lib/sim/campaign/offers.ts, quizDecision).
  */
-export const CAMPAIGN_VERSION = 5;
+export const CAMPAIGN_VERSION = 6;
 
 /** Semana de juego = 1 semana; el mes son 4 semanas, como en el resto del simulador. */
 export const WEEKS_PER_MONTH = 4;
