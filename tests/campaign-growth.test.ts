@@ -37,7 +37,7 @@ describe("versión, persistencia y migración", () => {
   // Hasta el 02/12/2026 las campañas nuevas usaban las reglas 3; las 4 solo corrigen dos fallos (indemnización del
   // temporal y nombres repetidos) y mantienen el crecimiento, que sigue abriéndose en el nivel 4.
   it("las campañas nuevas usan las reglas 4; el crecimiento solo se abre en el nivel 4", () => {
-    expect(CAMPAIGN_VERSION).toBe(5);
+    expect(CAMPAIGN_VERSION).toBe(6);
     const s = apply(newCampaign(1), { t: "empezar" });
     expect(growthOn(s)).toBe(false);
     expect(() => apply(s, { t: "estrategia", accion: "segmento", id: "distribucion" })).toThrow(/nivel 4/);

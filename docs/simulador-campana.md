@@ -464,6 +464,11 @@ Solo para campañas nuevas; las guardadas se reproducen con sus reglas. Código:
   secuencias no cambian.
 - **Cambio 3:** lo que no enseña nada ya no interrumpe: lo resuelve la política.
 - **Tiendas online:** sin cambios, por decisión del dueño.
+- **Reglas 6 (04/12/2026), pregunta repetida:** la semana de la carta de política o del dilema podía salir también la
+  pregunta del oficio «subcontratar un transporte», que repetía lo mismo. Desde las reglas 6 esa semana no sale (puede
+  salir otra semana). Es versión nueva y no un arreglo de las 5 porque cambia qué pregunta sale: una partida de las 5
+  ya guardada se reproduciría distinta y perdería las decisiones desde ese punto. En 30 semillas: con las 6 no coincide
+  nunca, con las 5 sí; mutación en rojo; 1.344 campañas con las reglas 1–5 idénticas a `main`.
 - **Medido** (12 semillas, la estrategia de 9 niveles):
 
   | | Reglas 4 | Reglas 5 |
@@ -476,7 +481,7 @@ Solo para campañas nuevas; las guardadas se reproducen con sus reglas. Código:
   siempre la misma respuesta. Caja final media de la estrategia buena: −2.167 € con las reglas 4 y −1.934 € con las 5;
   niveles superados, 8,13 y 8,20.
 - **Comprobado:**
-  - **Pruebas nuevas** en `tests/campaign-subcontract.test.ts` (13).
+  - **Pruebas nuevas** en `tests/campaign-subcontract.test.ts` (14).
   - **Mutaciones:** seis, y las seis ponen las pruebas en rojo: quitar el límite de un dilema por nivel, no contar la
     póliza, aplazar sin mirar el sitio de la semana siguiente, quitar la versión, quitar la nota semanal y dar
     autorización a los tres subcontratistas.

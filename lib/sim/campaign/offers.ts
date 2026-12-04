@@ -243,7 +243,11 @@ export function quizDecision(s: CampaignState, pending: Decision[]): Decision | 
   const r = stream(s.seed, s.abs, "campana-pregunta");
   if (r() >= OFFERS.quizChance) return null;
   const asked = new Set(s.learning.filter((l) => l.id.startsWith("pregunta-")).map((l) => l.what));
-  const pool = QUIZ.filter((q) => q.from <= s.level && !asked.has(q.topic));
+  // Reglas 6 (04/12/2026): la carta de política o el dilema de subcontratación (reglas 5) ya explican el art. 6.1; la
+  // pregunta «subcontratar un transporte» en la misma semana repetía lo mismo. Esa semana no sale. Es versión nueva, y
+  // no un arreglo de las 5, porque cambia qué pregunta sale: una partida de las 5 guardada se reproduciría distinta.
+  const busy = s.version >= 6 && pending.some((d) => d.data?.mode === "politica" || d.data?.mode === "dilema") ? "subcontratar" : null;
+  const pool = QUIZ.filter((q) => q.from <= s.level && !asked.has(q.topic) && q.concept !== busy);
   if (!pool.length) return null;
   const q = pool[Math.floor(r() * pool.length)];
   return { id: `pregunta-${s.abs}`, key: false, title: `Pregunta del oficio: ${q.topic}`, prompt: q.prompt, hint: q.hint, data: { q: q.id }, options: q.options.map((o): Option => ({ id: o.id, label: o.label })) };

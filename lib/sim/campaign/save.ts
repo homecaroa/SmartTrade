@@ -26,7 +26,7 @@ const SaveSchema = z.object({
   savedAt: z.string().optional(),
 });
 
-export const SUPPORTED_CAMPAIGN_VERSIONS = [1, 2, 3, 4, 5] as const;
+export const SUPPORTED_CAMPAIGN_VERSIONS = [1, 2, 3, 4, 5, 6] as const;
 
 /**
  * Comprueba un archivo de campaña. Sin `version` (archivos muy antiguos): reglas 1. Una versión que esta aplicación no
