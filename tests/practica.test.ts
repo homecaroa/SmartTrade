@@ -1,7 +1,7 @@
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { calificar, muestraFinal, repartoFinal, rng, semillaDe, barajar, TAM_FINAL } from "@/lib/practica/engine";
+import { anotarVistas, calificar, muestraFinal, repartoFinal, rng, rotacion, semillaDe, barajar, TAM_FINAL, TAM_TEMA } from "@/lib/practica/engine";
 import { catalogo, ejerciciosDe, modulosDisponibles, preguntasDe, totalPreguntas } from "@/lib/practica/catalog";
 
 const sinComentarios = (s: string) => s.replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|[^:])\/\/.*$/gm, "$1");
@@ -108,5 +108,37 @@ describe("auditorías del banco (scripts/practica)", () => {
     const todos = modulosDisponibles().flatMap((m) => m.unidades.flatMap((u) => u.tests)).map((t) => ejerciciosDe(t)).filter((x) => x !== null);
     expect(todos.length).toBe(8);
     expect(todos.reduce((s, x) => s + x.ejercicios.length, 0)).toBe(10);
+  });
+});
+
+// Rotación de los tests de tema (12/12/2026): cada intento, TAM_TEMA preguntas, primero las no vistas.
+describe("rotación de los tests de tema", () => {
+  const banco = (n: number) => Array.from({ length: n }, (_, i) => ({ id: `X-1.1-${String(i + 1).padStart(3, "0")}` })) as unknown as Parameters<typeof rotacion>[0];
+  /** Simula intentos seguidos guardando las vistas como lo hace el componente. */
+  const intentos = (n: number, veces: number) => {
+    const b = banco(n), ids = b.map((q) => q.id); let vistas: string[] = []; const out: string[][] = [];
+    for (let k = 0; k < veces; k++) { const a = rotacion(b, new Set(vistas), rng(semillaDe("X:1.1", k))).map((q) => q.id); out.push(a); vistas = anotarVistas(ids, vistas, a); }
+    return out;
+  };
+
+  it("un test con TAM_TEMA preguntas o menos sale entero, como antes", () => {
+    expect(rotacion(banco(TAM_TEMA), new Set(), rng(1))).toHaveLength(TAM_TEMA);
+    expect(rotacion(banco(7), new Set(["X-1.1-001"]), rng(1))).toHaveLength(7);
+  });
+  it("con 20 en el banco, el segundo intento es entero nuevo y el tercero empieza otra vuelta sin repetir el segundo", () => {
+    const [a, b, c] = intentos(20, 3);
+    expect(a).toHaveLength(TAM_TEMA); expect(new Set([...a, ...b]).size).toBe(20);
+    expect(c.filter((id) => b.includes(id))).toHaveLength(0);
+  });
+  it("con 25, el tercer intento trae las 5 que faltaban y completa con vistas", () => {
+    const [a, b, c] = intentos(25, 3);
+    const faltaban = banco(25).map((q) => q.id).filter((id) => !a.includes(id) && !b.includes(id));
+    expect(faltaban).toHaveLength(5);
+    for (const id of faltaban) expect(c).toContain(id);
+    expect(c).toHaveLength(TAM_TEMA);
+  });
+  it("es determinista y no guarda ids que ya no están en el banco", () => {
+    expect(intentos(20, 4)).toEqual(intentos(20, 4));
+    expect(anotarVistas(["a", "b", "c"], ["z", "a"], ["b"])).toEqual(["a", "b"]);
   });
 });

@@ -6,6 +6,33 @@ import type { Pregunta } from "./schema";
 
 export const TAM_FINAL = 60;
 
+/**
+ * Tests de tema con rotación (12/12/2026, decisión del dueño). Antes cada intento mostraba el test entero y al repetirlo
+ * solo cambiaba el orden. Ahora cada intento toma `TAM_TEMA` preguntas del banco del tema, primero las que aún no has
+ * visto; cuando las has visto todas, empieza otra vuelta. Con un banco de 20, el segundo intento es entero nuevo. Un
+ * test con `TAM_TEMA` preguntas o menos se muestra entero, como antes.
+ */
+export const TAM_TEMA = 10;
+
+/** Preguntas de un intento: primero las no vistas (barajadas), y si no llegan, completa con vistas (barajadas). */
+export function rotacion(preguntas: readonly Pregunta[], vistas: ReadonlySet<string>, azar: () => number, tam = TAM_TEMA): Pregunta[] {
+  if (preguntas.length <= tam) return [...preguntas];
+  const nuevas = barajar(preguntas.filter((q) => !vistas.has(q.id)), azar);
+  const viejas = barajar(preguntas.filter((q) => vistas.has(q.id)), azar);
+  return [...nuevas, ...viejas].slice(0, tam);
+}
+
+/**
+ * Vistas tras terminar un intento. Solo cuenta ids que siguen en el banco (si se edita, no quedan restos). Si con este
+ * intento ya están todas vistas, empieza otra vuelta con las de este intento como vistas, para que el siguiente no las
+ * repita de inmediato.
+ */
+export function anotarVistas(banco: readonly string[], vistas: readonly string[], actuales: readonly string[]): string[] {
+  const enBanco = new Set(banco);
+  const todas = new Set([...vistas, ...actuales].filter((id) => enBanco.has(id)));
+  return todas.size >= enBanco.size ? actuales.filter((id) => enBanco.has(id)) : [...todas];
+}
+
 /** Generador mulberry32: pequeño, determinista y suficiente para barajar. */
 export function rng(semilla: number): () => number {
   let a = semilla >>> 0;

@@ -97,6 +97,24 @@ No se tocaron el enunciado, la respuesta correcta, la explicación ni la fuente.
 
 **Lo que esto NO cambia.** El nivel de verificación de cada pregunta sigue igual: una pregunta «general» sigue sin fuente oficial leída. Las explicaciones de muchas preguntas siguen siendo escuetas; mejorarlas es otro trabajo.
 
+## Tests de tema con rotación (12/12/2026, decisión del dueño)
+
+- **Antes:** cada intento de un test de tema mostraba el test entero; repetirlo solo cambiaba el orden de preguntas y
+  opciones. Las preguntas nuevas solo salían en los tests finales de unidad (30) y de módulo (60), que muestrean.
+- **Ahora:** cada intento toma 10 preguntas (`TAM_TEMA`) del banco del tema, primero las que aún no has visto.
+  - Con 20 en el banco, el segundo intento es entero nuevo. Con 25, el tercero trae las 5 que faltaban y completa con
+    vistas. Cuando las has visto todas empieza otra vuelta, sin repetir las del último intento.
+  - Un test con 10 preguntas o menos se muestra entero, como antes, y su botón sigue diciendo «Repetir con otro orden».
+  - Las vistas se guardan en el navegador junto al nº de intento y la mejor nota (`vistas`, opcional: lo guardado antes
+    sigue valiendo). Se anotan al terminar un intento, así que recargar la página tras terminarlo ya trae otras.
+  - Lógica pura y con pruebas en `lib/practica/engine.ts` (`rotacion`, `anotarVistas`); cuatro mutaciones en rojo.
+  - Comprobado en el navegador con Inglés profesional 1.1 (20 preguntas): intento 2 sin ninguna del 1, intento 3 sin
+    ninguna del 2, recarga sin ninguna del 3.
+- **Lo que cuesta:** un intento de un test que hoy tiene 20-30 preguntas pasa a tener 10. A cambio, repetir trae
+  preguntas distintas.
+- **El banco se amplía a un mínimo de 20 por test** (decisión del dueño), empezando por Transporte internacional e
+  Incoterms, que tienen los tests más cortos.
+
 ## Tests hechos y su nota en la página del módulo (30/11/2026, petición del dueño)
 
 Cada tarjeta de `/practica/<módulo>` (apartados, test final de cada UD y test final del módulo) muestra «✓ Hecho», la última

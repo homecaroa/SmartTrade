@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { calificar, muestraFinal, prepararPregunta, rng, semillaDe, barajar, type PreguntaVista } from "@/lib/practica/engine";
+import { anotarVistas, calificar, muestraFinal, prepararPregunta, rng, rotacion, semillaDe, barajar, type PreguntaVista } from "@/lib/practica/engine";
 import { VERIFICACION_TEXTO, type Pregunta } from "@/lib/practica/schema";
 import { clearState, loadState, saveState } from "@/lib/learning/storage";
 import { anotarIntento, leerHistorial, registrar, type Intento as IntentoHecho } from "@/lib/practica/progress";
@@ -15,11 +15,13 @@ import { nowISO, shortDate } from "@/lib/progress/clock";
  * El orden de preguntas y de opciones sale de una semilla (clave + nº de intento): el mismo intento se reproduce igual.
  * El nº de intento y la mejor nota se guardan en localStorage, solo como comodidad (si se bloquea, todo funciona igual).
  */
-interface Guardado { intento: number; mejor: { aciertos: number; total: number } | null }
+/** `vistas` (12/12/2026): ids ya vistos de un test de tema con rotación. Opcional: lo guardado antes no lo trae. */
+interface Guardado { intento: number; mejor: { aciertos: number; total: number } | null; vistas?: string[] }
 const esGuardado = (x: unknown): x is Guardado => {
   if (typeof x !== "object" || x === null) return false;
   const g = x as Guardado;
-  return Number.isInteger(g.intento) && g.intento >= 0 && (g.mejor === null || (typeof g.mejor === "object" && Number.isFinite(g.mejor.aciertos) && Number.isFinite(g.mejor.total)));
+  return Number.isInteger(g.intento) && g.intento >= 0 && (g.mejor === null || (typeof g.mejor === "object" && Number.isFinite(g.mejor.aciertos) && Number.isFinite(g.mejor.total)))
+    && (g.vistas === undefined || (Array.isArray(g.vistas) && g.vistas.every((v) => typeof v === "string")));
 };
 const claveStorage = (clave: string) => `smartrade:practica:v1:${clave}`;
 const LETRAS = ["A", "B", "C", "D"];
@@ -35,33 +37,40 @@ export interface QuizProps {
   porUnidad?: Pregunta[][];
   /** Tamaño de la muestra cuando hay `porUnidad` (test final: 60; test de unidad: 30). */
   tam?: number;
+  /** Test de tema con rotación: preguntas por intento, primero las no vistas (lib/practica/engine.ts, `rotacion`). */
+  rotar?: number;
   volver: { href: string; texto: string };
   /** Dónde aplicar lo que trabaja este test (niveles de la Campaña, casos prácticos). */
   aplicar?: { href: string; label: string }[];
 }
 
-export function Quiz({ clave, titulo, modo, preguntas, porUnidad, tam, grupos, volver, aplicar }: QuizProps) {
+export function Quiz({ clave, titulo, modo, preguntas, porUnidad, tam, rotar, grupos, volver, aplicar }: QuizProps) {
   const [guardado, setGuardado] = useState<Guardado | null>(null);
   useEffect(() => { setGuardado(loadState(claveStorage(clave), esGuardado) ?? { intento: 0, mejor: null }); }, [clave]);
   if (!guardado) return <p className="text-sm text-slate-600" role="status">Cargando…</p>;
-  return <Intento key={`${clave}:${guardado.intento}`} {...{ clave, titulo, modo, preguntas, porUnidad, tam, grupos, volver, aplicar }} guardado={guardado}
-    onTerminar={(aciertos, total) => {
+  return <Intento key={`${clave}:${guardado.intento}`} {...{ clave, titulo, modo, preguntas, porUnidad, tam, rotar, grupos, volver, aplicar }} guardado={guardado}
+    onTerminar={(aciertos, total, ids) => {
       const mejor = !guardado.mejor || aciertos / total > guardado.mejor.aciertos / guardado.mejor.total ? { aciertos, total } : guardado.mejor;
-      saveState(claveStorage(clave), { intento: guardado.intento, mejor });
-      setGuardado({ ...guardado, mejor });
+      const vistas = rotar ? anotarVistas(preguntas.map((p) => p.id), guardado.vistas ?? [], ids) : guardado.vistas;
+      const n = { intento: guardado.intento, mejor, ...(vistas ? { vistas } : {}) };
+      saveState(claveStorage(clave), n);
+      setGuardado(n);
     }}
-    onRepetir={() => { const n = { intento: guardado.intento + 1, mejor: guardado.mejor }; saveState(claveStorage(clave), n); setGuardado(n); }}
+    onRepetir={() => { const n = { intento: guardado.intento + 1, mejor: guardado.mejor, ...(guardado.vistas ? { vistas: guardado.vistas } : {}) }; saveState(claveStorage(clave), n); setGuardado(n); }}
     onBorrar={() => { clearState(claveStorage(clave)); setGuardado({ intento: 0, mejor: null }); }} />;
 }
 
-interface IntentoProps extends QuizProps { guardado: Guardado; onTerminar: (a: number, t: number) => void; onRepetir: () => void; onBorrar: () => void }
+interface IntentoProps extends QuizProps { guardado: Guardado; onTerminar: (a: number, t: number, ids: string[]) => void; onRepetir: () => void; onBorrar: () => void }
 
-function Intento({ clave, titulo, modo, preguntas, porUnidad, tam, grupos, volver, aplicar, guardado, onTerminar, onRepetir, onBorrar }: IntentoProps) {
+function Intento({ clave, titulo, modo, preguntas, porUnidad, tam, rotar, grupos, volver, aplicar, guardado, onTerminar, onRepetir, onBorrar }: IntentoProps) {
+  // Las vistas se leen al montar el intento: al terminar se guardan las nuevas y este intento no debe cambiar de preguntas
+  // mientras se repasa (el componente se vuelve a montar al repetir, porque su `key` lleva el nº de intento).
+  const [yaVistas] = useState(() => new Set(guardado.vistas ?? []));
   const vistas: PreguntaVista[] = useMemo(() => {
     const azar = rng(semillaDe(clave, guardado.intento));
-    const base = porUnidad ? muestraFinal(porUnidad, azar, tam) : preguntas;
+    const base = porUnidad ? muestraFinal(porUnidad, azar, tam) : rotar ? rotacion(preguntas, yaVistas, azar, rotar) : preguntas;
     return barajar(base, azar).map((q) => prepararPregunta(q, azar));
-  }, [clave, guardado.intento, preguntas, porUnidad, tam]);
+  }, [clave, guardado.intento, preguntas, porUnidad, tam, rotar, yaVistas]);
   const [pos, setPos] = useState(0);
   const [elegidas, setElegidas] = useState<(number | null)[]>(() => vistas.map(() => null));
   const [entregado, setEntregado] = useState(false);
@@ -74,13 +83,13 @@ function Intento({ clave, titulo, modo, preguntas, porUnidad, tam, grupos, volve
 
   useEffect(() => {
     if (!terminado) return;
-    onTerminar(correctas.filter(Boolean).length, total);
+    onTerminar(correctas.filter(Boolean).length, total, vistas.map((v) => v.q.id));
     // Registro del intento terminado, con su nota y su fecha (la pone la interfaz, no la lógica del test).
     const r = calificar(correctas, contestadas);
     anotarIntento({ clave, titulo, href: window.location.pathname, modo, aciertos: r.aciertos, fallos: r.fallos, blancos: r.blancos, total: r.total, nota: Math.round((modo === "examen" ? r.sobre10 : r.sobre10SinPenalizar) * 100) / 100, fecha: nowISO() });
   }, [terminado]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (terminado) return <Resultado {...{ clave, titulo, modo, vistas, elegidas, correctas, contestadas, grupos, volver, aplicar, mejor: guardado.mejor, onRepetir, onBorrar }} />;
+  if (terminado) return <Resultado {...{ clave, titulo, modo, vistas, elegidas, correctas, contestadas, grupos, volver, aplicar, mejor: guardado.mejor, onRepetir, onBorrar }} rota={!!rotar && preguntas.length > rotar} />;
 
   const v = vistas[pos];
   const eleg = elegidas[pos];
@@ -148,10 +157,12 @@ interface ResultadoProps {
   aplicar?: { href: string; label: string }[];
   clave: string;
   onRepetir: () => void; onBorrar: () => void;
+  /** El test rota preguntas: al repetir salen otras, no solo otro orden. */
+  rota?: boolean;
 }
 const num = (n: number) => n.toLocaleString("es-ES", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
-function Resultado({ clave, titulo, modo, vistas, elegidas, correctas, contestadas, grupos, volver, aplicar, mejor, onRepetir, onBorrar }: ResultadoProps) {
+function Resultado({ clave, titulo, modo, vistas, elegidas, correctas, contestadas, grupos, volver, aplicar, mejor, onRepetir, onBorrar, rota }: ResultadoProps) {
   const [previos, setPrevios] = useState<IntentoHecho[]>([]);
   useEffect(() => { setPrevios(leerHistorial().filter((x) => x.clave === clave).reverse().slice(0, 5)); }, [clave]);
   const r = calificar(correctas, contestadas);
@@ -199,7 +210,7 @@ function Resultado({ clave, titulo, modo, vistas, elegidas, correctas, contestad
         </div>
       )}
       <div className="flex flex-wrap gap-3">
-        <button type="button" onClick={onRepetir} className="rounded bg-indigo-700 px-3 py-1 text-sm font-semibold text-white">Repetir con otro orden</button>
+        <button type="button" onClick={onRepetir} className="rounded bg-indigo-700 px-3 py-1 text-sm font-semibold text-white">{rota ? "Repetir con otras preguntas" : "Repetir con otro orden"}</button>
         <Link href={volver.href} className="rounded border px-3 py-1 text-sm">{volver.texto}</Link>
         <button type="button" onClick={onBorrar} className="text-xs underline">Borrar mi progreso de este test</button>
       </div>
