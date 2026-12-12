@@ -3838,6 +3838,52 @@
       }
      ],
      "en_alcance": true
+    },
+    {
+     "num": 4,
+     "titulo": "Casos prácticos",
+     "ra": [],
+     "apartados": [
+      {
+       "id": "4.1",
+       "titulo": "¿Qué regla elegirías? Casos de empresa"
+      },
+      {
+       "id": "4.2",
+       "titulo": "Algo sale mal: ¿quién paga?"
+      },
+      {
+       "id": "4.3",
+       "titulo": "Importar a España: el punto de vista del comprador"
+      }
+     ],
+     "tests": [
+      {
+       "id": "4.1",
+       "titulo": "¿Qué regla elegirías? Casos de empresa",
+       "apartados": [
+        "4.1"
+       ],
+       "archivo": "INCOTERMS/4.1"
+      },
+      {
+       "id": "4.2",
+       "titulo": "Algo sale mal: ¿quién paga?",
+       "apartados": [
+        "4.2"
+       ],
+       "archivo": "INCOTERMS/4.2"
+      },
+      {
+       "id": "4.3",
+       "titulo": "Importar a España: el punto de vista del comprador",
+       "apartados": [
+        "4.3"
+       ],
+       "archivo": "INCOTERMS/4.3"
+      }
+     ],
+     "en_alcance": true
     }
    ]
   }

@@ -404,7 +404,20 @@ corregida para decir exactamente qué se leyó y qué no.
     Módulo: 20 % más larga, 7 % más corta.
   - La auditoría cazó cuatro defectos al escribirlo: una pregunta casi idéntica a otra del test de FAS y tres
     enunciados que remitían a «el mismo caso» de otra pregunta (el orden se baraja). Corregidos.
-- **Pendientes:** niveles 4 (casos prácticos) y 5 (ejercicios de cálculo).
+- **Nivel 4, casos prácticos (12/12/2026):** 3 tests, 36 preguntas. Cada enunciado es un caso de empresa con todos sus
+  datos (el orden se baraja).
+  - 4.1, qué regla elegirías: exportadores e importadores que describen su situación (contenedor o granel, quién
+    contrata el transporte, quién puede despachar, quién descarga, riesgo arancelario, venta nacional).
+  - 4.2, algo sale mal: daños en la carga y la descarga (FCA, EXW, DAP, DPU, FOB), subidas de aranceles en DDP y DAP,
+    pérdida en el mar en CFR, retraso del porteador del comprador y seguro por debajo del 110 %.
+  - 4.3, importar a España: qué paga la importadora en FOB, EXW, CIF, DAP y DDP, valor en aduana de la UE (flete y
+    seguro hasta la entrada en la UE: conocimiento general, el Código Aduanero de la Unión no se ha leído), comparar
+    ofertas FOB y CIF, compras dentro de la UE.
+  - 17 oficiales y 19 generales.
+  - Sesgo de longitud del nivel: 47 % al redactarlo; tras reescribir 17 preguntas, ninguna correcta es la más larga ni
+    la más corta en el nivel. Módulo: 17 % más larga, 6 % más corta. La auditoría avisó de distractores absolutos
+    («solo», «siempre», «nada») en cuatro preguntas; reescritos.
+- **Pendiente:** nivel 5 (ejercicios de cálculo).
 - **Fuentes y verificación:** 50 preguntas oficiales, 6 de fuente secundaria y 85 generales.
   - **Oficial:** solo lo leído de la ICC el 03/12/2026. La nota de orientación sobre Incoterms 2020 y riesgo
     arancelario (abril de 2025) da, regla a regla, quién despacha la exportación, quién despacha la importación y quién
@@ -429,4 +442,4 @@ corregida para decir exactamente qué se leyó y qué no.
   - `raCode` sin la asignatura;
   - criterio sin asignatura;
   - criterio inexistente.
-- **Banco:** 2.600 preguntas (2.636 con el nivel 3).
+- **Banco:** 2.600 preguntas (2.636 con el nivel 3 y 2.672 con el 4).

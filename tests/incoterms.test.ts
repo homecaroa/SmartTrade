@@ -73,6 +73,13 @@ describe("monográfico INCOTERMS en el banco", () => {
     expect(u.tests.flatMap(preguntasDe)).toHaveLength(36);
   });
 
+  it("nivel 4 (12/12/2026): tres tests de casos prácticos", () => {
+    const u = m.unidades[3];
+    expect(u.titulo).toBe("Casos prácticos");
+    expect(u.tests.map((t) => t.id)).toEqual(["4.1", "4.2", "4.3"]);
+    expect(u.tests.flatMap(preguntasDe)).toHaveLength(36);
+  });
+
   it("es un monográfico sin RA propios, con un test por cada regla", () => {
     expect(m.monografico).toBe(true);
     expect(Object.keys(m.resultados_aprendizaje ?? {})).toEqual([]);

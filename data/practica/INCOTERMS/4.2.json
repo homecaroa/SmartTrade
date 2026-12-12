@@ -1,0 +1,223 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "4.2",
+  "titulo": "Algo sale mal: ¿quién paga?",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-4.2-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta FCA en el almacén del vendedor, en Zaragoza. Un palé se cae mientras los operarios del vendedor lo cargan en el camión del comprador. ¿Quién soporta el daño?",
+      "opciones": [
+        "El vendedor: la entrega termina cuando está cargado",
+        "El comprador: el camión que la recogía era suyo",
+        "El transportista contratado por el comprador",
+        "El comprador, porque la exportación ya estaba despachada"
+      ],
+      "respuesta": 0,
+      "explicacion": "En FCA en las instalaciones del vendedor, la entrega se completa cuando la mercancía está cargada en el vehículo del comprador. Un daño durante la carga ocurre antes de la entrega: es del vendedor.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta EXW en el almacén del vendedor. El comprador manda su camión y, por cortesía, un operario del vendedor ayuda a cargar y se cae un palé. Si no se pactó otra cosa, ¿quién soporta el daño?",
+      "opciones": [
+        "El vendedor, porque fue su operario quien lo cargó",
+        "El comprador: en EXW se entrega sin cargar",
+        "El transportista que mandó el comprador",
+        "Los dos a medias, al haber cargado juntos"
+      ],
+      "respuesta": 1,
+      "explicacion": "En EXW la entrega es poner la mercancía a disposición sin cargar; la carga corre por cuenta y riesgo del comprador. Si el vendedor va a cargar, conviene pactarlo por escrito, o usar FCA.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CIP Toronto. El contenedor se moja durante el viaje en barco. ¿Quién soporta el daño y cómo se recupera?",
+      "opciones": [
+        "El vendedor, que responde del viaje porque pagó el seguro",
+        "El vendedor, que reclama a su aseguradora en su nombre",
+        "El comprador, que reclama al seguro contratado a su favor",
+        "La naviera, que responde siempre del valor completo"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CIP el riesgo pasa al entregar al primer porteador, así que el daño es del comprador. Para eso el vendedor contrató el seguro a su favor y le entregó la póliza o el certificado: reclama él.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta DAP Almacén del cliente, Lyon. El camión del transportista contratado por el vendedor tiene un accidente antes de llegar. ¿Quién soporta la pérdida?",
+      "opciones": [
+        "El comprador, porque la mercancía ya había salido",
+        "El comprador, porque ya había pagado el flete",
+        "Nadie: lo cubre siempre el seguro obligatorio del transportista",
+        "El vendedor: el riesgo es suyo hasta entregar en Lyon"
+      ],
+      "respuesta": 3,
+      "explicacion": "En DAP el vendedor entrega en destino y soporta el riesgo hasta ponerla a disposición del comprador en Lyon. Un accidente en el viaje es suyo, salvo lo que pueda reclamar al transportista.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta DAP Almacén del cliente. Al llegar, la carretilla del cliente golpea un palé mientras lo descarga. ¿Quién soporta el daño?",
+      "opciones": [
+        "El comprador: en DAP la descarga es suya",
+        "El vendedor, porque el riesgo es suyo en destino",
+        "El transportista que llevó la mercancía",
+        "El vendedor, salvo que el cliente lo pagara aparte"
+      ],
+      "respuesta": 0,
+      "explicacion": "En DAP el vendedor entrega la mercancía lista para descargar y el riesgo pasa en ese momento; la descarga es del comprador (ICC: en DAP el vendedor no descarga). El daño al descargar es suyo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta DPU Fábrica del comprador. La grúa del vendedor deja caer una máquina mientras la descarga. ¿Quién soporta el daño?",
+      "opciones": [
+        "El comprador, porque la máquina ya estaba en su fábrica",
+        "El vendedor: en DPU la entrega es ya descargada",
+        "El comprador, porque el riesgo pasa al llegar",
+        "El fabricante de la grúa que la descargaba"
+      ],
+      "respuesta": 1,
+      "explicacion": "En DPU el vendedor entrega la mercancía descargada (ICC), así que el riesgo es suyo hasta terminar la descarga. Un daño al descargar le corresponde a él.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta DDP a un cliente de Suiza. Después de firmar el contrato, Suiza sube el arancel de esa mercancía. ¿Quién paga la diferencia, si no se pactó nada?",
+      "opciones": [
+        "El comprador, porque el arancel lo fija el país al que importa",
+        "Los dos a medias, por ser un cambio imprevisto",
+        "El vendedor, que asume los derechos de importación",
+        "Nadie: el arancel queda fijado al firmar"
+      ],
+      "respuesta": 2,
+      "explicacion": "La ICC lo señala: en DDP el vendedor asume todos los derechos, impuestos y formalidades de importación, incluidos sus cambios. La misma nota señala que las reglas ayudan a renegociar precios cuando cambian los aranceles.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta DAP a un cliente de EE. UU. Después de firmar, EE. UU. sube el arancel de esa mercancía. ¿Quién paga la diferencia, si no se pactó nada?",
+      "opciones": [
+        "El vendedor, porque entrega en el destino",
+        "Los dos a medias, por ser un cambio imprevisto",
+        "El transportista que hace la entrega",
+        "El comprador, que despacha la importación"
+      ],
+      "respuesta": 3,
+      "explicacion": "Según la ICC, en todas las reglas salvo DDP el comprador asume la importación, incluidos los cambios en los aranceles. En DAP el vendedor entrega en destino, pero no importa.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta FOB Valencia. El contenedor se cae al agua mientras la grúa lo sube al buque, antes de quedar a bordo. ¿Quién soporta la pérdida?",
+      "opciones": [
+        "El vendedor: el riesgo pasa cuando está a bordo",
+        "El comprador, porque el buque lo había fletado él",
+        "El comprador, porque ya estaba en el puerto",
+        "La autoridad portuaria, que opera la grúa"
+      ],
+      "respuesta": 0,
+      "explicacion": "En FOB el riesgo pasa al comprador cuando la mercancía está a bordo. Si cae antes, la pérdida es del vendedor. Es una de las razones por las que FOB no conviene para contenedores.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CFR Nueva York. El buque se hunde y el comprador, que no aseguró, se niega a pagar la factura. ¿Tiene que pagarla?",
+      "opciones": [
+        "No: si no recibe la mercancía, no se le cobra",
+        "Sí: el riesgo era suyo desde que estuvo a bordo",
+        "No: el vendedor debía asegurar porque pagó el flete",
+        "Solo la mitad, por tratarse de un caso fortuito"
+      ],
+      "respuesta": 1,
+      "explicacion": "En CFR el riesgo pasa a bordo en origen. Que la mercancía se pierda después no libera al comprador del precio. Por eso, en las reglas C sin seguro, al comprador le conviene asegurar el viaje.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta FCA en el almacén del vendedor. El camión del comprador llega tres días tarde y la mercancía, ya preparada, ocupa espacio en el almacén. ¿Quién debe asumir los gastos de esos días?",
+      "opciones": [
+        "El vendedor, porque la mercancía sigue en su almacén",
+        "El transportista",
+        "El comprador, porque el retraso es suyo",
+        "El vendedor, salvo que la exportación esté despachada"
+      ],
+      "respuesta": 2,
+      "explicacion": "Si la mercancía está lista en la fecha pactada y el porteador del comprador no la recoge, los costes adicionales que eso cause son del comprador, y el riesgo puede pasarle desde la fecha pactada.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CIF Shanghái por 50.000 €. El vendedor asegura la mercancía por 50.000 €. ¿Cumple con lo que pide CIF, si no se pactó otra cosa?",
+      "opciones": [
+        "Sí: basta con asegurar el precio de la factura",
+        "No: hay que asegurar el doble del precio, 100.000 €",
+        "Sí, porque en CIF el seguro es opcional",
+        "No: el mínimo es el precio más un 10 %, 55.000 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "En CIF y CIP el seguro debe cubrir, como mínimo, el precio del contrato más un 10 % (el 110 %), en la moneda del contrato. 50.000 € se queda corto: el mínimo serían 55.000 €.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

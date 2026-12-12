@@ -165,8 +165,11 @@ Generado con `node scripts/practica/estadisticas.mjs`. No editar a mano.
 | 3.1 Coste y riesgo no van juntos: las reglas C | 3.1 | 12 | 0 | 0 | 12 | 0 |
 | 3.2 Reglas que se confunden | 3.2 | 12 | 5 | 0 | 7 | 0 |
 | 3.3 Errores frecuentes al elegir y escribir la regla | 3.3 | 12 | 6 | 1 | 5 | 0 |
+| 4.1 ¿Qué regla elegirías? Casos de empresa | 4.1 | 12 | 7 | 0 | 5 | 0 |
+| 4.2 Algo sale mal: ¿quién paga? | 4.2 | 12 | 4 | 0 | 8 | 0 |
+| 4.3 Importar a España: el punto de vista del comprador | 4.3 | 12 | 6 | 0 | 6 | 0 |
 
-**Total:** 2636 preguntas y 10 ejercicios. Oficial 726 (28 %), secundaria 255, general 1655.
+**Total:** 2672 preguntas y 10 ejercicios. Oficial 743 (28 %), secundaria 255, general 1674.
 
 ## Preguntas con fuente secundaria (revisar contra la fuente primaria)
 
