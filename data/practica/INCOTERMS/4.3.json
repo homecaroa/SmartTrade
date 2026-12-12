@@ -218,6 +218,150 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.3-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Valencia compra «FCA Almacén del proveedor, Estambul». ¿Quién despacha la exportación en Turquía?",
+      "opciones": [
+        "El proveedor turco",
+        "La importadora",
+        "El transportista",
+        "La aduana española"
+      ],
+      "respuesta": 0,
+      "explicacion": "Según la ICC, en FCA el vendedor despacha la exportación. La importadora despacha la importación en España.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora compra «FCA Almacén del proveedor, Shenzhen». ¿Qué tiene que contratar ella?",
+      "opciones": [
+        "Solo el despacho de importación en España",
+        "El transporte desde Shenzhen y la importación",
+        "La exportación en China y el seguro del vendedor",
+        "La carga en el almacén del proveedor"
+      ],
+      "respuesta": 1,
+      "explicacion": "En FCA el comprador contrata el transporte principal desde el lugar de entrega y despacha la importación. La carga en el almacén y la exportación son del vendedor.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora compra «CFR Valencia». ¿Qué le conviene hacer antes de que salga el buque?",
+      "opciones": [
+        "Pedir al vendedor que pague los aranceles",
+        "Pagar el flete marítimo a la naviera",
+        "Contratar un seguro desde el embarque",
+        "Despachar la exportación en el origen"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CFR el riesgo del viaje es de la importadora desde la entrega a bordo y el vendedor no asegura. Le conviene contratar un seguro que cubra desde el embarque.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora compra 30.000 € FOB Shanghái. Flete 2.000 €, seguro 120 € y arancel del 5 % sobre el valor CIF. ¿Cuánto paga de arancel?",
+      "opciones": [
+        "1.500 €",
+        "1.600 €",
+        "1.700 €",
+        "1.606 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "Valor CIF = 30.000 + 2.000 + 120 = 32.120 €. Arancel: 32.120 × 5 % = 1.606 €. La aduana de la UE parte del valor con transporte y seguro hasta la frontera.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora compra «DPU Almacén de Paterna» a un proveedor de Portugal. ¿Quién descarga la mercancía?",
+      "opciones": [
+        "El proveedor portugués",
+        "La importadora",
+        "La aduana española",
+        "El banco del proveedor portugués"
+      ],
+      "respuesta": 0,
+      "explicacion": "En DPU el vendedor entrega la mercancía descargada en el lugar de destino nombrado.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora compra «EXW» a un proveedor alemán. La mercancía viaja de Alemania a España. ¿Hay despacho de exportación o de importación?",
+      "opciones": [
+        "Sí, de los dos, como en cualquier venta",
+        "No, porque los dos están en la UE",
+        "Uno de importación en España",
+        "Uno de exportación en Alemania"
+      ],
+      "respuesta": 1,
+      "explicacion": "Entre países de la UE no hay aduana interior. EXW sigue repartiendo la carga y el transporte, pero no hay despacho de exportación ni de importación.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora compra en «CIP Valencia» y el proveedor contrata el seguro por el 100 % del precio. ¿Cumple CIP?",
+      "opciones": [
+        "Sí: basta con asegurar el precio de la factura",
+        "Sí, si la cobertura es de cláusulas A",
+        "No: CIP exige al menos el 110 % del precio",
+        "No: CIP exige el 150 % del precio"
+      ],
+      "respuesta": 2,
+      "explicacion": "CIP, como CIF, exige un capital mínimo del 110 % del precio, y desde 2020 con cláusulas A.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora compra «DAP» a un proveedor de Marruecos. ¿Quién paga el IVA de importación en España?",
+      "opciones": [
+        "El proveedor marroquí, como vendedor",
+        "El transportista",
+        "La aduana marroquí",
+        "La importadora, en España"
+      ],
+      "respuesta": 3,
+      "explicacion": "En DAP la importación y sus impuestos son del comprador. Solo en DDP los paga el vendedor (ICC).",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

@@ -182,6 +182,186 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta «CFR Alejandría» desde Barcelona. ¿Quién contrata el flete marítimo?",
+      "opciones": [
+        "El comprador, desde el puerto de Barcelona",
+        "Cada parte paga la mitad del trayecto",
+        "El vendedor, hasta el puerto de Alejandría",
+        "La naviera, por cuenta del comprador"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CFR el vendedor contrata y paga el flete hasta el puerto de destino. El riesgo, en cambio, pasa al comprador cuando la mercancía está a bordo en Barcelona.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-012",
+      "tipo": "opcion_unica",
+      "enunciado": "En CFR, ¿qué documento de transporte debe dar el vendedor al comprador?",
+      "opciones": [
+        "La póliza de seguro del viaje marítimo",
+        "La declaración de importación ya despachada en destino",
+        "El recibo de los aranceles de destino",
+        "El conocimiento de embarque habitual del viaje"
+      ],
+      "respuesta": 3,
+      "explicacion": "El vendedor debe facilitar el documento de transporte habitual, normalmente el conocimiento de embarque, que permite al comprador reclamar la mercancía en destino o venderla durante el viaje.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-013",
+      "tipo": "opcion_unica",
+      "enunciado": "En CFR, ¿cuándo debe avisar el vendedor al comprador?",
+      "opciones": [
+        "Cuando la mercancía está a bordo, para que pueda asegurarla",
+        "Cuando el buque llega al puerto de destino",
+        "Cuando el comprador paga la factura de la mercancía al banco",
+        "Nunca: en CFR el vendedor no tiene que avisar"
+      ],
+      "respuesta": 0,
+      "explicacion": "El vendedor debe avisar de la entrega a bordo. Al comprador le importa especialmente porque, desde ese momento, el riesgo del viaje es suyo y quizá quiera asegurarlo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CFR por 33.000 €, que incluyen 2.500 € de flete. El comprador contrata un seguro por 150 € y paga 400 € de descarga y 600 € de despacho de importación. ¿Cuánto le cuesta la mercancía, sin aranceles?",
+      "opciones": [
+        "33.000 €",
+        "34.150 €",
+        "36.650 €",
+        "33.550 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "El precio CFR ya incluye el flete. El comprador añade seguro (150), descarga (400) e importación (600): 33.000 + 1.150 = 34.150 €.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CFR. El buque sufre un retraso de dos semanas por una avería. ¿Quién soporta las consecuencias del retraso, entre las partes?",
+      "opciones": [
+        "El vendedor, porque contrató y pagó el flete",
+        "El vendedor, porque el buque es de su naviera",
+        "El comprador, porque el riesgo ya era suyo",
+        "Nadie: el retraso no se reparte"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CFR el riesgo pasa a bordo en origen. Lo que ocurra durante el viaje, incluido un retraso, es riesgo del comprador frente al vendedor; podrá reclamar a la naviera según el contrato de transporte.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En CFR, ¿quién despacha la exportación?",
+      "opciones": [
+        "El comprador",
+        "La naviera",
+        "El banco del vendedor",
+        "El vendedor"
+      ],
+      "respuesta": 3,
+      "explicacion": "Según la ICC, en CFR el vendedor despacha la exportación y el comprador la importación.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Con qué modo de transporte debe usarse CFR?",
+      "opciones": [
+        "El marítimo y por vías navegables interiores",
+        "Cualquier modo, también el aéreo y la carretera",
+        "El aéreo y el ferroviario, sin barco",
+        "La carretera, con un tramo final marítimo"
+      ],
+      "respuesta": 0,
+      "explicacion": "CFR es una de las cuatro reglas solo para transporte marítimo y por vías navegables interiores (ICC). Para otros modos o contenedores, CPT.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador CFR quiere que el vendedor le contrate el seguro. ¿Qué regla debe pedir?",
+      "opciones": [
+        "FOB, en la que el vendedor asegura el viaje",
+        "CIF, que añade el seguro a cargo del vendedor",
+        "FAS, en la que el vendedor asegura el viaje",
+        "Ninguna: en las reglas C nadie puede asegurar"
+      ],
+      "respuesta": 1,
+      "explicacion": "CIF es CFR más la obligación del vendedor de contratar un seguro, con cobertura mínima, a favor del comprador. También podrían pactarlo en CFR expresamente.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué tiene CFR de «trampa» para un comprador que empieza a importar?",
+      "opciones": [
+        "Que el comprador paga el flete y además soporta el riesgo del viaje entero",
+        "Que el vendedor no tiene que despachar la exportación",
+        "Que el vendedor paga el flete, pero el riesgo del viaje es del comprador",
+        "Que el comprador tiene que asegurar por el 110 %"
+      ],
+      "respuesta": 2,
+      "explicacion": "Como el vendedor paga el flete, es fácil pensar que también arriesga hasta destino. No es así: el riesgo pasa a bordo en origen, y el comprador que no asegura queda expuesto.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.10-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CFR. ¿Qué puerto debe precisarse además del de destino, aunque no figure junto a las siglas?",
+      "opciones": [
+        "El de transbordo, donde cambia de buque",
+        "El de la sede de la naviera elegida",
+        "Ninguno: basta con el puerto de destino",
+        "El de embarque, donde pasa el riesgo"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las siglas llevan el puerto de destino, pero el riesgo pasa a bordo en el puerto de embarque. Precisarlo evita discusiones sobre dónde pasó el riesgo si hay varios posibles.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
     }
   ]
 }

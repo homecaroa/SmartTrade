@@ -182,6 +182,186 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta EXW Almacén del vendedor, Sevilla. La mercancía está lista en la fecha pactada y el comprador tarda una semana en recogerla. Si se pierde en ese tiempo, ¿quién soporta la pérdida?",
+      "opciones": [
+        "El vendedor, porque la mercancía sigue físicamente en su propio almacén",
+        "El vendedor, porque aún no ha cobrado la factura",
+        "El comprador: el riesgo pasó al ponerla a su disposición",
+        "Los dos a medias, por estar en un almacén ajeno"
+      ],
+      "respuesta": 2,
+      "explicacion": "En EXW la entrega es poner la mercancía a disposición del comprador, sin cargar, en el lugar y la fecha pactados. Desde ese momento el riesgo es del comprador, aunque no la haya recogido.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "En EXW, ¿quién paga el embalaje adecuado para el transporte?",
+      "opciones": [
+        "El comprador, porque contrata y paga el transporte",
+        "El transportista que contrata el comprador",
+        "Nadie: en EXW la mercancía se entrega siempre sin embalar",
+        "El vendedor, salvo que sea costumbre enviarla sin embalar"
+      ],
+      "respuesta": 3,
+      "explicacion": "Aun en EXW, el vendedor embala la mercancía a su costa de forma adecuada para el transporte, salvo que en ese comercio sea habitual enviarla sin embalar o que se pacte otra cosa.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "En EXW, ¿quién paga las operaciones de verificación necesarias para entregar, como contar, pesar o medir la mercancía?",
+      "opciones": [
+        "El vendedor",
+        "El comprador",
+        "Nadie",
+        "El comprador y el vendedor a medias"
+      ],
+      "respuesta": 0,
+      "explicacion": "En todas las reglas, el vendedor paga las operaciones de verificación (calidad, medida, peso, recuento) que hacen falta para entregar la mercancía. EXW no es una excepción.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué lugar se nombra en una venta EXW?",
+      "opciones": [
+        "El lugar de destino final al que la llevará después el comprador",
+        "El lugar donde el vendedor pone la mercancía a disposición",
+        "El puerto de embarque del transporte principal",
+        "La aduana por la que saldrá la mercancía"
+      ],
+      "respuesta": 1,
+      "explicacion": "Se nombra el lugar de entrega en origen (fábrica, almacén), lo más preciso posible: «EXW Almacén de Calle Mayor 5, Sevilla, Incoterms® 2020».",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador marroquí compra EXW a un fabricante español y no puede hacer trámites aduaneros en España. ¿Qué tiene que hacer para llevarse la mercancía?",
+      "opciones": [
+        "Nada: el fabricante despacha la exportación en EXW",
+        "Esperar a que la aduana marroquí despache también la exportación española",
+        "Encargar el despacho de exportación a un representante en España",
+        "Pedir a la ICC una autorización para exportar"
+      ],
+      "respuesta": 2,
+      "explicacion": "Según la ICC, en EXW el despacho de exportación es del comprador. Si no puede hacerlo él, necesita un representante en España (por ejemplo, un transitario o agente de aduanas), o cambiar a FCA.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuándo tiene sentido EXW?",
+      "opciones": [
+        "En cualquier exportación a un país de fuera de la UE",
+        "Cuando el vendedor quiere controlar él el transporte principal hasta el destino",
+        "Cuando la mercancía viaja en contenedor por mar",
+        "En ventas nacionales o cuando el comprador puede hacerlo todo en origen"
+      ],
+      "respuesta": 3,
+      "explicacion": "EXW es la regla de mínima obligación: encaja en ventas nacionales o cuando el comprador tiene medios para cargar y despachar en el país del vendedor. En exportaciones suele preferirse FCA.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa vende 500 unidades EXW a 40 € la unidad. El comprador calcula que cargar le cuesta 150 €, despachar la exportación 250 € y el transporte 1.600 €. ¿Cuánto le cuesta la mercancía puesta en su almacén, sin impuestos de importación?",
+      "opciones": [
+        "22.000 €",
+        "20.000 €",
+        "21.850 €",
+        "21.600 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "Precio EXW: 500 × 40 = 20.000 €. Sumando carga (150), despacho de exportación (250) y transporte (1.600), queda en 22.000 €. En EXW todos esos costes son del comprador.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En EXW, ¿tiene el vendedor que avisar al comprador de algo?",
+      "opciones": [
+        "No: en EXW el vendedor no tiene ninguna obligación de aviso",
+        "Sí: de cuándo y dónde estará la mercancía a su disposición",
+        "Sí: del transportista que llevará la mercancía",
+        "Sí: del importe de los aranceles en destino"
+      ],
+      "respuesta": 1,
+      "explicacion": "Para que el comprador pueda recogerla, el vendedor debe avisarle de lo necesario para hacerse cargo de la mercancía: dónde y cuándo estará a su disposición.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En EXW, si el comprador necesita información o documentos del vendedor para despachar la exportación, ¿qué debe hacer el vendedor?",
+      "opciones": [
+        "Despachar él la exportación en nombre del comprador",
+        "Nada: en EXW el vendedor no tiene que colaborar en ningún trámite del comprador",
+        "Ayudarle a conseguirlos, a petición, riesgo y coste del comprador",
+        "Pagar él los gastos de los documentos de exportación"
+      ],
+      "respuesta": 2,
+      "explicacion": "En EXW los trámites son del comprador, pero el vendedor debe ayudarle, si se lo pide y a su riesgo y coste, a obtener la información y los documentos que necesite (por ejemplo, para la exportación).",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa vende EXW, pero el contrato añade «cargado en el camión del comprador». ¿Qué conviene tener en cuenta?",
+      "opciones": [
+        "Que esa frase convierte automáticamente la venta en una venta FCA en el almacén",
+        "Que la frase no tiene efecto porque contradice la regla",
+        "Que el vendedor pasa a despachar también la exportación",
+        "Que hay que precisar quién soporta el riesgo durante la carga"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las partes pueden pactar que el vendedor cargue en EXW, pero la regla no dice quién soporta el riesgo durante la carga. Hay que escribirlo, o usar FCA, en la que la entrega termina con la mercancía cargada.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
     }
   ]
 }

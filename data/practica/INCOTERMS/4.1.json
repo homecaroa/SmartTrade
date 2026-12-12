@@ -218,6 +218,150 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Un fabricante de muebles de Valencia vende a un cliente de Lyon, que tiene su propio transportista y quiere recogerlo cargado y despachado en la fábrica. ¿Qué regla encaja?",
+      "opciones": [
+        "FCA Fábrica del vendedor, Valencia",
+        "EXW Fábrica del vendedor, Valencia",
+        "DAP Almacén del cliente, Lyon",
+        "CPT Almacén del cliente, Lyon"
+      ],
+      "respuesta": 0,
+      "explicacion": "Si el comprador contrata el transporte pero quiere recibir la mercancía cargada y despachada, FCA en las instalaciones del vendedor es la regla adecuada (en FCA allí, el vendedor carga).",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Una conservera gallega vende a un cliente de Nueva York en contenedor. Quiere pagar el transporte hasta Nueva York, pero que el riesgo del viaje sea del cliente y sin contratar seguro. ¿Qué regla encaja?",
+      "opciones": [
+        "CFR Nueva York",
+        "CPT Nueva York",
+        "CIP Nueva York",
+        "DAP Nueva York"
+      ],
+      "respuesta": 1,
+      "explicacion": "Con contenedor, la regla de transporte pagado sin seguro y riesgo en origen es CPT. CFR es para mercancía que se carga a bordo directamente.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador japonés pide que el exportador español le asegure el envío en contenedor con la cobertura más amplia. ¿Qué regla encaja?",
+      "opciones": [
+        "CIF, que exige cláusulas C",
+        "CPT, con el seguro pactado aparte",
+        "CIP, que exige cláusulas A",
+        "FCA, que incluye el seguro"
+      ],
+      "respuesta": 2,
+      "explicacion": "CIP es la regla que obliga al vendedor a asegurar con cláusulas A desde 2020, y es adecuada para contenedores.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de aceite vende a granel en buque cisterna desde Sevilla. Quiere pagar el flete y el seguro. ¿Qué regla encaja?",
+      "opciones": [
+        "CIP Puerto de destino",
+        "FOB Puerto de Sevilla",
+        "DAP Puerto de destino",
+        "CIF Puerto de destino"
+      ],
+      "respuesta": 3,
+      "explicacion": "Granel cargado directamente a bordo, con flete y seguro a cargo del vendedor: CIF, con el puerto de destino.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Un pequeño taller vende por primera vez a un cliente de Chile y no quiere ocuparse de nada fuera de su taller, pero sí cargar el camión del cliente. ¿Qué regla encaja?",
+      "opciones": [
+        "FCA Taller del vendedor",
+        "EXW Taller del vendedor",
+        "FAS Puerto de Bilbao",
+        "DAP Almacén del cliente"
+      ],
+      "respuesta": 0,
+      "explicacion": "EXW deja la carga al comprador. Si el taller quiere cargar y le basta con despachar la exportación, FCA en sus instalaciones es la regla adecuada.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un importador francés quiere recibir los palés descargados en su almacén y hacer él la importación. El vendedor, español, puede descargar. ¿Qué regla encaja?",
+      "opciones": [
+        "DDP Almacén del cliente",
+        "DPU Almacén del cliente",
+        "DAP Almacén del cliente",
+        "CPT Almacén del cliente"
+      ],
+      "respuesta": 1,
+      "explicacion": "Descarga a cargo del vendedor e importación a cargo del comprador: DPU. Entre Francia y España no hay despacho de importación (mercado único), pero la regla sigue repartiendo los costes.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador vende a un comprador egipcio, que contrata un buque para cargar a granel en Tarragona. El exportador quiere dejar la carga en el muelle, sin subirla. ¿Qué regla encaja?",
+      "opciones": [
+        "FOB Puerto de Tarragona",
+        "FCA Puerto de Tarragona",
+        "FAS Puerto de Tarragona",
+        "CFR Puerto de Alejandría"
+      ],
+      "respuesta": 2,
+      "explicacion": "Dejar la mercancía al costado del buque designado por el comprador, sin cargarla, es FAS.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa quiere una sola regla para todos sus envíos en contenedor por barco y por camión, con el transporte a cargo del cliente. ¿Qué regla le sirve?",
+      "opciones": [
+        "FOB",
+        "FAS",
+        "EXW",
+        "FCA"
+      ],
+      "respuesta": 3,
+      "explicacion": "FCA vale para cualquier modo y para contenedores, con el transporte principal a cargo del comprador y el despacho de exportación a cargo del vendedor.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

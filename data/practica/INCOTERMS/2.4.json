@@ -182,6 +182,186 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CIP Toronto por 30.000 USD. ¿En qué moneda debe estar el seguro, si no se pactó otra cosa?",
+      "opciones": [
+        "En euros",
+        "En dólares canadienses, la del país de destino",
+        "En dólares, la moneda del contrato",
+        "En la moneda que elija libremente la aseguradora"
+      ],
+      "respuesta": 2,
+      "explicacion": "El seguro de CIP y CIF debe estar en la moneda del contrato y cubrir como mínimo el precio más un 10 %: aquí, 33.000 USD.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-012",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIP, ¿desde dónde debe cubrir el seguro como mínimo?",
+      "opciones": [
+        "Desde la fábrica del vendedor, antes de cargar",
+        "Desde el puerto de destino hasta el almacén del comprador, sin el viaje",
+        "Solo durante el tramo marítimo del viaje",
+        "Desde el punto de entrega hasta el lugar de destino nombrado"
+      ],
+      "respuesta": 3,
+      "explicacion": "El seguro de CIP cubre el riesgo del comprador, que empieza en la entrega al primer porteador. Debe ir, como mínimo, desde ese punto hasta el lugar de destino nombrado.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-013",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIP, el comprador quiere además cobertura de guerra y huelgas. ¿Qué dice la regla?",
+      "opciones": [
+        "El vendedor la contrata si el comprador lo pide y la paga",
+        "El vendedor debe incluirla siempre en CIP",
+        "No se puede contratar en una venta CIP",
+        "La paga el vendedor, pero solo durante el tramo marítimo del viaje"
+      ],
+      "respuesta": 0,
+      "explicacion": "La cobertura mínima de CIP son las cláusulas A. Si el comprador quiere coberturas adicionales, como guerra y huelgas, el vendedor debe contratarlas a petición y a costa del comprador, si se pueden obtener.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué las cláusulas A, que exige CIP, son más completas que las C, que exige CIF?",
+      "opciones": [
+        "Las A cubren solo el tramo terrestre del viaje; las C, solo el tramo marítimo",
+        "Las A cubren todo riesgo salvo exclusiones; las C, una lista de riesgos",
+        "Las A las paga el comprador y las C el vendedor",
+        "Las A cubren el 100 % del valor y las C el 110 %"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las cláusulas A del Instituto son una cobertura «a todo riesgo» con exclusiones; las C solo cubren los riesgos enumerados (como hundimiento o incendio). Por eso la ICC presenta las A como cobertura amplia y las C como mínima.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIP, ¿cuándo pasa el riesgo si la mercancía va en camión hasta el puerto y luego en barco?",
+      "opciones": [
+        "Al cargarla a bordo del buque en el puerto de embarque",
+        "Al llegar el buque al puerto de destino",
+        "Al entregarla al primer porteador, salvo pacto",
+        "Al entregarla en el almacén del comprador"
+      ],
+      "respuesta": 2,
+      "explicacion": "Como en CPT, en CIP el riesgo pasa al entregar al primer porteador si no se pacta otra cosa. El seguro que contrata el vendedor cubre al comprador desde ese momento.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CIP por 25.000 €. ¿Cuál es el capital asegurado mínimo y por qué?",
+      "opciones": [
+        "25.000 €: el precio de la factura",
+        "26.250 €: el precio más un 5 %",
+        "30.000 €: el precio más un 20 %",
+        "27.500 €: el precio más un 10 %"
+      ],
+      "respuesta": 3,
+      "explicacion": "El mínimo en CIP (y en CIF) es el 110 % del precio del contrato: 25.000 × 1,10 = 27.500 €. Ese 10 % extra suele explicarse como el beneficio esperado del comprador.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre CIP y CPT?",
+      "opciones": [
+        "CIP añade un seguro del vendedor a favor del comprador",
+        "En CIP el riesgo pasa en destino y en CPT en origen",
+        "CIP es solo marítima y CPT sirve para cualquier modo de transporte",
+        "En CIP el comprador paga el transporte principal"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las dos tienen el mismo reparto de transporte y riesgo. CIP añade la obligación del vendedor de contratar un seguro, con cobertura amplia, a favor del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIP, ¿quién despacha la importación en el país de destino?",
+      "opciones": [
+        "El vendedor, porque paga el transporte",
+        "El comprador",
+        "El vendedor, porque contrata el seguro",
+        "El banco"
+      ],
+      "respuesta": 1,
+      "explicacion": "Según la ICC, solo en DDP despacha el vendedor la importación. En CIP, como en el resto, es del comprador.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor CIP contrata un seguro con cláusulas C porque es más barato. Si no se pactó nada, ¿cumple la regla?",
+      "opciones": [
+        "Sí: CIP y CIF exigen la misma cobertura mínima",
+        "Sí, siempre que asegure el 110 % del precio",
+        "No: desde 2020 CIP exige cobertura amplia, las cláusulas A",
+        "Sí, porque la cobertura la elige libremente el vendedor que paga la prima"
+      ],
+      "respuesta": 2,
+      "explicacion": "La ICC lo señala entre los cambios de 2020: CIP pasa a exigir cobertura amplia (cláusulas A), mientras CIF mantiene la mínima (C). Con cláusulas C, el vendedor CIP incumple salvo pacto.",
+      "criterio": "0622-RA7.f",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuándo conviene CIP en lugar de CIF?",
+      "opciones": [
+        "Cuando el viaje es solo marítimo y a granel",
+        "Cuando el comprador no quiere seguro",
+        "Cuando el vendedor no quiere pagar el flete ni el seguro del transporte principal",
+        "Cuando la mercancía va en contenedor o en varios modos de transporte"
+      ],
+      "respuesta": 3,
+      "explicacion": "CIP sirve para cualquier modo y hace pasar el riesgo al entregar al porteador, lo que encaja con contenedores. CIF es solo marítima y el riesgo pasa a bordo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

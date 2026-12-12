@@ -290,6 +290,78 @@
       "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Un contrato dice «entrega FOB» sin indicar puerto ni versión. ¿Qué problema puede causar?",
+      "opciones": [
+        "Que las partes discutan dónde se entrega y qué versión aplica",
+        "Ninguno: FOB tiene un puerto fijado por la ICC para cada país",
+        "Que la aduana rechace la exportación de la mercancía",
+        "Que el transportista no acepte llevar la mercancía"
+      ],
+      "respuesta": 0,
+      "explicacion": "Sin lugar concreto no se sabe dónde se entrega ni dónde pasa el riesgo; sin versión, qué texto de la regla aplica. Por eso se escribe siempre «regla + lugar + Incoterms® 2020».",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Pueden las partes modificar en su contrato lo que dice una regla Incoterms?",
+      "opciones": [
+        "No: son obligatorias",
+        "Sí, pero conviene hacerlo de forma expresa y precisa",
+        "Con autorización previa de la Cámara de Comercio Internacional",
+        "Solo en compraventas nacionales, no en las internacionales"
+      ],
+      "respuesta": 1,
+      "explicacion": "Son reglas contractuales: las partes pueden ajustarlas (por ejemplo, que en EXW el vendedor cargue). Si lo hacen, deben escribirlo con precisión para no crear dudas sobre qué parte de la regla cambia.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significa la palabra «Incoterms»?",
+      "opciones": [
+        "International Customs Terms: términos aduaneros internacionales de la OMA",
+        "International Contract Terms of Maritime Shipping",
+        "International Commercial Terms: términos de comercio internacional",
+        "International Cargo Transport Measures"
+      ],
+      "respuesta": 2,
+      "explicacion": "Incoterms es la abreviatura de International Commercial Terms. La palabra es una marca registrada de la ICC; por eso se escribe Incoterms®.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Una venta se pacta CIF. ¿Qué dicen los Incoterms sobre lo que pasa si la mercancía llega con defectos de fabricación?",
+      "opciones": [
+        "Que el vendedor responde siempre porque paga el seguro del viaje",
+        "Que el comprador pierde cualquier reclamación al aceptar la entrega a bordo del buque",
+        "Que la reclamación se dirige al transportista que la llevó",
+        "Nada: la calidad y sus reclamaciones se rigen por el contrato y la ley"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las reglas reparten entrega, riesgo del transporte, costes y trámites. La conformidad de la mercancía y lo que ocurre si no la hay se pactan en el contrato y se rigen por la ley aplicable.",
+      "criterio": "0627-RA5.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

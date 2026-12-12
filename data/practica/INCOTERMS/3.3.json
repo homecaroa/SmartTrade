@@ -218,6 +218,150 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Un contrato dice «FCA Valencia» y nada más. ¿Qué problema puede dar?",
+      "opciones": [
+        "No precisa el punto de entrega dentro de Valencia",
+        "FCA no puede usarse con una ciudad como lugar de entrega",
+        "Falta la palabra «puerto», que es obligatoria",
+        "Ninguno: FCA no necesita lugar de entrega"
+      ],
+      "respuesta": 0,
+      "explicacion": "En FCA el riesgo pasa en el punto de entrega. Si solo se dice «Valencia», puede discutirse si es el almacén del vendedor, la terminal o el aeropuerto; conviene precisarlo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Un pedido dice «CIF Rotterdam» sin indicar la versión. ¿Qué conviene añadir?",
+      "opciones": [
+        "El nombre de la aseguradora que elija el comprador en destino",
+        "«Incoterms® 2020», para saber qué reglas se aplican",
+        "El arancel que pagará el comprador en Rotterdam",
+        "La firma de la ICC, que valida el contrato"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las versiones cambian obligaciones (por ejemplo, el seguro de CIP en 2020). Citar «Incoterms® 2020» evita dudas sobre qué versión se aplica.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor usa CIF para un envío en contenedor que entrega en la terminal. ¿Qué regla habría sido más adecuada?",
+      "opciones": [
+        "CFR, que incluye el seguro del contenedor",
+        "FAS, que se entrega en la terminal portuaria de origen",
+        "CIP, que es para cualquier modo y contenedores",
+        "EXW, que se entrega al costado del buque"
+      ],
+      "respuesta": 2,
+      "explicacion": "CIF es marítima y entrega a bordo. Con un contenedor entregado en la terminal, la regla equivalente es CIP, que además exige una cobertura de seguro más amplia.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador acepta EXW pensando que le saldrá más barato. ¿Qué suele olvidar?",
+      "opciones": [
+        "Que el vendedor le cobrará el flete hasta el destino",
+        "Que el riesgo es del vendedor hasta su almacén",
+        "Que tendrá que pagar el seguro del vendedor",
+        "Que tendrá que cargar y despachar la exportación él"
+      ],
+      "respuesta": 3,
+      "explicacion": "En EXW el comprador asume la carga en el almacén del vendedor y el despacho de exportación, que en otro país puede ser difícil o costoso.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor escribe «DDP» pero no puede registrarse como importador en el país de destino. ¿Qué le conviene?",
+      "opciones": [
+        "Usar DAP y dejar la importación al comprador",
+        "Mantener DDP y que la haga el transportista",
+        "Usar EXW, que incluye la importación en destino",
+        "Mantener DDP sin hacer la importación"
+      ],
+      "respuesta": 0,
+      "explicacion": "Si el vendedor no puede despachar la importación, DDP no le conviene. DAP le permite entregar en destino dejando la importación al comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un contrato dice «Incoterms DAP» y no nombra lugar. ¿Qué problema hay?",
+      "opciones": [
+        "Ninguno: DAP siempre entrega en el almacén principal del comprador",
+        "Sin lugar no se sabe dónde pasa el riesgo ni hasta dónde paga",
+        "Que DAP exige nombrar además el puerto de embarque",
+        "Que la ICC anula los contratos que no nombran lugar"
+      ],
+      "respuesta": 1,
+      "explicacion": "Toda regla se cita con un lugar. En DAP, ese lugar marca la entrega, el paso del riesgo y hasta dónde paga el vendedor. Sin él, el contrato queda abierto a discusión.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador CIP cree que, como el seguro tiene cláusulas A, cubre cualquier daño. ¿Qué falla?",
+      "opciones": [
+        "Las cláusulas A solo cubren el hundimiento o el naufragio del buque",
+        "En CIP el seguro solo cubre al vendedor",
+        "Las cláusulas A tienen exclusiones y pueden tener franquicias",
+        "Las cláusulas A no se usan en CIP desde 2020"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las cláusulas A son la cobertura más amplia, pero no lo cubren todo: tienen exclusiones (por ejemplo, embalaje insuficiente o demora) y la póliza puede tener franquicias.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador pide al vendedor «FOB, pero entregado en mi almacén». ¿Qué problema tiene?",
+      "opciones": [
+        "FOB no permite pactar nada con el vendedor",
+        "FOB obliga a entregar en la terminal de contenedores del puerto",
+        "Que el almacén tiene que estar en un puerto",
+        "Mezcla una entrega en origen con una en destino"
+      ],
+      "respuesta": 3,
+      "explicacion": "FOB entrega a bordo en el puerto de embarque. Si se quiere la entrega en el almacén del comprador, la regla adecuada es una D (DAP, DPU o DDP).",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

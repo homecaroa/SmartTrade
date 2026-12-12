@@ -182,6 +182,186 @@
       "verificacion": "general",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta «FCA Almacén del vendedor, Valencia». ¿Quién carga la mercancía en el camión del comprador?",
+      "opciones": [
+        "El comprador, porque el camión lo contrata él",
+        "El transportista, que es quien recibe la mercancía en nombre del comprador",
+        "El vendedor: la entrega termina con la mercancía cargada",
+        "Nadie está obligado: se pacta en cada caso"
+      ],
+      "respuesta": 2,
+      "explicacion": "En FCA con entrega en las instalaciones del vendedor, el vendedor carga la mercancía en el medio de transporte del comprador; la entrega termina cuando está cargada.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta «FCA Terminal de carga del transitario, Madrid». El vendedor llega con su camión. ¿Quién descarga el camión del vendedor?",
+      "opciones": [
+        "El vendedor, que debe dejar la mercancía en el suelo",
+        "El vendedor, que además debe cargarla en el avión",
+        "El comprador, que en realidad debe recogerla en el almacén del vendedor",
+        "Nadie del lado del vendedor: entrega sin descargar su camión"
+      ],
+      "respuesta": 3,
+      "explicacion": "Si FCA se pacta en un lugar distinto de las instalaciones del vendedor, la entrega se produce con la mercancía en el camión del vendedor, lista para descargar, a disposición del porteador del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-013",
+      "tipo": "opcion_unica",
+      "enunciado": "En FCA, ¿quién debe avisar al otro del nombre del transportista y del momento de la entrega?",
+      "opciones": [
+        "El comprador, al vendedor",
+        "El vendedor, al comprador",
+        "El transportista, a los dos",
+        "La aduana de exportación, a los dos"
+      ],
+      "respuesta": 0,
+      "explicacion": "En FCA el transporte lo contrata el comprador, así que es él quien debe comunicar al vendedor el nombre del porteador y el momento y punto de entrega. El vendedor, a su vez, avisa de la entrega.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta FCA. El comprador no designa a tiempo el transportista y la mercancía, ya identificada, queda esperando. ¿Qué ocurre con el riesgo?",
+      "opciones": [
+        "Sigue en el vendedor hasta que llegue por fin el transportista del comprador",
+        "Puede pasar al comprador desde la fecha pactada de entrega",
+        "Pasa al transportista, aunque aún no la haya recibido",
+        "Se reparte entre las partes mientras dure la espera"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si el comprador no designa el porteador o no avisa a tiempo, soporta el riesgo desde la fecha pactada para la entrega (con la mercancía identificada como del contrato) y los costes adicionales.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué FCA es la regla más usada para mercancía en contenedor cuando el comprador contrata el flete?",
+      "opciones": [
+        "Porque el vendedor paga en FCA el flete marítimo",
+        "Porque FCA obliga al vendedor a asegurar el contenedor durante todo el viaje",
+        "El riesgo pasa al entregar en la terminal, no al cargar a bordo",
+        "Porque FCA solo puede usarse con contenedores"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los contenedores se entregan en la terminal días antes de cargarse. FCA hace pasar el riesgo en esa entrega, cuando el vendedor pierde el control; FOB lo dejaría en el vendedor hasta que estuviera a bordo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Valor EXW 12.000 €. Carga en el almacén 100 €, transporte hasta la terminal 350 € y despacho de exportación 150 €. Si FCA se pacta en la terminal, ¿cuál es el precio FCA?",
+      "opciones": [
+        "12.000 €",
+        "12.250 €",
+        "12.450 €",
+        "12.600 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "FCA en la terminal incluye todo lo que el vendedor hace hasta entregar allí: carga (100), transporte a la terminal (350) y despacho de exportación (150). 12.000 + 600 = 12.600 €.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "En FCA, ¿qué lugar se nombra junto a las siglas?",
+      "opciones": [
+        "El lugar de entrega en origen, donde se entrega al porteador",
+        "El lugar de destino de la mercancía",
+        "El puerto de descarga del transporte principal",
+        "La sede social del transportista que contrata y paga el comprador"
+      ],
+      "respuesta": 0,
+      "explicacion": "En las reglas F se nombra el lugar de entrega, que está en origen: el almacén del vendedor, una terminal, un aeropuerto. Debe ser lo más preciso posible.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor FCA entrega a un transportista que no es el designado por el comprador. ¿Qué riesgo corre?",
+      "opciones": [
+        "Ninguno: cualquier transportista vale en FCA",
+        "Que no se considere entregada y el riesgo siga siendo suyo",
+        "Que el comprador tenga que pagar dos veces el transporte de la mercancía",
+        "Que la exportación quede automáticamente anulada"
+      ],
+      "respuesta": 1,
+      "explicacion": "En FCA la entrega es al porteador designado por el comprador. Entregar a otro sin su acuerdo no cumple la regla, y la mercancía sigue a riesgo del vendedor.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En FCA, ¿quién tiene que proporcionar la prueba de que la mercancía se ha entregado?",
+      "opciones": [
+        "El comprador, con la factura del transporte principal",
+        "La aduana de destino, con la declaración de importación",
+        "El vendedor, con el documento habitual de entrega",
+        "Nadie: en FCA no hace falta probar la entrega"
+      ],
+      "respuesta": 2,
+      "explicacion": "El vendedor debe proporcionar al comprador la prueba habitual de que ha entregado (por ejemplo, un recibo del porteador). En 2020 se añadió la opción del conocimiento a bordo cuando se pacta.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En FCA, si el comprador necesita del vendedor documentos para importar en su país, ¿qué debe hacer el vendedor?",
+      "opciones": [
+        "Despachar él la importación en el país del comprador",
+        "Pagar él los documentos necesarios para importar",
+        "Nada: en FCA el vendedor no tiene ninguna obligación de colaborar en la importación",
+        "Ayudarle a obtenerlos, a petición, riesgo y coste del comprador"
+      ],
+      "respuesta": 3,
+      "explicacion": "La importación es del comprador (ICC), pero el vendedor debe ayudarle, a petición y a su riesgo y coste, a conseguir la información y los documentos que necesite para ella.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
     }
   ]
 }

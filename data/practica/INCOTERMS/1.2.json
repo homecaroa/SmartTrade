@@ -272,6 +272,96 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál de estas reglas es solo para transporte marítimo y por vías navegables interiores?",
+      "opciones": [
+        "CPT",
+        "DAP",
+        "FCA",
+        "CFR"
+      ],
+      "respuesta": 3,
+      "explicacion": "CFR es una de las cuatro reglas marítimas (FAS, FOB, CFR y CIF). CPT, DAP y FCA sirven para cualquier modo de transporte, también el marítimo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué reglas forman el grupo F?",
+      "opciones": [
+        "FCA, FAS y FOB",
+        "FCA, FOB y CFR",
+        "FAS, FOB y CIF",
+        "FCA, CPT y FOB"
+      ],
+      "respuesta": 0,
+      "explicacion": "En el grupo F el comprador contrata y paga el transporte principal: FCA (cualquier modo), FAS y FOB (marítimas).",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántas reglas tienen los Incoterms 2020 y cuántas sirven para cualquier modo de transporte?",
+      "opciones": [
+        "Trece en total, nueve para cualquier modo",
+        "Once en total, siete para cualquier modo",
+        "Once en total, cuatro para cualquier modo",
+        "Diez en total, seis para cualquier modo"
+      ],
+      "respuesta": 1,
+      "explicacion": "La ICC clasifica once reglas: siete para cualquier modo o modos de transporte (EXW, FCA, CPT, CIP, DAP, DPU, DDP) y cuatro solo marítimas (FAS, FOB, CFR, CIF).",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En las reglas D, ¿qué lugar se nombra junto a las siglas?",
+      "opciones": [
+        "El lugar de origen donde se carga la mercancía",
+        "La aduana de exportación del vendedor",
+        "El lugar de destino donde el vendedor entrega",
+        "El puerto de transbordo del viaje principal"
+      ],
+      "respuesta": 2,
+      "explicacion": "En DAP, DPU y DDP se nombra el lugar de destino, que es a la vez donde entrega el vendedor y donde pasa el riesgo. Conviene precisarlo (dirección, muelle, almacén).",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-1.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué grupo de reglas el comprador contrata y paga el transporte principal?",
+      "opciones": [
+        "En el grupo C",
+        "En el grupo D",
+        "En ninguno: lo paga siempre el vendedor",
+        "En el grupo F"
+      ],
+      "respuesta": 3,
+      "explicacion": "En FCA, FAS y FOB el vendedor entrega antes del transporte principal, que contrata y paga el comprador. En las C y las D lo contrata el vendedor; en EXW también es del comprador, pero el vendedor ni siquiera carga.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

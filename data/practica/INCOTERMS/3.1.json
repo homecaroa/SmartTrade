@@ -218,6 +218,150 @@
       "verificacion": "general",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta «CFR Durban» desde Algeciras. ¿Hasta dónde paga el vendedor y hasta dónde arriesga?",
+      "opciones": [
+        "Paga hasta Durban y arriesga hasta bordo en Algeciras",
+        "Paga y arriesga los dos tramos hasta el puerto de Durban",
+        "Paga hasta bordo en Algeciras y arriesga hasta Durban",
+        "Paga y arriesga solo hasta bordo en Algeciras"
+      ],
+      "respuesta": 0,
+      "explicacion": "Es la trampa de las reglas C: el vendedor paga el flete hasta el destino (Durban), pero el riesgo pasa al comprador con la mercancía a bordo en origen (Algeciras).",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CPT. El vendedor entrega la mercancía al transportista en su almacén de Burgos con destino Varsovia. ¿Dónde pasa el riesgo?",
+      "opciones": [
+        "En Varsovia, al llegar al destino nombrado",
+        "En Burgos, al entregarla al transportista",
+        "En la frontera de Polonia, al entrar en el país",
+        "A mitad de camino, al cruzar Alemania"
+      ],
+      "respuesta": 1,
+      "explicacion": "En CPT el riesgo pasa cuando el vendedor entrega la mercancía al transportista que ha contratado, en origen. Varsovia solo marca hasta dónde paga el transporte.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "En las reglas C, ¿quién tiene interés asegurable en el viaje principal?",
+      "opciones": [
+        "El vendedor, que paga el transporte hasta destino",
+        "El transportista, que es quien mueve la mercancía",
+        "El comprador, que soporta el riesgo durante el viaje",
+        "Los dos a medias, porque se reparten los costes del viaje"
+      ],
+      "respuesta": 2,
+      "explicacion": "En las reglas C el riesgo del viaje es del comprador. Por eso CIF y CIP obligan al vendedor a asegurar a favor del comprador; en CFR y CPT, si quiere cobertura, la contrata él.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué tienen en común CPT, CIP, CFR y CIF?",
+      "opciones": [
+        "El vendedor paga el transporte y arriesga hasta destino",
+        "El comprador paga el transporte principal y el riesgo pasa en origen",
+        "El vendedor paga los aranceles del país del comprador",
+        "El vendedor paga el transporte principal y el riesgo pasa en origen"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las cuatro reglas C separan coste y riesgo: el vendedor contrata y paga el transporte principal, pero el riesgo pasa al comprador en origen.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador recibe una oferta «CIP Viena» y otra «DAP Viena» al mismo precio. Si lo demás es igual, ¿cuál le protege más frente a daños en el viaje?",
+      "opciones": [
+        "DAP, porque el riesgo del viaje es del vendedor",
+        "CIP, porque el vendedor paga el seguro del viaje",
+        "Igual: el destino nombrado es el mismo",
+        "CIP, porque el riesgo pasa al comprador en Viena"
+      ],
+      "respuesta": 0,
+      "explicacion": "En DAP el riesgo es del vendedor hasta Viena: si algo pasa, no tiene que pagar. En CIP el riesgo es del comprador y solo le cubre el seguro, con sus límites y franquicias.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En CIF, ¿por qué se dice que el vendedor contrata el seguro «a favor de otro»?",
+      "opciones": [
+        "Porque la aseguradora es del país del comprador",
+        "Porque el riesgo asegurado es del comprador",
+        "Porque el comprador le reembolsa siempre la prima",
+        "Porque el seguro cubre al transportista"
+      ],
+      "respuesta": 1,
+      "explicacion": "En CIF el vendedor contrata y paga el seguro, pero el riesgo que cubre es el del comprador, que es quien puede reclamar a la aseguradora.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta «CPT Lisboa». El camión del transportista se avería y la mercancía llega con una semana de retraso. Entre las partes, ¿de quién es ese riesgo?",
+      "opciones": [
+        "Del vendedor, que contrató y pagó el transporte",
+        "Del vendedor, hasta que llega a Lisboa",
+        "Del comprador, desde la entrega al transportista",
+        "De la aduana portuguesa, que recibe la mercancía"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CPT el riesgo pasa al comprador al entregar la mercancía al transportista en origen. Un retraso posterior es riesgo suyo; podrá reclamar al transportista según el contrato de transporte.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-3.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Un estudiante dice: «En CFR el vendedor arriesga hasta el puerto de destino porque paga el flete». ¿Qué responderías?",
+      "opciones": [
+        "Cierto: quien paga el flete arriesga hasta el puerto de destino",
+        "Cierto, si el vendedor contrata además un seguro",
+        "Falso: en CFR el comprador paga el flete marítimo",
+        "Falso: paga el flete, pero el riesgo pasa a bordo en origen"
+      ],
+      "respuesta": 3,
+      "explicacion": "Pagar el transporte no supone arriesgar durante él. En CFR el riesgo pasa con la mercancía a bordo en el puerto de embarque.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

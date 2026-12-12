@@ -182,6 +182,186 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CPT Varsovia desde Valencia por camión. ¿Quién elige y contrata al transportista?",
+      "opciones": [
+        "El comprador, porque asume el riesgo del viaje",
+        "El comprador, aunque el vendedor le pague el porte",
+        "El vendedor, en condiciones y ruta habituales",
+        "Lo designa la aduana de exportación española"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CPT el vendedor contrata el transporte hasta el destino, en las condiciones habituales y por la ruta usual. Lo que no asume es el riesgo del viaje, que pasa al entregar al primer porteador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-012",
+      "tipo": "opcion_unica",
+      "enunciado": "En CPT, ¿qué debe hacer el vendedor después de entregar la mercancía al transportista?",
+      "opciones": [
+        "Seguir respondiendo de la mercancía hasta que llegue al destino nombrado",
+        "Contratar un seguro a favor del comprador",
+        "Despachar la importación en el país de destino",
+        "Avisar al comprador de la entrega para que pueda prepararse"
+      ],
+      "respuesta": 3,
+      "explicacion": "Tras la entrega, el vendedor debe avisar al comprador de que ha entregado, para que tome las medidas necesarias (por ejemplo, asegurar el viaje y recibir la mercancía).",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CPT. El comprador no ha contratado seguro y la mercancía se daña en el viaje. ¿Puede reclamar al vendedor por no haberla asegurado?",
+      "opciones": [
+        "No: en CPT nadie está obligado a asegurar",
+        "Sí: en CPT el vendedor debe asegurar por el 110 %",
+        "Sí",
+        "Solo si el daño ocurre en el país del vendedor"
+      ],
+      "respuesta": 0,
+      "explicacion": "CPT no obliga a nadie a asegurar. Como el riesgo del viaje es del comprador, si quería cobertura debía contratarla él o pactar CIP.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué lugar se nombra en CPT?",
+      "opciones": [
+        "El lugar de origen donde se entrega la mercancía al primer porteador",
+        "El destino hasta el que el vendedor paga el transporte",
+        "El puerto de embarque del viaje principal",
+        "La aduana de importación del comprador"
+      ],
+      "respuesta": 1,
+      "explicacion": "En CPT se nombra el destino del transporte que paga el vendedor. El lugar de entrega, donde pasa el riesgo, conviene precisarlo también en el contrato.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CPT por 24.000 €, que incluyen 2.000 € de transporte. El comprador paga además 300 € de descarga y 500 € de despacho de importación. ¿Cuánto le cuesta la mercancía, sin aranceles?",
+      "opciones": [
+        "24.000 €",
+        "26.800 €",
+        "24.800 €",
+        "22.800 €"
+      ],
+      "respuesta": 2,
+      "explicacion": "El precio CPT ya incluye el transporte (2.000 €). El comprador añade la descarga (300) y el despacho de importación (500): 24.000 + 800 = 24.800 €. Sumar otra vez el transporte sería contarlo dos veces.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En CPT, ¿qué documento debe facilitar el vendedor al comprador?",
+      "opciones": [
+        "La póliza del seguro del viaje principal",
+        "La declaración de importación ya presentada en la aduana de destino",
+        "El certificado de pago de los aranceles",
+        "El documento de transporte habitual del envío"
+      ],
+      "respuesta": 3,
+      "explicacion": "El vendedor debe proporcionar el documento de transporte habitual (por ejemplo, una carta de porte CMR por carretera), que acredita la entrega y permite al comprador recibir la mercancía.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué modos de transporte puede usarse CPT?",
+      "opciones": [
+        "Para cualquiera, también varios combinados",
+        "Para el marítimo y el fluvial",
+        "Para la carretera y el ferrocarril, sin el barco",
+        "Para el aéreo"
+      ],
+      "respuesta": 0,
+      "explicacion": "CPT es una de las siete reglas para cualquier modo o modos de transporte, según la clasificación de la ICC. Su equivalente solo marítimo es CFR.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CPT con entrega en el almacén del vendedor y destino Roma. El transportista sufre un retraso de diez días. ¿Quién soporta las consecuencias del retraso, entre las partes?",
+      "opciones": [
+        "El vendedor, porque eligió y pagó al transportista",
+        "El comprador, porque el riesgo ya era suyo",
+        "El vendedor, salvo que el retraso se produzca en Italia",
+        "Nadie"
+      ],
+      "respuesta": 1,
+      "explicacion": "En CPT el riesgo pasa al entregar al primer porteador. Lo que ocurra después, incluido un retraso del transporte, es riesgo del comprador frente al vendedor, que podrá reclamar al transportista según su contrato.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En CPT, ¿quién despacha la exportación?",
+      "opciones": [
+        "El comprador",
+        "Nadie",
+        "El vendedor",
+        "Nadie: CPT no admite exportaciones"
+      ],
+      "respuesta": 2,
+      "explicacion": "Según la ICC, el despacho de exportación es del vendedor en todas las reglas salvo EXW, CPT incluida.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor CPT y su cliente quieren que el riesgo pase en el puerto de embarque y no al entregar al primer camión. ¿Qué deben hacer?",
+      "opciones": [
+        "Nada",
+        "Cambiar a FCA, que es la única que lo permite",
+        "Pedir que lo anote el transportista en la carta de porte",
+        "Pactarlo expresamente en el contrato"
+      ],
+      "respuesta": 3,
+      "explicacion": "La regla, si no se dice nada, hace pasar el riesgo al entregar al primer porteador. Si quieren que pase más tarde, por ejemplo en el puerto, tienen que escribirlo en el contrato.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
     }
   ]
 }

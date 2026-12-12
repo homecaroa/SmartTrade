@@ -218,6 +218,150 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta FAS Puerto de Huelva. La mercancía se moja en el muelle, al costado del buque, esperando a que se cargue. ¿Quién soporta el daño frente a la otra parte?",
+      "opciones": [
+        "El comprador, porque la entrega ya se hizo",
+        "El vendedor, porque la mercancía no está a bordo",
+        "La naviera, que no ha cargado la mercancía",
+        "El vendedor, hasta que el buque zarpe"
+      ],
+      "respuesta": 0,
+      "explicacion": "En FAS la entrega y el paso del riesgo se producen al dejar la mercancía al costado del buque. Lo que ocurra después, aunque espere en el muelle, es riesgo del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CPT Varsovia. El vendedor no avisa al comprador de que ha entregado la mercancía al transportista y este no puede organizar la recepción. ¿Qué incumple el vendedor?",
+      "opciones": [
+        "El deber de asegurar la mercancía",
+        "El deber de avisar de la entrega",
+        "El deber de despachar la importación",
+        "El deber de descargar en destino"
+      ],
+      "respuesta": 1,
+      "explicacion": "En las reglas C el vendedor debe avisar al comprador de la entrega, para que pueda recibir la mercancía y, si quiere, asegurarla.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta DAP Almacén de Munich. El vendedor llega con la mercancía en la fecha pactada y el comprador no tiene sitio para recibirla. ¿Quién paga el almacenaje provisional?",
+      "opciones": [
+        "El vendedor",
+        "El transportista",
+        "El comprador",
+        "A partes iguales"
+      ],
+      "respuesta": 2,
+      "explicacion": "Si el vendedor pone la mercancía a disposición en el lugar y la fecha pactados, los costes adicionales que cause la falta de recepción son del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta FCA Terminal del puerto de Bilbao. El contenedor se daña en la terminal después de entregarlo al transportista del comprador. ¿Quién soporta el daño frente a la otra parte?",
+      "opciones": [
+        "El vendedor",
+        "La terminal, frente al vendedor",
+        "A partes iguales",
+        "El comprador"
+      ],
+      "respuesta": 3,
+      "explicacion": "En FCA el riesgo pasa al entregar la mercancía al transportista designado por el comprador. Lo que pase después es riesgo del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CIF Valencia. Durante el viaje se pierde parte de la mercancía. El comprador quiere reclamar a la aseguradora. ¿Qué necesita el vendedor haberle dado?",
+      "opciones": [
+        "La póliza o el certificado del seguro",
+        "La factura del flete",
+        "La declaración de exportación del vendedor",
+        "El certificado de origen de la mercancía"
+      ],
+      "respuesta": 0,
+      "explicacion": "En CIF el vendedor debe facilitar al comprador la póliza o certificado de seguro, que le permite reclamar directamente a la aseguradora.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta DDP Almacén del cliente, Zúrich. La aduana suiza retiene la mercancía porque falta un certificado que debía tramitar el vendedor. ¿Quién paga los gastos de la retención?",
+      "opciones": [
+        "El comprador",
+        "El vendedor, en Suiza",
+        "El transportista",
+        "La aduana suiza de importación"
+      ],
+      "respuesta": 1,
+      "explicacion": "En DDP las formalidades de importación son del vendedor. Si la mercancía queda retenida por un trámite suyo, los costes y el riesgo siguen siendo suyos.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta EXW Almacén del vendedor. El comprador no puede despachar la exportación y la mercancía no sale del país. ¿Quién soporta el problema?",
+      "opciones": [
+        "El vendedor",
+        "El transportista",
+        "El comprador",
+        "La aduana"
+      ],
+      "respuesta": 2,
+      "explicacion": "En EXW el despacho de exportación corresponde al comprador (ICC). Si no puede hacerlo, el problema es suyo; el vendedor solo debe ayudarle con la información que tenga.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta CFR Alejandría. El comprador no recoge la mercancía en el puerto y la naviera cobra almacenaje. ¿Quién paga?",
+      "opciones": [
+        "El vendedor",
+        "La naviera",
+        "A partes iguales",
+        "El comprador"
+      ],
+      "respuesta": 3,
+      "explicacion": "En CFR la mercancía ya era del comprador en el viaje; los gastos en destino por no recogerla a tiempo son suyos.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }
