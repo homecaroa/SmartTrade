@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Monográfico de Incoterms: nivel 4, casos prácticos (12/12/2026)
+Tres tests, 36 preguntas con casos de empresa: qué regla elegir, quién paga cuando algo sale mal (daños, aranceles, retrasos, seguro) e importar a España desde el punto de vista del comprador. 17 oficiales (ICC) y 19 generales. Banco: 2.672 preguntas. Pendiente el nivel 5 (cálculo). Detalle en `docs/practica.md`.
+
 ## Monográfico de Incoterms: nivel 3, trampas (04/12/2026)
 Tres tests, 36 preguntas: coste y riesgo en las reglas C, reglas que se confunden (FCA/FOB con contenedores, DAP/DDP y el riesgo arancelario, CIF/CIP…) y errores frecuentes al elegir y escribir la regla. 11 oficiales (nota y página de la ICC), 1 secundaria y 24 generales. Banco: 2.636 preguntas. Pendientes los niveles 4 y 5. Detalle en `docs/practica.md`.
 

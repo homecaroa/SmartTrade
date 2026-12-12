@@ -1,0 +1,223 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "4.1",
+  "titulo": "¿Qué regla elegirías? Casos de empresa",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-4.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Un fabricante de azulejos de Castellón vende a un importador chileno. Entrega el contenedor completo en la terminal del puerto de Valencia y el importador contrata el flete marítimo. ¿Qué regla encaja mejor?",
+      "opciones": [
+        "FCA Terminal del puerto de Valencia",
+        "FOB Puerto de Valencia",
+        "EXW Fábrica del vendedor en Castellón",
+        "CFR Puerto de Valparaíso"
+      ],
+      "respuesta": 0,
+      "explicacion": "El comprador contrata el transporte principal, así que toca una regla F, y como es un contenedor entregado en la terminal, FCA: el riesgo pasa al entregarlo allí, no a bordo días después como en FOB.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Una bodega riojana vende vino a un cliente de Burdeos y se encarga del camión hasta el almacén del cliente. El cliente descarga con sus propias carretillas. ¿Qué regla encaja mejor?",
+      "opciones": [
+        "DPU Almacén del cliente, Burdeos",
+        "DAP Almacén del cliente, Burdeos",
+        "CPT Almacén del cliente, Burdeos",
+        "FCA Bodega, Haro"
+      ],
+      "respuesta": 1,
+      "explicacion": "La bodega entrega en destino y asume el viaje: regla D. Como el cliente descarga, DAP; en DPU la descarga sería de la bodega (ICC). Con CPT el riesgo del viaje sería del cliente.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Un taller de Toledo vende a un comprador marroquí, que manda su camión a recogerlo. El comprador no puede hacer trámites de aduana en España. ¿Qué regla evita que tenga que despachar la exportación?",
+      "opciones": [
+        "EXW Instalaciones del taller, Toledo",
+        "FAS Puerto de Algeciras, al costado",
+        "FCA Instalaciones del taller, Toledo",
+        "Cualquiera: la exportación la despacha siempre el transportista"
+      ],
+      "respuesta": 2,
+      "explicacion": "Según la ICC, en EXW la exportación la despacha el comprador y en FCA, el vendedor. Con FCA en sus instalaciones, el taller carga el camión y hace el despacho, y el comprador se lo lleva.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de cereal carga a granel directamente en el buque en el puerto de Tarragona. El comprador egipcio fleta el barco. ¿Qué regla encaja mejor?",
+      "opciones": [
+        "CFR Alejandría, con flete",
+        "DAP Muelle de Alejandría",
+        "CPT Alejandría",
+        "FOB Puerto de Tarragona"
+      ],
+      "respuesta": 3,
+      "explicacion": "El comprador fleta el buque (regla F) y la mercancía se pone a bordo directamente, sin pasar por una terminal de contenedores: es el caso para el que está pensada FOB.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa de Madrid vende a Toronto un contenedor que viaja en camión y barco. Quiere dar un precio con transporte y seguro incluidos, pero no ocuparse de la importación en Canadá. ¿Qué regla encaja mejor?",
+      "opciones": [
+        "CIP Toronto",
+        "CIF Toronto",
+        "DDP Almacén del cliente en Toronto",
+        "CPT Toronto"
+      ],
+      "respuesta": 0,
+      "explicacion": "Transporte y seguro pagados con varios modos: CIP. CIF es solo para transporte marítimo y DDP obligaría a despachar la importación y pagar los aranceles en Canadá, que es justo lo que no quiere.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador alemán de maquinaria quiere recibirla descargada en su fábrica porque no tiene grúa. El vendedor sí tiene medios para descargarla. ¿Qué regla encaja mejor?",
+      "opciones": [
+        "DAP Fábrica del comprador",
+        "DPU Fábrica del comprador",
+        "CPT Fábrica del comprador",
+        "FCA Almacén del vendedor"
+      ],
+      "respuesta": 1,
+      "explicacion": "DPU es la única regla en que el vendedor descarga en destino (ICC). En DAP entrega lista para descargar, y la descarga sería del comprador, que no puede hacerla.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador vende a un cliente de EE. UU., que quiere recibir la mercancía en su almacén. El exportador teme que suban los aranceles estadounidenses durante el contrato. ¿Qué regla le conviene?",
+      "opciones": [
+        "DDP Almacén del cliente",
+        "DPU Almacén del cliente",
+        "DAP Almacén del cliente",
+        "Cualquier regla D: en todas paga el comprador los aranceles"
+      ],
+      "respuesta": 2,
+      "explicacion": "Es el ejemplo de la nota de la ICC de 2025: DAP en lugar de DDP para no exponerse al riesgo arancelario. En DAP el vendedor entrega en destino, pero la importación y sus aranceles son del comprador.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Una tienda en línea española vende a empresas suizas y quiere que el cliente no tenga que pagar nada ni hacer trámites al recibir el pedido. ¿Qué regla encaja?",
+      "opciones": [
+        "DAP Domicilio del cliente",
+        "CPT Domicilio del cliente",
+        "EXW Almacén de la tienda",
+        "DDP Domicilio del cliente"
+      ],
+      "respuesta": 3,
+      "explicacion": "Solo en DDP el vendedor despacha la importación y paga los aranceles e impuestos de importación (ICC). A cambio, la tienda tiene que conocer bien el sistema suizo y asumir sus cambios.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora española compra electrónica en China. El proveedor ofrece CIF Valencia, pero la importadora quiere que el proveedor contrate una cobertura amplia y no la mínima. ¿Qué le conviene pedir?",
+      "opciones": [
+        "CIP Valencia, que exige cobertura amplia",
+        "CFR Valencia, con seguro mayor",
+        "FOB Shanghái, en la que el seguro es del vendedor",
+        "Nada: CIF ya obliga a la cobertura más amplia"
+      ],
+      "respuesta": 0,
+      "explicacion": "Desde 2020, CIP exige cobertura amplia (cláusulas A) y CIF solo la mínima (cláusulas C), según la ICC. También podría mantener CIF y pactar expresamente una cobertura mayor.",
+      "criterio": "0622-RA7.f",
+      "fuente": "ICC, página «Incoterms® 2020» en iccwbo.org (apartado de cambios principales respecto a 2010). Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa vende a Oporto por camión. Paga el transporte, pero quiere que el riesgo del viaje sea del cliente, que tiene su propio seguro de mercancías. ¿Qué regla encaja mejor?",
+      "opciones": [
+        "DAP Oporto",
+        "CPT Oporto",
+        "CIP Oporto",
+        "FCA Almacén del vendedor"
+      ],
+      "respuesta": 1,
+      "explicacion": "Transporte pagado y riesgo del comprador desde la entrega en origen: CPT. CIP añadiría un seguro que el cliente no necesita; DAP dejaría el riesgo del viaje en el vendedor.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Un distribuidor de recambios de Barcelona envía un pedido urgente por avión. El comprador contrata y paga la aerolínea. ¿Qué regla encaja mejor?",
+      "opciones": [
+        "FOB Aeropuerto de Barcelona",
+        "EXW Almacén del distribuidor",
+        "FCA Aeropuerto de Barcelona",
+        "CPT Aeropuerto de destino"
+      ],
+      "respuesta": 2,
+      "explicacion": "El comprador contrata el transporte principal y es aéreo: FCA en el aeropuerto (o en la terminal de carga). FOB es solo para transporte marítimo y fluvial.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-4.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa de Madrid vende a un cliente de Sevilla. Se encarga del camión hasta el almacén del cliente y el cliente descarga. ¿Pueden usar un Incoterm?",
+      "opciones": [
+        "No: los Incoterms son solo para el comercio internacional",
+        "Si la mercancía pasa por un puerto",
+        "Si además añaden una cláusula de arbitraje al contrato",
+        "Sí: DAP Almacén del cliente, aunque no haya aduanas"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las reglas sirven también para compraventas nacionales; los trámites de aduana simplemente no se aplican. Con entrega en el almacén del cliente sin descargar, DAP.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}
