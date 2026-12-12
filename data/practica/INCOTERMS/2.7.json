@@ -182,6 +182,186 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.7-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significan las siglas DDP?",
+      "opciones": [
+        "Delivered Door to Port: entregado de puerta a puerto",
+        "Duty and Delivery Paid: derechos y entrega pagados",
+        "Delivered Duty Paid: entregado con derechos pagados",
+        "Delivered at Destination Port: entregado en el puerto"
+      ],
+      "respuesta": 2,
+      "explicacion": "DDP es Delivered Duty Paid, entregado con derechos pagados: el vendedor entrega en destino con la importación despachada y los derechos pagados.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.7-012",
+      "tipo": "opcion_unica",
+      "enunciado": "En DDP, ¿quién despacha la importación?",
+      "opciones": [
+        "El comprador, como importador",
+        "El transportista",
+        "La aduana de origen",
+        "El vendedor, o su agente"
+      ],
+      "respuesta": 3,
+      "explicacion": "Según la ICC, DDP es la única regla en que el vendedor despacha la importación y paga los derechos de importación.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.7-013",
+      "tipo": "opcion_unica",
+      "enunciado": "En DDP, ¿quién descarga la mercancía en destino si no se pacta otra cosa?",
+      "opciones": [
+        "El comprador",
+        "El vendedor, porque lo paga todo en DDP",
+        "El transportista, por cuenta del vendedor",
+        "La aduana"
+      ],
+      "respuesta": 0,
+      "explicacion": "En DDP, como en DAP, el vendedor entrega la mercancía lista para descargar; la descarga es del comprador salvo pacto. DDP no incluye todo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.7-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta DDP por 40.000 €. El comprador paga 250 € por descargar en su almacén. ¿Cuánto le cuesta la mercancía puesta en su almacén?",
+      "opciones": [
+        "40.000 €",
+        "40.250 €",
+        "43.250 €",
+        "39.750 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "En DDP el precio incluye transporte, importación y derechos. El comprador solo añade lo que la regla le deja, como la descarga: 40.000 + 250 = 40.250 €.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.7-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor DDP no tiene presencia en el país del comprador. ¿Qué necesita para cumplir?",
+      "opciones": [
+        "Nada: la importación la hace el comprador en DDP",
+        "Una autorización de la ICC para vender en DDP",
+        "Poder hacer la importación allí, por sí o con un representante",
+        "Que el transportista asuma los derechos de importación en destino"
+      ],
+      "respuesta": 2,
+      "explicacion": "En DDP el vendedor asume las formalidades de importación (ICC). Sin presencia en destino, necesita un representante que pueda actuar ante esa aduana; si no, mejor DAP.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.7-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre DDP y DPU?",
+      "opciones": [
+        "DDP incluye la descarga y DPU la importación",
+        "DDP es solo marítima y DPU para cualquier modo",
+        "En DDP el riesgo pasa en origen y en DPU en destino",
+        "DDP incluye la importación; DPU, la descarga"
+      ],
+      "respuesta": 3,
+      "explicacion": "En DDP el vendedor despacha la importación y paga los derechos, pero no descarga; en DPU descarga, pero la importación es del comprador (ICC).",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.7-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué se dice que DDP es la regla de máxima obligación para el vendedor?",
+      "opciones": [
+        "Porque entrega en destino con la importación despachada y pagada",
+        "Porque el vendedor debe además descargar e instalar la mercancía",
+        "Porque el vendedor debe asegurar por el 110 % del valor",
+        "Porque el riesgo no pasa nunca al comprador"
+      ],
+      "respuesta": 0,
+      "explicacion": "En DDP el vendedor lleva la mercancía hasta destino, asume el riesgo del viaje y además despacha la importación y paga sus derechos. Es el extremo opuesto a EXW.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.7-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En DDP, ¿con qué modos de transporte puede usarse la regla?",
+      "opciones": [
+        "Con el marítimo y el fluvial",
+        "Con cualquiera, también combinados",
+        "Con la carretera, sin barco ni avión",
+        "Con el aéreo y el marítimo, sin carretera"
+      ],
+      "respuesta": 1,
+      "explicacion": "DDP es una de las siete reglas para cualquier modo o modos de transporte, según la clasificación de la ICC.",
+      "criterio": "0622-RA3.a",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.7-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En DDP, ¿quién tiene interés en asegurar el viaje hasta destino?",
+      "opciones": [
+        "El comprador, que soporta el riesgo desde la salida",
+        "Nadie: en DDP lo asegura la aduana de importación",
+        "El vendedor, que soporta el riesgo hasta la entrega",
+        "El comprador, porque es quien paga los derechos"
+      ],
+      "respuesta": 2,
+      "explicacion": "En DDP el riesgo es del vendedor hasta entregar en destino, así que es él quien tiene interés en asegurar el viaje, aunque la regla no se lo exija frente al comprador.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.7-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En DDP, ¿quién paga la tasa de inspección que exige la aduana del país de destino para importar?",
+      "opciones": [
+        "El comprador, porque la inspección se hace en su propio país",
+        "El transportista, que presenta la mercancía",
+        "La aduana, sin coste para ninguna de las partes",
+        "El vendedor, porque asume las formalidades de importación"
+      ],
+      "respuesta": 3,
+      "explicacion": "En DDP el vendedor asume todos los derechos, impuestos y formalidades de importación (ICC). Una inspección obligatoria para importar entra en esas formalidades.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 3,
+      "visto_en": []
     }
   ]
 }

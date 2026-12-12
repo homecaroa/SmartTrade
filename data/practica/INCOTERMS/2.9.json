@@ -182,6 +182,186 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.9-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta «FOB Bilbao». La mercancía se daña después de quedar a bordo, mientras se estiba en la bodega. Si no se pactó nada, ¿quién soporta el daño frente a la otra parte?",
+      "opciones": [
+        "El vendedor, porque el buque aún no ha zarpado",
+        "El vendedor, porque la estiba la paga él",
+        "El comprador, porque el riesgo pasó a bordo",
+        "La autoridad portuaria que opera el muelle"
+      ],
+      "respuesta": 2,
+      "explicacion": "En FOB el riesgo pasa cuando la mercancía está a bordo. Lo que ocurra después, aunque el buque no haya zarpado, es riesgo del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.9-012",
+      "tipo": "opcion_unica",
+      "enunciado": "En FOB, ¿qué debe comunicar el comprador al vendedor?",
+      "opciones": [
+        "El importe de los aranceles en el destino",
+        "El seguro que ha contratado para el viaje",
+        "La ruta que seguirá el buque hasta el puerto de destino",
+        "El nombre del buque, el punto de carga y la fecha"
+      ],
+      "respuesta": 3,
+      "explicacion": "Como el comprador contrata el flete, debe avisar al vendedor del buque, el punto de carga y el momento, para que este pueda entregar a bordo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.9-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta FOB. El buque designado por el comprador llega tarde y no puede cargar en la fecha pactada. ¿Quién soporta los gastos adicionales?",
+      "opciones": [
+        "El comprador",
+        "El vendedor",
+        "El transportista del vendedor",
+        "Cada parte la mitad"
+      ],
+      "respuesta": 0,
+      "explicacion": "Si el buque designado por el comprador no llega a tiempo o no puede cargar, los costes adicionales (y el riesgo desde la fecha pactada, con la mercancía identificada) son del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.9-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Valor EXW 18.000 €. Transporte al puerto 500 €, despacho de exportación 150 €, carga a bordo 350 € y flete marítimo 1.200 €. ¿Cuál es el precio FOB?",
+      "opciones": [
+        "20.200 €",
+        "19.000 €",
+        "18.650 €",
+        "19.350 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "FOB incluye todo hasta dejar la mercancía a bordo: 500 + 150 + 350 = 1.000 €, es decir 19.000 €. El flete marítimo (1.200 €) es del comprador y no entra en el precio FOB.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.9-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significan las siglas FOB?",
+      "opciones": [
+        "Freight on Board: flete a bordo",
+        "Free of Burden: sin cargas",
+        "Free on Board: franco a bordo",
+        "Freight Order Bill: orden de flete"
+      ],
+      "respuesta": 2,
+      "explicacion": "FOB es Free on Board, franco a bordo: el vendedor entrega con la mercancía a bordo del buque designado por el comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.9-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En FOB, ¿qué documento suele recibir el vendedor como prueba de que la mercancía está a bordo?",
+      "opciones": [
+        "La póliza del seguro del viaje marítimo",
+        "La declaración de importación presentada por el comprador",
+        "El certificado de origen de la mercancía",
+        "El conocimiento de embarque o el recibo de a bordo"
+      ],
+      "respuesta": 3,
+      "explicacion": "El vendedor debe dar al comprador la prueba habitual de la entrega a bordo, normalmente el conocimiento de embarque (bill of lading) o un recibo de a bordo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.9-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué en FOB el vendedor arriesga más con un contenedor que con mercancía a granel?",
+      "opciones": [
+        "El contenedor se entrega en la terminal días antes de quedar a bordo",
+        "Porque el granel lo asegura la naviera desde que llega al puerto de embarque",
+        "Porque con contenedor el vendedor paga también el flete",
+        "Porque el contenedor no puede despacharse para exportar"
+      ],
+      "respuesta": 0,
+      "explicacion": "Con granel, el vendedor carga directamente a bordo. Con contenedor, lo entrega en la terminal y espera días: en FOB sigue siendo su riesgo sin poder controlarlo. Por eso, para contenedores, FCA.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.9-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En FOB, ¿quién despacha la importación en el país de destino?",
+      "opciones": [
+        "El vendedor",
+        "El comprador",
+        "La naviera",
+        "El banco del comprador"
+      ],
+      "respuesta": 1,
+      "explicacion": "Según la ICC, en FOB el vendedor despacha la exportación y el comprador la importación y paga los aranceles.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.9-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador chino compra FOB Valencia y paga además flete y seguro. ¿Qué precio de otra regla resultaría de sumar al FOB esos dos costes?",
+      "opciones": [
+        "El precio EXW Valencia del mismo vendedor",
+        "El precio FAS Valencia del mismo envío",
+        "El precio CIF Shanghái, si el destino es Shanghái",
+        "El precio DDP en el almacén del comprador en Shanghái"
+      ],
+      "respuesta": 2,
+      "explicacion": "FOB + flete + seguro hasta el puerto de destino da el valor CIF de ese puerto. Es la relación que se usa para comparar ofertas y para el valor en aduana en muchos países.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.9-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En FOB, ¿quién paga los gastos de llevar la mercancía al puerto de embarque?",
+      "opciones": [
+        "El comprador",
+        "La naviera",
+        "La autoridad portuaria",
+        "El vendedor"
+      ],
+      "respuesta": 3,
+      "explicacion": "En FOB el vendedor paga todo hasta dejar la mercancía a bordo, incluido el transporte hasta el puerto de embarque y el despacho de exportación.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

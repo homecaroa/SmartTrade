@@ -182,6 +182,186 @@
       "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta «DAP Almacén del cliente, Oporto». ¿Qué lugar debe figurar con la máxima precisión en el contrato?",
+      "opciones": [
+        "La fábrica del vendedor donde se carga el camión",
+        "La aduana de salida en España",
+        "El punto exacto de entrega en Oporto",
+        "El domicilio social del transportista del vendedor"
+      ],
+      "respuesta": 2,
+      "explicacion": "En DAP el vendedor entrega y el riesgo pasa en el lugar de destino. Conviene precisarlo (dirección, muelle, nave), porque hasta ese punto llegan sus costes y su riesgo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-012",
+      "tipo": "opcion_unica",
+      "enunciado": "En DAP, ¿qué debe hacer el comprador cuando la mercancía llega al lugar pactado?",
+      "opciones": [
+        "Esperar a que el vendedor la descargue en su almacén",
+        "Pagar el flete al transportista",
+        "Despachar la exportación en el país del vendedor",
+        "Recibirla y hacerse cargo de la descarga"
+      ],
+      "respuesta": 3,
+      "explicacion": "En DAP el vendedor pone la mercancía a disposición del comprador lista para descargar. El comprador debe hacerse cargo de ella, y, salvo pacto, la descarga es suya.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta DAP por 15.000 €, que incluyen 1.200 € de transporte. El comprador paga 200 € de descarga, 300 € de despacho de importación y 900 € de aranceles. ¿Cuánto le cuesta la mercancía?",
+      "opciones": [
+        "16.400 €",
+        "15.000 €",
+        "17.600 €",
+        "15.500 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "El precio DAP incluye el transporte hasta destino. El comprador suma descarga (200), despacho de importación (300) y aranceles (900): 15.000 + 1.400 = 16.400 €.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta DAP. El transportista del vendedor llega al almacén del comprador y este no puede recibir la mercancía hasta el día siguiente. ¿Quién paga la espera del camión?",
+      "opciones": [
+        "El vendedor, porque contrató el transporte principal",
+        "El comprador, si la entrega se hizo en lo pactado",
+        "El transportista, que asume siempre las esperas",
+        "El vendedor, porque en DAP el riesgo es suyo en destino"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si el vendedor pone la mercancía a disposición en el lugar y la fecha pactados y el comprador no la recibe, los costes adicionales que eso cause corren por cuenta del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué tiene en común DAP con CPT?",
+      "opciones": [
+        "En las dos el riesgo pasa al llegar a destino",
+        "En las dos el vendedor asegura la mercancía",
+        "En las dos el vendedor paga el transporte hasta destino",
+        "En las dos el comprador contrata el transporte principal"
+      ],
+      "respuesta": 2,
+      "explicacion": "En DAP y en CPT el vendedor contrata y paga el transporte hasta el destino. La diferencia es el riesgo: en DAP pasa en destino y en CPT al entregar al primer porteador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En DAP, ¿quién tiene interés en asegurar el transporte principal?",
+      "opciones": [
+        "El comprador, que soporta el riesgo desde el origen",
+        "Nadie: el transportista responde de todo el valor",
+        "El comprador, porque en DAP el seguro es obligatorio",
+        "El vendedor, que soporta el riesgo hasta el destino"
+      ],
+      "respuesta": 3,
+      "explicacion": "En DAP el riesgo del viaje es del vendedor, así que es él quien tiene interés en asegurarlo, aunque la regla no le obligue a hacerlo frente al comprador.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta DAP a un cliente de Marruecos. ¿Quién despacha la exportación en España?",
+      "opciones": [
+        "El vendedor, en España",
+        "El comprador, en Marruecos",
+        "El transportista",
+        "La aduana marroquí"
+      ],
+      "respuesta": 0,
+      "explicacion": "Según la ICC, la exportación la despacha el vendedor en todas las reglas salvo EXW. En DAP, el vendedor despacha la exportación y el comprador la importación.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significan las siglas DAP?",
+      "opciones": [
+        "Delivered and Paid: entregado y pagado",
+        "Delivered at Place: entregado en lugar",
+        "Delivered at Port: entregado en puerto",
+        "Duty and Port: derechos y puerto"
+      ],
+      "respuesta": 1,
+      "explicacion": "DAP es Delivered at Place, entregado en lugar. El lugar puede ser cualquiera en destino: un almacén, una terminal, un puerto.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un vendedor DAP quiere que la descarga en destino también sea suya. ¿Qué opciones tiene?",
+      "opciones": [
+        "Ninguna: en DAP el vendedor no puede descargar nunca",
+        "Cambiar a CPT, en la que el vendedor descarga",
+        "Usar DPU o pactar expresamente la descarga en DAP",
+        "Cambiar a FCA, en la que el vendedor descarga en destino"
+      ],
+      "respuesta": 2,
+      "explicacion": "La regla que incluye la descarga es DPU. También se puede mantener DAP y pactar que el vendedor descargue, escribiéndolo con precisión.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.5-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En DAP, ¿qué ocurre si el contrato de transporte que firma el vendedor incluye la descarga en destino?",
+      "opciones": [
+        "El comprador paga dos veces la descarga en destino",
+        "La venta se convierte automáticamente en una venta DPU",
+        "El riesgo pasa al comprador antes de llegar a destino",
+        "El vendedor no la repercute al comprador, salvo pacto"
+      ],
+      "respuesta": 3,
+      "explicacion": "Si el vendedor paga una descarga incluida en su contrato de transporte, en principio no puede reclamar ese coste al comprador, salvo que lo hayan pactado. La regla sigue siendo DAP.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
     }
   ]
 }

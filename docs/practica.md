@@ -110,6 +110,24 @@ No se tocaron el enunciado, la respuesta correcta, la explicación ni la fuente.
   - Lógica pura y con pruebas en `lib/practica/engine.ts` (`rotacion`, `anotarVistas`); cuatro mutaciones en rojo.
   - Comprobado en el navegador con Inglés profesional 1.1 (20 preguntas): intento 2 sin ninguna del 1, intento 3 sin
     ninguna del 2, recarga sin ninguna del 3.
+- **Ampliación a 20 por test (12/12/2026, en curso, asignatura a asignatura).**
+  - Hecho: Incoterms, 19 tests × 20 = 380 preguntas (+167). Las nuevas van al final de cada test, así que los ids de
+    las anteriores no cambian y el progreso guardado sigue valiendo.
+  - Las nuevas son 34 oficiales y 133 generales. «Oficial» solo cuando la respuesta sale de lo que se leyó de la
+    ICC: la tabla de la nota de riesgo arancelario (quién despacha exportación e importación, quién paga aranceles,
+    qué reglas son solo marítimas) y el apartado de cambios de la página de 2020 (cláusulas A en CIP y C en CIF,
+    DPU en lugar de DAT). Trece que al redactarlas citaban la nota pero dependían de algo que no dice
+    (contenedores, carga, flete, qué incluye cada precio) se bajaron a «general», igual que el 110 % y la descarga
+    en DAP, que no están en el texto leído. Las generales enseñan mecánica estable de la regla o son cálculos con los
+    datos del enunciado.
+  - Sesgo de longitud: al redactarlas, en torno al 45 % de las nuevas tenía la correcta en un extremo. Se corrigieron
+    una a una (un distractor más largo o más corto) hasta cero; en el monográfico queda el 9 % más larga y el 3 % más
+    corta.
+  - Las auditorías cazaron dos casi duplicados (otra vez «¿qué diferencia hay entre CPT y CIP / CFR y CPT?», que ya
+    estaban en 2.3, 2.4 y 0627) y un par de distractores absolutos: se sustituyeron o reescribieron.
+  - Pendiente: Transporte internacional (199 preguntas para llegar a 20 en sus 40 tests), luego Logística de
+    almacenamiento (89), Gestión administrativa (65) y Gestión económica (42). Inglés profesional y Habilidades
+    comunicativas ya tienen 20 o más en cada test.
 - **Lo que cuesta:** un intento de un test que hoy tiene 20-30 preguntas pasa a tener 10. A cambio, repetir trae
   preguntas distintas.
 - **El banco se amplía a un mínimo de 20 por test** (decisión del dueño), empezando por Transporte internacional e
@@ -460,4 +478,4 @@ corregida para decir exactamente qué se leyó y qué no.
   - `raCode` sin la asignatura;
   - criterio sin asignatura;
   - criterio inexistente.
-- **Banco:** 2.600 preguntas (2.636 con el nivel 3 y 2.672 con el 4).
+- **Banco:** 2.600 preguntas (2.636 con el nivel 3 y 2.672 con el 4; 2.839 tras ampliar Incoterms a 20 por test).

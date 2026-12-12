@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Tests de estudio: Incoterms a 20 preguntas por test (12/12/2026)
+Los 19 tests del monográfico tienen ahora 20 preguntas (380, +167), así que con la rotación el segundo intento de cada tema es entero nuevo. 34 de las nuevas son oficiales (ICC) y 133 generales; sin sesgo de longitud en las nuevas. Banco: 2.839 preguntas. Siguiente: Transporte internacional. Detalle en `docs/practica.md`.
+
 ## Tests de estudio: rotación en los tests de tema (12/12/2026)
 Cada intento de un test de tema trae 10 preguntas, primero las que no has visto; con 20 en el banco, repetir da otras 10. Antes repetir solo cambiaba el orden. Siguiente paso, decidido por el dueño: ampliar cada tema a un mínimo de 20 preguntas, empezando por Transporte internacional e Incoterms. Detalle en `docs/practica.md`.
 

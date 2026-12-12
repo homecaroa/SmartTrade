@@ -182,6 +182,186 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta «FAS Puerto de Huelva». ¿Quién designa el buque en el que se cargará la mercancía?",
+      "opciones": [
+        "El vendedor, porque entrega al costado del buque",
+        "La autoridad portuaria del puerto de Huelva",
+        "El comprador, que contrata el transporte marítimo",
+        "El transitario del vendedor, en nombre de los dos"
+      ],
+      "respuesta": 2,
+      "explicacion": "En FAS el comprador contrata el flete y designa el buque. El vendedor debe entregar al costado de ese buque, en el puerto y la fecha pactados.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta FAS. El comprador no avisa a tiempo del nombre del buque y la mercancía, ya identificada, queda en el muelle. ¿Qué ocurre con el riesgo?",
+      "opciones": [
+        "Sigue siendo del vendedor hasta que llegue el buque",
+        "Pasa a la autoridad portuaria mientras espera",
+        "Se reparte entre las partes mientras dura la espera en el muelle",
+        "Puede pasar al comprador desde la fecha pactada de entrega"
+      ],
+      "respuesta": 3,
+      "explicacion": "Si el comprador no designa el buque o no avisa a tiempo, soporta el riesgo y los costes adicionales desde la fecha pactada, siempre que la mercancía esté identificada como la del contrato.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Valor EXW 50.000 €. Transporte hasta el puerto 900 €, despacho de exportación 300 € y colocación al costado del buque 400 €. ¿Cuál es el precio FAS?",
+      "opciones": [
+        "51.600 €",
+        "51.200 €",
+        "50.900 €",
+        "52.000 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "FAS incluye todo lo que el vendedor hace hasta dejar la mercancía al costado del buque, despachada: 900 + 300 + 400 = 1.600 €. 50.000 + 1.600 = 51.600 €.",
+      "criterio": "0622-RA3.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-014",
+      "tipo": "opcion_unica",
+      "enunciado": "En FAS, ¿qué puerto se nombra junto a las siglas?",
+      "opciones": [
+        "El puerto de destino",
+        "El puerto de embarque",
+        "El puerto de transbordo",
+        "El puerto más cercano al comprador"
+      ],
+      "respuesta": 1,
+      "explicacion": "En FAS, como en FOB, se nombra el puerto de embarque, donde entrega el vendedor. Conviene precisar también el muelle o el punto de carga.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-015",
+      "tipo": "opcion_unica",
+      "enunciado": "En FAS, ¿quién tiene interés en asegurar el viaje marítimo?",
+      "opciones": [
+        "El vendedor, que paga la carga a bordo del buque designado",
+        "La naviera, porque responde de todo el valor",
+        "El comprador, que soporta el riesgo desde la entrega",
+        "El vendedor, porque el riesgo pasa a bordo"
+      ],
+      "respuesta": 2,
+      "explicacion": "En FAS el riesgo pasa al comprador al dejar la mercancía al costado del buque. Todo el viaje es riesgo suyo, así que es él quien tiene interés en asegurarlo.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué FAS no es adecuada para contenedores?",
+      "opciones": [
+        "Porque FAS obliga al vendedor a pagar el flete marítimo",
+        "Porque FAS solo puede usarse en el transporte por carretera",
+        "Porque los contenedores no pueden despacharse para la exportación por mar",
+        "Porque el contenedor se entrega en la terminal, no al costado del buque"
+      ],
+      "respuesta": 3,
+      "explicacion": "El contenedor se entrega en la terminal, antes de llegar al costado del buque. Con FAS el vendedor arriesgaría sin control hasta ese punto; para contenedores se usa FCA.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-017",
+      "tipo": "opcion_unica",
+      "enunciado": "En FAS, ¿quién paga los gastos de carga a bordo y el flete?",
+      "opciones": [
+        "El comprador",
+        "El vendedor",
+        "Cada uno la mitad",
+        "La autoridad portuaria"
+      ],
+      "respuesta": 0,
+      "explicacion": "En FAS el vendedor deja la mercancía al costado del buque. La carga a bordo y el flete son del comprador, que contrata el transporte marítimo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En FAS, ¿qué necesita el vendedor para que la mercancía pueda salir del país?",
+      "opciones": [
+        "Despachar la importación en el destino",
+        "Despachar la exportación",
+        "Pagar los aranceles",
+        "Nada: la exportación la despacha el comprador"
+      ],
+      "respuesta": 1,
+      "explicacion": "Según la ICC, en FAS el despacho de exportación es del vendedor y la importación del comprador.",
+      "criterio": "0627-RA4.g",
+      "fuente": "ICC, «Uso de las Reglas Incoterms® 2020 para la Gestión del Riesgo Arancelario en el Comercio Internacional», nota de orientación, abril de 2025 (traducción de ICC Bolivia), apartados 3 y 4: tabla de despacho de exportación, de importación y pago de aranceles por regla. Leída el 03/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Venta FAS con entrega en una barcaza junto al buque. ¿Cuándo entrega el vendedor?",
+      "opciones": [
+        "Cuando la mercancía queda estibada en la bodega del buque",
+        "Cuando la barcaza sale del muelle hacia el buque",
+        "Cuando está en la barcaza al costado del buque",
+        "Cuando el buque zarpa del puerto de embarque"
+      ],
+      "respuesta": 2,
+      "explicacion": "FAS es entregar al costado del buque, en el muelle o en una barcaza. La entrega se produce cuando la mercancía está allí, a disposición para cargarla.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-2.8-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Con qué otra regla comparte FAS el reparto del despacho y del flete?",
+      "opciones": [
+        "Con CFR: el vendedor paga el flete y el comprador despacha",
+        "Con EXW: el comprador despacha la exportación y además paga todo el flete marítimo",
+        "Con DAP: el vendedor paga el flete y el comprador importa",
+        "Con FOB: el vendedor despacha la exportación y el comprador paga el flete"
+      ],
+      "respuesta": 3,
+      "explicacion": "FAS y FOB son reglas F marítimas: el vendedor despacha la exportación y el comprador contrata el flete. Cambia el punto de entrega: al costado en FAS, a bordo en FOB.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }
