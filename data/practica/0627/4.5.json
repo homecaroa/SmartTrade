@@ -212,7 +212,7 @@
         "Las introducciones y expediciones con otros Estados miembros, sobre umbrales"
       ],
       "respuesta": 3,
-      "explicacion": "Según la AEAT, la declaración Intrastat es mensual y la presentan los sujetos pasivos del IVA con intercambios de mercancías con otros Estados miembros cuando superan el umbral anual de exención (actualmente 400.000 euros). El umbral se mide por separado para introducciones y expediciones.",
+      "explicacion": "Según la AEAT, la declaración Intrastat es mensual y la presentan los sujetos pasivos del IVA con intercambios de mercancías con otros Estados miembros cuando superan el umbral anual de exención (400.000 euros en 2026; un proyecto de orden de septiembre de 2026 lo sube a 800.000 euros desde 2027, aún no aprobado el 16/12/2026). El umbral se mide por separado para introducciones y expediciones.",
       "criterio": "RA4.h",
       "fuente": "Agencia Tributaria, sede electrónica, «Intrastat. Obligación de presentar la declaración y plazos» (sede.agenciatributaria.gob.es/Sede/aduanas/intrastat-obligaciones-estadisticas/obligacion-presentar-declaracion-plazos-presentacion.html), leída el 01/12/2026.",
       "verificacion": "secundaria",
@@ -248,7 +248,7 @@
         "1.000,00 €"
       ],
       "respuesta": 1,
-      "explicacion": "La entrega está exenta en Alemania y el adquirente español autorrepercute el IVA español, de modo que la factura no incluye IVA.",
+      "explicacion": "0,00 €. La entrega está exenta en Alemania y el adquirente español autorrepercute el IVA español, de modo que la factura no incluye IVA.",
       "criterio": "RA4.f",
       "fuente": "Ley 37/1992, arts. 25 y 84 (leídos parcialmente).",
       "verificacion": "secundaria",

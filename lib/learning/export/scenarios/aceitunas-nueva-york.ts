@@ -7,11 +7,16 @@ import { currencyDecision, byAir, leg, opt, ownershipDecision, productName, rout
 import { byVehicle, damageIncident, delayIncident, lateCollectionIncident } from "./incidents";
 
 /**
- * CASO A4 (avanzado, fuera de la UE, sin acuerdo comercial). Reales: el código HS y que EE. UU. no es de la UE. TODO
- * lo demás es SIMULADO, incluido el arancel (8 %, igual con o sin certificado de origen porque en el caso no hay
- * acuerdo preferencial UE–EE. UU.). Los trámites de la FDA se marcan «verificar».
+ * CASO A4 (avanzado, fuera de la UE, sin acuerdo preferencial). Reales: el código HS y que EE. UU. no es de la UE. TODO
+ * lo demás es SIMULADO, incluido el arancel (8 %, igual con o sin certificado de origen porque no hay acuerdo
+ * preferencial UE–EE. UU.). Los trámites de la FDA se marcan «verificar».
+ * Revisión del 16/12/2026: hasta ese día el caso decía «sin acuerdo comercial». Desde agosto de 2025 hay un marco
+ * UE–EE. UU. con un arancel máximo del 15 % para la mayoría de productos de la UE (declaración conjunta de 21/08/2025),
+ * pero no es un acuerdo preferencial: no hay EUR.1 ni rebaja por acreditar el origen, que es lo que enseña el caso.
+ * Y la aceituna negra («ripe olives») de España paga en EE. UU. derechos antidumping y compensatorios desde 2018,
+ * mantenidos tras la revisión de 2024 (89 FR 65324). Se dice en la ficha para que nadie tome el 8 % por real.
  * Idea didáctica: el puerto de Sevilla no tiene servicio transatlántico directo en el caso, así que el contenedor va en
- * camión a Algeciras; 20 m³ aprovechan bien un contenedor de 20'; sin acuerdo comercial, acreditar el origen no
+ * camión a Algeciras; 20 m³ aprovechan bien un contenedor de 20'; sin acuerdo preferencial, acreditar el origen no
  * rebaja el arancel; y un dato que falta en el aviso previo a la FDA retiene el contenedor.
  */
 const revenueOf = (ctx: DecisionCtx) => computeOperation(ctx.scenario, ctx.settings).revenue;
@@ -23,11 +28,11 @@ export const ACEITUNAS_NUEVA_YORK: ExportScenario = {
   id: "aceitunas-nueva-york",
   title: "Aceitunas de mesa de Sevilla a Nueva York",
   difficulty: "avanzada",
-  summary: "Una envasadora sevillana envía su primer contenedor a un importador de Nueva Jersey. Fuera de la UE, sin acuerdo comercial y con requisitos de la FDA.",
+  summary: "Una envasadora sevillana envía su primer contenedor a un importador de Nueva Jersey. Fuera de la UE, sin acuerdo preferencial y con requisitos de la FDA.",
   learningGoal: "Gestionar una exportación transatlántica en contenedor: ruta con tramo por carretera hasta el puerto, Incoterm para contenedor, cobro con conocimiento de embarque, arancel sin preferencias y requisitos sanitarios del importador.",
   instructions: [
     "Avanza etapa por etapa y lee la consecuencia de cada decisión antes de seguir.",
-    "Fíjate en lo que cambia cuando no hay acuerdo comercial: la prueba de origen ya no rebaja el arancel.",
+    "Fíjate en lo que cambia cuando no hay acuerdo preferencial: la prueba de origen ya no rebaja el arancel.",
     "Los tipos de arancel son simulados y los trámites de la FDA deben comprobarse en una operación real.",
   ],
   hs6: "200570",
@@ -42,13 +47,13 @@ export const ACEITUNAS_NUEVA_YORK: ExportScenario = {
     { label: "Divisa y tipo de cambio", value: "El importador pide factura en dólares: 1,10 USD/€ al ofertar; 1,16 USD/€ el día del cobro; seguro de cambio a 1,106 USD/€ (los puntos a plazo cuestan algo porque el interés del dólar es mayor). Tipos SIMULADOS", prov: ESTIMACION },
     { label: "Producto", value: `${productName("200570")} (HS 200570)`, prov: REAL_HS },
     { label: "Destino", value: "Estados Unidos, fuera de la UE: despacho de exportación y de importación", prov: REAL_MARKET },
-    { label: "Acuerdo comercial", value: "En el caso no hay acuerdo preferencial UE–EE. UU.: se paga el arancel general (compruébalo en Access2Markets)", prov: VERIFICAR },
+    { label: "Acuerdo comercial", value: "No hay acuerdo preferencial UE–EE. UU.: ni EUR.1 ni rebaja por acreditar el origen. Desde agosto de 2025 EE. UU. aplica a la mayoría de productos de la UE un arancel máximo del 15 % (marco UE–EE. UU.) y la aceituna negra española paga además derechos antidumping y compensatorios desde 2018. Compruébalo en Access2Markets", prov: VERIFICAR },
     { label: "Requisitos de la FDA", value: "Registro de la instalación alimentaria y aviso previo (Prior Notice) antes de la llegada: comprobar en la web de la FDA", prov: VERIFICAR },
     { label: "Pedido", value: "1.200 cajas de 12 tarros en 14 palés · ≈ 11.000 kg · 20 m³", prov: SUPUESTO },
     { label: "Precio en origen (EXW)", value: "30,00 € por caja, embalaje estándar incluido", prov: SUPUESTO },
     { label: "Coste de producción", value: "23,40 € por caja", prov: SUPUESTO },
     { label: "Plazo pactado", value: "Llegada al almacén del importador como máximo 45 días después del pedido; 5 días de preparación", prov: SUPUESTO },
-    { label: "Arancel del caso", value: "8 % sobre el valor en aduana, con o sin certificado de origen: tipo SIMULADO", prov: ESTIMACION },
+    { label: "Arancel del caso", value: "8 % sobre el valor en aduana, con o sin certificado de origen: tipo SIMULADO, no es el que se paga hoy", prov: ESTIMACION },
   ],
   logistics: {
     origin: "Sevilla", destinationPlace: "Newark (almacén del importador)",
@@ -194,7 +199,7 @@ export const ACEITUNAS_NUEVA_YORK: ExportScenario = {
         opt("vendedor", "El que pague el vendedor, que siempre asume los aranceles", "grave",
           (ctx) => `Quién paga el arancel depende del Incoterm: en ${ctx.settings.incoterm ?? "la regla elegida"} lo paga ${ctx.settings.incoterm ? incotermOf(ctx.settings.incoterm).importClearance : "quien despacha la importación"}.`),
       ],
-      best: "general", whyBest: "Sin acuerdo comercial se aplica el arancel general; quién lo paga depende del Incoterm.",
+      best: "general", whyBest: "Sin acuerdo preferencial se aplica el arancel general; quién lo paga depende del Incoterm.",
     },
     {
       id: "incidencia", variant: "A", stage: "entrega", kind: "single", incident: true, title: "Incidencia: retención de la FDA",

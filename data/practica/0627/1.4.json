@@ -366,7 +366,7 @@
     {
       "id": "0627-1.4-021",
       "tipo": "opcion_unica",
-      "enunciado": "¿Qué efecto tuvo la salida del Reino Unido de la UE el 31 de enero de 2020 en el comercio con la UE?",
+      "enunciado": "Desde el 1 de enero de 2021, al terminar el periodo transitorio del Brexit, ¿qué cambió en el comercio de mercancías entre el Reino Unido y la UE?",
       "opciones": [
         "Pasó a ser un tercer país fuera del mercado único y de la unión aduanera",
         "Siguió dentro de la unión aduanera de la UE de forma indefinida",
@@ -374,7 +374,7 @@
         "Pasó a formar parte del Espacio Económico Europeo de forma automática"
       ],
       "respuesta": 0,
-      "explicacion": "El Acuerdo de Comercio y Cooperación (2021) permite un comercio sin aranceles sujeto a normas de origen, pero con trámites aduaneros.",
+      "explicacion": "El Reino Unido salió de la UE el 31 de enero de 2020, pero hasta el 31 de diciembre de 2020 siguió aplicando las normas del mercado único y de la unión aduanera (periodo transitorio). Desde el 1 de enero de 2021 es un tercer país: el Acuerdo de Comercio y Cooperación permite comerciar sin aranceles con las mercancías que cumplen sus normas de origen, pero con trámites aduaneros. Irlanda del Norte tiene reglas especiales.",
       "criterio": "RA1.d",
       "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («El proceso de integración económica. Niveles y fases»).",
       "verificacion": "general",

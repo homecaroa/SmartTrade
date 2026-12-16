@@ -68,7 +68,7 @@
         "71"
       ],
       "respuesta": 0,
-      "explicacion": "El 10 es exportación definitiva; el 51, perfeccionamiento activo; el 71, depósito aduanero.",
+      "explicacion": "El 40 es despacho a libre práctica y consumo (en el modelo de datos del CAU, el régimen va en el elemento de datos 1/10). El 10 es exportación definitiva; el 51, perfeccionamiento activo; el 71, depósito aduanero.",
       "criterio": "RA5.d",
       "fuente": "Códigos de régimen del DUA; contenido conocido, no contrastado con la norma vigente.",
       "verificacion": "secundaria",
@@ -86,7 +86,7 @@
         "53"
       ],
       "respuesta": 1,
-      "explicacion": "Es el código del régimen de exportación definitiva en el DUA.",
+      "explicacion": "El 10. Es el código del régimen de exportación definitiva en el DUA.",
       "criterio": "RA5.d",
       "fuente": "Códigos de régimen del DUA; contenido conocido, no contrastado con la norma vigente.",
       "verificacion": "secundaria",

@@ -97,6 +97,32 @@ No se tocaron el enunciado, la respuesta correcta, la explicación ni la fuente.
 
 **Lo que esto NO cambia.** El nivel de verificación de cada pregunta sigue igual: una pregunta «general» sigue sin fuente oficial leída. Las explicaciones de muchas preguntas siguen siendo escuetas; mejorarlas es otro trabajo.
 
+## Revisión de calidad antes de enseñarlo al profesorado (16/12/2026)
+
+Encargo del dueño: el centro va a revisar la app. Se buscó lo que un profesor encontraría primero.
+
+- **Cálculos (218 preguntas con cifra como respuesta).** Script que recalcula cada «a op b = c» de la explicación y
+  exige que la cifra correcta aparezca en ella. Sin errores de cálculo: las 70 marcas eran cadenas de operaciones
+  («a + b + c = d») leídas por tramos, revisadas a mano. Se corrigió una redacción (0622-2.12-010, «13,6 ÷ 1,0 = 13»).
+  Diez explicaciones no decían cuál es la respuesta (56 horas, 90 días, régimen 40…): ahora empiezan por ella.
+- **Normas que cambian.** Contrastadas en fuente primaria:
+  - Brexit (0627-1.4-021): **estaba mal**. Decía que al salir de la UE el 31/01/2020 el Reino Unido quedó fuera del
+    mercado único; hubo periodo transitorio hasta el 31/12/2020. Reescrita.
+  - Impuesto sobre Sociedades (0623-6.5-003): el 25 % general y el 15 % de nueva creación siguen; la explicación
+    omitía los tipos reducidos de la Ley 7/2024 (2026: 23 % reducida dimensión; 19 % y 21 % microempresas, AEAT).
+  - Intrastat (0627-4.5-012): 400.000 € es correcto en 2026; se avisa del proyecto de 800.000 € desde 2027.
+  - Sin cambios porque siguen vigentes: revisión del precio por gasóleo con umbral del 5 % (art. 38 Ley 15/2009,
+    redacción del RDL 9/2026), Montreal 26 DEG, capital mínimo de la SL de 1 €, Ley 3/2004.
+- **Términos obsoletos** (DAT, DDU, Incoterms 2010…): solo aparecen como historia, correctamente.
+- **Supuestos prácticos.** El caso de Nueva York decía «sin acuerdo comercial»: desde 2025 hay un marco UE–EE. UU.
+  con un arancel máximo del 15 %, y la aceituna negra española paga antidumping y compensatorios desde 2018. La
+  lección (sin acuerdo preferencial, acreditar el origen no rebaja el arancel) sigue siendo correcta; la ficha ahora
+  lo dice todo y avisa de que el 8 % del caso no es el tipo real. Bicicletas (antidumping revisado por el Reglamento
+  2025/2146) y México (acuerdo de 2026 firmado, sin entrada en vigor confirmada) ya remitían a TARIC y al «acuerdo
+  vigente»: sin cambios.
+- **Límite:** no se han releído una a una las 2.839 preguntas; se priorizaron cálculos, cifras legales y normas con
+  fecha. Lo marcado «general» sin fuente primaria sigue siéndolo.
+
 ## Tests de tema con rotación (12/12/2026, decisión del dueño)
 
 - **Antes:** cada intento de un test de tema mostraba el test entero; repetirlo solo cambiaba el orden de preguntas y
