@@ -312,15 +312,15 @@
     {
       "id": "0625-4.3-018",
       "tipo": "opcion_unica",
-      "enunciado": "En una hoja, B2 es lo presupuestado y C2 lo real. ¿Qué fórmula da la desviación en euros?",
+      "enunciado": "En una hoja, B2 es lo real y C2 lo presupuestado. ¿Qué fórmula da la desviación en euros?",
       "opciones": [
         "=B2/C2",
         "=B2+C2",
-        "=C2*B2",
-        "=C2-B2"
+        "=B2-C2",
+        "=C2*B2"
       ],
-      "respuesta": 3,
-      "explicacion": "Desviación = real − presupuesto: positiva si se gasta más de lo previsto.",
+      "respuesta": 2,
+      "explicacion": "=B2-C2. Desviación = real − presupuesto: positiva si se gasta más de lo previsto. Para expresarla en porcentaje se divide entre el presupuesto: =(B2-C2)/C2.",
       "criterio": "RA3.g",
       "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",

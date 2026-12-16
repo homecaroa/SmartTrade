@@ -122,6 +122,17 @@ Encargo del dueño: el centro va a revisar la app. Se buscó lo que un profesor 
   vigente»: sin cambios.
 - **Límite:** no se han releído una a una las 2.839 preguntas; se priorizaron cálculos, cifras legales y normas con
   fecha. Lo marcado «general» sin fuente primaria sigue siéndolo.
+- **Logística de almacenamiento (0625), lectura completa de las 498 preguntas.** 19 correcciones:
+  - **Errores de contenido:** el depósito franco (2.4-007) se presentaba como figura vigente y el CAU lo suprimió en
+    2016 (art. 210; se revocaron o pasaron a zona franca o depósito aduanero): ahora la pregunta es sobre eso. La
+    zona franca (2.4-006) citaba un art. 158 que no corresponde: ahora arts. 243 y 245 CAU. La pregunta de envases
+    (6.1-010) citaba como fuente la Ley 11/1997; ahora Ley 7/2022 y RD 1055/2022.
+  - **Ambigüedades:** la desviación en euros (4.3-018) usaba B2/C2 al revés que su pregunta hermana (4.3-009); el
+    corte del ABC al 80 % (5.4-014) admitía dos lecturas y ahora el enunciado da la regla; «más rotación (A)»
+    (5.4-006) mezclaba el ABC por valor con el de ubicación por salidas.
+  - **Forma:** una correcta que repetía el enunciado (3.6-012, WMS), otras con forma distinta o en un extremo de
+    longitud, y explicaciones que no decían la respuesta o aludían a una «salida» que el enunciado no tenía (5.1-014).
+  - Sin errores de cálculo en las fórmulas de stock, PMP, Wilson, PMM, ABC ni OTIF.
 
 ## Tests de tema con rotación (12/12/2026, decisión del dueño)
 

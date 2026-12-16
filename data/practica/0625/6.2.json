@@ -302,7 +302,7 @@
         "180 palés"
       ],
       "respuesta": 1,
-      "explicacion": "Se queda 2 palés por semana: 2 × 10 = 20 palés de saldo pendiente.",
+      "explicacion": "Se queda con 2 palés por semana (20 − 18): 2 × 10 = 20 palés de saldo pendiente. 180 son los que devuelve en total.",
       "criterio": "RA5.e",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",
@@ -356,7 +356,7 @@
         "Un muelle de carga con nivelador hidráulico para camiones"
       ],
       "respuesta": 0,
-      "explicacion": "Los GRG (de unos 1.000 litros) se vacían, se limpian y se vuelven a llenar varias veces.",
+      "explicacion": "Un GRG (gran recipiente para graneles; IBC en inglés) es un contenedor intermedio, los más habituales de unos 1.000 litros, que se vacía, se limpia y se vuelve a llenar varias veces.",
       "criterio": "RA5.f",
       "fuente": "Conocimiento general de logística inversa; no contrastado con fuente primaria.",
       "verificacion": "general",

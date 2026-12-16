@@ -392,7 +392,7 @@
         "La correctiva se da de palabra; la preventiva se deja por escrito"
       ],
       "respuesta": 1,
-      "explicacion": "La versión de 2015 de la ISO 9001 integra la prevención en el enfoque basado en riesgos, pero la distinción sigue siendo útil.",
+      "explicacion": "La correctiva actúa sobre un fallo que ya ha ocurrido, para que no se repita; la preventiva, sobre uno que aún no ha pasado. La ISO 9001 de 2015 integra la prevención en el enfoque basado en riesgos, pero la distinción sigue siendo útil.",
       "criterio": "RA6.c",
       "fuente": "Conocimiento general de gestión de calidad, formación y tecnología en almacenes; no contrastado con fuente primaria.",
       "verificacion": "general",
