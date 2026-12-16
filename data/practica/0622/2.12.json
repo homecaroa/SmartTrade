@@ -180,7 +180,7 @@
         "36"
       ],
       "respuesta": 2,
-      "explicacion": "A lo largo: 13,6 ÷ 1,2 = 11,33 → 11 filas. A lo ancho: 2,45 ÷ 0,8 = 3,06 → 3 palés por fila. En total, 11 × 3 = 33 palés europeos por capa. Con palés de 1,20 × 1,00 m, colocados con el lado de 1,20 m a lo ancho, caben 13 filas × 2 = 26 (13,6 ÷ 1,0 = 13; 2,45 ÷ 1,2 = 2); por eso el tipo de palé condiciona el plan de carga.",
+      "explicacion": "A lo largo: 13,6 ÷ 1,2 = 11,33 → 11 filas. A lo ancho: 2,45 ÷ 0,8 = 3,06 → 3 palés por fila. En total, 11 × 3 = 33 palés europeos por capa. Con palés de 1,20 × 1,00 m, colocados con el lado de 1,20 m a lo ancho, caben 13 filas × 2 = 26 (13,6 ÷ 1,0 = 13,6 → 13 filas; 2,45 ÷ 1,2 = 2,04 → 2 palés por fila); por eso el tipo de palé condiciona el plan de carga.",
       "criterio": "RA2.f",
       "fuente": "Cálculo de plan de carga con las medidas dadas.",
       "verificacion": "general",
