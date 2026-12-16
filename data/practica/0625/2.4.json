@@ -104,9 +104,9 @@
         "Un almacén sin controles ni supervisión de la aduana"
       ],
       "respuesta": 2,
-      "explicacion": "Es un régimen de depósito; no requiere declaración en aduana (art. 158).",
+      "explicacion": "Una zona franca es una parte delimitada del territorio aduanero de la Unión donde las mercancías no comunitarias se almacenan sin pagar derechos de importación mientras permanecen en ella. Es un régimen especial de depósito (art. 243 del CAU). Las mercancías que llegan directamente de fuera de la UE se presentan en aduana al entrar (art. 245.1); en los demás casos no hace falta (art. 245.2). No es un almacén sin control: la aduana puede supervisarlo.",
       "criterio": "RA1.d",
-      "fuente": "Código Aduanero de la Unión, arts. 158 y 243 (leídos parcialmente).",
+      "fuente": "Código Aduanero de la Unión (Reglamento (UE) n.º 952/2013), arts. 243 y 245 (leídos parcialmente).",
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []
@@ -114,17 +114,17 @@
     {
       "id": "0625-2.4-007",
       "tipo": "opcion_unica",
-      "enunciado": "¿Qué es un depósito franco?",
+      "enunciado": "¿Qué ocurrió con los depósitos francos al aplicarse el Código Aduanero de la Unión en 2016?",
       "opciones": [
-        "Un almacén en el que no se paga nunca el IVA de nada",
-        "Un depósito bancario que garantiza el pago de derechos",
-        "Una nave municipal destinada a mercancías decomisadas",
-        "Lugar delimitado con exenciones fiscales vinculado a zonas francas"
+        "Se mantuvieron igual, como un régimen especial de depósito más",
+        "Se suprimieron: se revocaron o pasaron a otro régimen",
+        "Pasaron a llamarse depósitos distintos del aduanero (DDA)",
+        "Se integraron en el régimen de tránsito de la Unión"
       ],
-      "respuesta": 3,
-      "explicacion": "En España existen depósitos francos en puertos y aeropuertos.",
+      "respuesta": 1,
+      "explicacion": "Se suprimieron. El Código Aduanero de la Unión, aplicable desde el 1 de mayo de 2016, solo mantiene dentro del depósito la zona franca y el depósito aduanero (art. 210). Los depósitos francos autorizados en España se revocaron o se transformaron en zona franca o en depósito aduanero. El depósito distinto del aduanero es una figura del IVA, no aduanera.",
       "criterio": "RA1.d",
-      "fuente": "Ley 37/1992, art. 23 (leída parcialmente).",
+      "fuente": "Código Aduanero de la Unión, art. 210; Resolución de la AEAT publicada en el BOE (BOE-A-2016-3185) sobre la adaptación de los depósitos francos, vista solo en extractos.",
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []

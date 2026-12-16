@@ -152,13 +152,13 @@
       "tipo": "opcion_unica",
       "enunciado": "¿Qué método NO admite el PGC para valorar las existencias?",
       "opciones": [
-        "LIFO",
+        "LIFO, última entrada primera salida",
         "FIFO, primera entrada primera salida",
         "PMP, precio medio ponderado",
         "Coste de adquisición de cada unidad"
       ],
       "respuesta": 0,
-      "explicacion": "El LIFO se admite en otros regímenes, pero no en el PGC español.",
+      "explicacion": "El LIFO. La norma 10.ª de registro y valoración del PGC admite para las existencias el precio medio ponderado y el FIFO; el LIFO, que otros marcos contables admitieron, no está permitido.",
       "criterio": "RA4.d",
       "fuente": "Plan General de Contabilidad (RD 1514/2007), norma de registro y valoración 10.ª (existencias); contenido conocido, no leído en el texto oficial.",
       "verificacion": "secundaria",
@@ -248,7 +248,7 @@
         "10,65 €"
       ],
       "respuesta": 1,
-      "explicacion": "Stock tras la salida: 130 uds a 10,30 €. Nuevo PMP = (1.339,00 + 2.200) / 330 = 10,72 €.",
+      "explicacion": "Nuevo PMP = (130 × 10,30 + 200 × 11) / (130 + 200) = (1.339 + 2.200) / 330 = 10,72 €. 11,00 € es el precio de la última entrada, sin ponderar, y 10,30 € el PMP anterior.",
       "criterio": "RA4.d",
       "fuente": "Cálculo con los datos del enunciado.",
       "verificacion": "general",

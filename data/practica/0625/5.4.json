@@ -96,7 +96,7 @@
     {
       "id": "0625-5.4-006",
       "tipo": "opcion_unica",
-      "enunciado": "¿Dónde conviene ubicar los artículos de más rotación (A) en el almacén?",
+      "enunciado": "¿Dónde conviene ubicar los artículos de más rotación (los que más salidas tienen)?",
       "opciones": [
         "En la zona más alejada de los muelles de expedición",
         "Cerca de los muelles y en alturas de fácil acceso",
@@ -104,7 +104,7 @@
         "Sin ningún criterio, en cualquier hueco disponible"
       ],
       "respuesta": 1,
-      "explicacion": "Las referencias que más se mueven se colocan cerca de los muelles y a una altura cómoda (entre la cintura y los hombros), para que el picking recorra menos y sea más rápido. Alejarlas o subirlas multiplica los recorridos.",
+      "explicacion": "Cerca de los muelles y a una altura cómoda (entre la cintura y los hombros), para que el picking recorra menos y sea más rápido. Para ubicar se hace un ABC por número de salidas, que no siempre coincide con el ABC por valor de consumo. Alejarlas o subirlas multiplica los recorridos.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -118,8 +118,8 @@
       "opciones": [
         "Un recuento físico que se hace una vez al año",
         "Un inventario que realiza una empresa externa",
-        "Registro continuo con stock actualizado",
-        "Un inventario sin control de las existencias"
+        "Un registro continuo que da el stock al día",
+        "Un inventario sin control del stock"
       ],
       "respuesta": 2,
       "explicacion": "En el inventario permanente cada entrada y salida se registra al momento, así que el sistema da siempre el stock actualizado. Aun así se hacen recuentos físicos para detectar diferencias.",
@@ -240,7 +240,7 @@
     {
       "id": "0625-5.4-014",
       "tipo": "opcion_unica",
-      "enunciado": "Con porcentajes acumulados P1 = 50 %, P1+P2 = 75 %, P1+P2+P3 = 85 %, ¿qué artículos son de zona A según el criterio del 80 %?",
+      "enunciado": "La zona A se forma con los artículos necesarios para alcanzar al menos el 80 % del valor. Si los acumulados son P1 = 50 %, P1+P2 = 75 % y P1+P2+P3 = 85 %, ¿qué artículos son A?",
       "opciones": [
         "P1, que ya concentra la mitad del valor",
         "P1, P2 y P3, hasta superar el 80 % acumulado",
@@ -248,7 +248,7 @@
         "P1, P2, P3 y P4, para pasar del 90 %"
       ],
       "respuesta": 1,
-      "explicacion": "Se incluyen artículos hasta alcanzar o superar aproximadamente el 80 % del valor acumulado.",
+      "explicacion": "P1, P2 y P3. Con P1 y P2 solo se llega al 75 %: hace falta P3 para alcanzar el 80 %. Añadir P4 ya no es necesario. Otros manuales fijan el corte en torno al 80 % sin exigir superarlo, por eso el enunciado dice la regla.",
       "criterio": "RA4.e",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",

@@ -212,7 +212,7 @@
         "Una factura de servicios de almacenaje"
       ],
       "respuesta": 1,
-      "explicacion": "Se puede elaborar con hoja de cálculo o programas de gestión de tareas.",
+      "explicacion": "Un cronograma es un calendario que ordena las tareas del almacén (inventarios, recepciones previstas, mantenimiento, turnos) con sus fechas y plazos. Se puede elaborar con una hoja de cálculo o con programas de gestión de tareas.",
       "criterio": "RA4.h",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",

@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Lectura completa de Logística de almacenamiento (16/12/2026)
+Las 498 preguntas de 0625 leídas una a una: 19 correcciones. Tres de contenido (el depósito franco, suprimido por el CAU en 2016, se presentaba como vigente; artículo equivocado en la zona franca; fuente derogada en envases), tres ambigüedades y el resto de forma. Sin errores de cálculo. Detalle en `docs/practica.md`.
+
 ## Revisión de calidad para el profesorado (16/12/2026)
 Cálculos del banco recalculados (sin errores), cifras legales contrastadas en fuente primaria: corregida la pregunta del Brexit, completadas las de Sociedades e Intrastat y diez explicaciones que no decían la respuesta. El caso de Nueva York ya cuenta el marco UE–EE. UU. del 15 % y el antidumping a la aceituna negra. Detalle y límites en `docs/practica.md`.
 

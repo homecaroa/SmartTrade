@@ -209,7 +209,7 @@
         "Un sistema de gestión del transporte de las rutas",
         "Un sistema de contabilidad general de la empresa",
         "Un sistema de nóminas del personal del almacén",
-        "Un sistema de gestión de almacenes (WMS)"
+        "El programa que gestiona ubicaciones y el stock"
       ],
       "respuesta": 3,
       "explicacion": "El WMS (warehouse management system), o SGA en español, es el programa que gestiona el almacén: ubicaciones, existencias y tareas de recepción, ubicación, picking y expedición. La contabilidad y las nóminas van en otros sistemas.",

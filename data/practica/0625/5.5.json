@@ -86,7 +86,7 @@
         "De la facturación del pedido a su cobro"
       ],
       "respuesta": 1,
-      "explicacion": "Incluye recepción, validación, picking, expedición y entrega.",
+      "explicacion": "Va desde que el cliente hace el pedido hasta que lo recibe y se le factura: recepción y validación del pedido, comprobación del stock, preparación (picking), expedición, entrega y facturación. El cobro queda fuera del ciclo del pedido.",
       "criterio": "RA4.f",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
@@ -104,7 +104,7 @@
         "Recepción, compra, fabricación y entrega"
       ],
       "respuesta": 2,
-      "explicacion": "El pedido se recibe, se comprueba el stock, se prepara, se entrega y se factura. La suma de esos tiempos es el plazo de entrega. Fabricar o comprar no forman parte del ciclo de un pedido servido desde stock.",
+      "explicacion": "El pedido se recibe, se comprueba el stock, se prepara, se entrega y se factura. Lo que tarda desde que se recibe hasta que se entrega es el plazo de entrega. Fabricar o comprar no forman parte del ciclo de un pedido servido desde stock.",
       "criterio": "RA4.f",
       "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
       "verificacion": "general",
