@@ -254,6 +254,114 @@
       "verificacion": "oficial",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0622-3.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el derecho especial de giro (DEG) que usan los convenios de transporte?",
+      "opciones": [
+        "Una unidad de cuenta del FMI basada en una cesta de monedas",
+        "Un impuesto especial sobre el transporte internacional",
+        "Una tasa que cobran los puertos por los giros de los buques",
+        "El seguro obligatorio que contrata cada porteador"
+      ],
+      "respuesta": 0,
+      "explicacion": "Los límites de responsabilidad (CMR, Montreal, La Haya-Visby) se expresan en DEG para no depender de una sola moneda. Se convierten a euros al cambio del día que fija el convenio.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Por carretera internacional (CMR, 8,33 DEG/kg) se pierden 500 kg. Si 1 DEG = 1,20 €, ¿cuál es el límite de la indemnización?",
+      "opciones": [
+        "4.165 €",
+        "4.998 €",
+        "600 €",
+        "3.471 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "500 × 8,33 = 4.165 DEG; 4.165 × 1,20 = 4.998 €. 4.165 € olvida convertir los DEG a euros.",
+      "criterio": "RA3.g",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Se pierden 10 bultos de 300 kg cada uno en un transporte con límite de 666,67 DEG por bulto o 2 DEG/kg, el mayor. ¿Cuál es el límite?",
+      "opciones": [
+        "6.000 DEG",
+        "12.666,70 DEG",
+        "6.666,70 DEG",
+        "666,67 DEG"
+      ],
+      "respuesta": 2,
+      "explicacion": "Por bulto: 10 × 666,67 = 6.666,70 DEG. Por kilo: 3.000 × 2 = 6.000 DEG. Se aplica el mayor: 6.666,70 DEG.",
+      "criterio": "RA3.g",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En el CMR, ¿en qué plazo hay que avisar por escrito de una pérdida o avería no aparente?",
+      "opciones": [
+        "Veinticuatro horas desde la entrega",
+        "Un mes desde que se descubre el daño",
+        "Un año, que es el plazo general de prescripción de las acciones",
+        "Siete días desde la entrega, sin contar domingos ni festivos"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los daños aparentes se anotan al recibir. Para los no aparentes, el CMR da siete días (sin domingos ni festivos) para las reservas por escrito; para el retraso, 21 días.",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En materia de responsabilidad del porteador, ¿qué diferencia hay entre avería y retraso?",
+      "opciones": [
+        "La avería es un daño a la mercancía; el retraso, entregarla después del plazo",
+        "La avería es la pérdida total de la carga; el retraso, la pérdida parcial de la carga",
+        "La avería afecta al vehículo; el retraso, al conductor",
+        "No hay diferencia: los dos se indemnizan igual"
+      ],
+      "respuesta": 0,
+      "explicacion": "Pérdida (la mercancía no llega), avería (llega dañada) y retraso (llega tarde) son supuestos distintos, con reglas y límites de indemnización propios.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué conviene asegurar la mercancía aunque el porteador sea responsable de los daños?",
+      "opciones": [
+        "Porque el porteador nunca responde de daños en el transporte",
+        "Porque su responsabilidad tiene límites por kilo y causas de exoneración",
+        "Porque la ley obliga a asegurar todos los envíos internacionales por su valor de factura",
+        "Porque el seguro abarata el flete que cobra el porteador"
+      ],
+      "respuesta": 1,
+      "explicacion": "La indemnización del porteador está limitada (por ejemplo, 8,33 DEG/kg en CMR) y hay causas que le exoneran. Un seguro de mercancías cubre el valor real.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

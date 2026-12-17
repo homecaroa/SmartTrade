@@ -182,6 +182,186 @@
       "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0622-2.15-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Ruta A: 1.200 € y 3 días. Ruta B: 1.500 € y 2 días. El cliente cobra 200 € por cada día de más sobre 2 días. ¿Qué ruta sale más barata en total?",
+      "opciones": [
+        "La B: 1.500 € frente a 1.600 €",
+        "Las dos cuestan lo mismo: 1.500 €",
+        "La A: 1.200 € frente a 1.700 €",
+        "La A: 1.400 € frente a 1.500 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "A = 1.200 + 200 (un día de más) = 1.400 €; B = 1.500 €. Pese a tardar más, A es más barata con esa penalización.",
+      "criterio": "RA2.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.15-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Se valora coste (60 %) y tiempo (40 %). La ruta A puntúa 8 en coste y 5 en tiempo; la B, 6 y 9. ¿Cuál gana?",
+      "opciones": [
+        "La B, con 7,2 frente a 6,8",
+        "La A, con 6,8 frente a 6,0",
+        "La A, con 8 frente a 6",
+        "Empatan con 7 puntos cada una"
+      ],
+      "respuesta": 0,
+      "explicacion": "A = 8 × 0,6 + 5 × 0,4 = 6,8; B = 6 × 0,6 + 9 × 0,4 = 7,2. Gana B.",
+      "criterio": "RA2.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.15-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Reglamento (CE) 561/2006, ¿cuál es el tiempo máximo de conducción semanal?",
+      "opciones": [
+        "48 horas",
+        "56 horas",
+        "45 horas",
+        "90 horas"
+      ],
+      "respuesta": 1,
+      "explicacion": "El máximo semanal es de 56 horas, sin superar 90 horas en dos semanas consecutivas.",
+      "criterio": "RA2.e",
+      "fuente": "Decreto 95/2012 («Selección de rutas. Optimización. Confección, métodos de selección de rutas. Evaluación de alternativas»). Técnica estándar.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.15-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Reglamento (CE) 561/2006, ¿cuánto dura el descanso diario normal del conductor?",
+      "opciones": [
+        "Al menos 8 horas",
+        "Al menos 6 horas",
+        "Al menos 11 horas",
+        "Al menos 24 horas"
+      ],
+      "respuesta": 2,
+      "explicacion": "El descanso diario normal es de al menos 11 horas, reducible a 9 horas un número limitado de veces entre descansos semanales.",
+      "criterio": "RA2.e",
+      "fuente": "Decreto 95/2012 («Selección de rutas. Optimización. Confección, métodos de selección de rutas. Evaluación de alternativas»). Técnica estándar.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.15-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué hay que consultar las restricciones de circulación de camiones al planificar una ruta por España?",
+      "opciones": [
+        "Porque el peaje es gratuito para los camiones solo en días laborables",
+        "Porque los camiones necesitan un permiso distinto para cada provincia",
+        "Porque en invierno los camiones no pueden circular de noche por las carreteras nacionales",
+        "Porque en ciertos días, horas y tramos se limita la circulación de vehículos pesados"
+      ],
+      "respuesta": 3,
+      "explicacion": "Tráfico publica cada año restricciones para vehículos pesados (fines de semana, festivos, operaciones de salida) y para mercancías peligrosas. Ignorarlas retrasa la entrega o acarrea sanciones.",
+      "criterio": "RA2.d",
+      "fuente": "Decreto 95/2012 («Selección de rutas. Optimización. Confección, métodos de selección de rutas. Evaluación de alternativas»). Técnica estándar.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.15-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la RIMP en el transporte por carretera?",
+      "opciones": [
+        "La red de itinerarios que deben seguir las mercancías peligrosas",
+        "El registro de vehículos de transporte de mercancías perecederas",
+        "La red de inspección de mercancías procedentes de terceros países",
+        "El reglamento de pesos máximos de los vehículos pesados"
+      ],
+      "respuesta": 0,
+      "explicacion": "La Red de Itinerarios para Mercancías Peligrosas fija las vías por las que deben circular estos transportes, que solo pueden salir de ella para cargar o descargar.",
+      "criterio": "RA2.d",
+      "fuente": "Decreto 95/2012 («Selección de rutas. Optimización. Confección, métodos de selección de rutas. Evaluación de alternativas»). Técnica estándar.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.15-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Desde finales de 2023, muchas navieras evitaron el mar Rojo por los ataques a buques. ¿Qué efecto tuvo en las rutas Asia–Europa?",
+      "opciones": [
+        "Más tráfico por el canal de Suez y fletes más bajos para los cargadores europeos e importadores",
+        "Desvíos por el cabo de Buena Esperanza, con más días de tránsito y fletes más altos",
+        "El cierre de los puertos del Mediterráneo al tráfico de contenedores asiático",
+        "El traslado obligatorio de toda la carga del mar al transporte aéreo"
+      ],
+      "respuesta": 1,
+      "explicacion": "Rodear África añade una o dos semanas de navegación, combustible y riesgo de retrasos, y los fletes subieron. Es un ejemplo de riesgo de ruta que hay que valorar.",
+      "criterio": "RA2.e",
+      "fuente": "Decreto 95/2012 («Selección de rutas. Optimización. Confección, métodos de selección de rutas. Evaluación de alternativas»). Técnica estándar.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.15-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué indicador permite comparar las emisiones de dos rutas o modos?",
+      "opciones": [
+        "Los litros de combustible por cada envío",
+        "Los kilómetros recorridos por cada conductor",
+        "Los gramos de CO₂ por tonelada-kilómetro",
+        "El número de transbordos del recorrido"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las emisiones por tonelada-kilómetro tienen en cuenta la carga y la distancia, y permiten comparar modos distintos de forma homogénea.",
+      "criterio": "RA2.i",
+      "fuente": "Decreto 95/2012 («Selección de rutas. Optimización. Confección, métodos de selección de rutas. Evaluación de alternativas»). Técnica estándar.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.15-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Al comparar una ruta por autopista de peaje con otra por carretera convencional, ¿qué hay que valorar?",
+      "opciones": [
+        "Únicamente el importe del peaje, porque es el coste más visible",
+        "Únicamente los kilómetros, porque el tiempo no influye en el coste",
+        "Que las carreteras convencionales prohíben la circulación de camiones de más de 12 toneladas",
+        "El peaje frente al ahorro de tiempo, combustible y horas de conducción"
+      ],
+      "respuesta": 3,
+      "explicacion": "Una autopista de peaje suele ser más rápida y regular. Ese ahorro de tiempo, consumo y jornada del conductor puede compensar o no el precio del peaje.",
+      "criterio": "RA2.e",
+      "fuente": "Decreto 95/2012 («Selección de rutas. Optimización. Confección, métodos de selección de rutas. Evaluación de alternativas»). Técnica estándar.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.15-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Por una ruta, 17 de 20 envíos llegaron en plazo. ¿Qué índice de entregas a tiempo (OTD) tiene?",
+      "opciones": [
+        "85 %",
+        "15 %",
+        "17 %",
+        "80 %"
+      ],
+      "respuesta": 0,
+      "explicacion": "OTD = entregas en plazo / total = 17 / 20 = 0,85 = 85 %. El 15 % es la tasa de retrasos.",
+      "criterio": "RA2.h",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

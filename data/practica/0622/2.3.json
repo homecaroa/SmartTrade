@@ -244,6 +244,132 @@
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0622-2.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el FBL de FIATA?",
+      "opciones": [
+        "Una licencia administrativa que necesitan los transitarios para poder operar en la Unión Europea",
+        "El seguro obligatorio de responsabilidad civil de los camiones en Europa",
+        "Un conocimiento de embarque multimodal negociable que emiten los transitarios como OTM",
+        "Un formulario aduanero para declarar las mercancías en tránsito por la UE"
+      ],
+      "respuesta": 2,
+      "explicacion": "El FIATA Multimodal Transport Bill of Lading (FBL) es el documento multimodal de la federación de transitarios, basado en las Reglas UNCTAD/CCI de 1992. Puede ser negociable.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene para el cargador contratar todo el trayecto con un OTM?",
+      "opciones": [
+        "Que la mercancía viaja sin necesidad de seguro de ningún tipo",
+        "Que el precio es el mismo para cualquier destino del mundo",
+        "Que no hay que declarar la mercancía",
+        "Un solo interlocutor que responde de todo el recorrido"
+      ],
+      "respuesta": 3,
+      "explicacion": "Con el OTM hay un contrato, un documento y un responsable frente al cargador, aunque intervengan varios porteadores. Si hay un daño, se reclama a uno solo.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En un sistema de responsabilidad «de red» (network), ¿qué régimen se aplica a un daño localizado en un tramo?",
+      "opciones": [
+        "El del convenio o la ley propios del modo en que ocurrió el daño",
+        "Un régimen único e igual para todo el trayecto, sea cual sea el tramo",
+        "El de la ley del país donde se firmó el contrato de transporte",
+        "El que elija libremente el destinatario después de conocer el daño"
+      ],
+      "respuesta": 0,
+      "explicacion": "En el sistema de red, si se sabe dónde ocurrió el daño, se aplica el régimen de ese tramo (CMR por carretera, Reglas de La Haya-Visby por mar…). El sistema uniforme aplica el mismo a todo.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "En un transporte multimodal, ¿qué es un daño no localizado?",
+      "opciones": [
+        "Un daño que el destinatario no ha anotado en el documento de entrega",
+        "Un daño del que no se puede saber en qué tramo del trayecto ocurrió",
+        "Un daño que ocurre fuera del territorio de la Unión Europea",
+        "Un daño que afecta a una mercancía sin etiquetar en el embalaje"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si el contenedor llega dañado y no se sabe en qué modo ocurrió, el daño es no localizado y se aplica el régimen general del contrato multimodal pactado.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre transporte multimodal e intermodal?",
+      "opciones": [
+        "Multimodal incluye un tramo aéreo; intermodal combina ferrocarril y carretera",
+        "No hay diferencia: los dos términos describen el mismo contrato de transporte",
+        "Multimodal: un contrato y un OTM; intermodal: la carga cambia de modo sin abrirse",
+        "Intermodal es nacional y multimodal es internacional, según el Convenio de Ginebra"
+      ],
+      "respuesta": 2,
+      "explicacion": "Multimodal es un concepto jurídico (un contrato y un responsable). Intermodal es operativo: la mercancía viaja en la misma unidad de carga (contenedor, caja móvil) sin manipularse en los cambios de modo.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un OTM subcontrata el tramo marítimo a una naviera y la mercancía se daña en el mar. ¿A quién reclama el cargador?",
+      "opciones": [
+        "Directamente a la naviera, porque el OTM no responde de los tramos que subcontrata",
+        "Al puerto de destino, que es quien recibió la mercancía dañada",
+        "A la aseguradora del buque, sin intervención del OTM",
+        "Al OTM, que responde de todo el trayecto y puede repetir contra la naviera"
+      ],
+      "respuesta": 3,
+      "explicacion": "El OTM asume la responsabilidad frente al cargador por todo el transporte. Después puede reclamar a la naviera subcontratada (acción de repetición).",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Antes de contratar a un OTM, ¿qué conviene comprobar?",
+      "opciones": [
+        "Su seguro de responsabilidad, su solvencia y su red de agentes",
+        "Que tenga barcos, aviones y camiones propios para todos los tramos del viaje",
+        "Que su sede esté en el mismo país que el destinatario",
+        "Que cobre menos que cualquier otro operador del mercado"
+      ],
+      "respuesta": 0,
+      "explicacion": "El OTM no necesita medios propios (puede subcontratar), pero sí capacidad para responder: un seguro adecuado, solvencia y agentes fiables en origen y destino.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

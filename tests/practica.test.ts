@@ -12,7 +12,7 @@ describe("banco de tests (data/practica)", () => {
   it("carga y valida los 7 módulos y el monográfico de Incoterms con todas sus preguntas", () => {
     expect(modulosDisponibles().map((m) => m.codigo)).toEqual(["0622", "0627", "0623", "0625", "0179", "COM001", "1709", "INCOTERMS"]);
     expect(todas.length).toBe(173);
-    expect(todas.reduce((s, x) => s + x.qs.length, 0)).toBe(3272);
+    expect(todas.reduce((s, x) => s + x.qs.length, 0)).toBe(3398);
   });
 
   it("ids y enunciados únicos en todo el banco; cada id empieza por su módulo y su test", () => {
@@ -99,7 +99,7 @@ describe("motor de los tests", () => {
 describe("auditorías del banco (scripts/practica)", () => {
   const ejecutar = (f: string) => execFileSync("node", [`scripts/practica/${f}`], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
   it("validar.mjs: esquema, criterios, ids únicos y comprobación de cálculo de cada ejercicio", () => {
-    expect(ejecutar("validar.mjs")).toMatch(/✅ 3272 preguntas y 10 ejercicios válidos/);
+    expect(ejecutar("validar.mjs")).toMatch(/✅ 3398 preguntas y 10 ejercicios válidos/);
   });
   it("auditar.mjs: sesgo de longitud, duplicados casi literales y coherencia verificación/fuente", () => {
     expect(ejecutar("auditar.mjs")).toMatch(/✅ Auditoría de calidad superada/);

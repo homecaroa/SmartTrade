@@ -162,8 +162,13 @@ Encargo del dueño: el centro va a revisar la app. Se buscó lo que un profesor 
     corta.
   - Las auditorías cazaron dos casi duplicados (otra vez «¿qué diferencia hay entre CPT y CIP / CFR y CPT?», que ya
     estaban en 2.3, 2.4 y 0627) y un par de distractores absolutos: se sustituyeron o reescribieron.
-  - Pendiente: Transporte internacional (199 preguntas para llegar a 20 en sus 40 tests), luego Logística de
-    almacenamiento (89), Gestión administrativa (65) y Gestión económica (42). Inglés profesional y Habilidades
+  - Hecho (17/12/2026): Transporte internacional, sus 40 tests con 20 o más (+199: 73 de la unidad 1, 65 de la 2,
+    52 de la 3 y 9 en siete tests sueltos). Todas «general»: conceptos, cálculos con los datos del enunciado y datos
+    de convenios (La Haya-Visby, CMR) no releídos hoy en fuente primaria. Sesgo de longitud: al redactarlas, en torno
+    al 70 % tenía la correcta como la más larga; corregidas una a una hasta cero. Las auditorías cazaron seis
+    duplicados con otras asignaturas o con la unidad 1 (fluvio-marítimo, cross-docking, logística inversa, empatía en
+    1709, descarga en DAP, agente de carga IATA) y se sustituyeron.
+  - Pendiente: Logística de almacenamiento (89), Gestión administrativa (65) y Gestión económica (42). Inglés profesional y Habilidades
     comunicativas ya tienen 20 o más en cada test.
 - **Lo que cuesta:** un intento de un test que hoy tiene 20-30 preguntas pasa a tener 10. A cambio, repetir trae
   preguntas distintas.

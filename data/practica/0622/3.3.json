@@ -238,6 +238,132 @@
       "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0622-3.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué funciones tiene el conocimiento de embarque (B/L)?",
+      "opciones": [
+        "Factura del flete, póliza de seguro de la carga y certificado de origen de la mercancía",
+        "Recibo de la mercancía, prueba del contrato y título que la representa",
+        "Lista de contenido, declaración aduanera y permiso de carga",
+        "Contrato de compraventa, recibo de pago y garantía bancaria"
+      ],
+      "respuesta": 1,
+      "explicacion": "El B/L acredita que la naviera recibió la mercancía, prueba el contrato de transporte y, al ser título valor, quien lo tiene legítimamente puede reclamar la entrega.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un conocimiento de embarque «a la orden»?",
+      "opciones": [
+        "Uno que puede retirar únicamente la persona cuyo nombre aparece escrito en él",
+        "Uno que se emite a petición de la aduana de destino",
+        "Uno que se transmite por endoso y permite vender la mercancía en tránsito",
+        "Uno que la naviera emite sin que el cargador lo pida"
+      ],
+      "respuesta": 2,
+      "explicacion": "El B/L a la orden se transmite por endoso: el comprador o el banco que lo recibe adquiere el derecho a la mercancía. El nominativo designa a una persona concreta.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un conocimiento de embarque limpio (clean B/L)?",
+      "opciones": [
+        "El que se emite sin manchas, enmiendas ni tachaduras en el papel original",
+        "El que no incluye el nombre del destinatario",
+        "El que no se ha endosado todavía a ningún comprador",
+        "El que no lleva reservas sobre el estado aparente de la mercancía"
+      ],
+      "respuesta": 3,
+      "explicacion": "Es limpio el B/L sin anotaciones del porteador sobre daños o faltas. En un crédito documentario el banco suele exigirlo; uno con reservas (sucio) puede ser rechazado.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre un House B/L y un Master B/L?",
+      "opciones": [
+        "House: del transitario a su cliente; Master: de la naviera al transitario",
+        "El House se usa para las mudanzas particulares y el Master para la mercancía comercial",
+        "El House es el original y el Master es una copia no negociable",
+        "El House es nacional y el Master es para el transporte internacional"
+      ],
+      "respuesta": 0,
+      "explicacion": "En un grupaje marítimo el transitario recibe de la naviera un Master B/L por el contenedor y emite a cada cliente un House B/L por su parte.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántos ejemplares originales de la carta de porte CMR se suelen extender?",
+      "opciones": [
+        "Uno, que se queda el transportista durante todo el viaje",
+        "Tres: para el remitente, el que acompaña a la mercancía y el del transportista",
+        "Dos: uno para la aduana de salida y otro para la aduana de entrada del país de destino",
+        "Cinco, uno por cada país que atraviesa el vehículo"
+      ],
+      "respuesta": 1,
+      "explicacion": "El CMR prevé tres ejemplares originales firmados: el primero para el remitente, el segundo acompaña a la mercancía hasta el destinatario y el tercero lo conserva el transportista.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Es negociable la carta de porte aéreo (AWB)?",
+      "opciones": [
+        "Sí: se transmite por endoso exactamente igual que el conocimiento de embarque marítimo",
+        "Sí, pero solo si se emite en formato electrónico",
+        "No: prueba el contrato, pero no es un título que represente la mercancía",
+        "Solo cuando la mercancía es de alto valor"
+      ],
+      "respuesta": 2,
+      "explicacion": "La carta de porte aéreo es un documento no negociable. La mercancía se entrega al destinatario que figura en ella, por eso en aéreo suele consignarse al banco o al comprador directamente.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre el transporte por cuenta propia y por cuenta ajena?",
+      "opciones": [
+        "Por cuenta propia lo paga el destinatario; por cuenta ajena, el remitente",
+        "Por cuenta propia es un transporte nacional; por cuenta ajena, siempre uno internacional",
+        "Por cuenta propia se usan camiones; por cuenta ajena, trenes y barcos",
+        "Propia: la empresa lleva su mercancía; ajena: se presta a terceros por un precio"
+      ],
+      "respuesta": 3,
+      "explicacion": "El transporte privado complementario (cuenta propia) sirve a la actividad principal de la empresa. El público (cuenta ajena) es un servicio retribuido a otros y exige autorización.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

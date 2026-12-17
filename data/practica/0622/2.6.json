@@ -182,6 +182,186 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0622-2.6-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ancho de vía tiene la red ferroviaria convencional española frente al estándar europeo?",
+      "opciones": [
+        "Ibérico, de 1.668 mm, frente al estándar de 1.435 mm",
+        "Estándar, de 1.435 mm, igual que el resto de Europa",
+        "Métrico, de 1.000 mm, frente al estándar de 1.520 mm",
+        "Ruso, de 1.520 mm, frente al estándar de 1.668 mm"
+      ],
+      "respuesta": 0,
+      "explicacion": "La red convencional española usa el ancho ibérico (1.668 mm); la alta velocidad y buena parte de Europa, el estándar (1.435 mm). Por eso hay que cambiar ejes o transbordar en la frontera.",
+      "criterio": "RA2.a",
+      "fuente": "Decreto 95/2012 («Carretera-aéreo»). Detalle del road feeder service: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.6-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué el ancho de vía ibérico dificulta el tráfico ferroviario de mercancías con Francia?",
+      "opciones": [
+        "Obliga a que todos los trenes de mercancías circulen solo de noche",
+        "Obliga a cambiar los ejes de los vagones o a transbordar la carga en la frontera",
+        "Impide transportar contenedores en vagones por la altura de los túneles franceses",
+        "Exige que cada tren lleve un maquinista español y otro francés"
+      ],
+      "respuesta": 1,
+      "explicacion": "Con anchos distintos el vagón no puede seguir por la otra red: se cambia el eje (o el bogie) o se pasa la carga a otro tren. Eso añade tiempo y coste.",
+      "criterio": "RA2.d",
+      "fuente": "Decreto 95/2012 («Carretera-aéreo»). Detalle del road feeder service: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.6-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una caja móvil (swap body)?",
+      "opciones": [
+        "Un contenedor marítimo que se puede apilar hasta nueve alturas en la bodega del buque",
+        "Un remolque que se engancha a dos camiones a la vez para hacer rutas largas",
+        "Una unidad de carga de carretera y tren que se separa del camión y se apoya en patas",
+        "Una caja de cartón reforzado que se usa para la paquetería urgente aérea"
+      ],
+      "respuesta": 2,
+      "explicacion": "La caja móvil es típica del transporte combinado carretera–ferrocarril en Europa: es más ligera que un contenedor marítimo, no suele apilarse y se deja sobre sus patas para cargar o descargar.",
+      "criterio": "RA2.d",
+      "fuente": "Decreto 95/2012 («Carretera-aéreo»). Detalle del road feeder service: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.6-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ofrece la combinación marítimo–aérea (sea-air)?",
+      "opciones": [
+        "El coste del marítimo con el mismo tiempo de tránsito que un vuelo directo",
+        "Un único buque que transporta también aviones de carga",
+        "El traslado de la carga aérea en bodegas de buques de pasaje",
+        "Un tiempo menor que el marítimo puro con un coste menor que el aéreo puro"
+      ],
+      "respuesta": 3,
+      "explicacion": "Se lleva la mercancía por mar hasta un hub (por ejemplo, en Oriente Medio) y de allí en avión. Es un término medio entre precio y plazo.",
+      "criterio": "RA2.d",
+      "fuente": "Decreto 95/2012 («Carretera-aéreo»). Detalle del road feeder service: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.6-015",
+      "tipo": "opcion_unica",
+      "enunciado": "En la red transeuropea de transporte (RTE-T), ¿qué es la red global?",
+      "opciones": [
+        "La capa más extensa, que da accesibilidad a todas las regiones de la UE",
+        "La red de rutas marítimas que une la UE con los demás continentes",
+        "El conjunto de aeropuertos que tienen vuelos intercontinentales",
+        "La red de oleoductos y gasoductos que abastece de energía a los Estados miembros"
+      ],
+      "respuesta": 0,
+      "explicacion": "La RTE-T tiene capas: la red básica (los nodos y enlaces principales), la básica ampliada y la global, que llega a todas las regiones y asegura su conexión.",
+      "criterio": "RA2.c",
+      "fuente": "Decreto 95/2012 («Carretera-aéreo»). Detalle del road feeder service: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.6-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por dónde discurre en España el Corredor Mediterráneo?",
+      "opciones": [
+        "Por el interior: Madrid, Valladolid, Burgos y Vitoria hasta la frontera francesa de Irún",
+        "Por el litoral: Algeciras, Valencia, Tarragona, Barcelona y la frontera francesa",
+        "Por el norte: Gijón, Santander, Bilbao y San Sebastián",
+        "Por el oeste: Huelva, Mérida, Salamanca y la frontera portuguesa"
+      ],
+      "respuesta": 1,
+      "explicacion": "El Corredor Mediterráneo une Algeciras con la frontera francesa siguiendo la costa (Murcia, Valencia, Tarragona, Barcelona). El Atlántico va por el interior y el norte peninsular.",
+      "criterio": "RA2.a",
+      "fuente": "Decreto 95/2012 («Carretera-aéreo»). Detalle del road feeder service: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.6-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué son las Autopistas del Mar en la política europea de transporte?",
+      "opciones": [
+        "Las rutas oceánicas de los grandes portacontenedores que unen Asia con el norte de Europa",
+        "Autopistas de peaje que llevan directamente a los puertos principales",
+        "Servicios marítimos de corta distancia que ofrecen una alternativa a la carretera",
+        "Carriles reservados para camiones en los accesos a las terminales"
+      ],
+      "respuesta": 2,
+      "explicacion": "Son líneas marítimas regulares, frecuentes y de corta distancia, integradas en la RTE-T, para pasar tráfico de la carretera al mar y reducir congestión y emisiones.",
+      "criterio": "RA2.i",
+      "fuente": "Decreto 95/2012 («Carretera-aéreo»). Detalle del road feeder service: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.6-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el transporte marítimo de corta distancia (short sea shipping)?",
+      "opciones": [
+        "El que hacen los remolcadores dentro de un mismo puerto",
+        "El de las mercancías cuyo trayecto total no supera los cien kilómetros por carretera o mar",
+        "El de cruceros turísticos por el Mediterráneo en temporada alta",
+        "El que une puertos europeos entre sí o con países cercanos, sin cruzar un océano"
+      ],
+      "respuesta": 3,
+      "explicacion": "El short sea shipping mueve mercancía por mar entre puertos de Europa y de su entorno (Mediterráneo, Báltico, mar del Norte). Compite con la carretera en rutas largas.",
+      "criterio": "RA2.d",
+      "fuente": "Decreto 95/2012 («Carretera-aéreo»). Detalle del road feeder service: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.6-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En una operación con contenedor marítimo, ¿qué es el acarreo (drayage)?",
+      "opciones": [
+        "El tramo por carretera entre la terminal portuaria y el almacén del cliente",
+        "La carga del contenedor en el buque con las grúas del muelle",
+        "El trámite aduanero que se hace antes de que el buque atraque en el muelle de la terminal",
+        "El alquiler diario del contenedor que cobra la naviera"
+      ],
+      "respuesta": 0,
+      "explicacion": "El acarreo es el transporte terrestre corto del contenedor: de la terminal al almacén del importador o del almacén del exportador a la terminal.",
+      "criterio": "RA2.d",
+      "fuente": "Decreto 95/2012 («Carretera-aéreo»). Detalle del road feeder service: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.6-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué combinar modos suele no compensar en distancias cortas?",
+      "opciones": [
+        "Porque la ley prohíbe el ferrocarril de mercancías en trayectos cortos",
+        "Porque los costes y tiempos de los transbordos no se reparten en pocos kilómetros",
+        "Porque los contenedores no pueden circular por las carreteras convencionales de un país",
+        "Porque los seguros no cubren las mercancías en trayectos cortos"
+      ],
+      "respuesta": 1,
+      "explicacion": "Cada cambio de modo cuesta tiempo y dinero. En trayectos largos se compensa con el menor coste por kilómetro del tren o el barco; en los cortos, la carretera directa suele ganar.",
+      "criterio": "RA2.e",
+      "fuente": "Decreto 95/2012 («Carretera-aéreo»). Detalle del road feeder service: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

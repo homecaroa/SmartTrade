@@ -200,6 +200,168 @@
       "verificacion": "oficial",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0622-3.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es la obligación principal del porteador en el contrato de transporte?",
+      "opciones": [
+        "Trasladar la mercancía y entregarla en plazo y en el estado en que la recibió",
+        "Pagar el precio del transporte al cargador una vez entregada la mercancía en destino",
+        "Comprar la mercancía al cargador y revenderla al destinatario con un margen",
+        "Asegurar la mercancía por su valor total en una compañía elegida por el destinatario"
+      ],
+      "respuesta": 0,
+      "explicacion": "El porteador se obliga a transportar y entregar la mercancía al destinatario, en el plazo pactado y en el mismo estado en que la recibió. Quien paga el precio es el cargador (o el destinatario si es porte debido).",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es la obligación principal del cargador?",
+      "opciones": [
+        "Conducir el vehículo hasta el lugar de destino pactado",
+        "Pagar el precio del transporte y entregar la mercancía preparada",
+        "Responder de los daños que sufra la mercancía en el trayecto",
+        "Recibir la mercancía en destino y firmar el documento de entrega"
+      ],
+      "respuesta": 1,
+      "explicacion": "El cargador paga el porte (salvo porte debido) y debe entregar la mercancía bien acondicionada, embalada y con la documentación necesaria.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué posición tiene el destinatario en el contrato de transporte?",
+      "opciones": [
+        "Es quien contrata el transporte y paga en todo caso el precio pactado con el porteador",
+        "Es el conductor que realiza materialmente el transporte",
+        "No lo firma, pero adquiere derechos sobre la mercancía al llegar a destino",
+        "Es el representante aduanero que despacha la mercancía"
+      ],
+      "respuesta": 2,
+      "explicacion": "El contrato lo celebran cargador y porteador, pero se hace en favor del destinatario: puede exigir la entrega y, si hay daños, reclamar.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué se distingue el contrato de transporte del de fletamento?",
+      "opciones": [
+        "En el transporte interviene un buque; en el fletamento, únicamente camiones y trenes de mercancías",
+        "El fletamento es nacional y el transporte siempre internacional",
+        "No se distinguen: la ley usa los dos nombres para el mismo contrato",
+        "En el transporte se promete llevar la mercancía; en el fletamento, poner un buque a disposición"
+      ],
+      "respuesta": 3,
+      "explicacion": "En el fletamento el armador pone a disposición del fletador un buque (entero o en parte) para uno o varios viajes o por un tiempo. En el transporte, lo que se promete es el resultado: llevar la mercancía.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué funciones cumple la carta de porte en el transporte por carretera?",
+      "opciones": [
+        "Prueba el contrato, sirve de recibo de la mercancía y recoge instrucciones",
+        "Sustituye a la factura comercial ante la aduana de destino",
+        "Funciona como póliza de seguro de la mercancía durante todo el trayecto por carretera",
+        "Autoriza al vehículo a circular por las carreteras de la UE"
+      ],
+      "respuesta": 0,
+      "explicacion": "La carta de porte acredita el contrato y sus condiciones, prueba que el porteador recibió la mercancía en el estado descrito y lleva las instrucciones para el viaje y la entrega.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un contrato de transporte continuado?",
+      "opciones": [
+        "Aquel en que un mismo envío recorre varios países sin parar",
+        "El que obliga al porteador a hacer varios transportes sucesivos en un periodo",
+        "Aquel en que el camión no hace paradas de descanso en todo el trayecto hasta destino",
+        "Aquel en que la mercancía cambia de vehículo varias veces"
+      ],
+      "respuesta": 1,
+      "explicacion": "En el transporte continuado se pacta una serie de transportes (por ejemplo, todos los envíos del año de un cliente) con condiciones comunes, en lugar de contratar cada viaje por separado.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Al formalizar un contrato de transporte, ¿qué datos deben quedar claros?",
+      "opciones": [
+        "El nombre del conductor, su teléfono y la marca del vehículo asignado al viaje",
+        "Las horas de trabajo y el salario de los empleados del porteador",
+        "Las partes, la mercancía, el origen y destino, el plazo y el precio",
+        "La cuenta de resultados del porteador del último ejercicio"
+      ],
+      "respuesta": 2,
+      "explicacion": "Son los elementos esenciales: quién contrata, qué se transporta, desde dónde y hasta dónde, cuándo y por cuánto. Con ellos se pueden resolver después las incidencias.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significa que un envío vaya a «porte debido»?",
+      "opciones": [
+        "Que el porte se ha pagado por adelantado en el momento de cargar",
+        "Que el transporte se hace gratis por acuerdo comercial",
+        "Que el porteador debe la mercancía al cargador",
+        "Que el precio del transporte lo paga el destinatario al recibir"
+      ],
+      "respuesta": 3,
+      "explicacion": "A porte debido paga el destinatario; a porte pagado, el cargador. Debe constar en la carta de porte para evitar conflictos en la entrega.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué conviene formalizar por escrito un contrato de transporte aunque no siempre sea obligatorio?",
+      "opciones": [
+        "Porque facilita probar lo pactado si surge una incidencia o una reclamación",
+        "Porque sin un documento escrito y firmado el transporte queda prohibido por la ley española",
+        "Porque reduce automáticamente el precio que se paga por el transporte",
+        "Porque así el porteador deja de responder de la mercancía"
+      ],
+      "respuesta": 0,
+      "explicacion": "Un documento escrito (carta de porte, contrato marco) deja constancia de condiciones, plazos, precio y estado de la mercancía, y es la mejor prueba ante un conflicto.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

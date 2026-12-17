@@ -344,6 +344,24 @@
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0622-4.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué embalaje es más adecuado para exportar por mar una máquina pesada?",
+      "opciones": [
+        "Una caja de cartón ondulado de doble canal con asas laterales y precinto",
+        "Una bolsa de plástico retráctil sin base",
+        "Una caja o jaula de madera tratada con patines para la carretilla",
+        "Un saco de rafia cerrado con un cordón"
+      ],
+      "respuesta": 2,
+      "explicacion": "Una máquina pesada necesita un embalaje resistente: caja o jaula de madera (tratada según la NIMF 15) con patines para manipularla con carretilla o grúa.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de comercio exterior y embalaje; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

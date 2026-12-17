@@ -222,6 +222,150 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0622-2.12-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántos palés europeos caben habitualmente en un contenedor de 20 pies?",
+      "opciones": [
+        "11",
+        "8",
+        "15",
+        "24"
+      ],
+      "respuesta": 0,
+      "explicacion": "En un contenedor de 20 pies caben unos 11 palés europeos (1,20 × 0,80 m) en una sola altura. En uno de 40 pies, unos 24 o 25.",
+      "criterio": "RA2.f",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Características de carga. Carga útil, riesgo, tiempo…»). Conceptos de MMA y tara: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.12-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué volumen interior aproximado tiene un contenedor estándar de 20 pies?",
+      "opciones": [
+        "Unos 67 m³",
+        "Unos 33 m³",
+        "Unos 20 m³",
+        "Unos 76 m³"
+      ],
+      "respuesta": 1,
+      "explicacion": "Un 20 pies estándar ronda los 33 m³; un 40 pies, unos 67 m³; y un 40 pies high cube, unos 76 m³.",
+      "criterio": "RA2.f",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Características de carga. Carga útil, riesgo, tiempo…»). Conceptos de MMA y tara: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.12-015",
+      "tipo": "opcion_unica",
+      "enunciado": "En un envío marítimo de grupaje se cobra por peso o volumen (1 t = 1 m³). Un envío pesa 450 kg y ocupa 3 m³. ¿Por qué cantidad se cobra?",
+      "opciones": [
+        "Por 0,45 unidades de flete, según el peso",
+        "Por 3,45 unidades, sumando peso y volumen",
+        "Por 3 unidades de flete, según el volumen",
+        "Por 1,5 unidades, la media de peso y volumen"
+      ],
+      "respuesta": 2,
+      "explicacion": "Se compara 0,45 t con 3 m³ y se cobra por la cantidad mayor: 3 unidades de flete (W/M). La mercancía ligera y voluminosa paga por volumen.",
+      "criterio": "RA2.f",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.12-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el trincaje de la carga?",
+      "opciones": [
+        "Pesarla en la báscula del almacén justo antes de subirla al vehículo",
+        "Etiquetarla con el destino y el número de bultos",
+        "Cubrirla con una lona para protegerla de la lluvia",
+        "Sujetarla con cinchas, cadenas o calzos para que no se desplace"
+      ],
+      "respuesta": 3,
+      "explicacion": "El trincaje inmoviliza la carga frente a frenadas, curvas o balanceos. Una carga mal trincada daña la mercancía y es un riesgo para la seguridad vial.",
+      "criterio": "RA4.d",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Características de carga. Carga útil, riesgo, tiempo…»). Conceptos de MMA y tara: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.12-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué se coloca la mercancía más pesada abajo y centrada en el vehículo?",
+      "opciones": [
+        "Para bajar el centro de gravedad y repartir el peso entre los ejes",
+        "Para que sea lo primero que se descarga al llegar al almacén de destino",
+        "Para que la aduana pueda inspeccionarla con más facilidad",
+        "Para que el conductor pueda vigilarla desde la cabina"
+      ],
+      "respuesta": 0,
+      "explicacion": "Un centro de gravedad bajo da estabilidad y el reparto correcto entre ejes evita sobrecargas. Lo pesado arriba puede aplastar lo ligero y volcar.",
+      "criterio": "RA2.f",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Características de carga. Carga útil, riesgo, tiempo…»). Conceptos de MMA y tara: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.12-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué contenedor se usa para cargas demasiado altas que deben cargarse con grúa desde arriba?",
+      "opciones": [
+        "El reefer",
+        "El open top",
+        "El tanque",
+        "El dry van estándar"
+      ],
+      "respuesta": 1,
+      "explicacion": "El open top no tiene techo rígido (se cubre con lona), lo que permite cargar con grúa maquinaria o piezas altas.",
+      "criterio": "RA2.f",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Características de carga. Carga útil, riesgo, tiempo…»). Conceptos de MMA y tara: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.12-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué contenedor sirve para cargas sobredimensionadas en anchura o longitud, como maquinaria pesada?",
+      "opciones": [
+        "El open side",
+        "El high cube",
+        "El flat rack",
+        "El ventilado"
+      ],
+      "respuesta": 2,
+      "explicacion": "El flat rack es una plataforma con testeros y sin laterales ni techo: admite cargas que sobresalen por los lados o por arriba.",
+      "criterio": "RA2.f",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Características de carga. Carga útil, riesgo, tiempo…»). Conceptos de MMA y tara: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.12-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En carretera, ¿qué exige un transporte de carga sobredimensionada que supera las medidas o masas reglamentarias?",
+      "opciones": [
+        "Solo pagar un recargo en el peaje de la autopista",
+        "Que el transporte se haga en domingo, cuando hay menos tráfico",
+        "Que la carga vaya dividida en varios camiones de la misma empresa transportista",
+        "Una autorización especial y, según el caso, vehículo de acompañamiento"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los transportes especiales necesitan autorización de la autoridad de tráfico con itinerario y horario, y a menudo escolta o vehículo piloto.",
+      "criterio": "RA4.d",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Características de carga. Carga útil, riesgo, tiempo…»). Conceptos de MMA y tara: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }
