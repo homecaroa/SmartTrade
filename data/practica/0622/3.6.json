@@ -220,6 +220,150 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0622-3.6-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace una empresa estibadora en un puerto?",
+      "opciones": [
+        "Carga, descarga y manipula la mercancía en los buques y la terminal",
+        "Asesora al capitán en las maniobras de entrada y salida del buque en el puerto",
+        "Tramita los documentos aduaneros de la mercancía",
+        "Vende los billetes de pasaje de las navieras"
+      ],
+      "respuesta": 0,
+      "explicacion": "Los estibadores realizan la carga, descarga, estiba y desestiba y los movimientos de la mercancía en la zona portuaria.",
+      "criterio": "RA1.f",
+      "fuente": "Decreto 95/2012 («Agentes en el transporte internacional: agentes transitarios, agentes de aduanas…»). Detalle de la representación: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.6-014",
+      "tipo": "opcion_unica",
+      "enunciado": "En un aeropuerto, ¿qué hace un agente de handling de carga?",
+      "opciones": [
+        "Pilota los aviones de carga de la aerolínea en los vuelos internacionales de largo radio",
+        "Presta asistencia en tierra: recibe, almacena, prepara y carga la mercancía",
+        "Controla el tráfico aéreo desde la torre del aeropuerto",
+        "Vende seguros de carga a los pasajeros del aeropuerto"
+      ],
+      "respuesta": 1,
+      "explicacion": "Los agentes de handling reciben la carga, la pesan, la preparan en ULD (unidades de carga aérea), la almacenan y la cargan o descargan del avión.",
+      "criterio": "RA1.f",
+      "fuente": "Decreto 95/2012 («Agentes en el transporte internacional: agentes transitarios, agentes de aduanas…»). Detalle de la representación: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.6-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace un consolidador de carga aérea?",
+      "opciones": [
+        "Construye los palés y contenedores de aluminio para los aviones",
+        "Fija las tarifas oficiales del transporte aéreo internacional",
+        "Agrupa envíos de varios clientes bajo una sola carta de porte aéreo master",
+        "Revisa la seguridad de los pasajeros y su equipaje en el control del aeropuerto"
+      ],
+      "respuesta": 2,
+      "explicacion": "El consolidador reúne envíos y los entrega a la aerolínea como uno solo (MAWB), emitiendo a cada cliente un HAWB. Obtiene mejor tarifa por volumen.",
+      "criterio": "RA1.f",
+      "fuente": "Decreto 95/2012 («Agentes en el transporte internacional: agentes transitarios, agentes de aduanas…»). Detalle de la representación: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.6-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En un conocimiento de embarque, ¿quién es la notify party?",
+      "opciones": [
+        "La persona que firma el B/L en nombre del capitán del buque en el puerto de carga",
+        "La aseguradora que cubre la mercancía durante el viaje",
+        "El banco que financia la compraventa de la mercancía",
+        "La persona a la que la naviera avisa de la llegada de la mercancía"
+      ],
+      "respuesta": 3,
+      "explicacion": "La notify party es a quien hay que notificar la llegada (a menudo el comprador o su agente), aunque el B/L esté a la orden de un banco.",
+      "criterio": "RA3.a",
+      "fuente": "Decreto 95/2012 («Agentes en el transporte internacional: agentes transitarios, agentes de aduanas…»). Detalle de la representación: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.6-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué servicio presta el práctico en un puerto?",
+      "opciones": [
+        "Asesora al capitán para entrar, salir y maniobrar en el puerto",
+        "Remolca los buques hasta el muelle con embarcaciones de gran potencia",
+        "Amarra el buque al muelle con los cabos",
+        "Inspecciona la mercancía en nombre de la aduana"
+      ],
+      "respuesta": 0,
+      "explicacion": "El practicaje es un servicio portuario: el práctico conoce las aguas del puerto y asesora al capitán en las maniobras. El remolque y el amarre son servicios distintos.",
+      "criterio": "RA1.f",
+      "fuente": "Decreto 95/2012 («Agentes en el transporte internacional: agentes transitarios, agentes de aduanas…»). Detalle de la representación: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.6-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace una empresa de inspección o perito (surveyor) en el transporte?",
+      "opciones": [
+        "Diseña las rutas de transporte más baratas para el cargador y negocia sus fletes",
+        "Comprueba cantidad, calidad o estado de la mercancía y certifica daños",
+        "Financia la operación de compraventa internacional",
+        "Despacha la mercancía ante la aduana de exportación"
+      ],
+      "respuesta": 1,
+      "explicacion": "El surveyor inspecciona la carga (antes del embarque, a la llegada o tras un siniestro) y emite un informe independiente que sirve para reclamar al porteador o al seguro.",
+      "criterio": "RA1.f",
+      "fuente": "Decreto 95/2012 («Agentes en el transporte internacional: agentes transitarios, agentes de aduanas…»). Detalle de la representación: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.6-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En un contrato de fletamento, ¿quién es el fletador?",
+      "opciones": [
+        "Quien construye el buque en el astillero",
+        "Quien manda la tripulación durante el viaje",
+        "Quien contrata la disposición del buque al armador",
+        "Quien recibe la mercancía descargada en el puerto de destino"
+      ],
+      "respuesta": 2,
+      "explicacion": "El fletador contrata el buque (por viaje o por tiempo) y paga el flete; el armador o fletante lo pone a su disposición.",
+      "criterio": "RA1.f",
+      "fuente": "Decreto 95/2012 («Agentes en el transporte internacional: agentes transitarios, agentes de aduanas…»). Detalle de la representación: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.6-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una autoridad portuaria?",
+      "opciones": [
+        "La empresa privada que transporta los contenedores entre las terminales del puerto",
+        "La asociación de transitarios que operan en el puerto",
+        "El capitán del buque de mayor tamaño atracado en el puerto",
+        "El organismo público que gestiona un puerto y sus infraestructuras"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las autoridades portuarias gestionan los puertos de interés general (bajo Puertos del Estado en España): infraestructuras, concesiones y tasas.",
+      "criterio": "RA1.f",
+      "fuente": "Decreto 95/2012 («Agentes en el transporte internacional: agentes transitarios, agentes de aduanas…»). Detalle de la representación: conocimiento general.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

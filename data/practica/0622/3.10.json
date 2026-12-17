@@ -254,6 +254,114 @@
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0622-3.10-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Precio EXW 10.000 €; transporte hasta el puerto 400 €; despacho de exportación 150 €; carga a bordo 100 €. ¿Cuál es el valor FOB?",
+      "opciones": [
+        "10.550 €",
+        "10.650 €",
+        "10.400 €",
+        "10.000 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "FOB incluye todo hasta la mercancía a bordo: 10.000 + 400 + 150 + 100 = 10.650 €.",
+      "criterio": "RA3.f",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.10-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Valor FOB 20.000 €, flete marítimo 1.500 € y seguro 100 €. ¿Cuál es el valor CIF?",
+      "opciones": [
+        "21.500 €",
+        "20.100 €",
+        "21.600 €",
+        "23.100 €"
+      ],
+      "respuesta": 2,
+      "explicacion": "CIF = FOB + flete + seguro = 20.000 + 1.500 + 100 = 21.600 €. CFR sería 21.500 €.",
+      "criterio": "RA3.f",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.10-017",
+      "tipo": "opcion_unica",
+      "enunciado": "En una venta CFR, ¿qué costes del transporte principal paga el vendedor?",
+      "opciones": [
+        "El flete y también el seguro hasta el puerto de destino convenido",
+        "Únicamente la carga a bordo, sin el flete hasta el puerto de destino",
+        "El flete, el seguro y los derechos de importación en el país de destino",
+        "El flete hasta el puerto de destino, pero no el seguro de la mercancía"
+      ],
+      "respuesta": 3,
+      "explicacion": "En CFR el vendedor contrata y paga el flete hasta el puerto de destino, pero no el seguro (eso es CIF). El riesgo pasa al comprador al estar la mercancía a bordo en origen.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.10-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En FAS (Free Alongside Ship), ¿dónde entrega el vendedor la mercancía?",
+      "opciones": [
+        "Al costado del buque designado en el puerto de embarque",
+        "A bordo del buque, una vez estibada en la bodega",
+        "En la terminal del puerto de destino, descargada",
+        "En su propio almacén, sin cargarla en el vehículo del comprador"
+      ],
+      "respuesta": 0,
+      "explicacion": "En FAS el riesgo pasa cuando la mercancía está junto al buque (en el muelle o en una gabarra). Se usa sobre todo para graneles o cargas pesadas.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.10-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En una venta DDP, ¿quién paga el IVA y los derechos de importación?",
+      "opciones": [
+        "El comprador, al recibir la mercancía en su almacén",
+        "El vendedor, salvo que se pacte otra cosa",
+        "El transportista, como parte del flete",
+        "Se reparten a partes iguales entre las partes"
+      ],
+      "respuesta": 1,
+      "explicacion": "DDP es la regla de máximas obligaciones para el vendedor: entrega en destino con la importación despachada y los derechos e impuestos pagados, salvo que se pacte otra cosa.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.10-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En una venta FCA, el vendedor entrega la mercancía al transportista del comprador. ¿Quién asume el riesgo durante el transporte principal?",
+      "opciones": [
+        "El vendedor, porque la mercancía todavía no ha llegado a su destino final convenido",
+        "El transportista, que asume el riesgo como si fuera el dueño",
+        "El comprador, porque el riesgo pasa con la entrega al transportista",
+        "Ninguno: el riesgo queda suspendido hasta la llegada"
+      ],
+      "respuesta": 2,
+      "explicacion": "En FCA el riesgo pasa al comprador al entregar la mercancía al transportista designado en el lugar convenido. Desde entonces le interesa asegurarla.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

@@ -344,6 +344,24 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0622-6.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "De 400 envíos de un mes, 12 tienen errores en la documentación. ¿Cuál es la tasa de error documental?",
+      "opciones": [
+        "3 %",
+        "12 %",
+        "4 %",
+        "0,3 %"
+      ],
+      "respuesta": 0,
+      "explicacion": "Tasa = 12 / 400 = 0,03 = 3 %. Es un indicador útil porque los errores documentales provocan retenciones en aduana y retrasos.",
+      "criterio": "RA6.f",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

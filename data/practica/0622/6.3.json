@@ -344,6 +344,24 @@
       "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0622-6.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Un camión sufre una avería en ruta con una entrega urgente. ¿Qué debe hacer primero el responsable de tráfico?",
+      "opciones": [
+        "Esperar a que el taller repare el camión sin informar todavía al cliente del retraso",
+        "Cancelar el servicio y devolver la mercancía al remitente",
+        "Ordenar al conductor que siga conduciendo hasta el destino",
+        "Asegurar al conductor y la carga, avisar al cliente y buscar una alternativa"
+      ],
+      "respuesta": 3,
+      "explicacion": "Primero la seguridad; después comunicar el retraso previsto y organizar un vehículo de sustitución o un transbordo. Hay que documentar la incidencia.",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de gestión del transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

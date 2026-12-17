@@ -218,6 +218,150 @@
       "verificacion": "oficial",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0622-3.2-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué reglas internacionales recogen la mayoría de los conocimientos de embarque marítimos?",
+      "opciones": [
+        "El Convenio CMR",
+        "El Convenio de Montreal",
+        "Las Reglas CIM del COTIF para el ferrocarril",
+        "Las Reglas de La Haya-Visby"
+      ],
+      "respuesta": 3,
+      "explicacion": "El transporte marítimo en régimen de conocimiento de embarque se rige en gran parte del mundo por las Reglas de La Haya-Visby. El CMR es para carretera, Montreal para aéreo y CIM para ferrocarril.",
+      "criterio": "RA1.g",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.2-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Según las Reglas de La Haya-Visby, ¿cuál es el límite de responsabilidad del porteador?",
+      "opciones": [
+        "666,67 DEG por bulto o 2 DEG por kilo, el que sea mayor",
+        "8,33 DEG por kilo de peso bruto perdido",
+        "17 DEG por kilo en todos los casos",
+        "El valor total declarado de la mercancía, sin ningún límite"
+      ],
+      "respuesta": 0,
+      "explicacion": "La Haya-Visby limita la responsabilidad a 666,67 derechos especiales de giro por bulto o unidad, o 2 DEG por kilo de peso bruto, aplicándose la cantidad mayor.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un fletamento por viaje?",
+      "opciones": [
+        "El fletador alquila el buque sin tripulación durante varios años",
+        "El armador pone el buque para uno o varios viajes concretos a cambio de un flete",
+        "El armador cede el buque por un tiempo determinado y el fletador decide sus viajes comerciales",
+        "El cargador compra espacio en un buque de línea regular"
+      ],
+      "respuesta": 1,
+      "explicacion": "En el fletamento por viaje el armador conserva la gestión náutica y comercial y se obliga a hacer el viaje pactado; el flete se calcula por viaje o por tonelada.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un fletamento por tiempo?",
+      "opciones": [
+        "El armador se compromete a un solo viaje entre dos puertos fijos",
+        "El fletador compra el buque y lo paga en cuotas mensuales",
+        "El armador pone el buque a disposición del fletador durante un periodo",
+        "El porteador transporta contenedores sueltos en una línea regular con escalas fijas"
+      ],
+      "respuesta": 2,
+      "explicacion": "En el fletamento por tiempo el fletador decide la explotación comercial (qué carga y adónde) y el armador mantiene la gestión náutica y la tripulación. El flete se paga por días.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué caracteriza el arrendamiento de buque a casco desnudo?",
+      "opciones": [
+        "El armador mantiene su tripulación a bordo y decide las rutas comerciales del buque",
+        "El buque se alquila solo para transportar graneles a granel",
+        "El arrendatario solo puede usar el buque en aguas nacionales",
+        "El arrendatario recibe el buque sin tripulación y asume su gestión náutica"
+      ],
+      "respuesta": 3,
+      "explicacion": "En el casco desnudo (bareboat) quien toma el buque pone la tripulación y lo explota como si fuera suyo. Es más un arrendamiento que un fletamento.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En un fletamento, ¿qué son las estadías?",
+      "opciones": [
+        "El tiempo pactado para cargar y descargar sin pagar más que el flete",
+        "Los días que la tripulación descansa en el puerto base entre dos viajes consecutivos",
+        "El periodo de garantía del buque tras una reparación",
+        "El tiempo que tarda el buque en cruzar un canal"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las estadías (laytime) son el plazo incluido en el flete para la carga y descarga. Si se supera, el fletador paga sobrestadías (demurrage) por cada día de más.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el flete muerto (dead freight)?",
+      "opciones": [
+        "El flete de las mercancías que se pierden en un naufragio",
+        "El flete que paga el fletador por el espacio contratado que no llega a usar",
+        "El precio del transporte de mercancías perecederas que se estropean",
+        "El flete de vuelta de un buque que regresa vacío al puerto de origen tras descargar"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si el fletador se comprometió a cargar una cantidad y carga menos, debe pagar el flete del espacio vacío, porque el armador lo reservó para él.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En un fletamento, ¿qué ocurre si la carga o descarga dura más que las estadías pactadas?",
+      "opciones": [
+        "El armador devuelve parte del flete al fletador",
+        "El buque zarpa y deja en el muelle la mercancía pendiente",
+        "El fletador paga sobrestadías por cada día de exceso",
+        "El contrato se transforma en un fletamento por tiempo"
+      ],
+      "respuesta": 2,
+      "explicacion": "El retraso inmoviliza el buque y el armador pierde ingresos. Por eso se pacta una compensación diaria: las sobrestadías o demoras.",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

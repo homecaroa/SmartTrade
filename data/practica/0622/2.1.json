@@ -186,6 +186,186 @@
       "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0622-2.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la definición europea, ¿qué es el transporte combinado?",
+      "opciones": [
+        "Cualquier transporte en el que intervienen dos camiones de empresas distintas en el mismo trayecto",
+        "El que lleva en un mismo vehículo mercancías de varios cargadores",
+        "El transporte aéreo que combina carga y pasajeros en la misma aeronave de línea regular",
+        "Intermodal con el trayecto principal por tren, río o mar y tramos por carretera cortos"
+      ],
+      "respuesta": 3,
+      "explicacion": "La Directiva 92/106/CEE lo define como transporte intermodal en el que el recorrido principal es ferroviario, fluvial o marítimo y los tramos iniciales y finales por carretera son lo más cortos posible.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general; Decreto 95/2012 («Combinación de diferentes modos de transporte»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué caracteriza al transporte marítimo tramp?",
+      "opciones": [
+        "Buques sin ruta ni calendario fijos que se fletan según la demanda",
+        "Buques que hacen siempre la misma ruta con escalas y fechas publicadas",
+        "Buques pequeños que conectan los puertos secundarios con los grandes hubs",
+        "Buques de pasaje y vehículos"
+      ],
+      "respuesta": 0,
+      "explicacion": "El tramp es el tráfico de buques que no siguen una línea regular: se contratan por viaje o por tiempo (fletamento), sobre todo para graneles. Lo contrario es la línea regular.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general; Decreto 95/2012 («Combinación de diferentes modos de transporte»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un integrador en el transporte aéreo de paquetería?",
+      "opciones": [
+        "Una agencia de viajes que vende plazas de carga en vuelos de pasajeros",
+        "Una empresa que controla el envío puerta a puerta con flota y red propias",
+        "El organismo público que asigna los horarios de los aeropuertos",
+        "La terminal del aeropuerto donde se agrupan los envíos de distintos transitarios"
+      ],
+      "respuesta": 1,
+      "explicacion": "Los integradores (como los grandes operadores de mensajería urgente) recogen, transportan con sus propios aviones y camiones, despachan y entregan: integran toda la cadena en una sola empresa.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general; Decreto 95/2012 («Combinación de diferentes modos de transporte»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un servicio de carga completa (FTL) por carretera?",
+      "opciones": [
+        "Un camión que reúne envíos pequeños de varios clientes en una ruta",
+        "Un servicio de paquetería urgente con entrega antes de las diez",
+        "Un camión contratado entero para un solo cargador, sin otras mercancías",
+        "Un camión que viaja lleno a la ida y vacío a la vuelta por obligación legal"
+      ],
+      "respuesta": 2,
+      "explicacion": "En carga completa (Full Truck Load) el cliente contrata todo el vehículo y la mercancía va directa de origen a destino. Si la carga es pequeña, se usa el grupaje (LTL).",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general; Decreto 95/2012 («Combinación de diferentes modos de transporte»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el transporte sucesivo o segmentado?",
+      "opciones": [
+        "Un trayecto con un único porteador que responde él solo de todo el recorrido",
+        "El transporte que se repite cada semana con la misma ruta y cliente",
+        "El que divide una carga en varios camiones que salen a la vez",
+        "Un trayecto con varios porteadores y contratos distintos, uno por tramo"
+      ],
+      "respuesta": 3,
+      "explicacion": "En el transporte segmentado el cargador (o su transitario) contrata cada tramo por separado; cada porteador responde de su parte. En el multimodal hay un solo contrato y un solo responsable.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general; Decreto 95/2012 («Combinación de diferentes modos de transporte»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Una pyme sin departamento de transporte quiere enviar su primer contenedor a Chile. ¿A quién le conviene acudir?",
+      "opciones": [
+        "A un transitario, que organiza el transporte y los trámites",
+        "Directamente al capitán del buque que sale hacia Chile",
+        "A la autoridad portuaria del puerto de salida para que lo cargue",
+        "Al consulado de Chile, que se encarga de contratar la naviera"
+      ],
+      "respuesta": 0,
+      "explicacion": "El transitario conoce las navieras, reserva el espacio, prepara documentos, coordina el acarreo y el despacho. Para una empresa sin experiencia ahorra errores y tiempo.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general; Decreto 95/2012 («Combinación de diferentes modos de transporte»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "En el transporte marítimo, ¿qué son los servicios feeder?",
+      "opciones": [
+        "Buques cisterna que llevan combustible a los grandes portacontenedores en alta mar",
+        "Buques más pequeños que enlazan puertos secundarios con los grandes puertos hub",
+        "Servicios de remolque que ayudan a atracar a los buques en el muelle",
+        "Líneas que transportan solo contenedores vacíos de vuelta a Asia"
+      ],
+      "respuesta": 1,
+      "explicacion": "Los grandes portacontenedores escalan pocos puertos. Los feeders llevan y traen los contenedores entre esos hubs y los puertos menores de la región.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general; Decreto 95/2012 («Combinación de diferentes modos de transporte»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un servicio puerta a puerta?",
+      "opciones": [
+        "El que entrega solo en el puerto o aeropuerto de destino",
+        "El que obliga al destinatario a recoger la mercancía en la terminal",
+        "El que recoge en el almacén del expedidor y entrega en el del destinatario",
+        "El que lleva la mercancía del puerto de origen al de destino sin más tramos"
+      ],
+      "respuesta": 2,
+      "explicacion": "Puerta a puerta incluye la recogida, el transporte principal y la entrega final. Puerto a puerto cubre solo el tramo entre terminales; el resto lo organizan las partes.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general; Decreto 95/2012 («Combinación de diferentes modos de transporte»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Dónde puede un cargador buscar posibles transportistas por carretera para una operación concreta?",
+      "opciones": [
+        "En el registro civil del municipio donde está la empresa",
+        "En la web de la Agencia Tributaria, sección de grandes contribuyentes",
+        "En el boletín de la comunidad autónoma, que publica sus tarifas cada mes",
+        "En bolsas de carga, asociaciones del sector y directorios profesionales"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las bolsas de carga en línea ponen en contacto cargas y vehículos disponibles; las asociaciones y directorios del sector permiten pedir varias ofertas y comparar.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general; Decreto 95/2012 («Combinación de diferentes modos de transporte»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un armador o naviera?",
+      "opciones": [
+        "La empresa que explota buques y presta el transporte marítimo",
+        "El agente que tramita el despacho aduanero de la mercancía en el puerto",
+        "La empresa que fabrica los contenedores de acero",
+        "El organismo que vigila la seguridad de los puertos"
+      ],
+      "respuesta": 0,
+      "explicacion": "La naviera (o armador) opera los buques y es el porteador efectivo por mar. Puede ser propietaria del buque o fletarlo de otro.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general; Decreto 95/2012 («Combinación de diferentes modos de transporte»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

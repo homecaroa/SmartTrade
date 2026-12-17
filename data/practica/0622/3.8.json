@@ -220,6 +220,150 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0622-3.8-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Un envío aéreo pesa 100 kg y mide 1,2 m³. Con la relación 1:6.000 (1 m³ = 166,67 kg), ¿cuál es el peso tasable?",
+      "opciones": [
+        "100 kg",
+        "120 kg",
+        "720 kg",
+        "200 kg"
+      ],
+      "respuesta": 3,
+      "explicacion": "Peso volumétrico = 1.200.000 cm³ / 6.000 = 200 kg. Se cobra por el mayor entre el peso real (100 kg) y el volumétrico: 200 kg.",
+      "criterio": "RA3.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.8-014",
+      "tipo": "opcion_unica",
+      "enunciado": "En grupaje por carretera se aplica 1 m³ = 333 kg. Un envío pesa 400 kg y ocupa 2 m³. ¿Qué peso se factura?",
+      "opciones": [
+        "666 kg",
+        "400 kg",
+        "333 kg",
+        "800 kg"
+      ],
+      "respuesta": 0,
+      "explicacion": "Peso volumétrico = 2 × 333 = 666 kg, mayor que el real (400 kg). Se factura por 666 kg.",
+      "criterio": "RA3.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.8-015",
+      "tipo": "opcion_unica",
+      "enunciado": "En una cotización marítima, ¿qué es el recargo BAF?",
+      "opciones": [
+        "El recargo que ajusta el flete a las variaciones del tipo de cambio entre monedas",
+        "El recargo que ajusta el flete a las variaciones del precio del combustible",
+        "La tasa por manipular el contenedor en la terminal",
+        "El cargo por emitir el conocimiento de embarque"
+      ],
+      "respuesta": 1,
+      "explicacion": "BAF (Bunker Adjustment Factor) corrige el flete según el precio del combustible del buque. El CAF corrige por tipo de cambio y los THC son de terminal.",
+      "criterio": "RA3.d",
+      "fuente": "Decreto 95/2012 («Costes: cálculo y control. Costes fijos y variables»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.8-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué son los THC en el transporte marítimo?",
+      "opciones": [
+        "Los impuestos de importación que cobra la aduana del país de destino",
+        "Los gastos de transporte por carretera hasta el almacén",
+        "Los gastos de manipulación del contenedor en la terminal portuaria",
+        "Los recargos por mercancía peligrosa en el buque"
+      ],
+      "respuesta": 2,
+      "explicacion": "Terminal Handling Charges: lo que se paga por mover el contenedor en la terminal de origen o destino. Según el Incoterm, los paga el vendedor o el comprador.",
+      "criterio": "RA3.d",
+      "fuente": "Decreto 95/2012 («Costes: cálculo y control. Costes fijos y variables»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.8-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Flete 1.500 USD + BAF 300 USD + THC de origen 200 €. Con 1 € = 1,10 USD, ¿cuánto cuesta en euros?",
+      "opciones": [
+        "2.000,00 €",
+        "1.980,00 €",
+        "2.180,00 €",
+        "1.836,36 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "Parte en dólares: 1.800 / 1,10 = 1.636,36 €. Más 200 € de THC: 1.836,36 €. Multiplicar por 1,10 en lugar de dividir da 1.980 €.",
+      "criterio": "RA3.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.8-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un viaje cuesta 720 € y la empresa quiere un margen del 20 % sobre el coste. ¿Qué precio debe ofrecer?",
+      "opciones": [
+        "864 €",
+        "740 €",
+        "900 €",
+        "576 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "Precio = 720 × 1,20 = 864 €. 900 € sería un margen del 20 % sobre el precio de venta (720 / 0,80).",
+      "criterio": "RA3.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.8-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un flete all in?",
+      "opciones": [
+        "Un flete que cubre la mercancía con un seguro a todo riesgo",
+        "Un precio que incluye el flete básico y los recargos",
+        "Un flete pagado por adelantado",
+        "Un flete para contenedores completos de un mismo cliente"
+      ],
+      "respuesta": 1,
+      "explicacion": "La tarifa all in agrupa flete y recargos (BAF, CAF…) en un solo importe, lo que facilita comparar ofertas. Hay que comprobar qué gastos quedan fuera (por ejemplo, THC).",
+      "criterio": "RA3.c",
+      "fuente": "Decreto 95/2012 («Costes: cálculo y control. Costes fijos y variables»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-3.8-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué el retorno en vacío encarece el transporte?",
+      "opciones": [
+        "Porque la ley obliga a pagar un impuesto por circular sin carga",
+        "Porque el camión vacío consume más combustible que el cargado",
+        "Porque el coste del viaje de vuelta sin carga se repercute en el precio de la ida",
+        "Porque el seguro del vehículo se duplica en todos los viajes de vuelta que hace sin carga"
+      ],
+      "respuesta": 2,
+      "explicacion": "Si el camión vuelve vacío, el porteador cobra en la ida lo de los dos trayectos. Las bolsas de carga y la colaboración entre cargadores ayudan a llenar la vuelta.",
+      "criterio": "RA3.e",
+      "fuente": "Decreto 95/2012 («Costes: cálculo y control. Costes fijos y variables»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

@@ -344,6 +344,24 @@
       "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0622-5.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué documento acompaña a los productos de origen animal que entran en la UE desde terceros países?",
+      "opciones": [
+        "El cuaderno ATA para la admisión temporal de mercancías en otro país",
+        "El documento sanitario común de entrada (DSCE), tramitado en TRACES",
+        "El certificado de origen preferencial EUR.1",
+        "La declaración del cargador de mercancías peligrosas"
+      ],
+      "respuesta": 1,
+      "explicacion": "El DSCE se presenta en el puesto de control fronterizo a través del sistema TRACES. El ATA es para admisión temporal y el EUR.1, para el origen preferencial.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

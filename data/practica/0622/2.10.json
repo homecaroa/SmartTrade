@@ -182,6 +182,186 @@
       "verificacion": "oficial",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0622-2.10-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué tres puertos españoles destacan en tráfico de contenedores?",
+      "opciones": [
+        "Bilbao, Gijón y A Coruña",
+        "Valencia, Algeciras y Barcelona",
+        "Huelva, Cartagena y Tarragona, por este orden",
+        "Santander, Vigo y Almería"
+      ],
+      "respuesta": 1,
+      "explicacion": "Valencia, Algeciras (gran puerto de transbordo) y Barcelona concentran la mayor parte del tráfico de contenedores español. Otros puertos destacan en graneles.",
+      "criterio": "RA2.a",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Terminales de carga y puntos de frontera»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.10-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué aeropuerto español mueve más carga aérea?",
+      "opciones": [
+        "Barcelona-El Prat",
+        "Zaragoza",
+        "Madrid-Barajas",
+        "Málaga-Costa del Sol"
+      ],
+      "respuesta": 2,
+      "explicacion": "Madrid-Barajas es el primero en carga, por delante de Barcelona y Zaragoza, que se ha especializado en vuelos de carga.",
+      "criterio": "RA2.a",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Terminales de carga y puntos de frontera»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.10-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un almacén de depósito temporal?",
+      "opciones": [
+        "Un almacén privado del importador donde guarda sus existencias durante todo el año natural",
+        "Un depósito del puerto para contenedores vacíos de las navieras",
+        "Una nave donde se reparan los embalajes dañados durante el viaje",
+        "Un recinto autorizado donde la mercancía no unionista espera su destino aduanero"
+      ],
+      "respuesta": 3,
+      "explicacion": "Al llegar a la UE, la mercancía queda en depósito temporal bajo vigilancia aduanera hasta que se le asigna un régimen (despacho a libre práctica, tránsito, depósito aduanero…).",
+      "criterio": "RA5.e",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Terminales de carga y puntos de frontera»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.10-014",
+      "tipo": "opcion_unica",
+      "enunciado": "En una terminal, ¿qué es el cut-off?",
+      "opciones": [
+        "La hora límite para entregar la carga o la documentación si se quiere embarcar",
+        "La hora a la que cierra la terminal para los camiones de las empresas de la zona",
+        "El corte de suministro eléctrico a los contenedores refrigerados",
+        "El descuento que se aplica a los clientes con más volumen"
+      ],
+      "respuesta": 0,
+      "explicacion": "Cada salida tiene un cut-off: si el contenedor o los documentos llegan después, la mercancía se queda en tierra y pasa a la siguiente salida.",
+      "criterio": "RA2.c",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Terminales de carga y puntos de frontera»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.10-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una cita o ventana de descarga en el almacén de destino?",
+      "opciones": [
+        "El plazo que tiene el cliente para pagar la factura del transporte",
+        "El horario asignado al camión para descargar en el muelle",
+        "La ventana del vehículo por la que se entregan los documentos",
+        "El mes en que se admiten devoluciones"
+      ],
+      "respuesta": 1,
+      "explicacion": "Muchos centros de distribución solo descargan con cita previa. Llegar fuera de la ventana supone esperas o rechazo, y hay que planificar la ruta para cumplirla.",
+      "criterio": "RA2.d",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Terminales de carga y puntos de frontera»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.10-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En transporte marítimo, ¿qué es el demurrage?",
+      "opciones": [
+        "El recargo por combustible que añade la naviera al flete básico de cada contenedor",
+        "La tasa que cobra el puerto por cada buque que atraca",
+        "El cargo por tener el contenedor en la terminal más días de los libres",
+        "La indemnización que paga la naviera si el buque llega tarde"
+      ],
+      "respuesta": 2,
+      "explicacion": "La naviera concede unos días libres. Si el contenedor sigue en la terminal después, se cobra demurrage por día; por eso hay que retirarlo a tiempo.",
+      "criterio": "RA2.e",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Terminales de carga y puntos de frontera»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.10-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el detention de un contenedor?",
+      "opciones": [
+        "La retención del contenedor por la aduana para someterlo a una inspección física",
+        "La multa por llevar un contenedor con más peso del autorizado",
+        "El cargo por almacenar contenedores vacíos en el depósito del puerto",
+        "El cargo por retener el contenedor fuera de la terminal más días de los libres"
+      ],
+      "respuesta": 3,
+      "explicacion": "Detention se cobra cuando el cliente se queda el contenedor (en su almacén) más tiempo del pactado antes de devolverlo vacío. Demurrage es dentro de la terminal.",
+      "criterio": "RA2.e",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Terminales de carga y puntos de frontera»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.10-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué información de la terminal de destino conviene conocer al planificar un envío?",
+      "opciones": [
+        "Horarios, capacidad, equipos de manipulación y documentos que exige",
+        "El nombre del director de la terminal y su número de teléfono directo",
+        "Las tarifas que la terminal cobra a otros clientes del sector",
+        "El número de trabajadores que tiene la terminal en cada turno"
+      ],
+      "respuesta": 0,
+      "explicacion": "Saber cuándo abre, qué puede manipular (pesos, refrigerados, peligrosas) y qué documentos pide evita esperas y rechazos en destino.",
+      "criterio": "RA2.c",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Terminales de carga y puntos de frontera»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.10-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la última milla en la distribución?",
+      "opciones": [
+        "El último kilómetro de autopista antes de llegar al puerto",
+        "El tramo final hasta el destinatario, que suele ser el más caro por envío",
+        "La distancia máxima que puede recorrer un camión sin repostar",
+        "El tramo de un viaje que se hace en tren después de salir del puerto de destino"
+      ],
+      "respuesta": 1,
+      "explicacion": "La última milla lleva el envío a la puerta del cliente. Es costosa por la dispersión de entregas, los intentos fallidos y la congestión urbana.",
+      "criterio": "RA2.c",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Terminales de carga y puntos de frontera»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.10-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué conviene comprobar el calado del puerto de destino al elegir buque?",
+      "opciones": [
+        "Porque el calado fija el precio del flete por cada contenedor",
+        "Porque determina cuántos días puede estar el buque atracado",
+        "Porque un buque de más calado que el disponible no puede entrar o atracar",
+        "Porque indica la temperatura del agua del puerto en la que tendrá que navegar el buque"
+      ],
+      "respuesta": 2,
+      "explicacion": "El calado del buque cargado debe ser menor que la profundidad del canal y del muelle. Si no, el buque no entra o tiene que ir con menos carga.",
+      "criterio": "RA2.d",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Terminales de carga y puntos de frontera»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

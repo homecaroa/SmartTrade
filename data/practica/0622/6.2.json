@@ -308,6 +308,60 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0622-6.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En el seguimiento de vehículos, ¿qué es una geocerca (geofence)?",
+      "opciones": [
+        "Una valla física que rodea las terminales de carga de un puerto o de un aeropuerto",
+        "Un límite de velocidad que se programa en el motor del camión",
+        "Una zona virtual que genera un aviso cuando el vehículo entra o sale de ella",
+        "El radio máximo que puede alejarse un camión de su base"
+      ],
+      "respuesta": 2,
+      "explicacion": "Con el GPS se dibujan zonas (cliente, puerto, frontera). Al cruzarlas, el sistema registra el hito y avisa: llegada, salida o desvío.",
+      "criterio": "RA6.b",
+      "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-6.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la ETA y por qué se actualiza durante el viaje?",
+      "opciones": [
+        "La hora efectiva de salida; se ajusta para poder cobrar los retrasos al cliente final",
+        "La tarifa estimada de transporte; se ajusta con el precio del combustible",
+        "El tiempo de espera en aduana; se ajusta según la cola de camiones",
+        "La hora estimada de llegada; se ajusta con el avance real para avisar al destino"
+      ],
+      "respuesta": 3,
+      "explicacion": "La ETA (Estimated Time of Arrival) permite al destinatario preparar la recepción. Si cambia por tráfico o incidencias, actualizarla evita esperas y costes.",
+      "criterio": "RA6.a",
+      "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-6.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En el transporte de mercancía de alto valor, ¿qué es la cadena de custodia?",
+      "opciones": [
+        "El registro de quién tiene la mercancía en cada momento y de cada entrega",
+        "La cadena de acero con la que se sujeta la carga de alto valor en la caja del vehículo",
+        "El seguro que cubre la mercancía durante el trayecto",
+        "El conjunto de cámaras de vigilancia instaladas en el almacén"
+      ],
+      "respuesta": 0,
+      "explicacion": "Documentar cada traspaso (quién entrega, quién recibe, cuándo y en qué estado, con precintos) permite saber dónde se produjo una pérdida o manipulación.",
+      "criterio": "RA6.b",
+      "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

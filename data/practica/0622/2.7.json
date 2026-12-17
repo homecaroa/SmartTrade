@@ -184,6 +184,186 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0622-2.7-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la colaboración horizontal entre cargadores?",
+      "opciones": [
+        "Un acuerdo por el que el fabricante compra a su proveedor la empresa de transporte",
+        "La coordinación entre los turnos de mañana y tarde de un mismo almacén",
+        "La cooperación entre la aduana y la policía en los controles de frontera",
+        "Empresas distintas que comparten camiones o almacenes para llenarlos mejor"
+      ],
+      "respuesta": 3,
+      "explicacion": "Dos o más cargadores, incluso competidores, juntan sus envíos para viajar con vehículos llenos y menos vacíos. Bajan costes y emisiones, aunque exige confianza y reglas claras.",
+      "criterio": "RA2.g",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Los Hubs o plataformas logísticas. Características»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.7-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un operador logístico 2PL?",
+      "opciones": [
+        "Una empresa que presta transporte o almacenaje con sus propios medios",
+        "Una empresa que diseña y coordina toda la cadena logística sin medios propios",
+        "El fabricante que hace su propia logística sin externalizar nada",
+        "Una plataforma digital que solo pone en contacto cargas y camiones"
+      ],
+      "respuesta": 0,
+      "explicacion": "El 2PL aporta un servicio concreto con activos propios (camiones, almacén). El 3PL integra varios servicios y el 4PL gestiona la cadena entera coordinando a otros.",
+      "criterio": "RA2.g",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Los Hubs o plataformas logísticas. Características»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.7-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Además del transporte, ¿qué servicios suele prestar un operador 3PL?",
+      "opciones": [
+        "Fabricación de los productos y diseño de sus envases",
+        "Almacenaje, preparación de pedidos, etiquetado y logística inversa",
+        "Gestión de la contabilidad, los impuestos y las nóminas del cliente",
+        "Publicidad y venta de los productos al consumidor final"
+      ],
+      "respuesta": 1,
+      "explicacion": "El 3PL integra servicios logísticos: almacén, picking, manipulación, distribución y devoluciones. La producción y la venta siguen siendo del cliente.",
+      "criterio": "RA2.g",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Los Hubs o plataformas logísticas. Características»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.7-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un acuerdo de nivel de servicio (SLA) con un operador logístico?",
+      "opciones": [
+        "El seguro de mercancías que contrata el operador logístico por su cuenta para cada envío",
+        "La factura mensual que el operador envía con sus tarifas",
+        "El documento que fija los indicadores de servicio exigidos y sus consecuencias",
+        "El permiso que da la administración para abrir un almacén"
+      ],
+      "respuesta": 2,
+      "explicacion": "El SLA concreta qué se mide (plazos, errores, roturas), qué valores se exigen y qué penalizaciones o bonificaciones se aplican. Es la base para controlar una externalización.",
+      "criterio": "RA2.h",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Los Hubs o plataformas logísticas. Características»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.7-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un microhub de distribución urbana?",
+      "opciones": [
+        "Un almacén automático en un polígono a las afueras de la ciudad",
+        "Un puerto seco con conexión ferroviaria situado dentro de un área urbana densa",
+        "Una terminal de contenedores de tamaño reducido en un puerto",
+        "Un pequeño punto en la ciudad desde el que se reparte en vehículos ligeros"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los microhubs acercan la mercancía al destino final; desde ellos se reparte en furgonetas eléctricas, bicicletas de carga o a pie, reduciendo tráfico y emisiones.",
+      "criterio": "RA1.d",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Los Hubs o plataformas logísticas. Características»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.7-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué inconveniente puede tener el esquema hub and spoke?",
+      "opciones": [
+        "Más manipulaciones y riesgo de congestión en el hub",
+        "Que obliga a usar más rutas que la conexión directa",
+        "Que no permite consolidar envíos de distintos orígenes",
+        "Que impide usar camiones de gran capacidad en las rutas"
+      ],
+      "respuesta": 0,
+      "explicacion": "Todo pasa por el hub: hay más manipulaciones, algunos envíos recorren más distancia y, si el hub se satura o falla, se resiente toda la red.",
+      "criterio": "RA2.d",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Los Hubs o plataformas logísticas. Características»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.7-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué interesa situar un centro logístico junto a autopistas y una terminal ferroviaria?",
+      "opciones": [
+        "Porque así la empresa no paga impuestos municipales sobre el suelo que ocupa",
+        "Porque mejora la accesibilidad y permite combinar modos de transporte",
+        "Porque la ley lo exige a todos los almacenes de más de mil metros",
+        "Porque reduce el número de trabajadores que necesita el almacén"
+      ],
+      "respuesta": 1,
+      "explicacion": "La ubicación condiciona costes y plazos: estar cerca de grandes vías y del ferrocarril acorta acarreos y abre la puerta al transporte intermodal.",
+      "criterio": "RA1.d",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Los Hubs o plataformas logísticas. Características»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.7-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En logística, ¿qué es una torre de control?",
+      "opciones": [
+        "La torre del aeropuerto que autoriza el despegue de los aviones de carga",
+        "La cabina elevada desde la que se manejan las grúas pórtico del muelle",
+        "Un centro que supervisa en tiempo real los flujos y transportistas de la cadena",
+        "El despacho del jefe de almacén, desde el que se ve toda la nave"
+      ],
+      "respuesta": 2,
+      "explicacion": "La torre de control logística reúne datos de pedidos, envíos y transportistas para anticipar incidencias y decidir. Es una función típica de los operadores 4PL.",
+      "criterio": "RA2.g",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Los Hubs o plataformas logísticas. Características»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.7-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un puerto hub de transbordo?",
+      "opciones": [
+        "Un puerto que solo atiende buques de pasaje y vehículos",
+        "Un puerto interior conectado al mar por ferrocarril",
+        "Un puerto reservado para graneles líquidos como el petróleo y sus derivados",
+        "Un puerto que recibe grandes buques y redistribuye sus contenedores a otros"
+      ],
+      "respuesta": 3,
+      "explicacion": "En un hub de transbordo buena parte de los contenedores no entran al país: pasan de un buque a otro (por ejemplo, de una línea intercontinental a un feeder).",
+      "criterio": "RA1.d",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Los Hubs o plataformas logísticas. Características»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-2.7-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa quiere externalizar su almacén. ¿Qué debe recoger el contrato con el operador?",
+      "opciones": [
+        "Los servicios, los indicadores de calidad, las tarifas y las penalizaciones",
+        "Únicamente el precio por palé almacenado y la duración del contrato",
+        "La obligación del operador de comprar la mercancía almacenada",
+        "La lista de trabajadores del cliente que pasan a cobrar del operador logístico"
+      ],
+      "respuesta": 0,
+      "explicacion": "Un contrato completo define qué se presta, cómo se mide (SLA), cuánto cuesta y qué pasa si no se cumple. Sin indicadores no se puede controlar al operador.",
+      "criterio": "RA2.g",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Los Hubs o plataformas logísticas. Características»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

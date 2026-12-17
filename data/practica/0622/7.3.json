@@ -344,6 +344,24 @@
       "verificacion": "oficial",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0622-7.3-022",
+      "tipo": "opcion_unica",
+      "enunciado": "En una venta EXW, ¿quién tiene interés en asegurar la mercancía desde el almacén del vendedor?",
+      "opciones": [
+        "El vendedor, que mantiene el riesgo hasta que la mercancía llega al almacén del comprador",
+        "El transportista, porque el Incoterm le obliga a asegurar la mercancía",
+        "Nadie: en EXW la mercancía viaja sin riesgo para ninguna de las partes",
+        "El comprador, que asume el riesgo desde que se pone la mercancía a su disposición"
+      ],
+      "respuesta": 3,
+      "explicacion": "En EXW el riesgo pasa al comprador en el almacén del vendedor. Todo el transporte va a su riesgo, así que es quien debe asegurarlo.",
+      "criterio": "RA7.f",
+      "fuente": "Conocimiento general del comercio internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

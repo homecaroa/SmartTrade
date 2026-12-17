@@ -344,6 +344,24 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0622-6.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene comunicarse con el conductor mediante una aplicación de transporte en lugar de por teléfono?",
+      "opciones": [
+        "Permite que el conductor conteste a los mensajes mientras conduce sin distraerse",
+        "Elimina la necesidad de llevar la carta de porte en el vehículo",
+        "Hace innecesario el tacógrafo para registrar los tiempos",
+        "Queda registro, se pueden enviar fotos y la entrega se confirma al momento"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las aplicaciones dejan constancia de mensajes e hitos, permiten adjuntar fotos y la prueba de entrega, y el conductor las usa en las paradas, no al volante.",
+      "criterio": "RA6.c",
+      "fuente": "Conocimiento general de sistemas de información logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }
