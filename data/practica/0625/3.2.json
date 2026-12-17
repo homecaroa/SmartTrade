@@ -290,6 +290,78 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-3.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué tipo de mercancía se usa la estantería ligera de picking manual?",
+      "opciones": [
+        "Para palés completos de mucho peso almacenados en grandes alturas",
+        "Para cajas y artículos pequeños que se manipulan a mano",
+        "Para perfiles largos como tubos y barras de acero",
+        "Para bidones de líquidos inflamables a la intemperie"
+      ],
+      "respuesta": 1,
+      "explicacion": "La estantería ligera (de baldas) almacena cajas y unidades sueltas a la altura del operario, para preparar pedidos a mano.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene instalar una entreplanta (altillo) en un almacén?",
+      "opciones": [
+        "Permite circular con carretillas contrapesadas por encima de las estanterías",
+        "Elimina la necesidad de pasillos entre las estanterías de la planta baja",
+        "Aprovecha la altura libre para ganar superficie útil sin ampliar la nave",
+        "Reduce la carga que soporta el suelo de la nave al repartir los pesos"
+      ],
+      "respuesta": 2,
+      "explicacion": "Una entreplanta crea un segundo nivel de trabajo o almacenaje sobre la planta, aprovechando el volumen de la nave. Debe calcularse su carga y tener accesos seguros.",
+      "criterio": "RA2.e",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un miniload?",
+      "opciones": [
+        "Una carretilla eléctrica pequeña para mover palés en los pasillos más estrechos de la nave",
+        "Una estantería dinámica para palés con rodillos por gravedad",
+        "Un contenedor plegable para el transporte de piezas pequeñas",
+        "Un almacén automático para cajas o bandejas, servido por un transelevador ligero"
+      ],
+      "respuesta": 3,
+      "explicacion": "El miniload almacena cajas y bandejas en estanterías altas y las lleva automáticamente al puesto de preparación (producto al hombre). Es para cargas ligeras, no para palés.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Un almacén de 2.000 m² dedica 1.200 m² a zonas de almacenaje. ¿Qué porcentaje de la superficie aprovecha para almacenar?",
+      "opciones": [
+        "60 %",
+        "40 %",
+        "120 %",
+        "1,67 %"
+      ],
+      "respuesta": 0,
+      "explicacion": "Aprovechamiento = 1.200 / 2.000 × 100 = 60 %. El resto son pasillos, muelles, oficinas y zonas de preparación.",
+      "criterio": "RA2.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

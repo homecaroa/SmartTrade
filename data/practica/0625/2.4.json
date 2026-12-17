@@ -290,6 +290,78 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-2.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Hay un plazo máximo de permanencia de las mercancías en depósito aduanero?",
+      "opciones": [
+        "Sí: noventa días, igual que en el depósito temporal del puerto",
+        "En general no: pueden permanecer sin límite de tiempo",
+        "Sí: un año, prorrogable una vez por otro año",
+        "Sí: seis meses, después se subastan"
+      ],
+      "respuesta": 1,
+      "explicacion": "El Código Aduanero de la Unión no fija, como regla, plazo de permanencia en depósito aduanero (la aduana puede fijarlo en casos excepcionales). El depósito temporal sí tiene un máximo de 90 días.",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué operaciones se pueden hacer con las mercancías en depósito aduanero?",
+      "opciones": [
+        "Transformarlas en productos distintos sin ningún tipo de autorización de la aduana competente",
+        "Venderlas al consumidor final dentro del almacén sin despacharlas",
+        "Manipulaciones usuales: conservarlas, presentarlas mejor o prepararlas para venderlas",
+        "Abrir los bultos y venderlos por unidades a particulares que visiten el depósito"
+      ],
+      "respuesta": 2,
+      "explicacion": "Se permiten las manipulaciones usuales (reembalar, etiquetar, clasificar, ventilar…) para conservarlas o prepararlas. Transformarlas requiere otro régimen, como el perfeccionamiento activo.",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué régimen permite importar mercancía no UE, transformarla y reexportarla sin pagar derechos?",
+      "opciones": [
+        "El despacho a libre práctica",
+        "El perfeccionamiento pasivo",
+        "La exportación definitiva",
+        "El perfeccionamiento activo"
+      ],
+      "respuesta": 3,
+      "explicacion": "En el perfeccionamiento activo se transforman mercancías no UE en la Unión sin pagar derechos si el producto se reexporta. El pasivo es lo contrario: se sacan mercancías UE para transformarlas fuera.",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué régimen permite que mercancía no UE circule entre dos puntos de la Unión sin pagar derechos?",
+      "opciones": [
+        "El tránsito externo",
+        "La importación temporal",
+        "La exportación temporal",
+        "El destino final"
+      ],
+      "respuesta": 0,
+      "explicacion": "Con el tránsito externo la mercancía viaja bajo control aduanero y con garantía, por ejemplo del puerto de llegada a un depósito aduanero del interior, sin pagar derechos hasta su despacho.",
+      "criterio": "RA1.d",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

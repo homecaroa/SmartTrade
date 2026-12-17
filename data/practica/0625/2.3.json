@@ -290,6 +290,78 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-2.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "En una etiqueta de producto químico según el Reglamento CLP, ¿qué indica el pictograma de una llama?",
+      "opciones": [
+        "Que el producto es inflamable",
+        "Que el producto es corrosivo",
+        "Que el producto es tóxico agudo",
+        "Que el producto es un gas a presión"
+      ],
+      "respuesta": 0,
+      "explicacion": "El Reglamento (CE) 1272/2008 (CLP) usa pictogramas en rombo rojo. La llama indica peligro de inflamabilidad; la corrosión, el cráneo y la bombona son otros pictogramas.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un cubeto de retención en un almacén de líquidos peligrosos?",
+      "opciones": [
+        "Un cubo de basura especial para los envases vacíos de producto químico del almacén",
+        "Un recipiente o recinto estanco bajo los depósitos que contiene los derrames",
+        "Una cubierta que protege los bidones de la lluvia en el patio",
+        "Un armario con ventilación para guardar los equipos de protección"
+      ],
+      "respuesta": 1,
+      "explicacion": "El cubeto recoge fugas y derrames para que no lleguen al suelo, al alcantarillado o a otros productos incompatibles.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué exige el almacenamiento de productos refrigerados?",
+      "opciones": [
+        "Guardarlos a temperatura ambiente durante el día y enfriarlos por la noche",
+        "Almacenarlos junto a los congelados para ahorrar energía en la cámara",
+        "Mantener sin interrupciones la cadena de frío y registrar las temperaturas",
+        "Revisar su temperatura solo cuando salen del almacén hacia el cliente"
+      ],
+      "respuesta": 2,
+      "explicacion": "Un corte de la cadena de frío puede estropear el producto o hacerlo peligroso. Por eso se controla y registra la temperatura de cámaras y muelles de forma continua.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué hay que alejar los aerosoles de las fuentes de calor en el almacén?",
+      "opciones": [
+        "Porque el calor cambia el color de la etiqueta y dificulta la lectura del código de barras",
+        "Porque los aerosoles absorben la humedad del ambiente y se oxidan",
+        "Porque el calor reduce el peso del envase y altera el inventario",
+        "Porque el calor aumenta la presión del envase y puede hacerlo estallar"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los aerosoles son envases a presión y suelen contener gases inflamables. El calor puede reventarlos y provocar un incendio.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

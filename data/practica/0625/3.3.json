@@ -272,6 +272,96 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-3.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En un almacén con flujo en U, ¿dónde están la recepción y la expedición?",
+      "opciones": [
+        "En lados opuestos, con la mercancía cruzando toda la nave de un extremo a otro",
+        "En plantas distintas comunicadas por un montacargas",
+        "En naves distintas unidas por una cinta transportadora",
+        "En el mismo lado de la nave, normalmente en muelles contiguos"
+      ],
+      "respuesta": 3,
+      "explicacion": "En el flujo en U se entra y se sale por el mismo frente: comparte muelles y personal y deja el fondo para lo de menor rotación. En el flujo en línea, recepción y expedición están en lados opuestos.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene el flujo en línea recta (pasante)?",
+      "opciones": [
+        "Separa por completo las entradas de las salidas y evita cruces de mercancía",
+        "Permite usar los mismos muelles para recibir y para expedir",
+        "Obliga a recorrer menos distancia a toda la mercancía que pasa por el almacén",
+        "Reduce la superficie de la nave a la mitad que el flujo en U"
+      ],
+      "respuesta": 0,
+      "explicacion": "En el flujo pasante la mercancía entra por un lado y sale por el opuesto. No hay cruces ni congestión en muelles, pero todo recorre la nave entera y se necesitan dos frentes de muelles.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la playa o zona de expedición?",
+      "opciones": [
+        "La zona exterior donde aparcan los camiones a la espera de que les den turno",
+        "El área junto a los muelles donde se agrupan los pedidos antes de cargarlos",
+        "El espacio reservado a los productos devueltos por los clientes",
+        "La zona de descanso del personal situada junto a los vestuarios"
+      ],
+      "respuesta": 1,
+      "explicacion": "En la playa de expedición se consolidan, revisan y ordenan por ruta los pedidos preparados, para que la carga sea rápida cuando llega el camión.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve una rampa niveladora en un muelle de carga?",
+      "opciones": [
+        "Para pesar el camión antes y después de la carga",
+        "Para elevar los palés hasta los niveles más altos de la estantería de la nave",
+        "Para salvar la diferencia de altura entre el muelle y la caja del camión",
+        "Para lavar las ruedas de los camiones antes de que entren en la nave"
+      ],
+      "respuesta": 2,
+      "explicacion": "La rampa niveladora une el suelo del muelle con la plataforma del vehículo, que varía de altura, para que las transpaletas y carretillas entren con seguridad.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué función cumple un abrigo de muelle (dock shelter)?",
+      "opciones": [
+        "Proteger a los conductores de la lluvia mientras esperan a que les asignen un muelle libre",
+        "Guardar los documentos de la mercancía durante la carga del camión",
+        "Señalizar con luces qué muelle está libre para el siguiente camión",
+        "Sellar el hueco entre el camión y la nave para aislar del frío, el calor y la lluvia"
+      ],
+      "respuesta": 3,
+      "explicacion": "El abrigo de muelle se ajusta alrededor de la caja del camión. Evita pérdidas de temperatura (clave en frío), entrada de agua y polvo, y mejora la seguridad.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

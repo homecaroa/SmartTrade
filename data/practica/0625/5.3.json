@@ -236,6 +236,132 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-5.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué indica una rotación de existencias baja?",
+      "opciones": [
+        "Que la mercancía se vende muy deprisa y hay un riesgo alto de rotura de stock en el almacén",
+        "Que el almacén tiene pocos operarios para preparar los pedidos",
+        "Que el precio de venta es inferior al precio de coste",
+        "Que el stock permanece mucho tiempo en el almacén y puede haber exceso u obsolescencia"
+      ],
+      "respuesta": 3,
+      "explicacion": "Rotación baja significa muchos días de stock: más coste de posesión, capital inmovilizado y riesgo de que el producto quede obsoleto.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Un almacén tiene 1.200 uds de un artículo y consume 60 uds al día. ¿Para cuántos días tiene cobertura?",
+      "opciones": [
+        "20 días",
+        "72 días",
+        "60 días",
+        "12 días"
+      ],
+      "respuesta": 0,
+      "explicacion": "Cobertura = stock / consumo diario = 1.200 / 60 = 20 días. Es otra forma de ver la rotación.",
+      "criterio": "RA4.b",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué fases componen el PMM económico de una empresa comercial?",
+      "opciones": [
+        "Aprovisionamiento, fabricación, venta y cobro a clientes",
+        "Almacenamiento de las mercaderías y cobro a los clientes",
+        "Fabricación y pago a los proveedores",
+        "Compra, transporte, fabricación y almacén"
+      ],
+      "respuesta": 1,
+      "explicacion": "La empresa comercial no fabrica: compra mercaderías, las almacena hasta venderlas y espera a cobrarlas. La fabricación solo aparece en la industrial.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa comercial tiene las mercaderías 40 días en el almacén y cobra a sus clientes a 30 días. ¿Cuál es su PMM económico?",
+      "opciones": [
+        "10 días",
+        "40 días",
+        "70 días",
+        "1.200 días"
+      ],
+      "respuesta": 2,
+      "explicacion": "PMM económico = periodo de almacenamiento + periodo de cobro = 40 + 30 = 70 días.",
+      "criterio": "RA4.b",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el periodo medio de cobro?",
+      "opciones": [
+        "Los días que tarda de media la empresa en pagar las facturas de sus proveedores",
+        "Los días que pasa la mercancía en el almacén antes de venderse",
+        "Los días que tarda el banco en abonar una transferencia",
+        "Los días que tarda de media la empresa en cobrar sus ventas a clientes"
+      ],
+      "respuesta": 3,
+      "explicacion": "El periodo de cobro se calcula como 365 / (ventas / saldo medio de clientes). Cuanto más largo, más financiación necesita la empresa.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el periodo medio de pago a proveedores?",
+      "opciones": [
+        "Los días que tarda de media la empresa en pagar sus compras",
+        "Los días que tarda de media la empresa en cobrar a sus clientes",
+        "Los días que dura el contrato de suministro con cada proveedor",
+        "Los días de retraso de los proveedores en sus entregas"
+      ],
+      "respuesta": 0,
+      "explicacion": "Es la financiación que dan los proveedores. Se resta del PMM económico para obtener el PMM financiero.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Con las mismas ventas, ¿qué le ocurre a la rotación si se reduce el stock medio?",
+      "opciones": [
+        "Disminuye, porque hay menos unidades para vender",
+        "Aumenta, porque el mismo consumo se cubre con menos existencias",
+        "No cambia, porque la rotación depende únicamente del volumen de las ventas",
+        "Se vuelve negativa hasta que se repone el stock"
+      ],
+      "respuesta": 1,
+      "explicacion": "Rotación = consumo / stock medio. Si el numerador se mantiene y el denominador baja, la rotación sube y los días de stock bajan.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

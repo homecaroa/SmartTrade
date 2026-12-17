@@ -344,6 +344,24 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-1.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve la herramienta «Copiar formato» (la brocha)?",
+      "opciones": [
+        "Para copiar el contenido de una celda sin llevarse su formato",
+        "Para borrar todos los formatos de la hoja de una sola vez",
+        "Para pintar a mano un gráfico o un dibujo encima de las celdas que se han seleccionado",
+        "Para aplicar a otras celdas el formato de una celda sin copiar su contenido"
+      ],
+      "respuesta": 3,
+      "explicacion": "La brocha toma fuentes, colores, bordes y formato de número de una celda y los aplica a otras. El contenido de las celdas de destino no cambia.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

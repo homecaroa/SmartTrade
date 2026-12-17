@@ -344,6 +344,24 @@
       "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-4.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "El personal de un almacén cuesta 180.000 € al año por 9.000 horas trabajadas. ¿Cuál es el coste por hora?",
+      "opciones": [
+        "20 €",
+        "50 €",
+        "2 €",
+        "200 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "Coste por hora = 180.000 / 9.000 = 20 €. Sirve para valorar el coste de cada operación según el tiempo que lleva.",
+      "criterio": "RA3.c",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

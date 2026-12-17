@@ -290,6 +290,78 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-3.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué consiste el just in time (JIT)?",
+      "opciones": [
+        "En recibir los materiales justo cuando se necesitan, con stocks mínimos",
+        "En almacenar grandes cantidades de materiales para no depender de los proveedores",
+        "En fabricar solo durante el turno de noche para ahorrar energía",
+        "En entregar los pedidos a los clientes antes de que los pidan"
+      ],
+      "respuesta": 0,
+      "explicacion": "El JIT reduce el stock al mínimo sincronizando entregas y consumo. Exige proveedores fiables y cercanos, y cualquier fallo de suministro para la producción.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el efecto látigo (bullwhip) en la cadena de suministro?",
+      "opciones": [
+        "El golpe que sufren los palés al frenar bruscamente un camión",
+        "La amplificación de las variaciones de demanda al subir de eslabón en la cadena",
+        "La rotura de stock que se produce en las tiendas en rebajas",
+        "El retraso que causa en toda la cadena un proveedor que entrega con un día de demora"
+      ],
+      "respuesta": 1,
+      "explicacion": "Una pequeña variación en el consumo final se convierte en grandes oscilaciones en los pedidos de mayoristas, fabricantes y proveedores. Compartir información de demanda lo atenúa.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la logística integral?",
+      "opciones": [
+        "Externalizar toda la logística de la empresa en un único operador de transporte por carretera",
+        "Usar exclusivamente medios automáticos en el almacén",
+        "Gestionar como un todo los flujos de aprovisionamiento, producción y distribución",
+        "Controlar solo el almacén de producto terminado de la empresa"
+      ],
+      "respuesta": 2,
+      "explicacion": "La logística integral coordina todas las fases, del proveedor al cliente (y la vuelta), buscando el menor coste total con el nivel de servicio pactado, en lugar de optimizar cada parte por separado.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un centro de distribución?",
+      "opciones": [
+        "La sede central de la empresa, donde se toman todas las decisiones de compra y de venta",
+        "El almacén de materias primas situado junto a la fábrica",
+        "La oficina de ventas que atiende las llamadas de los clientes",
+        "Un almacén que recibe, prepara y expide pedidos hacia tiendas o clientes de una zona"
+      ],
+      "respuesta": 3,
+      "explicacion": "El centro de distribución prioriza el flujo (recibir, preparar y enviar) sobre la custodia prolongada. Abastece a puntos de venta o clientes finales de un área geográfica.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

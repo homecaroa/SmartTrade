@@ -308,6 +308,60 @@
       "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-3.7-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué debe hacer el carretillero al empezar el turno?",
+      "opciones": [
+        "Cargar el palé más pesado para comprobar la potencia de la carretilla",
+        "Circular a la máxima velocidad por los pasillos vacíos durante unos minutos para calentar el motor",
+        "Revisar la carretilla: frenos, dirección, horquillas, bocina, luces y batería",
+        "Firmar el parte de producción del turno anterior"
+      ],
+      "respuesta": 2,
+      "explicacion": "La revisión diaria detecta averías antes de que causen un accidente. Si algo falla, la carretilla no se usa y se comunica al responsable.",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.7-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Una carretilla golpea un puntal de la estantería y lo deforma. ¿Qué se debe hacer?",
+      "opciones": [
+        "Enderezar el puntal con un martillo y seguir trabajando",
+        "Ignorarlo si la estantería no se ha caído ni se ha movido en ese momento",
+        "Taparlo con un palé para que no se vea el desperfecto",
+        "Comunicarlo, descargar la zona afectada y que la revise el responsable"
+      ],
+      "respuesta": 3,
+      "explicacion": "Un puntal dañado reduce la capacidad de la estantería. Se avisa, se descarga y señaliza la zona y una persona competente decide la reparación (la UNE-EN 15635 clasifica los daños por niveles).",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.7-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué está prohibido elevar personas en las horquillas de una carretilla?",
+      "opciones": [
+        "Porque no están diseñadas para ello y la persona puede caer o quedar atrapada",
+        "Porque así la carretilla gasta mucha más batería y se para en mitad del turno de trabajo",
+        "Porque las horquillas se desgastan antes y hay que cambiarlas",
+        "Porque reduce la velocidad de la carretilla en los pasillos"
+      ],
+      "respuesta": 0,
+      "explicacion": "Elevar personas solo se permite con equipos previstos para ello (plataformas o cestas homologadas). Las horquillas no tienen barandillas ni protecciones.",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }
