@@ -290,6 +290,78 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-3.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una carretilla trilateral?",
+      "opciones": [
+        "Una carretilla de tres ruedas que únicamente puede circular en línea recta por la nave",
+        "Una carretilla de pasillo estrecho que gira el cabezal para cargar a ambos lados",
+        "Una carretilla que lleva tres palés a la vez en la misma horquilla",
+        "Una carretilla que funciona con tres fuentes de energía distintas"
+      ],
+      "respuesta": 1,
+      "explicacion": "La trilateral toma y deja palés a izquierda, derecha y de frente girando el cabezal, así que trabaja en pasillos de poco más que su anchura y a gran altura.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un recogepedidos (order picker)?",
+      "opciones": [
+        "Una persona encargada de recibir por teléfono los pedidos de los clientes de la empresa",
+        "Un programa que reparte los pedidos entre los transportistas",
+        "Un equipo con plataforma que eleva al operario para preparar pedidos en altura",
+        "Una cinta que clasifica los pedidos por destino de forma automática"
+      ],
+      "respuesta": 2,
+      "explicacion": "El recogepedidos sube al operario junto con la carga hasta el nivel donde está el artículo, para tomar unidades o cajas de estanterías altas.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un AGV en un almacén?",
+      "opciones": [
+        "Una grúa manual que se usa para levantar las cargas más pesadas del almacén",
+        "Un sistema de alarma que avisa de la caída de un palé",
+        "Un almacén de gran volumen para mercancías a granel",
+        "Un vehículo de guiado automático que mueve cargas sin conductor"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los AGV (Automated Guided Vehicles) siguen rutas guiadas por láser, imanes o visión para transportar palés o carros. Reducen tareas repetitivas y errores.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué indica la capacidad nominal de una carretilla elevadora?",
+      "opciones": [
+        "La carga máxima que puede elevar a un centro de carga y altura determinados",
+        "La velocidad máxima a la que puede circular por la nave con la carga levantada",
+        "El número de horas que puede trabajar sin recargar la batería",
+        "El número de palés que puede mover en una hora de trabajo"
+      ],
+      "respuesta": 0,
+      "explicacion": "La capacidad nominal se da para un centro de carga concreto (por ejemplo, 500 mm). Si la carga está más lejos o se eleva más, la capacidad real disminuye: lo indica la placa de cargas.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

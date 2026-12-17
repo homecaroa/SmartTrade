@@ -272,6 +272,96 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-3.5-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En preparación de pedidos, ¿qué es una línea de pedido?",
+      "opciones": [
+        "Cada pedido completo de un mismo cliente en el día",
+        "Cada referencia distinta de un pedido con su cantidad",
+        "La fila de operarios que espera en la zona de picking",
+        "La ruta que sigue el preparador por los pasillos"
+      ],
+      "respuesta": 1,
+      "explicacion": "Un pedido con tres artículos distintos tiene tres líneas, sea cual sea la cantidad de cada uno. Las líneas por hora son la medida habitual de productividad del picking.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.5-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el put-to-light?",
+      "opciones": [
+        "Un sistema que ilumina el pasillo de la nave donde hay más pedidos pendientes de preparar",
+        "Un sistema de alumbrado que se enciende al pasar el operario",
+        "Un sistema en el que unas luces indican en qué casillero depositar cada artículo",
+        "Un sistema que marca con luz los palés que van a caducar"
+      ],
+      "respuesta": 2,
+      "explicacion": "En el put-to-light el operario lleva artículos recogidos por lotes y las luces le indican en qué hueco (pedido) dejar cada unidad. El pick-to-light, en cambio, indica de dónde coger.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.5-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Tres preparadores trabajan 7 horas y sirven 630 líneas de pedido. ¿Cuál es su productividad media?",
+      "opciones": [
+        "90 líneas por hora y operario",
+        "210 líneas por hora y operario",
+        "10 líneas por hora y operario",
+        "30 líneas por hora y operario"
+      ],
+      "respuesta": 3,
+      "explicacion": "Horas trabajadas = 3 × 7 = 21; 630 / 21 = 30 líneas por hora y operario. 90 son las líneas por hora del equipo entero.",
+      "criterio": "RA2.f",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.5-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la reposición en la zona de picking?",
+      "opciones": [
+        "Rellenar las ubicaciones de picking con mercancía de la zona de reserva",
+        "Devolver al proveedor la mercancía que no se ha vendido",
+        "Sustituir a los operarios que terminan su turno de trabajo por otros del turno siguiente",
+        "Repetir un pedido que salió con errores hacia el cliente"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las ubicaciones de picking tienen poca cantidad a mano del operario; cuando bajan de un mínimo se reponen desde la reserva para no interrumpir la preparación.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.5-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué se diseñan recorridos de picking (por ejemplo, en S) en un almacén?",
+      "opciones": [
+        "Para que todos los operarios pasen por la oficina del encargado en cada vuelta",
+        "Para reducir la distancia que recorre el preparador en cada pedido",
+        "Para que la mercancía de mayor peso salga siempre la última",
+        "Para que el preparador recorra todos los pasillos de la nave"
+      ],
+      "respuesta": 1,
+      "explicacion": "Buena parte del tiempo de picking es desplazamiento. Ordenar las ubicaciones de cada pedido según una ruta (en S, de retorno…) acorta recorridos y aumenta la productividad.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

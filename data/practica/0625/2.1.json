@@ -272,6 +272,96 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-2.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Puede el depositante reclamar la mercancía antes de que termine el plazo pactado del depósito?",
+      "opciones": [
+        "No, debe esperar en todo caso a que venza el plazo pactado en el contrato",
+        "Si demuestra ante un juez que la mercancía corre peligro",
+        "Cuando el depositario ha incumplido alguna de sus obligaciones",
+        "Sí, puede pedirla cuando quiera, pagando lo que deba al depositario"
+      ],
+      "respuesta": 3,
+      "explicacion": "El depósito se hace en interés del depositante: puede reclamar la cosa cuando quiera, aunque se fijara un plazo, abonando la retribución y los gastos que correspondan.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el derecho de retención del depositario?",
+      "opciones": [
+        "Retener la mercancía hasta que se le pague lo que se le debe por el depósito",
+        "Quedarse con una parte de la mercancía como pago del servicio",
+        "Negarse a recibir mercancía de un depositante que no le guste",
+        "Vender la mercancía sin avisar al depositante si el depósito dura más de un año"
+      ],
+      "respuesta": 0,
+      "explicacion": "Si el depositante no paga la retribución o los gastos, el depositario puede retener la mercancía hasta cobrar. No puede quedársela ni venderla por su cuenta.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué documento acredita ante el depositante que el almacén ha recibido la mercancía?",
+      "opciones": [
+        "La factura mensual del servicio de almacenaje que emite el proveedor",
+        "El resguardo o recibo de depósito, con la mercancía y su estado",
+        "La ficha de datos de seguridad de los productos depositados",
+        "El albarán de salida que firma el transportista al recoger"
+      ],
+      "respuesta": 1,
+      "explicacion": "El resguardo identifica la mercancía, la cantidad, el estado aparente y las condiciones. Es la prueba del depósito y se presenta para retirarla.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En los almacenes generales de depósito, ¿qué permite el warrant?",
+      "opciones": [
+        "Vender la mercancía al propio almacén al precio que fije el mercado ese día",
+        "Exportar la mercancía sin pasar por la aduana de salida",
+        "Pignorar la mercancía depositada para obtener financiación sin moverla",
+        "Asegurar la mercancía contra incendio sin pagar prima"
+      ],
+      "respuesta": 2,
+      "explicacion": "Junto al resguardo, el almacén general puede emitir un warrant (boletín de prenda): el depositante lo entrega a un banco como garantía de un préstamo sobre la mercancía.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué conviene dejar claro sobre el seguro en un contrato de depósito de mercancías?",
+      "opciones": [
+        "Que el almacén responde de cualquier daño aunque no tenga culpa",
+        "Que el depositante no puede asegurar la mercancía por su cuenta",
+        "Que el seguro lo paga siempre el transportista que la entrega",
+        "Quién asegura la mercancía, por qué valor y contra qué riesgos"
+      ],
+      "respuesta": 3,
+      "explicacion": "Sin pacto, pueden quedar huecos (incendio, robo, inundación) o duplicar coberturas. El contrato debe fijar quién contrata el seguro, el valor asegurado y los riesgos cubiertos.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

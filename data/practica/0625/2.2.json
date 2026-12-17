@@ -272,6 +272,96 @@
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0625-2.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ley regula en España el transporte terrestre y sus actividades auxiliares, como el almacenaje-distribución?",
+      "opciones": [
+        "La Ley 16/1987, de Ordenación de los Transportes Terrestres (LOTT)",
+        "La Ley 15/2009, del contrato de transporte terrestre de mercancías",
+        "La Ley 31/1995, de Prevención de Riesgos Laborales",
+        "El Código Aduanero de la Unión, en sus disposiciones generales"
+      ],
+      "respuesta": 0,
+      "explicacion": "La LOTT ordena el transporte terrestre y las actividades auxiliares y complementarias (agencias, transitarios, almacenistas-distribuidores, operadores logísticos). La Ley 15/2009 regula el contrato de transporte.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué reglamento fija la seguridad contra incendios en establecimientos industriales como un almacén?",
+      "opciones": [
+        "El RD 486/1997, sobre condiciones mínimas de seguridad y salud en los lugares de trabajo",
+        "El RD 2267/2004, de seguridad contra incendios en establecimientos industriales",
+        "El Reglamento (CE) 852/2004, de higiene de los productos alimenticios",
+        "El Acuerdo ADR sobre transporte de mercancías peligrosas por carretera"
+      ],
+      "respuesta": 1,
+      "explicacion": "El RSCIEI (RD 2267/2004) clasifica los establecimientos por su riesgo intrínseco y exige medidas: sectorización, detección, extinción y evacuación.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué norma técnica trata el uso, mantenimiento e inspección de las estanterías metálicas de almacenaje?",
+      "opciones": [
+        "La ISO 9001",
+        "La ISO 14001",
+        "La UNE-EN 15635",
+        "La UNE-EN 13698"
+      ],
+      "respuesta": 2,
+      "explicacion": "La UNE-EN 15635 fija cómo usar y mantener los equipos de almacenaje: inspecciones periódicas, clasificación de daños y responsable de seguridad de las estanterías.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué debe hacer un almacén con los residuos que genera, como palés rotos, film o cartón?",
+      "opciones": [
+        "Quemarlos en el patio del almacén para no pagar su retirada",
+        "Dejarlos junto a la mercancía almacenada hasta que se acumule un camión completo",
+        "Mezclarlos con la basura doméstica en los contenedores de la calle",
+        "Separarlos y entregarlos a un gestor autorizado o a un sistema de reciclaje"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los residuos comerciales e industriales se separan por tipo y se entregan a gestores autorizados. La valorización (reciclar madera, film y cartón) reduce costes y es obligación legal.",
+      "criterio": "RA1.e",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-2.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo cubre un almacenista los daños que pueda causar a la mercancía de sus clientes?",
+      "opciones": [
+        "Con un seguro de responsabilidad civil adecuado a su actividad",
+        "Con el seguro obligatorio de los vehículos y carretillas de la empresa",
+        "Con un aval bancario que deposita en el ayuntamiento",
+        "Con el seguro de vida colectivo de sus trabajadores"
+      ],
+      "respuesta": 0,
+      "explicacion": "El almacenista responde de la mercancía que custodia. Un seguro de responsabilidad civil (y, a menudo, de mercancías en depósito) protege su patrimonio y al cliente.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

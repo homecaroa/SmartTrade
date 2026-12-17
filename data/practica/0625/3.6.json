@@ -326,6 +326,42 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-3.6-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué medidas en planta tiene el palé americano o universal?",
+      "opciones": [
+        "1.200 × 800 mm",
+        "800 × 600 mm",
+        "1.200 × 1.000 mm",
+        "1.000 × 1.000 mm"
+      ],
+      "respuesta": 2,
+      "explicacion": "El palé universal (o americano, ISO) mide 1.200 × 1.000 mm. El europeo es 1.200 × 800 mm y el medio palé, 800 × 600 mm.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-3.6-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un GRG (gran recipiente para granel, IBC)?",
+      "opciones": [
+        "Una caja de cartón ondulado de gran tamaño para muebles",
+        "Un silo fijo de hormigón que se construye junto al almacén",
+        "Un camión cisterna pequeño para el reparto de gasóleo de calefacción a los domicilios particulares",
+        "Un contenedor de unos 1.000 litros con jaula y base de palé para líquidos o graneles"
+      ],
+      "respuesta": 3,
+      "explicacion": "El GRG o IBC es un depósito de plástico de alrededor de 1.000 litros protegido por una jaula metálica y montado sobre un palé, para manipularlo con carretilla.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de logística de almacenamiento; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

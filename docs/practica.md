@@ -168,7 +168,10 @@ Encargo del dueño: el centro va a revisar la app. Se buscó lo que un profesor 
     al 70 % tenía la correcta como la más larga; corregidas una a una hasta cero. Las auditorías cazaron seis
     duplicados con otras asignaturas o con la unidad 1 (fluvio-marítimo, cross-docking, logística inversa, empatía en
     1709, descarga en DAP, agente de carga IATA) y se sustituyeron.
-  - Pendiente: Logística de almacenamiento (89), Gestión administrativa (65) y Gestión económica (42). Inglés profesional y Habilidades
+  - Hecho (17/12/2026): Logística de almacenamiento, sus 32 tests con 20 o más (+89 en 21 tests). Todas «general»
+    (hoja de cálculo, depósito, normativa de almacenaje, equipos, stocks) o cálculos con los datos del enunciado.
+    Sesgo de longitud: siete de cada diez con la correcta como la más larga al redactarlas; corregidas hasta cero.
+  - Pendiente: Gestión administrativa (65) y Gestión económica (42). Inglés profesional y Habilidades
     comunicativas ya tienen 20 o más en cada test.
 - **Lo que cuesta:** un intento de un test que hoy tiene 20-30 preguntas pasa a tener 10. A cambio, repetir trae
   preguntas distintas.

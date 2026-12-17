@@ -254,6 +254,114 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-5.5-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la lista de preparación (picking list)?",
+      "opciones": [
+        "La relación de bultos que acompaña a la mercancía en el camión hasta el almacén del cliente",
+        "La factura que el almacén emite al cliente por el pedido",
+        "El parte de incidencias que se rellena en la recepción",
+        "El documento que indica al preparador qué artículos, cuántos y dónde recogerlos"
+      ],
+      "respuesta": 3,
+      "explicacion": "La picking list (en papel o en el terminal) ordena las líneas del pedido por ubicación. La lista de bultos que va con el envío es el packing list.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.5-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el packing list?",
+      "opciones": [
+        "La relación de bultos del envío con su contenido, peso y medidas",
+        "El documento que indica dónde está ubicado cada artículo en el almacén",
+        "La lista de embalajes disponibles en el almacén para preparar",
+        "El albarán que firma el proveedor al entregar la mercancía"
+      ],
+      "respuesta": 0,
+      "explicacion": "El packing list detalla qué hay en cada bulto. Lo usan el transportista, la aduana y el destinatario para comprobar el envío.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.5-017",
+      "tipo": "opcion_unica",
+      "enunciado": "De 600 pedidos enviados en un mes, 18 fueron devueltos. ¿Cuál es la tasa de devoluciones?",
+      "opciones": [
+        "18 %",
+        "3,0 %",
+        "0,3 %",
+        "33 %"
+      ],
+      "respuesta": 1,
+      "explicacion": "Tasa = 18 / 600 × 100 = 3 %. Analizar los motivos (error de preparación, daño, desistimiento) ayuda a reducirla.",
+      "criterio": "RA4.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.5-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un cliente reclama que le llegó un artículo equivocado. ¿Qué debe hacer primero el almacén?",
+      "opciones": [
+        "Pedirle que pague el envío de vuelta antes de revisar nada",
+        "Esperar a que la reclamación llegue por escrito y por correo certificado",
+        "Registrar la incidencia, comprobar la causa y organizar el cambio",
+        "Descontar el coste del error del sueldo del preparador"
+      ],
+      "respuesta": 2,
+      "explicacion": "La incidencia se registra (pedido, artículo, causa), se resuelve con el cliente y se analiza para evitar que se repita: ubicaciones confusas, códigos parecidos, falta de verificación.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.5-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una no conformidad de un proveedor en la recepción?",
+      "opciones": [
+        "La negativa del proveedor a firmar el contrato de suministro",
+        "La diferencia entre el precio de compra y el de venta",
+        "Un retraso del transportista en la entrega que no es imputable al proveedor",
+        "Un incumplimiento de lo pedido: cantidad, calidad, plazo o documentación"
+      ],
+      "respuesta": 3,
+      "explicacion": "La no conformidad se documenta y se comunica al proveedor para reclamar o devolver. Su registro permite evaluar y seleccionar proveedores.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.5-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué debe hacerse en el sistema al recibir un artículo nuevo que nunca se había almacenado?",
+      "opciones": [
+        "Darlo de alta en el maestro de artículos con su código, descripción y datos logísticos",
+        "Ubicarlo en cualquier hueco libre sin registrarlo hasta que se venda",
+        "Registrarlo con el código de otro artículo parecido que ya exista en el sistema para ahorrar tiempo",
+        "Esperar al inventario anual para incluirlo en el sistema"
+      ],
+      "respuesta": 0,
+      "explicacion": "Sin alta en el maestro (código EAN, unidad de medida, peso, dimensiones, ubicación) el artículo no se puede controlar ni servir. Usar códigos de otros artículos genera errores.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

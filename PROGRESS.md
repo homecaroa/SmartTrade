@@ -10,8 +10,11 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Logística de almacenamiento: 20 preguntas en todos los tests (17/12/2026)
+21 tests ampliados (+89); los 32 de 0625 tienen ya 20 o más. Banco: 3.487 preguntas. Pendientes 0627 (65) y 0623 (42).
+
 ## Transporte internacional: 20 preguntas en todos los tests (17/12/2026)
-Unidades 2 y 3 y siete tests sueltos ampliados (+126): los 40 tests de 0622 tienen ya 20 o más. Banco: 3.398 preguntas. Pendientes 0625, 0627 y 0623.
+Unidades 2 y 3 y siete tests sueltos ampliados (+126): los 40 tests de 0622 tienen ya 20 o más. Banco: 3.398 preguntas. 
 
 ## Itinerario personal para la empleabilidad I (17/12/2026)
 Módulo 1709 dado de alta: 5 unidades, 18 tests, 360 preguntas. RA y criterios literales del RD 659/2023, anexo V; unidades del índice del libro. Lo laboral y de prevención citado por artículo del BOE (ET, LPRL, RSP, LGSS) y marcado «oficial». Detalle en `docs/practica.md`.

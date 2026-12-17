@@ -254,6 +254,114 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-5.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Con un stock de seguridad de 100 uds y lotes de pedido de 400 uds, ¿cuál es el stock medio?",
+      "opciones": [
+        "500 uds",
+        "200 uds",
+        "250 uds",
+        "300 uds"
+      ],
+      "respuesta": 3,
+      "explicacion": "Stock medio = stock de seguridad + lote / 2 = 100 + 400 / 2 = 300 uds.",
+      "criterio": "RA4.b",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Demanda de 30 uds/día, plazo de entrega de 5 días y stock de seguridad de 50 uds. ¿Cuál es el punto de pedido?",
+      "opciones": [
+        "200 uds",
+        "150 uds",
+        "250 uds",
+        "80 uds"
+      ],
+      "respuesta": 0,
+      "explicacion": "Punto de pedido = demanda diaria × plazo + stock de seguridad = 30 × 5 + 50 = 200 uds.",
+      "criterio": "RA4.c",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué consiste el sistema de revisión periódica de stocks?",
+      "opciones": [
+        "Se lanza un pedido de tamaño fijo en cuanto el stock baja del punto de pedido calculado",
+        "Se revisa el stock en fechas fijas y se pide lo necesario hasta un nivel objetivo",
+        "Se repone cada artículo en cuanto sale una sola unidad del almacén",
+        "Se hace un inventario físico anual y se compra una vez al año"
+      ],
+      "respuesta": 1,
+      "explicacion": "En revisión periódica el intervalo es fijo y la cantidad variable. En revisión continua (punto de pedido) la cantidad es fija y el momento, variable.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué incluye el coste de emisión o de lanzamiento de un pedido?",
+      "opciones": [
+        "El precio de compra de todas las unidades que se piden al proveedor en ese pedido",
+        "El coste de mantener las unidades almacenadas durante el año",
+        "Los costes administrativos de preparar, enviar, recibir y controlar cada pedido",
+        "El beneficio que se obtiene al vender las unidades pedidas"
+      ],
+      "respuesta": 2,
+      "explicacion": "Es lo que cuesta cada pedido sea cual sea su tamaño: gestión de compras, transporte fijo, recepción y control. Cuanto más alto, más conviene pedir lotes grandes.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué supuestos simplificadores asume el modelo de Wilson?",
+      "opciones": [
+        "Demanda aleatoria, plazos de entrega variables y roturas de stock permitidas en el cálculo",
+        "Precios con descuentos por volumen y transporte gratuito",
+        "Capacidad de almacén ilimitada y coste de pedido nulo",
+        "Demanda constante y conocida, plazo de entrega fijo y sin roturas de stock"
+      ],
+      "respuesta": 3,
+      "explicacion": "Wilson supone demanda regular y conocida, reposición instantánea o con plazo fijo, costes constantes y sin roturas. En la realidad se añade un stock de seguridad.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve el stock de seguridad en el cálculo del punto de pedido?",
+      "opciones": [
+        "Para cubrir aumentos de demanda o retrasos del proveedor durante la reposición",
+        "Para aprovechar descuentos por comprar grandes cantidades",
+        "Para que el almacén esté lleno en todo momento al máximo de su capacidad de almacenaje",
+        "Para cumplir la obligación legal de tener un stock mínimo"
+      ],
+      "respuesta": 0,
+      "explicacion": "El punto de pedido cubre la demanda prevista durante el plazo de entrega; el stock de seguridad absorbe lo imprevisto (más consumo o retrasos).",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

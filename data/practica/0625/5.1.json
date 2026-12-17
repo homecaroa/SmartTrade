@@ -272,6 +272,96 @@
       "verificacion": "general",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0625-5.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Entran 200 uds a 5 € y después 100 uds a 6 €. Salen 250 uds. Con el método FIFO, ¿cuál es el coste de la salida?",
+      "opciones": [
+        "1.250 €",
+        "1.400 €",
+        "1.375 €",
+        "1.300 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "FIFO: salen primero las 200 uds a 5 € (1.000 €) y luego 50 uds a 6 € (300 €). Total: 1.300 €.",
+      "criterio": "RA4.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el stock de anticipación o estacional?",
+      "opciones": [
+        "El que se acumula antes de un pico de demanda previsto, como la campaña de Navidad",
+        "El que se guarda por si llega un pedido urgente de un cliente nuevo de otra zona geográfica",
+        "El que se ha quedado anticuado y ya no se puede vender",
+        "El que está en camino desde el proveedor hasta el almacén"
+      ],
+      "respuesta": 0,
+      "explicacion": "Se fabrica o compra por adelantado para cubrir picos estacionales que la capacidad normal no puede atender en el momento.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué costes provoca una rotura de stock?",
+      "opciones": [
+        "Un aumento del coste de almacenaje por tener más mercancía",
+        "Ventas perdidas, clientes insatisfechos y pedidos urgentes más caros",
+        "Una reducción del IVA que la empresa debe ingresar a Hacienda",
+        "Ninguno, porque los clientes esperan a que se reponga el artículo que les falta"
+      ],
+      "respuesta": 1,
+      "explicacion": "Sin stock, la venta se pierde o se retrasa, el cliente puede irse a la competencia y la reposición urgente suele salir más cara.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el stock especulativo?",
+      "opciones": [
+        "El que se guarda para cubrir errores en la previsión de la demanda",
+        "El que corresponde a artículos dañados pendientes de revisión",
+        "El que se compra de más ante una subida de precios prevista",
+        "El que se presta a otra empresa del grupo durante un tiempo"
+      ],
+      "respuesta": 2,
+      "explicacion": "Se compra por encima de lo necesario para aprovechar un precio bajo o adelantarse a una subida. Tiene riesgo: si el precio baja, se pierde.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el PGC, ¿qué se hace si el valor neto realizable de unas existencias cae por debajo de su coste?",
+      "opciones": [
+        "Se mantiene el coste hasta que se vendan las existencias",
+        "Se sube el precio de venta hasta recuperar el coste",
+        "Se dan de baja todas las existencias del almacén",
+        "Se registra una corrección valorativa por deterioro"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las existencias se valoran por su coste, pero si su valor neto realizable es menor, se reconoce un deterioro con cargo a resultados (prudencia).",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de gestión de stocks; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
     }
   ]
 }

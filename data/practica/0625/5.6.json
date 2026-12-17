@@ -218,6 +218,150 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-5.6-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántas cifras tiene un código EAN-13 y qué indica la última?",
+      "opciones": [
+        "Trece; la última indica el país del fabricante",
+        "Doce; la última indica el precio",
+        "Trece; la última es un dígito de control",
+        "Diez; la última indica el lote"
+      ],
+      "respuesta": 2,
+      "explicacion": "El EAN-13 tiene 13 dígitos; el último se calcula a partir de los demás y permite detectar errores de lectura o de tecleo.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.6-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el GTIN de GS1?",
+      "opciones": [
+        "Un sistema para localizar por satélite los camiones de reparto de la empresa",
+        "La etiqueta que identifica cada palé que se expide",
+        "El código del almacén en el registro de empresas",
+        "El número mundial que identifica de forma única un artículo comercial"
+      ],
+      "respuesta": 3,
+      "explicacion": "El GTIN (Global Trade Item Number) identifica productos; el EAN-13 es una de sus formas. Los palés o unidades logísticas se identifican con el SSCC.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.6-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace una alerta de stock mínimo en un programa de gestión?",
+      "opciones": [
+        "Avisa cuando un artículo baja del nivel fijado para lanzar la reposición",
+        "Bloquea las ventas del artículo hasta que se haga un nuevo inventario físico",
+        "Borra del sistema los artículos con pocas unidades",
+        "Sube automáticamente el precio de venta del artículo"
+      ],
+      "respuesta": 0,
+      "explicacion": "La alerta (o la propuesta de pedido automática) evita depender de la memoria del responsable y reduce las roturas de stock.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.6-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un sistema MRP?",
+      "opciones": [
+        "Un sistema de radiofrecuencia para localizar los palés dentro del almacén en tiempo real",
+        "Un sistema que calcula las necesidades de materiales a partir del plan de producción",
+        "Un tipo de estantería móvil para piezas de recambio",
+        "Un método de valoración de existencias admitido por el PGC"
+      ],
+      "respuesta": 1,
+      "explicacion": "El MRP (Material Requirements Planning) parte de lo que se va a fabricar, la lista de materiales y el stock disponible para decidir qué comprar o fabricar y cuándo.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.6-017",
+      "tipo": "opcion_unica",
+      "enunciado": "En un SGA, ¿para qué sirve un código de ubicación como «03-12-04-B»?",
+      "opciones": [
+        "Para indicar la fecha de caducidad del artículo almacenado en ese hueco",
+        "Para identificar al operario que ubicó la mercancía",
+        "Para identificar pasillo, módulo, nivel y hueco donde está la mercancía",
+        "Para indicar el número de pedido del cliente"
+      ],
+      "respuesta": 2,
+      "explicacion": "Cada hueco tiene una dirección única. El SGA asigna ubicaciones y guía al operario a ellas, lo que permite la ubicación caótica sin perder la mercancía.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.6-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el EDI en la relación entre una empresa y sus proveedores?",
+      "opciones": [
+        "Una aplicación de mensajería instantánea para hablar con los comerciales del proveedor",
+        "Un formato de hoja de cálculo para hacer presupuestos",
+        "Una plataforma de pago con tarjeta para compras pequeñas",
+        "El intercambio electrónico de documentos, como pedidos y facturas, entre sistemas"
+      ],
+      "respuesta": 3,
+      "explicacion": "Con EDI los pedidos, avisos de expedición y facturas pasan de un sistema a otro en formato normalizado, sin teclear de nuevo los datos.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.6-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué hay que hacer copias de seguridad de la base de datos del programa de almacén?",
+      "opciones": [
+        "Para recuperar stock, clientes y pedidos si falla el equipo o hay un ataque",
+        "Para que el programa de gestión funcione más deprisa durante toda la jornada de trabajo",
+        "Para poder borrar los datos antiguos sin consultarlos nunca",
+        "Para cumplir la obligación de imprimir el inventario cada mes"
+      ],
+      "respuesta": 0,
+      "explicacion": "Perder la base de datos paraliza el almacén: no se sabe qué hay ni dónde. Las copias periódicas, fuera del equipo principal, permiten recuperar la actividad.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.6-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene leer los códigos con un terminal en lugar de teclearlos?",
+      "opciones": [
+        "Permite trabajar sin tener los artículos codificados en el sistema de gestión",
+        "Evita errores de tecleo y registra los movimientos en el momento",
+        "Elimina la necesidad de tener un programa de gestión",
+        "Hace innecesario el inventario físico de fin de año"
+      ],
+      "respuesta": 1,
+      "explicacion": "La lectura de códigos de barras o RFID es rápida y fiable, y actualiza el stock en tiempo real. El inventario físico sigue siendo necesario para detectar diferencias.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

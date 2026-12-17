@@ -254,6 +254,114 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-5.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "En una clasificación ABC, ¿qué artículos forman la zona B?",
+      "opciones": [
+        "Los de más valor, que concentran la mayor parte del consumo anual del almacén",
+        "Los de menos valor, que son la mayoría de las referencias",
+        "Los intermedios, con una parte moderada del valor y de las referencias",
+        "Los que están dañados o pendientes de revisión de calidad"
+      ],
+      "respuesta": 2,
+      "explicacion": "Entre los A (pocos artículos, mucho valor) y los C (muchos artículos, poco valor) están los B, con un control intermedio.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "El stock teórico de un artículo es 500 uds y el recuento da 488 uds. ¿Qué diferencia de inventario hay en porcentaje?",
+      "opciones": [
+        "Un 12 % menos de lo previsto",
+        "Un 2,4 % más de lo previsto",
+        "Un 0,24 % menos de lo previsto",
+        "Un 2,4 % menos de lo previsto"
+      ],
+      "respuesta": 3,
+      "explicacion": "Diferencia = 488 − 500 = −12 uds; −12 / 500 = −2,4 %. Hay que investigar la causa (merma, error de registro, robo) y ajustar el stock.",
+      "criterio": "RA4.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un recuento a ciegas en un inventario?",
+      "opciones": [
+        "Contar sin conocer la cantidad que figura en el sistema",
+        "Contar a oscuras para no gastar luz en el almacén",
+        "Contar solo los artículos de la zona C",
+        "Contar con un lector sin mirar la pantalla del terminal"
+      ],
+      "respuesta": 0,
+      "explicacion": "Si quien cuenta no ve el stock teórico, no se deja influir por él y el recuento es más fiable.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué conviene hacer antes de un inventario físico general?",
+      "opciones": [
+        "Recibir toda la mercancía que esté pendiente de los proveedores sin registrarla",
+        "Ordenar las ubicaciones y parar o registrar todos los movimientos pendientes",
+        "Vender los artículos de la zona C a precio de coste",
+        "Borrar del sistema los artículos que no se hayan movido en el año"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si la mercancía se mueve durante el recuento o hay entradas sin registrar, las diferencias no serán reales. Se congelan los movimientos o se controla el corte.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué mide la exactitud de inventario (ERI)?",
+      "opciones": [
+        "El número de inventarios que se hacen al año en el almacén",
+        "El valor total de las existencias al final del ejercicio",
+        "El porcentaje de ubicaciones o artículos cuyo stock físico coincide con el del sistema",
+        "Los días que tarda en hacerse el inventario físico completo de todas las referencias del almacén"
+      ],
+      "respuesta": 2,
+      "explicacion": "Un ERI alto significa que el sistema es fiable. Si es bajo, aparecen roturas o pedidos imposibles de servir aunque el sistema diga que hay stock.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-5.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el inventario periódico?",
+      "opciones": [
+        "El registro continuo de todas las entradas y salidas en el sistema informático del almacén",
+        "El recuento diario de unos pocos artículos seleccionados",
+        "La lista de proveedores con los que trabaja la empresa",
+        "El recuento físico de todas las existencias en una fecha concreta, como el cierre"
+      ],
+      "respuesta": 3,
+      "explicacion": "El inventario periódico (normalmente anual, al cierre) cuenta todo el almacén de una vez. El permanente registra cada movimiento y el cíclico cuenta por partes a lo largo del año.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de gestión de stocks y de aplicaciones de almacén; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

@@ -308,6 +308,60 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0625-1.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace la herramienta «Subtotal» de una hoja de cálculo sobre una lista ordenada?",
+      "opciones": [
+        "Resta automáticamente los gastos de los ingresos de cada fila de la lista",
+        "Divide la lista en varias hojas, una por cada valor distinto de la columna",
+        "Elimina las filas cuyo importe sea inferior a la media de la columna",
+        "Inserta totales parciales por cada grupo de una columna y un total general"
+      ],
+      "respuesta": 3,
+      "explicacion": "Con la lista ordenada por un campo (por ejemplo, proveedor), Subtotal calcula sumas, cuentas o medias por cada grupo y añade un total general, con niveles que se pueden plegar.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-1.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un minigráfico (sparkline)?",
+      "opciones": [
+        "Un gráfico diminuto dentro de una celda que muestra la tendencia de una fila de datos",
+        "Un gráfico circular grande que se coloca en la portada de un libro de cálculo para resumirlo",
+        "Una imagen de baja resolución que se pega como fondo de la hoja",
+        "Un gráfico que solo se ve en la vista previa de impresión"
+      ],
+      "respuesta": 0,
+      "explicacion": "Los minigráficos caben en una celda y resumen de un vistazo la evolución de una serie, por ejemplo las salidas mensuales de cada artículo.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0625-1.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Al imprimir, ¿qué hace la opción «Ajustar hoja en una página»?",
+      "opciones": [
+        "Elimina las columnas que no caben en el ancho de la página al imprimir",
+        "Reduce la escala para que todo el contenido quepa en una sola página",
+        "Divide la hoja en tantas páginas como columnas tenga",
+        "Cambia el tamaño del papel a A3 de forma automática"
+      ],
+      "respuesta": 1,
+      "explicacion": "El ajuste de escala reduce el tamaño de impresión hasta que el área cabe en la página. Si la hoja es muy grande, puede quedar ilegible y conviene ajustar solo el ancho.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de hojas de cálculo (Excel/LibreOffice Calc); no contrastado con documentación oficial del programa.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

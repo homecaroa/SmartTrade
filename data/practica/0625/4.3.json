@@ -344,6 +344,24 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0625-4.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué partidas incluye normalmente el presupuesto de gastos de un almacén?",
+      "opciones": [
+        "Solo el alquiler de la nave, porque los demás gastos los paga producción",
+        "Personal, alquiler o amortización, energía, mantenimiento, seguros y consumibles",
+        "Las compras de mercancía para vender, el IVA repercutido y los beneficios del ejercicio",
+        "Los sueldos del personal comercial y la publicidad de los productos"
+      ],
+      "respuesta": 1,
+      "explicacion": "El presupuesto del almacén recoge sus costes de funcionamiento. La mercancía que se compra para vender no es un gasto del almacén, sino existencias.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de costes y gestión de almacenes; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }
