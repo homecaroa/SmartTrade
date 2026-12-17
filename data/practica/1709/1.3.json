@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "1.3",
+  "titulo": "Aptitudes y actitudes en el mercado laboral",
+  "preguntas": [
+    {
+      "id": "1709-1.3-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre aptitud y actitud?",
+      "opciones": [
+        "La aptitud se aprende con estudio y práctica, mientras que la actitud viene de nacimiento y no cambia",
+        "La actitud se mide con un título y la aptitud no",
+        "Son sinónimos en el ámbito laboral",
+        "La aptitud es la capacidad para hacer algo; la actitud, la disposición con que se hace"
+      ],
+      "respuesta": 3,
+      "explicacion": "La aptitud es tener capacidad para una tarea (calcular, organizar); la actitud es cómo la afrontas (interés, responsabilidad, iniciativa). Las empresas valoran mucho la actitud porque es difícil de enseñar.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la zona de desarrollo próximo?",
+      "opciones": [
+        "Lo que aún no sabes hacer solo pero sí con ayuda",
+        "El área de la ciudad con más ofertas de empleo",
+        "Las tareas que ya dominas sin esfuerzo",
+        "El plazo que tienes para buscar empleo tras el ciclo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Es un concepto de Vygotski: la distancia entre lo que una persona puede hacer sola y lo que puede hacer con la guía de alguien más experto. Es donde más se aprende, y el criterio oficial pide identificarla.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Un compañero toma la iniciativa de proponer una mejora en el reparto antes de que se lo pidan. ¿Qué competencia muestra?",
+      "opciones": [
+        "La obediencia",
+        "La proactividad",
+        "La puntualidad en el trabajo",
+        "La resiliencia"
+      ],
+      "respuesta": 1,
+      "explicacion": "Proactividad es anticiparse y tomar la iniciativa para mejorar las cosas, en lugar de esperar instrucciones o reaccionar solo cuando surge el problema.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la resiliencia en el trabajo?",
+      "opciones": [
+        "La capacidad de trabajar muchas horas sin descansar",
+        "La negativa firme a aceptar cambios organizativos en la empresa",
+        "La capacidad de recuperarse y adaptarse ante dificultades",
+        "El conocimiento técnico de la normativa del sector"
+      ],
+      "respuesta": 2,
+      "explicacion": "Resiliencia es sobreponerse a los contratiempos (un rechazo, un error, una crisis) y seguir adelante aprendiendo de ellos. No es aguantar sin descanso.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la inteligencia emocional?",
+      "opciones": [
+        "Tener un cociente intelectual por encima de la media",
+        "Ocultar las emociones en el trabajo en todo momento",
+        "Memorizar con facilidad grandes volúmenes de datos y cifras del trabajo",
+        "Reconocer y gestionar las emociones propias y las ajenas"
+      ],
+      "respuesta": 3,
+      "explicacion": "Popularizada por Goleman, es la capacidad de reconocer y gestionar las propias emociones y de entender las de los demás para relacionarse bien. Incluye autocontrol, empatía y habilidades sociales.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una comunicación asertiva?",
+      "opciones": [
+        "Expresar lo que piensas con claridad y respeto hacia el otro",
+        "Imponer tu opinión sin escuchar a los demás",
+        "Callar para evitar cualquier conflicto",
+        "Dar la razón al cliente en todo, aunque no la tenga ni pueda tenerla"
+      ],
+      "respuesta": 0,
+      "explicacion": "Ser asertivo es defender tus ideas y derechos con claridad, sin agredir ni someterte. Está entre el estilo pasivo (callar) y el agresivo (imponer).",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la empatía?",
+      "opciones": [
+        "Estar de acuerdo con todo lo que dicen los demás para evitar discusiones",
+        "Ponerse en el lugar del otro para entender cómo se siente",
+        "Tener los mismos gustos que los compañeros",
+        "Hablar mucho para caer bien en el grupo"
+      ],
+      "respuesta": 1,
+      "explicacion": "Empatía es comprender la situación y los sentimientos de otra persona. Con un cliente que reclama por un retraso, ayuda a calmar la situación y buscar una solución.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la matriz de Eisenhower, ¿qué se hace primero?",
+      "opciones": [
+        "Lo urgente pero no importante",
+        "Lo importante pero no urgente",
+        "Lo urgente e importante",
+        "Lo que ni es urgente ni es importante"
+      ],
+      "respuesta": 2,
+      "explicacion": "La matriz clasifica las tareas por urgencia e importancia: lo urgente e importante se hace ya; lo importante no urgente se planifica; lo urgente no importante se delega; lo demás se elimina.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Un cliente cambia a última hora el destino de un envío y el jefe de tráfico reorganiza las rutas sin protestar. ¿Qué competencia muestra?",
+      "opciones": [
+        "La asertividad",
+        "El liderazgo del equipo de tráfico",
+        "La negociación",
+        "La flexibilidad o adaptabilidad"
+      ],
+      "respuesta": 3,
+      "explicacion": "Adaptarse a cambios imprevistos y reorganizar el trabajo es flexibilidad. En transporte es muy valorada porque los imprevistos (tráfico, averías, cambios del cliente) son constantes.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la orientación al cliente?",
+      "opciones": [
+        "Entender las necesidades del cliente y trabajar para satisfacerlas",
+        "Aceptar cualquier petición del cliente aunque no sea posible",
+        "Atender primero a los clientes que más facturan y dejar a los demás para luego",
+        "Delegar en el comercial todo trato con los clientes"
+      ],
+      "respuesta": 0,
+      "explicacion": "Es poner al cliente en el centro: conocer qué necesita, informarle con claridad y resolver sus problemas. No significa prometer lo que no se puede cumplir.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué competencia personal muestra quien llega siempre a su hora y cumple los plazos?",
+      "opciones": [
+        "La creatividad en las tareas",
+        "La responsabilidad",
+        "El liderazgo",
+        "La empatía"
+      ],
+      "respuesta": 1,
+      "explicacion": "Ser puntual y cumplir los compromisos es una muestra de responsabilidad, una de las actitudes que más valoran las empresas.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace un buen líder en un equipo de almacén?",
+      "opciones": [
+        "Da órdenes sin explicar el porqué",
+        "Hace él mismo todo el trabajo importante",
+        "Orienta, motiva y hace que el equipo alcance los objetivos",
+        "Evita tomar decisiones difíciles para no equivocarse delante del equipo"
+      ],
+      "respuesta": 2,
+      "explicacion": "Liderar es guiar y motivar al equipo hacia un objetivo común, repartir tareas según las capacidades y dar ejemplo. No es solo mandar.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-013",
+      "tipo": "opcion_unica",
+      "enunciado": "En una negociación con un transportista, ¿qué busca la estrategia gana-gana?",
+      "opciones": [
+        "Que una parte consiga todo y la otra nada",
+        "Romper la negociación si no se gana todo",
+        "Dejar el acuerdo para el último momento",
+        "Un acuerdo que satisfaga a las dos partes"
+      ],
+      "respuesta": 3,
+      "explicacion": "En la negociación gana-gana se buscan soluciones que convengan a las dos partes, lo que facilita que la relación comercial continúe. Es la habitual con proveedores de confianza.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la escucha activa?",
+      "opciones": [
+        "Escuchar con atención y mostrar que se comprende al otro",
+        "Oír mientras se prepara la respuesta propia",
+        "Interrumpir para aclarar cada palabra",
+        "Tomar nota de todo lo que se dice sin mirar a la persona que habla"
+      ],
+      "respuesta": 0,
+      "explicacion": "Escuchar activamente es prestar atención completa, no interrumpir, hacer preguntas para aclarar y resumir lo entendido. Evita errores en instrucciones y pedidos.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "En una entrevista de trabajo, ¿qué transmite sobre todo la comunicación no verbal?",
+      "opciones": [
+        "El contenido técnico de lo que se sabe",
+        "Actitudes y emociones, con la postura, los gestos y la mirada",
+        "La titulación académica del candidato",
+        "La experiencia profesional acreditada con contratos y certificados de empresa"
+      ],
+      "respuesta": 1,
+      "explicacion": "Gestos, postura, mirada, tono de voz e imagen transmiten seguridad, interés o nervios. Pueden reforzar o contradecir lo que se dice con palabras.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre una competencia personal y una social?",
+      "opciones": [
+        "La personal se aprende en casa con la familia y la social, en el colegio con los compañeros",
+        "La personal es técnica y la social, transversal",
+        "La personal mira a uno mismo (autocontrol); la social, a los demás (cooperar)",
+        "No hay diferencia: son lo mismo"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las competencias personales tienen que ver con uno mismo (autocontrol, autoconfianza, responsabilidad); las sociales, con los demás (comunicación, trabajo en equipo, empatía).",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el pensamiento crítico?",
+      "opciones": [
+        "Criticar siempre las decisiones de los superiores",
+        "Rechazar cualquier idea nueva por principio, venga de quien venga",
+        "Aceptar lo que dice la mayoría sin discutir",
+        "Analizar la información y evaluarla antes de aceptarla"
+      ],
+      "respuesta": 3,
+      "explicacion": "Es examinar la información con criterio: de dónde sale, si es fiable y si las conclusiones se sostienen. Ayuda a tomar mejores decisiones, no a llevar la contraria.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un camión llega con la carga dañada y el técnico identifica la causa, plantea alternativas y elige la mejor. ¿Qué competencia aplica?",
+      "opciones": [
+        "La resolución de problemas",
+        "La gestión emocional",
+        "La creatividad artística y visual",
+        "La escucha activa"
+      ],
+      "respuesta": 0,
+      "explicacion": "Resolver problemas es analizar la situación, buscar la causa, plantear alternativas, decidir y comprobar el resultado. Es de las competencias más pedidas en logística.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué competencia muestra quien comparte información y ayuda a sus compañeros para que el equipo cumpla el objetivo?",
+      "opciones": [
+        "La autonomía",
+        "El trabajo en equipo",
+        "La competitividad con los compañeros",
+        "La resiliencia"
+      ],
+      "respuesta": 1,
+      "explicacion": "Trabajar en equipo es colaborar, compartir información y ayudar para lograr un objetivo común. En un almacén o una oficina de tráfico el resultado depende de todos.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué actitud valora una empresa ante un error propio en el trabajo?",
+      "opciones": [
+        "Ocultarlo para que no afecte a su evaluación anual de desempeño",
+        "Culpar al compañero del turno anterior",
+        "Reconocerlo, avisar y proponer cómo corregirlo",
+        "Esperar a que el cliente lo descubra"
+      ],
+      "respuesta": 2,
+      "explicacion": "Reconocer el error y avisar pronto permite corregirlo antes de que crezca. Ocultarlo suele empeorar las consecuencias y la confianza.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

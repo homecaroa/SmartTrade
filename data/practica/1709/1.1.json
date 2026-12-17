@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "1.1",
+  "titulo": "Oportunidades de empleo y de inserción laboral",
+  "preguntas": [
+    {
+      "id": "1709-1.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál de estos puestos es propio del Técnico Superior en Transporte y Logística?",
+      "opciones": [
+        "Técnico de laboratorio en un hospital de la sanidad pública",
+        "Jefe de tráfico en una empresa de transporte por carretera",
+        "Mecánico de mantenimiento de aviones en un hangar",
+        "Profesor de educación primaria en un colegio concertado"
+      ],
+      "respuesta": 1,
+      "explicacion": "Jefe de tráfico. El título prepara para planificar y gestionar el transporte, la logística, el almacén y la documentación del comercio internacional: jefe de tráfico, técnico de logística, gestor de almacén, empleado de un transitario.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué se entiende por mercado laboral oculto?",
+      "opciones": [
+        "El trabajo que se hace sin contrato ni alta en la Seguridad Social",
+        "Las ofertas falsas que buscan datos personales",
+        "Las ofertas que se cubren sin llegar a publicarse",
+        "Los puestos reservados a la función pública"
+      ],
+      "respuesta": 2,
+      "explicacion": "Son las vacantes que se cubren sin publicarse: por contactos, recomendaciones o candidaturas espontáneas. Por eso conviene moverse más allá de los portales de empleo. El trabajo sin contrato es economía sumergida, otra cosa.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una autocandidatura?",
+      "opciones": [
+        "Responder a una oferta publicada en un portal de empleo",
+        "Presentarse a una oposición para conseguir un puesto en la administración pública",
+        "Inscribirse como demandante en el servicio público de empleo",
+        "Enviar el currículo a una empresa sin que haya una oferta publicada"
+      ],
+      "respuesta": 3,
+      "explicacion": "Es ofrecerse a una empresa por iniciativa propia, aunque no haya publicado ninguna vacante. Es la vía principal para llegar al mercado oculto.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace una empresa de trabajo temporal (ETT)?",
+      "opciones": [
+        "Contrata trabajadores para cederlos a otras empresas usuarias",
+        "Forma a desempleados en cursos del servicio de empleo",
+        "Gestiona y paga las prestaciones por desempleo de las personas que contrata",
+        "Selecciona funcionarios para las administraciones públicas"
+      ],
+      "respuesta": 0,
+      "explicacion": "La ETT contrata a la persona y la pone a disposición de una empresa usuaria durante un tiempo. En logística son habituales en campañas como Navidad o el Black Friday.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué tendencia está creando empleo en la logística en los últimos años?",
+      "opciones": [
+        "La vuelta a la gestión de almacenes en papel",
+        "El comercio electrónico y la entrega de última milla",
+        "La desaparición progresiva del transporte de mercancías por carretera",
+        "El abandono de los almacenes automatizados"
+      ],
+      "respuesta": 1,
+      "explicacion": "El comercio electrónico ha multiplicado los envíos pequeños y la distribución urbana (última milla), y con ellos los puestos de almacén, tráfico y atención al cliente. La automatización y la digitalización también piden perfiles técnicos.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "En logística, ¿qué es la última milla?",
+      "opciones": [
+        "El primer tramo, desde la fábrica hasta el almacén",
+        "El trayecto marítimo entre dos puertos de la UE",
+        "El último tramo del reparto, hasta el domicilio del cliente",
+        "El recorrido interno de la mercancía dentro del almacén de distribución"
+      ],
+      "respuesta": 2,
+      "explicacion": "Es el tramo final de la entrega, del último almacén o punto de distribución hasta el cliente. Es el más caro por envío y el que más empleo genera con el comercio electrónico.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué tipo de empresas suelen contratar a un Técnico Superior en Transporte y Logística?",
+      "opciones": [
+        "Hospitales, clínicas y centros de salud públicos",
+        "Despachos de abogados especializados en familia",
+        "Estudios de arquitectura, ingeniería civil y diseño de interiores",
+        "Operadores logísticos, transitarios, transportistas y navieras"
+      ],
+      "respuesta": 3,
+      "explicacion": "Lo contratan operadores logísticos, transitarios, empresas de transporte, navieras, consignatarias, aduanas y los departamentos de logística y exportación de empresas industriales y de distribución.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el autoempleo?",
+      "opciones": [
+        "Trabajar por cuenta propia, como autónomo o con una sociedad",
+        "Trabajar por cuenta ajena en la empresa de un familiar",
+        "Trabajar sin cobrar durante un tiempo para ganar experiencia profesional",
+        "Buscar empleo por uno mismo sin ayuda pública"
+      ],
+      "respuesta": 0,
+      "explicacion": "Autoempleo es crear tu propio puesto de trabajo: darte de alta como autónomo o constituir una sociedad. En transporte es habitual el transportista autónomo con su propio vehículo.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la población activa?",
+      "opciones": [
+        "Las personas que tienen un empleo, sin contar a los parados",
+        "Las personas que trabajan o buscan trabajo",
+        "Las personas mayores de 16 años",
+        "Las personas que cobran una prestación"
+      ],
+      "respuesta": 1,
+      "explicacion": "La población activa son los ocupados más los parados (quienes buscan empleo y están disponibles). Estudiantes, jubilados o personas que no buscan empleo son inactivos.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Hay 24 millones de activos y 2,64 millones de parados. ¿Cuál es la tasa de paro?",
+      "opciones": [
+        "9,1 %",
+        "26,4 %",
+        "11 %",
+        "89 %"
+      ],
+      "respuesta": 2,
+      "explicacion": "11 %. Tasa de paro = parados / activos × 100 = 2,64 / 24 × 100 = 11 %. El 89 % es la proporción de ocupados entre los activos.",
+      "criterio": "RA1.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la Encuesta de Población Activa (EPA)?",
+      "opciones": [
+        "El registro mensual de parados del servicio de empleo",
+        "Un censo de las empresas que contratan cada año",
+        "Un listado de las ofertas publicadas por el SEPE",
+        "Una encuesta trimestral del INE sobre empleo y paro"
+      ],
+      "respuesta": 3,
+      "explicacion": "La EPA es una encuesta trimestral del Instituto Nacional de Estadística a hogares, con criterios internacionales. El paro registrado es otra estadística: las personas inscritas como demandantes en los servicios públicos de empleo.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve la red EURES?",
+      "opciones": [
+        "Para buscar empleo y moverse para trabajar en otro país europeo",
+        "Para solicitar la prestación por desempleo española desde el extranjero",
+        "Para homologar un título obtenido fuera de la UE",
+        "Para registrar una empresa en otro país europeo"
+      ],
+      "respuesta": 0,
+      "explicacion": "EURES es la red europea de servicios de empleo: publica ofertas de los países del Espacio Económico Europeo y asesora sobre trabajar en otro de ellos.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley Orgánica 3/2022 de Formación Profesional, ¿qué carácter tiene toda la FP del sistema?",
+      "opciones": [
+        "Presencial y sin periodos en la empresa",
+        "Dual, en sus modalidades general o intensiva",
+        "Voluntaria en cuanto a la estancia en la empresa",
+        "A distancia, salvo en los ciclos de grado básico"
+      ],
+      "respuesta": 1,
+      "explicacion": "Desde la ley de 2022 toda la formación profesional es dual: combina centro y empresa. La dual general tiene una estancia más corta en la empresa y la intensiva, una más larga, a veces con contrato.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve una red profesional como LinkedIn en la búsqueda de empleo?",
+      "opciones": [
+        "Para cobrar la prestación por desempleo en línea",
+        "Para firmar el contrato de trabajo con la empresa",
+        "Para mostrar el perfil profesional y hacer contactos del sector",
+        "Para inscribirse en las oposiciones del Estado y pagar las tasas de examen"
+      ],
+      "respuesta": 2,
+      "explicacion": "Permite tener un perfil profesional visible, seguir empresas, contactar con personas del sector y ver ofertas. Muchos seleccionadores buscan candidatos allí.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "De 40 titulados de un ciclo, 30 trabajan seis meses después en algo relacionado con sus estudios. ¿Cuál es su tasa de inserción?",
+      "opciones": [
+        "30 %",
+        "133 %",
+        "25 %",
+        "75 %"
+      ],
+      "respuesta": 3,
+      "explicacion": "75 %. Tasa de inserción = 30 / 40 × 100 = 75 %. El 25 % son los que no se han insertado y 133 % sale de dividir al revés.",
+      "criterio": "RA1.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En una oferta de empleo, ¿qué diferencia hay entre un requisito imprescindible y uno valorable?",
+      "opciones": [
+        "Sin el imprescindible se descarta; el valorable suma puntos",
+        "El imprescindible es el sueldo ofrecido; el valorable, la jornada de trabajo",
+        "El valorable lo pide la ley; el imprescindible, la empresa",
+        "No hay diferencia: los dos se exigen por igual"
+      ],
+      "respuesta": 0,
+      "explicacion": "Si no cumples un requisito imprescindible (título, carné, idioma) la candidatura suele descartarse; los valorables (experiencia extra, otro idioma) te dan ventaja frente a otros candidatos.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Dónde se describe la competencia general de un título de FP y los puestos a los que da acceso?",
+      "opciones": [
+        "En el convenio colectivo que firma cada empresa del sector",
+        "En el real decreto que establece el título",
+        "En el Estatuto de los Trabajadores",
+        "En el contrato de trabajo de cada persona"
+      ],
+      "respuesta": 1,
+      "explicacion": "Cada título tiene un real decreto con su perfil profesional: competencia general, competencias profesionales, entorno profesional y ocupaciones más relevantes. El del Técnico Superior en Transporte y Logística es el RD 1574/2011.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué organismo gestiona las prestaciones por desempleo de ámbito estatal en España?",
+      "opciones": [
+        "La Tesorería General de la Seguridad Social",
+        "La Agencia Estatal de Administración Tributaria",
+        "El Servicio Público de Empleo Estatal (SEPE)",
+        "El Instituto Nacional de Estadística"
+      ],
+      "respuesta": 2,
+      "explicacion": "El SEPE gestiona las prestaciones por desempleo. La intermediación laboral (ofertas, orientación) la hacen sobre todo los servicios de empleo de cada comunidad autónoma.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un estudiante quiere saber qué puestos de logística se ofrecen más en su provincia. ¿Qué fuente es más útil?",
+      "opciones": [
+        "El Boletín Oficial del Estado de ese mismo día",
+        "Las estadísticas de comercio exterior de la aduana",
+        "El calendario laboral de fiestas de la comunidad autónoma y del municipio",
+        "Los informes del mercado de trabajo de los servicios de empleo"
+      ],
+      "respuesta": 3,
+      "explicacion": "El SEPE y los servicios autonómicos publican informes del mercado de trabajo por provincia y ocupación: qué se contrata, cuánto y con qué requisitos. El BOE publica normas y convocatorias públicas.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significa que un perfil profesional sea polivalente?",
+      "opciones": [
+        "Que puede desempeñar varias funciones distintas",
+        "Que solo puede trabajar en una empresa concreta",
+        "Que no necesita ninguna formación específica",
+        "Que cobra un complemento por trabajar en festivo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Un perfil polivalente puede hacer funciones distintas (tráfico, almacén, aduanas, atención al cliente), lo que facilita encontrar empleo y cambiar de puesto dentro de la empresa.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

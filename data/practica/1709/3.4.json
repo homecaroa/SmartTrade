@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "3.4",
+  "titulo": "Prestaciones derivadas de la suspensión y extinción de la relación laboral",
+  "preguntas": [
+    {
+      "id": "1709-3.4-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántos días cotizados en los últimos seis años se necesitan como mínimo para cobrar la prestación contributiva por desempleo?",
+      "opciones": [
+        "180 días",
+        "720 días",
+        "360 días",
+        "1.800 días"
+      ],
+      "respuesta": 2,
+      "explicacion": "Hay que tener cubierto el periodo mínimo de 360 días dentro de los seis años anteriores a la situación legal de desempleo (arts. 266.b y 269.1).",
+      "criterio": "RA3.g",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 266 y 269; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Un trabajador ha cotizado 900 días en los últimos seis años. ¿Cuántos días de prestación contributiva por desempleo le corresponden?",
+      "opciones": [
+        "120 días",
+        "450 días",
+        "900 días",
+        "300 días"
+      ],
+      "respuesta": 3,
+      "explicacion": "Según la escala del art. 269.1, de 900 a 1.079 días cotizados corresponden 300 días de prestación.",
+      "criterio": "RA3.g",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 269; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es la duración máxima de la prestación contributiva por desempleo?",
+      "opciones": [
+        "720 días",
+        "360 días",
+        "1.080 días",
+        "Sin límite"
+      ],
+      "respuesta": 0,
+      "explicacion": "Con 2.160 días cotizados o más se alcanza el máximo de 720 días de prestación (art. 269.1).",
+      "criterio": "RA3.g",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 269; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué porcentaje de la base reguladora se cobra de prestación por desempleo durante los primeros 180 días?",
+      "opciones": [
+        "El 60 %",
+        "El 70 %",
+        "El 50 %",
+        "El 100 %"
+      ],
+      "respuesta": 1,
+      "explicacion": "La cuantía es el 70 % de la base reguladora los primeros ciento ochenta días y el 60 % a partir del día ciento ochenta y uno, con los topes mínimo y máximo de la ley (art. 270.2).",
+      "criterio": "RA3.g",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 270; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Con una base reguladora de 1.500 €, ¿cuánto se cobra de desempleo al mes a partir del día 181 (sin aplicar topes)?",
+      "opciones": [
+        "1.050 €",
+        "750 €",
+        "900 €",
+        "1.500 €"
+      ],
+      "respuesta": 2,
+      "explicacion": "A partir del día 181 se cobra el 60 %: 1.500 × 0,60 = 900 €. Los primeros 180 días, el 70 %: 1.050 €.",
+      "criterio": "RA3.g",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 270; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo se calcula la base reguladora de la prestación por desempleo?",
+      "opciones": [
+        "Último sueldo neto cobrado antes del despido, sin contar las pagas extra",
+        "Media de las bases de cotización de los últimos quince años trabajados en cualquier empresa",
+        "Salario mínimo interprofesional vigente en el año del despido",
+        "Promedio de la base de cotización por desempleo de los últimos 180 días"
+      ],
+      "respuesta": 3,
+      "explicacion": "Es el promedio de la base por la que se ha cotizado por desempleo en los últimos ciento ochenta días, sin contar las horas extraordinarias (art. 270.1).",
+      "criterio": "RA3.g",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 270; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué indemnización corresponde por un despido declarado improcedente si la empresa no readmite?",
+      "opciones": [
+        "33 días de salario por año, con un máximo de 24 mensualidades",
+        "20 días por año, con un máximo de 12 mensualidades",
+        "12 días de salario por año de servicio, sin ningún máximo",
+        "45 días por año, con un máximo de 42 mensualidades"
+      ],
+      "respuesta": 0,
+      "explicacion": "La empresa elige entre readmitir o pagar treinta y tres días de salario por año de servicio, prorrateando por meses, hasta un máximo de veinticuatro mensualidades (art. 56.1).",
+      "criterio": "RA3.e",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 56; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Un trabajador con un salario diario de 50 € y 4 años de antigüedad es despedido de forma improcedente y la empresa no le readmite. ¿Qué indemnización le corresponde?",
+      "opciones": [
+        "4.000 €",
+        "6.600 €",
+        "2.400 €",
+        "9.000 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "33 días × 4 años = 132 días; 132 × 50 € = 6.600 €. 4.000 € aplica los 20 días del despido objetivo.",
+      "criterio": "RA3.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué indemnización corresponde por un despido objetivo?",
+      "opciones": [
+        "33 días de salario por año, con un máximo de 24 mensualidades",
+        "12 días de salario por año, sin máximo",
+        "20 días de salario por año, con un máximo de 12 mensualidades",
+        "Ninguna: el despido objetivo no se indemniza"
+      ],
+      "respuesta": 2,
+      "explicacion": "El despido por causas objetivas exige poner a disposición del trabajador una indemnización de veinte días por año de servicio, con un máximo de doce mensualidades, y un preaviso de quince días (art. 53.1).",
+      "criterio": "RA3.e",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 53; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué preaviso exige el despido por causas objetivas?",
+      "opciones": [
+        "Un mes",
+        "Siete días naturales",
+        "Ninguno",
+        "Quince días"
+      ],
+      "respuesta": 3,
+      "explicacion": "La empresa debe conceder un plazo de preaviso de quince días desde la entrega de la comunicación escrita hasta la extinción del contrato (art. 53.1.c).",
+      "criterio": "RA3.e",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 53; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué indemnización tiene un despido disciplinario declarado procedente?",
+      "opciones": [
+        "Ninguna",
+        "12 días por año",
+        "20 días por año",
+        "33 días por año"
+      ],
+      "respuesta": 0,
+      "explicacion": "Si el despido disciplinario es procedente, el contrato se extingue sin indemnización. Solo si se declara improcedente se readmite o se paga la del art. 56.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué causa puede justificar un despido disciplinario según el Estatuto de los Trabajadores?",
+      "opciones": [
+        "Que la empresa tenga pérdidas económicas durante un año completo de actividad",
+        "Las faltas repetidas e injustificadas de asistencia o puntualidad",
+        "Que el trabajador esté de baja médica por enfermedad común durante más de un mes",
+        "Que el trabajador se afilie a un sindicato"
+      ],
+      "respuesta": 1,
+      "explicacion": "El art. 54.2 incluye entre los incumplimientos graves y culpables las faltas repetidas e injustificadas de asistencia o puntualidad, la indisciplina, las ofensas, la transgresión de la buena fe o el acoso. Las pérdidas son una causa objetiva, no disciplinaria.",
+      "criterio": "RA3.e",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 54; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo debe notificarse un despido disciplinario?",
+      "opciones": [
+        "De palabra, delante de dos testigos que firmen después un acta",
+        "Por teléfono, con una confirmación posterior por correo electrónico",
+        "Por escrito, con los hechos que lo motivan y la fecha de efectos",
+        "Con un aviso en el tablón de anuncios de la empresa firmado por el gerente"
+      ],
+      "respuesta": 2,
+      "explicacion": "El despido debe notificarse por escrito, haciendo constar los hechos que lo motivan y la fecha en que tendrá efectos (art. 55.1).",
+      "criterio": "RA3.e",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 55; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Al terminar un contrato por circunstancias de la producción, ¿qué indemnización corresponde?",
+      "opciones": [
+        "33 días de salario por año de servicio",
+        "Ninguna, porque el contrato era temporal y ya se sabía cuándo terminaba",
+        "Un mes de salario, sea cual sea la duración que haya tenido el contrato temporal",
+        "La parte proporcional de 12 días de salario por año de servicio"
+      ],
+      "respuesta": 3,
+      "explicacion": "Al finalizar un contrato de duración determinada, salvo el de sustitución y los formativos, corresponde la parte proporcional de doce días de salario por año de servicio (art. 49.1.c).",
+      "criterio": "RA3.e",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 49; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué porcentaje de la base reguladora se cobra durante el permiso por nacimiento y cuidado de menor?",
+      "opciones": [
+        "El 100 %",
+        "El 75 %",
+        "El 60 %",
+        "El 50 %"
+      ],
+      "respuesta": 0,
+      "explicacion": "La prestación económica por nacimiento y cuidado de menor es un subsidio del 100 % de la base reguladora (art. 179.1 LGSS).",
+      "criterio": "RA3.g",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 179; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Estatuto de los Trabajadores, ¿cuánto dura la suspensión del contrato por nacimiento para cada progenitor?",
+      "opciones": [
+        "Dieciséis semanas",
+        "Veinte semanas",
+        "Doce semanas",
+        "Veintiséis semanas"
+      ],
+      "respuesta": 1,
+      "explicacion": "El nacimiento suspende el contrato de la madre biológica y del otro progenitor durante veinte semanas; en familias monoparentales, treinta y cuatro. Las seis semanas posteriores al parto son obligatorias (art. 48.4, redacción vigente a diciembre de 2026).",
+      "criterio": "RA3.g",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 48; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántas cotizaciones previas exige la incapacidad temporal por enfermedad común?",
+      "opciones": [
+        "360 días cotizados dentro de los seis años anteriores a la baja",
+        "Ninguna",
+        "180 días en los cinco años anteriores",
+        "Un año completo de cotización inmediatamente antes de la baja"
+      ],
+      "respuesta": 2,
+      "explicacion": "Para el subsidio por incapacidad temporal derivada de enfermedad común se exigen 180 días cotizados dentro de los cinco años anteriores. Si deriva de accidente o de enfermedad profesional no se exige periodo previo (art. 172).",
+      "criterio": "RA3.g",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 172; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es la duración máxima de la incapacidad temporal?",
+      "opciones": [
+        "180 días naturales, sin ninguna prórroga posible",
+        "Dos años completos",
+        "Hasta la edad ordinaria de jubilación del trabajador",
+        "365 días, prorrogables 180 más"
+      ],
+      "respuesta": 3,
+      "explicacion": "La incapacidad temporal dura como máximo trescientos sesenta y cinco días, prorrogables por otros 180 si se prevé el alta por curación (art. 169.1.a).",
+      "criterio": "RA3.g",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 169; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En la incapacidad temporal por enfermedad común, ¿qué ocurre durante los tres primeros días de baja?",
+      "opciones": [
+        "La ley no prevé subsidio, salvo que el convenio lo mejore",
+        "Se cobra el 100 % de la base reguladora a cargo de la Seguridad Social",
+        "Se cobra el 75 % de la base reguladora a cargo de la mutua colaboradora",
+        "Se descuentan de las vacaciones"
+      ],
+      "respuesta": 0,
+      "explicacion": "En la enfermedad común y el accidente no laboral el subsidio empieza el cuarto día de baja: del 4.º al 20.º es el 60 % de la base reguladora y desde el 21.º el 75 %. Muchos convenios complementan esos días.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Antes de demandar a la empresa por despido, ¿qué trámite hay que hacer normalmente?",
+      "opciones": [
+        "Pedir permiso por escrito a la Inspección de Trabajo de la provincia",
+        "Presentar la papeleta de conciliación ante el servicio autonómico",
+        "Esperar un año completo a que la empresa responda por escrito",
+        "Firmar el finiquito sin ninguna reserva para poder reclamar después"
+      ],
+      "respuesta": 1,
+      "explicacion": "Antes de la demanda se presenta la papeleta de conciliación (en Madrid, ante el servicio de mediación, arbitraje y conciliación). Si no hay acuerdo, se demanda en el Juzgado de lo Social, dentro del plazo de veinte días hábiles.",
+      "criterio": "RA3.e",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

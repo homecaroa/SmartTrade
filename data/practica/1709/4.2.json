@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "4.2",
+  "titulo": "Competencias personales relacionadas con el perfil del título formativo",
+  "preguntas": [
+    {
+      "id": "1709-4.2-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué son las competencias transversales o «soft skills»?",
+      "opciones": [
+        "Conocimientos técnicos propios de un único puesto de trabajo",
+        "Capacidades personales y sociales útiles en muchos puestos, como la comunicación",
+        "Las titulaciones oficiales que exige la ley para una profesión",
+        "Los programas informáticos de gestión que se aprenden a manejar en un ciclo formativo"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las competencias transversales (comunicación, trabajo en equipo, resolución de problemas, adaptabilidad) sirven en cualquier puesto y son muy valoradas por las empresas.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál de estas es una competencia técnica y no una transversal?",
+      "opciones": [
+        "Trabajar en equipo con otros departamentos",
+        "Comunicarse con claridad con los clientes",
+        "Calcular el coste de un envío por grupaje",
+        "Adaptarse a cambios en la planificación"
+      ],
+      "respuesta": 2,
+      "explicacion": "Calcular el coste de un grupaje es un conocimiento técnico del perfil logístico. Las otras tres son competencias personales y sociales aplicables a muchos puestos.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué competencia afín al perfil del título muestra quien detecta un error en un conocimiento de embarque antes de enviarlo?",
+      "opciones": [
+        "Creatividad para el diseño de campañas comerciales",
+        "Fuerza física para la manipulación de cargas",
+        "Facilidad para hablar en público ante grupos grandes",
+        "Atención al detalle y rigor con la documentación"
+      ],
+      "respuesta": 3,
+      "explicacion": "Un error en un documento de transporte puede retener una mercancía en aduana o generar costes. La atención al detalle es una cualidad clave del perfil administrativo y de gestión logística.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la capacidad de planificación?",
+      "opciones": [
+        "Ordenar los pasos, recursos y plazos de un trabajo antes de empezarlo",
+        "Empezar las tareas en cuanto llegan para no acumular trabajo pendiente",
+        "Dejar que el responsable decida el orden de cada tarea de la jornada",
+        "Repetir cada día el mismo orden de tareas sin llegar a revisarlo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Planificar es decidir qué se hará, en qué orden, con qué recursos y en qué plazo. En logística se aplica a rutas, turnos, recepciones y expediciones.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la tolerancia a la presión?",
+      "opciones": [
+        "Aceptar sin quejarse cualquier carga de trabajo que asigne la empresa",
+        "Mantener el rendimiento y la calma con plazos ajustados o imprevistos",
+        "Trabajar más horas que el resto para terminar antes todas las tareas",
+        "Evitar los puestos que tienen responsabilidades o plazos exigentes"
+      ],
+      "respuesta": 1,
+      "explicacion": "Tolerar la presión es seguir trabajando con eficacia y serenidad cuando aprietan los plazos o surgen imprevistos. No significa aceptar cualquier carga de trabajo.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la capacidad de comunicación escrita en un puesto administrativo de logística?",
+      "opciones": [
+        "Escribir mensajes muy largos para que el cliente vea que se ha trabajado mucho en su envío",
+        "Usar abreviaturas y tecnicismos para ahorrar tiempo en cada correo",
+        "Redactar correos e informes claros, correctos y adaptados a quien los lee",
+        "Copiar textos de otros correos sin adaptarlos a cada situación"
+      ],
+      "respuesta": 2,
+      "explicacion": "Gran parte del trabajo de oficina en logística es escrito: confirmaciones, incidencias, reclamaciones. Un texto claro y adaptado al destinatario evita errores y malentendidos.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Un compañero entrega tarde su parte y retrasa la expedición. ¿Qué respuesta es asertiva?",
+      "opciones": [
+        "«Eres un desastre y por tu culpa quedamos mal con el cliente cada vez que hay una entrega»",
+        "No decir nada y hacer su parte para que no vuelva a pasar",
+        "Contárselo al jefe sin hablar antes con el compañero afectado",
+        "«Cuando te retrasas, la expedición sale tarde; ¿podemos fijar una hora de entrega?»"
+      ],
+      "respuesta": 3,
+      "explicacion": "La respuesta asertiva describe el hecho y su efecto, sin atacar a la persona, y propone una solución. Insultar es agresivo y callarse o saltarse al compañero evita el problema.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Un administrativo de una transitaria conoce las tarifas pactadas con un cliente. ¿Qué competencia demuestra al no comentarlas fuera de la empresa?",
+      "opciones": [
+        "Discreción y respeto a la confidencialidad",
+        "Orientación a resultados comerciales",
+        "Capacidad de negociación con proveedores de transporte",
+        "Dominio de idiomas extranjeros"
+      ],
+      "respuesta": 0,
+      "explicacion": "Tarifas, clientes y condiciones comerciales son información reservada. Guardar la confidencialidad es una competencia ética muy valorada y, a menudo, una obligación del contrato.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué las empresas de logística valoran el trabajo en equipo?",
+      "opciones": [
+        "Porque así cada trabajador puede repartir su responsabilidad con los demás miembros del equipo",
+        "Porque una operación depende de la coordinación entre almacén, tráfico y cliente",
+        "Porque la ley exige que todas las tareas se hagan en grupos",
+        "Porque reduce el número de trabajadores que necesita la empresa"
+      ],
+      "respuesta": 1,
+      "explicacion": "Un envío pasa por recepción, almacén, tráfico, aduanas y atención al cliente. Si una parte falla, falla el servicio; por eso la coordinación es esencial.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la adaptabilidad como competencia para el empleo?",
+      "opciones": [
+        "La capacidad de aceptar cualquier condición laboral que ofrezca la empresa",
+        "La disposición a no cambiar los métodos que ya funcionan",
+        "La capacidad de ajustarse a cambios de tareas, tecnología o entorno",
+        "La facilidad para cambiar de sector cada pocos meses"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los cambios tecnológicos y organizativos son constantes. Quien aprende nuevas herramientas y procedimientos con rapidez mantiene su empleabilidad.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué cualidad personal es especialmente útil para un técnico de tráfico que coordina rutas?",
+      "opciones": [
+        "Habilidad artística para el diseño de los envases y de las etiquetas",
+        "Fuerza física para cargar y descargar los camiones",
+        "Gusto por el trabajo en solitario sin contacto con otros",
+        "Capacidad de organización y de trabajar con plazos ajustados"
+      ],
+      "respuesta": 3,
+      "explicacion": "Planificar rutas, horarios y conductores con plazos estrictos exige organización y resistencia a la presión. Hay contacto constante con conductores y clientes.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué competencia personal es importante para un puesto de atención al cliente en una transitaria?",
+      "opciones": [
+        "Habilidades de comunicación y orientación al cliente",
+        "Dominio de la conducción de carretillas elevadoras",
+        "Capacidad para el cálculo estructural de estanterías",
+        "Conocimientos de mecánica de vehículos pesados"
+      ],
+      "respuesta": 0,
+      "explicacion": "En atención al cliente se informa de envíos, se gestionan incidencias y se calma a clientes molestos: comunicación, empatía y orientación al cliente.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Dónde se pueden consultar las competencias profesionales del título de Técnico Superior en Transporte y Logística?",
+      "opciones": [
+        "En la web de la empresa donde se hacen las prácticas del ciclo",
+        "En el real decreto que establece el título y en el Catálogo de cualificaciones",
+        "En el convenio colectivo estatal del sector de transporte de mercancías por carretera",
+        "En el informe de vida laboral que expide la Seguridad Social"
+      ],
+      "respuesta": 1,
+      "explicacion": "El real decreto del título describe el perfil profesional y sus competencias, y el Catálogo Nacional de Cualificaciones Profesionales recoge las cualificaciones asociadas.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué conviene comparar las competencias propias con las del perfil del título?",
+      "opciones": [
+        "Para poder exigir a la empresa un puesto de mayor categoría",
+        "Para saber qué módulos del ciclo podemos dejar de estudiar",
+        "Para detectar qué dominamos y qué debemos reforzar antes de buscar empleo",
+        "Para incluir en el currículo todas las competencias del perfil aunque no se dominen todavía"
+      ],
+      "respuesta": 2,
+      "explicacion": "Contrastar lo que pide el perfil con lo que uno sabe hacer muestra los puntos fuertes que conviene destacar y las carencias que hay que trabajar.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué cualidad necesita un jefe de almacén para gestionar el equipo de turno?",
+      "opciones": [
+        "Experiencia en el diseño gráfico de catálogos de producto",
+        "Conocimiento de idiomas asiáticos para leer los envases",
+        "Preferencia por tareas individuales y repetitivas",
+        "Liderazgo para motivar y coordinar a las personas"
+      ],
+      "respuesta": 3,
+      "explicacion": "Dirigir un turno supone asignar tareas, motivar, resolver conflictos y tomar decisiones rápidas: liderazgo y coordinación de personas.",
+      "criterio": "RA4.b",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la orientación a resultados?",
+      "opciones": [
+        "Centrar el trabajo en alcanzar objetivos medibles con calidad",
+        "Trabajar sin seguir los procedimientos para ir más rápido",
+        "Cobrar un plus cada vez que se cumple una tarea asignada",
+        "Dar prioridad a lo que pide el jefe frente a lo que pide el cliente"
+      ],
+      "respuesta": 0,
+      "explicacion": "Quien se orienta a resultados se fija metas (pedidos sin errores, entregas a tiempo), mide su avance y busca mejorar, sin saltarse los procedimientos.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo se demuestra una competencia transversal en una entrevista?",
+      "opciones": [
+        "Diciendo que se tiene la competencia sin dar más detalles",
+        "Contando un ejemplo concreto de una situación en la que se aplicó",
+        "Presentando un certificado oficial de esa competencia",
+        "Repitiendo de memoria la definición que aparece en los libros de texto"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las competencias se prueban con hechos: describir la situación, lo que se hizo y el resultado (método STAR) convence más que una simple afirmación.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significa el método STAR para responder en una entrevista?",
+      "opciones": [
+        "Sueldo, tiempo, ambiente y responsabilidad",
+        "Saludo, trayectoria, aptitudes y retos futuros",
+        "Situación, tarea, acción y resultado",
+        "Síntesis, técnica, argumento y réplica"
+      ],
+      "respuesta": 2,
+      "explicacion": "STAR ordena la respuesta: la situación, la tarea que había que resolver, la acción que se llevó a cabo y el resultado conseguido.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la gestión del tiempo como competencia profesional?",
+      "opciones": [
+        "Hacer las tareas en el orden en que llegan sin priorizar",
+        "Trabajar siempre más rápido que los compañeros del turno",
+        "Reducir las pausas legales para acabar antes la jornada",
+        "Organizar y priorizar las tareas para cumplir los plazos"
+      ],
+      "respuesta": 3,
+      "explicacion": "Gestionar el tiempo es planificar y priorizar según urgencia e importancia, por ejemplo con la matriz de Eisenhower, para cumplir plazos sin sacrificar la calidad.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué competencia muestra una persona que acepta una crítica sobre su trabajo y la usa para mejorar?",
+      "opciones": [
+        "Apertura al aprendizaje y tolerancia a la crítica",
+        "Liderazgo y capacidad de dirigir equipos de trabajo",
+        "Dominio técnico de la gestión de stocks",
+        "Capacidad de negociación con proveedores"
+      ],
+      "respuesta": 0,
+      "explicacion": "Recibir el feedback sin ponerse a la defensiva y convertirlo en mejora indica apertura al aprendizaje, una competencia muy valorada.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

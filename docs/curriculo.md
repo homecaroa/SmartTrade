@@ -23,7 +23,7 @@ Leído el 09/11/2026 en el BOE (XML oficial de cada norma). Sirve para decidir q
 | 2.º | 0823 Marketing internacional | 190 |
 | 2.º | 1710 Itinerario II · 1665 Digitalización aplicada · Optativa · 1712 Inglés profesional II · 0828 Proyecto intermodular | 100 · 35 · 80 · 60 · 50 |
 
-Total: 2.000 horas. Los módulos comunes a todos los ciclos (itinerario, sostenibilidad, digitalización, inglés, optativa) quedan **fuera del alcance** del simulador.
+Total: 2.000 horas. Los módulos comunes a todos los ciclos (itinerario, sostenibilidad, digitalización, inglés, optativa) quedan **fuera del alcance** del simulador. Los tests de estudio (`/practica`) sí incluyen 1709 (17/12/2026) y 0179.
 
 ## Cobertura actual, por resultado de aprendizaje
 Valoración propia a partir del código de los casos (`lib/learning`), no de un profesor: **Sí** = se practica con decisiones y consecuencias; **Parcial** = aparece pero sin trabajarse a fondo; **No** = no aparece. RA resumidos; el texto literal está en el anexo I del RD 1574/2011.

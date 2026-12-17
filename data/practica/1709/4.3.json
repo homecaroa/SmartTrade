@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "4.3",
+  "titulo": "Proyecto profesional",
+  "preguntas": [
+    {
+      "id": "1709-4.3-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un proyecto profesional?",
+      "opciones": [
+        "Un trabajo de fin de ciclo que se entrega al tutor del centro",
+        "Un contrato de prácticas firmado con una empresa del sector",
+        "Un plan con las metas laborales y los pasos para alcanzarlas",
+        "Una lista de las empresas en las que se ha trabajado antes"
+      ],
+      "respuesta": 2,
+      "explicacion": "El proyecto profesional reúne lo que se quiere conseguir en el trabajo, a partir del autoconocimiento y del análisis del mercado, y las acciones para lograrlo.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significa que un objetivo profesional sea SMART?",
+      "opciones": [
+        "Sencillo, motivador, ambicioso, rápido y teórico",
+        "Seguro, mensual, aprobado, revisado y transferible a otros",
+        "Solidario, moderno, activo, real y tecnológico",
+        "Específico, medible, alcanzable, relevante y con plazo"
+      ],
+      "respuesta": 3,
+      "explicacion": "SMART es el acrónimo inglés de Specific, Measurable, Achievable, Relevant y Time-bound: un objetivo concreto, que se pueda medir, realista, que importe y con fecha.",
+      "criterio": "RA4.j",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál de estos objetivos está bien formulado según el modelo SMART?",
+      "opciones": [
+        "Acreditar un B2 de inglés antes de junio del año que viene",
+        "Mejorar mi inglés todo lo posible en el futuro",
+        "Ser el mejor profesional de la logística de toda España en poco tiempo",
+        "Encontrar un trabajo bueno cuanto antes"
+      ],
+      "respuesta": 0,
+      "explicacion": "Acreditar un B2 antes de junio es específico, medible (hay certificado), alcanzable, relevante para el comercio internacional y tiene plazo. Los demás son vagos o no tienen fecha.",
+      "criterio": "RA4.j",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre una meta a corto y una a largo plazo en el proyecto profesional?",
+      "opciones": [
+        "La de corto plazo es una meta personal y la de largo plazo es una meta profesional",
+        "La de corto plazo se logra en meses y prepara el camino a la de largo plazo",
+        "La de largo plazo se cumple antes porque tiene más tiempo",
+        "No hay diferencia: todas las metas deben lograrse en un año"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las metas a corto plazo (terminar el ciclo, sacar un certificado) son pasos hacia las de largo plazo (ser responsable de tráfico internacional en cinco años).",
+      "criterio": "RA4.j",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué se basa un buen proyecto profesional?",
+      "opciones": [
+        "En la opinión de la familia sobre qué trabajo conviene",
+        "En las profesiones que mejor pagan según las noticias",
+        "En el autoconocimiento y en el análisis del mercado laboral",
+        "En el primer empleo que se encuentre al acabar el ciclo formativo"
+      ],
+      "respuesta": 2,
+      "explicacion": "Un proyecto realista combina lo que uno es y quiere (intereses, competencias, valores) con lo que pide el mercado (sectores, perfiles, ofertas).",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué son las expectativas profesionales realistas?",
+      "opciones": [
+        "Las que coinciden con el puesto mejor pagado del sector",
+        "Las que no requieren seguir formándose después del ciclo",
+        "Las que se basan en los resultados que ha obtenido un compañero de clase en su búsqueda de empleo",
+        "Las que tienen en cuenta las propias competencias y las condiciones del mercado"
+      ],
+      "respuesta": 3,
+      "explicacion": "Una expectativa es realista cuando cuadra lo que uno puede ofrecer con lo que el mercado ofrece. Si no cuadra, hay que ajustar la meta o formarse.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Un recién titulado aspira a dirigir el departamento de logística de una multinacional en su primer empleo. ¿Qué le diría un orientador?",
+      "opciones": [
+        "Que es una meta a largo plazo y debe fijar antes pasos intermedios",
+        "Que debe renunciar a ese objetivo porque nunca podrá lograrlo",
+        "Que la consiga enviando el currículo a todas las multinacionales del sector logístico",
+        "Que la meta es correcta si la escribe en el perfil de LinkedIn"
+      ],
+      "respuesta": 0,
+      "explicacion": "Dirigir un departamento exige experiencia. La meta puede mantenerse a largo plazo, pero conviene marcar pasos: un primer puesto técnico, formación y responsabilidades crecientes.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Al acabar el ciclo de Técnico Superior en Transporte y Logística, ¿qué opción formativa existe?",
+      "opciones": [
+        "Repetir el ciclo para obtener una nota media más alta",
+        "Acceder a un grado universitario o a un curso de especialización de FP",
+        "Cursar el bachillerato, que es un requisito obligatorio para seguir estudiando",
+        "Ninguna: el título superior cierra el itinerario formativo"
+      ],
+      "respuesta": 1,
+      "explicacion": "El título de Técnico Superior da acceso a la universidad y a los cursos de especialización de FP de su familia, además de la formación continua.",
+      "criterio": "RA4.i",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué son los cursos de especialización de formación profesional?",
+      "opciones": [
+        "Cursos de idiomas que organiza cada empresa para su propia plantilla de trabajadores",
+        "Asignaturas optativas que se eligen dentro del propio ciclo",
+        "Formación que completa un título de FP con una especialidad concreta",
+        "Másteres universitarios para titulados de grado"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los cursos de especialización amplían las competencias de quien ya tiene un título de técnico o técnico superior en un campo concreto. Se pueden hacer después del ciclo.",
+      "criterio": "RA4.i",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene acceder a un grado universitario con un título de Técnico Superior?",
+      "opciones": [
+        "Se obtiene el título universitario en la mitad de tiempo que el resto",
+        "No hay que aprobar ninguna asignatura del primer curso",
+        "Se puede elegir cualquier carrera sin nota de corte",
+        "Se puede pedir el reconocimiento de créditos de lo ya cursado"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las universidades reconocen créditos ECTS a los titulados superiores en grados afines, lo que reduce la carga de la carrera. El acceso depende de la nota y de las plazas.",
+      "criterio": "RA4.i",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué acredita un certificado profesional del sistema de formación profesional?",
+      "opciones": [
+        "Competencias profesionales de un estándar del Catálogo, sin cursar un ciclo completo",
+        "La experiencia laboral del trabajador en una empresa concreta",
+        "Que el trabajador ha superado el periodo de prueba que se pactó en su contrato de trabajo",
+        "El nivel de idioma según el Marco Común Europeo de Referencia"
+      ],
+      "respuesta": 0,
+      "explicacion": "Los certificados profesionales acreditan conjuntos de competencias del Catálogo Nacional. Pueden obtenerse con formación o con la acreditación de la experiencia laboral.",
+      "criterio": "RA4.i",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve el procedimiento de acreditación de competencias profesionales?",
+      "opciones": [
+        "Para convalidar el carné de conducir obtenido en otro país de la Unión Europea por uno español",
+        "Para reconocer oficialmente lo aprendido con la experiencia laboral o por vías no formales",
+        "Para que la empresa evalúe a sus trabajadores cada año",
+        "Para obtener un título universitario sin cursar asignaturas"
+      ],
+      "respuesta": 1,
+      "explicacion": "Permite que quien ha aprendido trabajando o en cursos no oficiales obtenga un reconocimiento oficial de esas competencias, que puede servir para completar un título.",
+      "criterio": "RA4.i",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué debe incluir un plan de acción para mejorar la empleabilidad?",
+      "opciones": [
+        "Una lista de deseos profesionales sin fechas ni recursos",
+        "El salario que se espera cobrar en cada una de las empresas del sector",
+        "Acciones concretas, plazos y la forma de comprobar si se cumplen",
+        "La opinión de los compañeros sobre las propias debilidades"
+      ],
+      "respuesta": 2,
+      "explicacion": "Un plan de acción convierte los objetivos en tareas: qué se va a hacer, cuándo, con qué recursos y cómo se medirá el avance.",
+      "criterio": "RA4.k",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "En un DAFO personal aparece «nivel bajo de inglés» como debilidad. ¿Qué acción del plan la aborda mejor?",
+      "opciones": [
+        "Omitir el idioma en el currículo para que no se note la carencia",
+        "Buscar solo empresas que no trabajen con clientes extranjeros",
+        "Esperar a aprenderlo con la práctica diaria una vez que se esté dentro de la empresa",
+        "Matricularse en un curso de inglés y fijar la fecha del examen de certificación"
+      ],
+      "respuesta": 3,
+      "explicacion": "El plan de acción debe atacar la debilidad con una acción concreta y con plazo. Ocultarla o evitarla no mejora la empleabilidad en un sector tan internacional.",
+      "criterio": "RA4.k",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué conviene hacer con el plan de acción una vez en marcha?",
+      "opciones": [
+        "Revisarlo de forma periódica y ajustarlo según los resultados",
+        "Mantenerlo sin cambios hasta cumplir todas las acciones previstas",
+        "Romperlo y hacer uno nuevo cada vez que algo sale mal",
+        "Entregarlo a la empresa en la primera entrevista de trabajo"
+      ],
+      "respuesta": 0,
+      "explicacion": "El plan es una herramienta viva: si una acción no da resultado o cambian las circunstancias, se revisa. Hacer un seguimiento periódico evita abandonarlo.",
+      "criterio": "RA4.k",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo se potencia una fortaleza dentro del plan de acción?",
+      "opciones": [
+        "Dejándola de lado para dedicar todo el tiempo disponible a las debilidades",
+        "Usándola para aprovechar oportunidades y destacándola en la candidatura",
+        "Ocultándola para que la empresa no pida más funciones",
+        "Esperando a que la empresa la descubra con el tiempo"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las fortalezas son la base de la candidatura: hay que presentarlas con ejemplos y buscar las ofertas en las que más valen.",
+      "criterio": "RA4.k",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué conviene definir las preferencias profesionales antes de buscar empleo?",
+      "opciones": [
+        "Para descartar todas las ofertas de empleo que no sean de jornada completa",
+        "Para tener una respuesta preparada a la pregunta del salario",
+        "Para enfocar la búsqueda en los puestos y sectores que encajan con uno",
+        "Para poder rechazar las prácticas que propone el centro"
+      ],
+      "respuesta": 2,
+      "explicacion": "Saber qué tipo de puesto, sector, empresa y condiciones se prefieren evita una búsqueda dispersa y permite adaptar el currículo y la carta a cada oferta.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la empleabilidad?",
+      "opciones": [
+        "El número de ofertas de empleo publicadas en una provincia",
+        "La tasa de paro registrada cada mes en el servicio público de empleo",
+        "El tiempo que tarda una empresa en cubrir una vacante",
+        "La capacidad de una persona para encontrar, mantener y mejorar un empleo"
+      ],
+      "respuesta": 3,
+      "explicacion": "La empleabilidad depende de las competencias, la formación, la experiencia, las actitudes y la red de contactos de cada persona, y se puede mejorar con un plan.",
+      "criterio": "RA4.j",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué información ayuda a identificar las expectativas de futuro en un sector?",
+      "opciones": [
+        "Los informes del observatorio de las ocupaciones sobre tendencias de contratación",
+        "Los comentarios que se publican en un foro anónimo sobre una empresa concreta de la zona",
+        "Las ofertas de empleo de hace diez años guardadas en papel",
+        "La opinión de un amigo que trabaja en otro sector distinto"
+      ],
+      "respuesta": 0,
+      "explicacion": "El Observatorio de las Ocupaciones del SEPE publica informes del mercado de trabajo por ocupación y territorio, útiles para saber qué perfiles se demandan.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una red de contactos profesionales útil para el plan de inserción?",
+      "opciones": [
+        "Las personas que siguen nuestras redes sociales personales y con las que hablamos a diario de cualquier tema",
+        "Personas del sector con las que se mantiene relación profesional y se comparte información",
+        "La lista de empresas a las que se ha enviado el currículo",
+        "Los compañeros de clase con los que se hacen los trabajos"
+      ],
+      "respuesta": 1,
+      "explicacion": "La red de contactos (networking) incluye profesores, tutores de prácticas, antiguos compañeros y profesionales del sector. Muchos empleos se cubren por recomendación.",
+      "criterio": "RA4.k",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

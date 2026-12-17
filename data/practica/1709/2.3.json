@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "2.3",
+  "titulo": "Plan de prevención de riesgos laborales",
+  "preguntas": [
+    {
+      "id": "1709-2.3-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley de Prevención, ¿cómo debe integrarse la prevención en la empresa?",
+      "opciones": [
+        "En su sistema general de gestión, mediante un plan de prevención",
+        "Como una tarea aparte que hace solo el servicio de prevención",
+        "En un documento que se firma una vez y se archiva",
+        "En los departamentos con trabajo manual, pero no en las oficinas ni en la dirección"
+      ],
+      "respuesta": 0,
+      "explicacion": "La prevención debe integrarse en el sistema general de gestión de la empresa, en todas sus actividades y niveles jerárquicos, mediante la implantación y aplicación de un plan de prevención (art. 16.1).",
+      "criterio": "RA2.g",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 16; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué debe incluir el plan de prevención de riesgos laborales?",
+      "opciones": [
+        "La lista de equipos de protección que se han entregado y la fecha de entrega a cada trabajador",
+        "La organización, responsabilidades, procedimientos y recursos para prevenir",
+        "Las nóminas y los contratos de la plantilla",
+        "Las sanciones a los trabajadores que incumplen"
+      ],
+      "respuesta": 1,
+      "explicacion": "Según el art. 16.1, incluye la estructura organizativa, las responsabilidades, las funciones, las prácticas, los procedimientos, los procesos y los recursos necesarios para la acción preventiva.",
+      "criterio": "RA2.g",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 16; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuáles son los instrumentos esenciales para aplicar el plan de prevención?",
+      "opciones": [
+        "El convenio colectivo y el calendario laboral",
+        "La contabilidad y el inventario de la empresa",
+        "La evaluación de riesgos y la planificación de la actividad preventiva",
+        "El seguro de accidentes de la empresa y el concierto con la mutua colaboradora"
+      ],
+      "respuesta": 2,
+      "explicacion": "La evaluación de riesgos dice qué riesgos hay y cuánto pesan; la planificación fija qué medidas se toman, quién, cuándo y con qué recursos.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley de Prevención, ¿qué debe hacer el empresario en materia de emergencias?",
+      "opciones": [
+        "Llamar al 112 cuando ocurra algo, sin preparar nada antes",
+        "Contratar un seguro que cubra los daños materiales y personales que pueda causar una emergencia",
+        "Dejar la emergencia en manos de los bomberos municipales",
+        "Analizar las posibles emergencias y organizar primeros auxilios, incendios y evacuación"
+      ],
+      "respuesta": 3,
+      "explicacion": "El art. 20 obliga a analizar las posibles situaciones de emergencia y adoptar medidas de primeros auxilios, lucha contra incendios y evacuación, designando al personal encargado y comprobando su funcionamiento.",
+      "criterio": "RA2.g",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 20; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirven los simulacros de evacuación?",
+      "opciones": [
+        "Para comprobar que el plan funciona y que la plantilla sabe actuar",
+        "Para cumplir un trámite sin consecuencias prácticas",
+        "Para sancionar a los trabajadores que tardan más en salir del edificio",
+        "Para medir la velocidad de los ascensores"
+      ],
+      "respuesta": 0,
+      "explicacion": "Los simulacros comprueban tiempos, recorridos, avisos y la actuación de los equipos de emergencia, y permiten corregir fallos del plan antes de una emergencia real.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley de Prevención, ¿es obligatorio para el trabajador someterse a la vigilancia de la salud?",
+      "opciones": [
+        "Sí, siempre, para todos los puestos de trabajo",
+        "No, es voluntaria salvo excepciones previstas en la ley",
+        "Solo si el trabajador tiene más de 50 años",
+        "Cuando lo decida el delegado de prevención de su centro de trabajo"
+      ],
+      "respuesta": 1,
+      "explicacion": "La vigilancia de la salud solo se hace con el consentimiento del trabajador (art. 22.1). Las excepciones requieren informe previo de los representantes de los trabajadores.",
+      "criterio": "RA2.h",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 22; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué casos puede ser obligatorio un reconocimiento médico según la Ley de Prevención?",
+      "opciones": [
+        "Cuando el empresario lo considere conveniente para organizar mejor los turnos de trabajo",
+        "Cuando el trabajador pide un aumento de sueldo",
+        "Si es imprescindible para evaluar el efecto del trabajo o para evitar un peligro",
+        "Cuando el contrato es de duración determinada"
+      ],
+      "respuesta": 2,
+      "explicacion": "Se exceptúa el carácter voluntario, previo informe de los representantes, cuando el reconocimiento es imprescindible para evaluar los efectos del trabajo sobre la salud o para verificar si el estado de salud del trabajador puede ser un peligro para él o para otros (art. 22.1).",
+      "criterio": "RA2.h",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 22; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-008",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ocurre con los resultados de la vigilancia de la salud?",
+      "opciones": [
+        "Se publican en el tablón para que los conozca la plantilla",
+        "Se entregan completos al empresario para que los tenga en cuenta al decidir ascensos",
+        "Los conserva la mutua sin informar al trabajador",
+        "Son confidenciales y no pueden usarse para discriminar al trabajador"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los datos médicos son confidenciales: se comunican al trabajador y el empresario solo recibe las conclusiones sobre su aptitud para el puesto. No pueden usarse en su perjuicio.",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Reglamento de los Servicios de Prevención, ¿puede el empresario que asume la prevención encargarse también de la vigilancia de la salud?",
+      "opciones": [
+        "No: la vigilancia de la salud queda siempre excluida",
+        "Sí, si tiene formación de nivel básico",
+        "Sí, en las empresas de menos de diez trabajadores con un solo centro",
+        "Sí, si lo autoriza el delegado de personal"
+      ],
+      "respuesta": 0,
+      "explicacion": "El art. 11.1 permite al empresario asumir la prevención con excepción de la vigilancia de la salud, que debe cubrirse con otra modalidad (normalmente un servicio de prevención ajeno).",
+      "criterio": "RA2.h",
+      "fuente": "RD 39/1997, Reglamento de los Servicios de Prevención (BOE-A-1997-1853), art. 11; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley de Prevención, ¿qué deben reunir los trabajadores designados para la prevención?",
+      "opciones": [
+        "Antigüedad mínima de diez años en la empresa",
+        "Capacidad, tiempo y medios suficientes",
+        "Un título universitario en ingeniería",
+        "La condición de delegado sindical"
+      ],
+      "respuesta": 1,
+      "explicacion": "Los trabajadores designados deben tener la capacidad necesaria, disponer del tiempo y los medios precisos y ser suficientes en número según el tamaño y los riesgos de la empresa (art. 30.2).",
+      "criterio": "RA2.f",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 30; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuándo debe recurrir el empresario a un servicio de prevención ajeno?",
+      "opciones": [
+        "En cuanto la empresa supera los diez trabajadores en plantilla, sea cual sea su actividad",
+        "Solo cuando ha ocurrido un accidente grave",
+        "Cuando los trabajadores designados no bastan y no está obligado a un servicio propio",
+        "Nunca, si tiene delegados de prevención"
+      ],
+      "respuesta": 2,
+      "explicacion": "El art. 16.1 lo exige, entre otros casos, cuando la designación de trabajadores es insuficiente y no concurren las circunstancias que obligan a constituir un servicio propio.",
+      "criterio": "RA2.f",
+      "fuente": "RD 39/1997, Reglamento de los Servicios de Prevención (BOE-A-1997-1853), art. 16; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo está formado el Comité de Seguridad y Salud?",
+      "opciones": [
+        "Solo por técnicos del servicio de prevención",
+        "Por los delegados sindicales, con voz y voto, y por el empresario o sus representantes",
+        "Por un inspector de trabajo y el empresario",
+        "Por los delegados de prevención y, en igual número, por la empresa"
+      ],
+      "respuesta": 3,
+      "explicacion": "Es paritario: los delegados de prevención por un lado y el empresario o sus representantes, en igual número, por otro. Los delegados sindicales y los técnicos de prevención participan con voz pero sin voto (art. 38.2).",
+      "criterio": "RA2.f",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 38; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-013",
+      "tipo": "opcion_unica",
+      "enunciado": "En una empresa de 40 trabajadores, ¿cuántos delegados de prevención hay y quién los elige?",
+      "opciones": [
+        "Uno, elegido por y entre los delegados de personal",
+        "Dos, elegidos por el empresario",
+        "Ninguno, porque la empresa no llega a los 50 trabajadores en plantilla",
+        "Tres, elegidos por toda la plantilla"
+      ],
+      "respuesta": 0,
+      "explicacion": "En las empresas de 31 a 49 trabajadores hay un delegado de prevención, elegido por y entre los delegados de personal (art. 35.2).",
+      "criterio": "RA2.f",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 35; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "En un plan de emergencia, ¿qué función tiene el equipo de primera intervención?",
+      "opciones": [
+        "Dirigir toda la emergencia y comunicarse con los bomberos",
+        "Actuar sobre la emergencia en su zona con los medios disponibles, como extintores",
+        "Hacer el reconocimiento médico anual de la plantilla y archivar los resultados de cada persona",
+        "Revisar las nóminas de los trabajadores evacuados"
+      ],
+      "respuesta": 1,
+      "explicacion": "El equipo de primera intervención intenta controlar la emergencia en su origen (un conato de incendio, con extintores). Si no puede, actúan el de segunda intervención, el de alarma y evacuación y el de primeros auxilios, bajo el jefe de emergencia.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Reglamento de los Servicios de Prevención, ¿cuántas horas de formación mínima exige el nivel básico en una empresa sin actividades del anexo I?",
+      "opciones": [
+        "50 horas",
+        "300 horas",
+        "30 horas",
+        "600 horas"
+      ],
+      "respuesta": 2,
+      "explicacion": "El art. 35.2.a exige una formación con el programa del anexo IV de al menos 30 horas, o 50 si la empresa desarrolla actividades del anexo I (las más peligrosas).",
+      "criterio": "RA2.g",
+      "fuente": "RD 39/1997, Reglamento de los Servicios de Prevención (BOE-A-1997-1853), art. 35; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es una función del nivel básico de prevención?",
+      "opciones": [
+        "Firmar los certificados médicos de aptitud de la plantilla",
+        "Diseñar el plan de prevención de una empresa de 1.000 trabajadores",
+        "Imponer sanciones a los trabajadores que incumplen las normas de seguridad de la empresa",
+        "Hacer evaluaciones elementales de riesgos y promover comportamientos seguros"
+      ],
+      "respuesta": 3,
+      "explicacion": "Entre las funciones del nivel básico están promover comportamientos seguros y el orden y la limpieza, hacer evaluaciones elementales, colaborar en el control de riesgos y actuar en emergencias y primeros auxilios (art. 35.1).",
+      "criterio": "RA2.g",
+      "fuente": "RD 39/1997, Reglamento de los Servicios de Prevención (BOE-A-1997-1853), art. 35; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Si varias empresas trabajan a la vez en un mismo centro, como un operador logístico y una contrata de limpieza, ¿qué deben hacer en prevención?",
+      "opciones": [
+        "Coordinarse e informarse de los riesgos de sus actividades",
+        "Nada: cada una solo responde de sus trabajadores",
+        "Que la empresa más grande asuma toda la prevención de las demás",
+        "Suspender la actividad de la más pequeña"
+      ],
+      "respuesta": 0,
+      "explicacion": "La Ley de Prevención obliga a cooperar y coordinar las actividades preventivas cuando concurren trabajadores de varias empresas en un mismo centro: intercambiar información de riesgos y fijar medidas conjuntas.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué objetivo tiene la investigación de un accidente de trabajo?",
+      "opciones": [
+        "Encontrar un culpable para sancionarlo",
+        "Encontrar las causas para evitar que se repita",
+        "Calcular la indemnización que corresponde al trabajador",
+        "Decidir si se despide al accidentado"
+      ],
+      "respuesta": 1,
+      "explicacion": "Se investiga para conocer las causas (técnicas, organizativas, humanas) y corregirlas. Buscar culpables desvía la atención de lo que hay que cambiar.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué documentación preventiva debe conservar la empresa a disposición de la autoridad laboral?",
+      "opciones": [
+        "Solo las facturas de los equipos de protección comprados",
+        "Las fotos de los trabajadores en sus puestos",
+        "Evaluación de riesgos, planificación, controles de salud y relación de accidentes",
+        "Los currículos de todos los candidatos rechazados en los procesos de selección del último año"
+      ],
+      "respuesta": 2,
+      "explicacion": "La Ley de Prevención obliga a conservar el plan de prevención, la evaluación de riesgos, la planificación, los resultados de los controles de salud y la relación de accidentes y enfermedades con baja de más de un día.",
+      "criterio": "RA2.g",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Quién paga la vigilancia de la salud de los trabajadores?",
+      "opciones": [
+        "Cada trabajador, de su bolsillo",
+        "La Seguridad Social, sin coste para la empresa",
+        "El sindicato más representativo",
+        "El empresario, que debe garantizarla"
+      ],
+      "respuesta": 3,
+      "explicacion": "El empresario debe garantizar la vigilancia periódica de la salud según los riesgos del puesto (art. 22.1), y las medidas de prevención no pueden costar nada a los trabajadores.",
+      "criterio": "RA2.h",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 22; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

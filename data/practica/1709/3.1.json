@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "3.1",
+  "titulo": "Legislación laboral. Derechos y obligaciones",
+  "preguntas": [
+    {
+      "id": "1709-3.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Estatuto de los Trabajadores, ¿cuál es la duración máxima de la jornada ordinaria?",
+      "opciones": [
+        "37,5 horas semanales en todos los sectores desde 2024",
+        "45 horas semanales si lo acepta el trabajador por escrito al firmar el contrato",
+        "8 horas diarias, sin posibilidad de distribuirlas de forma irregular a lo largo del año",
+        "40 horas semanales de trabajo efectivo de promedio en cómputo anual"
+      ],
+      "respuesta": 3,
+      "explicacion": "El art. 34.1 fija un máximo de cuarenta horas semanales de trabajo efectivo de promedio en cómputo anual. Los convenios pueden pactar menos.",
+      "criterio": "RA3.a",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 34; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántas horas deben mediar como mínimo entre el final de una jornada y el comienzo de la siguiente?",
+      "opciones": [
+        "Doce horas",
+        "Ocho horas",
+        "Diez horas",
+        "Veinticuatro horas, salvo pacto en convenio"
+      ],
+      "respuesta": 0,
+      "explicacion": "Entre el final de una jornada y el comienzo de la siguiente mediarán, como mínimo, doce horas (art. 34.3).",
+      "criterio": "RA3.a",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 34; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Salvo otra distribución pactada, ¿cuántas horas ordinarias de trabajo efectivo se pueden hacer como máximo al día?",
+      "opciones": [
+        "Ocho",
+        "Nueve",
+        "Diez",
+        "Doce, si se respeta el descanso semanal"
+      ],
+      "respuesta": 1,
+      "explicacion": "El número de horas ordinarias de trabajo efectivo no puede superar nueve diarias, salvo que el convenio o un acuerdo con los representantes establezca otra distribución, respetando el descanso entre jornadas (art. 34.3).",
+      "criterio": "RA3.a",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 34; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es el descanso semanal mínimo que fija el Estatuto de los Trabajadores?",
+      "opciones": [
+        "Un día completo, que debe coincidir con el domingo salvo pacto distinto en convenio",
+        "Dos días seguidos, sábado y domingo, en todos los sectores de actividad",
+        "Día y medio ininterrumpido, acumulable hasta catorce días",
+        "Medio día, el sábado por la tarde"
+      ],
+      "respuesta": 2,
+      "explicacion": "El art. 37.1 reconoce un descanso mínimo semanal de día y medio ininterrumpido, acumulable por periodos de hasta catorce días; como regla general, la tarde del sábado o la mañana del lunes y el domingo entero.",
+      "criterio": "RA3.a",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 37; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántos días de vacaciones retribuidas corresponden como mínimo al año?",
+      "opciones": [
+        "Veintidós días laborables",
+        "Quince días naturales",
+        "Un mes de treinta y un días",
+        "Treinta días naturales"
+      ],
+      "respuesta": 3,
+      "explicacion": "El periodo de vacaciones no puede ser inferior a treinta días naturales y no se puede sustituir por dinero (art. 38.1). Solo se pagan las no disfrutadas al acabar el contrato.",
+      "criterio": "RA3.a",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 38; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Se pueden cambiar las vacaciones por dinero mientras dura el contrato?",
+      "opciones": [
+        "No: las vacaciones no se pueden sustituir por una compensación económica",
+        "Sí, si el trabajador y la empresa lo acuerdan por escrito y lo firman en un anexo",
+        "Sí, pero solo la mitad de los días que correspondan",
+        "Sí, si el convenio colectivo lo prevé expresamente para los trabajadores de su sector"
+      ],
+      "respuesta": 0,
+      "explicacion": "El art. 38.1 dice que las vacaciones anuales retribuidas no son sustituibles por compensación económica.",
+      "criterio": "RA3.a",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 38; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántas horas extraordinarias se pueden hacer como máximo al año?",
+      "opciones": [
+        "Cuarenta",
+        "Ochenta",
+        "Cien",
+        "Ciento veinte"
+      ],
+      "respuesta": 1,
+      "explicacion": "El número de horas extraordinarias no puede superar ochenta al año (art. 35.2). No se computan las compensadas con descanso en los cuatro meses siguientes.",
+      "criterio": "RA3.a",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 35; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Si no se ha pactado nada, ¿cómo se compensan las horas extraordinarias?",
+      "opciones": [
+        "Con el doble del valor de la hora ordinaria, abonado en la nómina del mes siguiente",
+        "Con un día de vacaciones adicional por cada hora extraordinaria",
+        "Con descanso dentro de los cuatro meses siguientes",
+        "No se compensan: forman parte del sueldo"
+      ],
+      "respuesta": 2,
+      "explicacion": "El convenio o el contrato eligen entre pagarlas (nunca por debajo de la hora ordinaria) o compensarlas con descanso. Sin pacto, se compensan con descanso dentro de los cuatro meses siguientes (art. 35.1).",
+      "criterio": "RA3.a",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 35; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántas pagas extraordinarias al año reconoce el Estatuto de los Trabajadores?",
+      "opciones": [
+        "Una, en el mes de julio",
+        "Tres, en Navidad, en julio y en Semana Santa",
+        "Ninguna: dependen de lo que pacte cada empresa",
+        "Dos, una de ellas en Navidad"
+      ],
+      "respuesta": 3,
+      "explicacion": "El trabajador tiene derecho a dos gratificaciones extraordinarias al año: una por Navidad y otra en el mes que fije el convenio o el acuerdo con los representantes. El convenio puede prorratearlas en las doce mensualidades (art. 31).",
+      "criterio": "RA3.a",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 31; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántos días de permiso retribuido corresponden por matrimonio o registro de pareja de hecho?",
+      "opciones": [
+        "Quince días naturales",
+        "Diez días laborables",
+        "Cinco días naturales",
+        "Un mes completo de calendario"
+      ],
+      "respuesta": 0,
+      "explicacion": "El art. 37.3.a reconoce quince días naturales de permiso retribuido por matrimonio o registro de pareja de hecho.",
+      "criterio": "RA3.a",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 37; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántos días de permiso retribuido hay por accidente, enfermedad grave u hospitalización de un familiar hasta segundo grado?",
+      "opciones": [
+        "Dos días",
+        "Cinco días",
+        "Diez días",
+        "Quince días"
+      ],
+      "respuesta": 1,
+      "explicacion": "El art. 37.3.b reconoce cinco días por accidente o enfermedad graves, hospitalización o intervención sin hospitalización que precise reposo de cónyuge, pareja de hecho o parientes hasta el segundo grado, o de quien conviva con el trabajador y requiera su cuidado.",
+      "criterio": "RA3.a",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 37; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Estatuto de los Trabajadores, ¿cuántas horas anuales de formación vinculada a la empresa tiene quien lleva al menos un año en ella?",
+      "opciones": [
+        "Cuarenta horas al año, que no se pueden acumular de un año a otro",
+        "Diez horas, solo si las paga el trabajador",
+        "Veinte horas, acumulables hasta cinco años",
+        "Ninguna: la formación depende siempre del convenio colectivo"
+      ],
+      "respuesta": 2,
+      "explicacion": "Quien tenga al menos un año de antigüedad tiene derecho a un permiso retribuido de veinte horas anuales de formación profesional para el empleo vinculada a la actividad de la empresa, acumulables hasta cinco años (art. 23.3).",
+      "criterio": "RA3.a",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 23; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un convenio colectivo?",
+      "opciones": [
+        "Un contrato individual que firma cada trabajador con la empresa el primer día, con sus condiciones personales",
+        "Una ley que aprueba el Parlamento para regular por separado cada sector de actividad",
+        "Una sanción que impone la Inspección de Trabajo a una empresa",
+        "Un acuerdo entre representantes de trabajadores y empresarios que fija condiciones de trabajo"
+      ],
+      "respuesta": 3,
+      "explicacion": "El convenio colectivo lo negocian los representantes de los trabajadores y de los empresarios y regula salarios, jornada, categorías y otras condiciones. Obliga a todas las empresas y trabajadores de su ámbito.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué límite tiene el salario en especie según el Estatuto de los Trabajadores?",
+      "opciones": [
+        "No puede superar el 30 % de las percepciones salariales",
+        "No puede superar el 50 % del salario total bruto anual del trabajador",
+        "No hay límite si el trabajador lo acepta por escrito en el contrato de trabajo",
+        "Debe ser como mínimo el 10 % del salario"
+      ],
+      "respuesta": 0,
+      "explicacion": "El salario en especie no puede superar el treinta por ciento de las percepciones salariales ni reducir en dinero la cuantía íntegra del salario mínimo interprofesional (art. 26.1).",
+      "criterio": "RA3.d",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 26; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "En una nómina, ¿qué conceptos no tienen la consideración de salario?",
+      "opciones": [
+        "El salario base que fija el convenio colectivo para cada grupo profesional de la empresa",
+        "Las dietas y los gastos de viaje que se compensan al trabajador",
+        "El plus de antigüedad del trabajador",
+        "Las pagas extraordinarias de Navidad y de verano, aunque se prorrateen"
+      ],
+      "respuesta": 1,
+      "explicacion": "No son salario las indemnizaciones o suplidos por gastos de la actividad laboral (dietas, kilometraje), ni las prestaciones de la Seguridad Social ni las indemnizaciones por traslado o despido (art. 26.2).",
+      "criterio": "RA3.d",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 26; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es el periodo máximo al que puede referirse el pago del salario?",
+      "opciones": [
+        "Una semana",
+        "Dos meses",
+        "Un mes",
+        "Tres meses"
+      ],
+      "respuesta": 2,
+      "explicacion": "El periodo al que se refiere el pago de las retribuciones periódicas y regulares no puede exceder de un mes (art. 29.1). El trabajador puede pedir anticipos a cuenta del trabajo ya hecho.",
+      "criterio": "RA3.d",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 29; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "En la nómina, ¿qué son los devengos?",
+      "opciones": [
+        "Las retenciones de IRPF que aplica la empresa",
+        "Las cotizaciones que paga el trabajador a la Seguridad Social cada mes con su nómina",
+        "Los días de vacaciones que el trabajador tiene pendientes de disfrutar en el año",
+        "Las cantidades que percibe el trabajador: salario y complementos"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los devengos son lo que se cobra (salario base, complementos, pagas extra, dietas). Las deducciones son lo que se descuenta (cotizaciones del trabajador e IRPF). Líquido = devengos − deducciones.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Una nómina tiene 1.800 € de devengos y 342 € de deducciones. ¿Cuál es el líquido a percibir?",
+      "opciones": [
+        "1.458 €",
+        "2.142 €",
+        "1.800 €",
+        "342 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "Líquido = devengos − deducciones = 1.800 − 342 = 1.458 €. 2.142 € sale al sumar las deducciones en lugar de restarlas.",
+      "criterio": "RA3.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué derecho reconoce el Estatuto de los Trabajadores en relación con el entorno digital?",
+      "opciones": [
+        "El derecho a usar el ordenador de la empresa para fines personales sin límite",
+        "El derecho a la desconexión digital fuera del horario de trabajo",
+        "El derecho a no tener correo electrónico corporativo",
+        "El derecho a cobrar un plus mensual por usar el teléfono móvil personal en el trabajo"
+      ],
+      "respuesta": 1,
+      "explicacion": "El art. 20 bis reconoce el derecho a la intimidad en el uso de los dispositivos digitales de la empresa, a la desconexión digital y a la intimidad frente a la videovigilancia y la geolocalización.",
+      "criterio": "RA3.c",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 20 bis; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Un trabajador quiere impugnar su despido. ¿En qué plazo caduca la acción?",
+      "opciones": [
+        "Al año del despido",
+        "A los tres meses del despido",
+        "A los veinte días hábiles siguientes al despido",
+        "A los cinco años, como cualquier otra reclamación de dinero frente a la empresa"
+      ],
+      "respuesta": 2,
+      "explicacion": "La acción contra el despido caduca a los veinte días siguientes a aquel en que se produjo; los días son hábiles (art. 59.4). Antes de la demanda hay que presentar la papeleta de conciliación.",
+      "criterio": "RA3.e",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 59; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "3.3",
+  "titulo": "Seguridad Social",
+  "preguntas": [
+    {
+      "id": "1709-3.3-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley General de la Seguridad Social, ¿cómo es la afiliación?",
+      "opciones": [
+        "Voluntaria y renovable cada año",
+        "Obligatoria y única para toda la vida",
+        "Obligatoria, pero se hace una nueva cada vez que se cambia de empresa",
+        "Voluntaria para los menores de 25 años que estén todavía estudiando"
+      ],
+      "respuesta": 1,
+      "explicacion": "La afiliación es obligatoria y única para toda la vida y para todo el sistema, sin perjuicio de las altas y bajas en los distintos regímenes (art. 15).",
+      "criterio": "RA3.f",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 15; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre la afiliación y el alta en la Seguridad Social?",
+      "opciones": [
+        "La afiliación es para los trabajadores autónomos y el alta, para los asalariados de una empresa",
+        "El alta se hace una sola vez en la vida y la afiliación se renueva cada año",
+        "La afiliación se hace una vez en la vida; el alta, cada vez que se empieza a trabajar",
+        "No hay diferencia: son dos nombres para el mismo trámite ante la Tesorería"
+      ],
+      "respuesta": 2,
+      "explicacion": "La afiliación da el número de la Seguridad Social y se hace una sola vez. El alta (y la baja) se comunica cada vez que se empieza (o se deja) de trabajar.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué dos grandes niveles de protección tiene la Seguridad Social?",
+      "opciones": [
+        "Público y privado",
+        "Nacional y autonómico, según quién lo gestione",
+        "Obligatorio para asalariados y voluntario para autónomos",
+        "Contributivo y no contributivo"
+      ],
+      "respuesta": 3,
+      "explicacion": "El nivel contributivo da prestaciones a quien ha cotizado (jubilación, desempleo); el no contributivo protege a quien no ha cotizado lo suficiente y carece de recursos.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué régimen de la Seguridad Social cotiza un trabajador por cuenta ajena de una empresa de transporte?",
+      "opciones": [
+        "En el Régimen General",
+        "En el Régimen Especial de Trabajadores Autónomos",
+        "En el Régimen Especial del Mar",
+        "En el régimen de clases pasivas de los funcionarios del Estado"
+      ],
+      "respuesta": 0,
+      "explicacion": "Los trabajadores por cuenta ajena de la industria y los servicios, incluido el transporte terrestre, están en el Régimen General. El del Mar es para trabajadores del mar y el de autónomos, para quien trabaja por cuenta propia.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué organismo gestiona la afiliación, las altas y la recaudación de cuotas?",
+      "opciones": [
+        "El Instituto Nacional de la Seguridad Social",
+        "La Tesorería General de la Seguridad Social",
+        "El Servicio Público de Empleo Estatal",
+        "La Agencia Estatal de Administración Tributaria, a través de sus delegaciones"
+      ],
+      "respuesta": 1,
+      "explicacion": "La Tesorería General de la Seguridad Social se encarga de afiliación, altas, bajas y recaudación. El INSS gestiona prestaciones como la jubilación o la incapacidad temporal y el SEPE, las de desempleo.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué organismo reconoce las pensiones de jubilación?",
+      "opciones": [
+        "La Tesorería General de la Seguridad Social",
+        "El Servicio Público de Empleo Estatal",
+        "El Instituto Nacional de la Seguridad Social (INSS)",
+        "La Inspección de Trabajo y Seguridad Social"
+      ],
+      "respuesta": 2,
+      "explicacion": "El INSS reconoce y gestiona las prestaciones económicas del sistema, como la jubilación, la incapacidad y el nacimiento y cuidado de menor.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué papel tienen las mutuas colaboradoras con la Seguridad Social?",
+      "opciones": [
+        "Son aseguradoras privadas con ánimo de lucro que sustituyen a la Seguridad Social pública",
+        "Recaudan las cuotas mensuales de los trabajadores autónomos de cada provincia",
+        "Pagan las pensiones de jubilación de los trabajadores de las empresas asociadas",
+        "Colaboran en la gestión de accidentes de trabajo y enfermedades profesionales"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las mutuas son asociaciones de empresarios sin ánimo de lucro que colaboran en la gestión de las contingencias profesionales, la incapacidad temporal por contingencias comunes y otras prestaciones.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-008",
+      "tipo": "opcion_unica",
+      "enunciado": "En la nómina, ¿quién paga las cotizaciones a la Seguridad Social?",
+      "opciones": [
+        "La empresa y el trabajador, cada uno su parte",
+        "El trabajador en su totalidad, con cargo a su sueldo bruto",
+        "La empresa en su totalidad, sin descontar nada de la nómina",
+        "El Estado, a través de los presupuestos"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las cotizaciones las pagan la empresa (la mayor parte) y el trabajador (su aportación se descuenta en la nómina). La empresa ingresa las dos en la Tesorería.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Si la cotización del trabajador por contingencias comunes es el 4,70 % y su base de cotización es de 1.600 €, ¿cuánto se le descuenta por ese concepto?",
+      "opciones": [
+        "47,00 €",
+        "75,20 €",
+        "752,00 €",
+        "16,00 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "1.600 × 4,70 / 100 = 75,20 €. 752 € sale al multiplicar por 0,47 en lugar de por 0,047.",
+      "criterio": "RA3.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué retención se aplica en la nómina a cuenta del impuesto sobre la renta?",
+      "opciones": [
+        "La cuota del IVA",
+        "El impuesto de sociedades",
+        "La retención del IRPF",
+        "La tasa municipal de basuras"
+      ],
+      "respuesta": 2,
+      "explicacion": "La empresa retiene un porcentaje a cuenta del IRPF del trabajador y lo ingresa en Hacienda. El tipo depende del sueldo y de la situación personal y familiar.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué contingencias protege la Seguridad Social?",
+      "opciones": [
+        "Los accidentes de trabajo de los asalariados, y ninguna otra situación de necesidad",
+        "La jubilación de quienes han cotizado al menos 35 años, y nada más",
+        "Los daños materiales a los vehículos e instalaciones de la empresa asegurada",
+        "Comunes y profesionales: enfermedad, accidente, jubilación, desempleo…"
+      ],
+      "respuesta": 3,
+      "explicacion": "Protege contingencias comunes (enfermedad común, accidente no laboral) y profesionales (accidente de trabajo, enfermedad profesional), además de nacimiento, desempleo, jubilación o muerte y supervivencia.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué se considera a la Seguridad Social un pilar del Estado del bienestar?",
+      "opciones": [
+        "Porque protege a las personas ante situaciones de necesidad con un sistema solidario",
+        "Porque obliga a cada ciudadano a contratar un seguro privado de salud y de jubilación complementario",
+        "Porque protege únicamente a quienes más han cotizado a lo largo de su vida laboral",
+        "Porque sustituye al salario de todos los trabajadores en activo cada mes"
+      ],
+      "respuesta": 0,
+      "explicacion": "Garantiza ingresos y asistencia ante la enfermedad, el paro, la vejez o la incapacidad, financiada con cotizaciones e impuestos: los activos de hoy pagan las pensiones de hoy.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Quién está incluido en el sistema de Seguridad Social a efectos de prestaciones contributivas?",
+      "opciones": [
+        "Los españoles mayores de edad, residan donde residan, aunque nunca hayan trabajado en España",
+        "Los españoles residentes y los extranjeros que residan legalmente y trabajen en España",
+        "Quienes tienen un contrato indefinido, pero no los que tienen contratos temporales",
+        "Cualquier persona que visite España, aunque sea como turista por unos días"
+      ],
+      "respuesta": 1,
+      "explicacion": "Quedan comprendidos, a efectos de las prestaciones contributivas, los españoles que residan en España y los extranjeros que residan o se encuentren legalmente en España, siempre que ejerzan su actividad en territorio nacional (art. 7.1).",
+      "criterio": "RA3.f",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 7; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la base de cotización?",
+      "opciones": [
+        "El sueldo neto que cobra el trabajador después de descontar el IRPF",
+        "La pensión mínima que garantiza el Estado a los jubilados",
+        "La cantidad sobre la que se aplican los tipos de cotización",
+        "El número de años cotizados"
+      ],
+      "respuesta": 2,
+      "explicacion": "La base de cotización parte de la remuneración mensual (con la parte proporcional de las pagas extra) y tiene un mínimo y un máximo por grupo. Sobre ella se aplican los tipos de empresa y trabajador.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Un trabajador cobra 1.500 € al mes y dos pagas extra de 1.500 € al año. ¿Cuánto suma la parte proporcional mensual de las pagas extra?",
+      "opciones": [
+        "125 €",
+        "3.000 €",
+        "1.500 €",
+        "250 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "Pagas extra anuales = 2 × 1.500 = 3.000 €; prorrata mensual = 3.000 / 12 = 250 €. Esa prorrata se suma a la base de cotización de cada mes.",
+      "criterio": "RA3.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace la Inspección de Trabajo y Seguridad Social?",
+      "opciones": [
+        "Vigila el cumplimiento de la normativa laboral y de Seguridad Social",
+        "Paga las prestaciones por desempleo a los parados que cumplen los requisitos",
+        "Negocia los convenios colectivos de cada sector",
+        "Contrata a los trabajadores de las administraciones públicas después de las oposiciones"
+      ],
+      "respuesta": 0,
+      "explicacion": "La Inspección comprueba que se cumplen las normas laborales, de prevención y de Seguridad Social, y puede proponer sanciones. Los convenios los negocian empresarios y sindicatos.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el informe de vida laboral?",
+      "opciones": [
+        "El currículo oficial que elabora el SEPE para cada demandante de empleo",
+        "Un documento de la Seguridad Social con las altas, bajas y días cotizados",
+        "El historial médico del trabajador",
+        "Un certificado que emite cada empresa sobre la conducta y el rendimiento del trabajador"
+      ],
+      "respuesta": 1,
+      "explicacion": "Lo emite la Tesorería y recoge las situaciones de alta y baja en cada régimen, las empresas y los días cotizados. Sirve para acreditar experiencia y para calcular prestaciones.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué trabajador por cuenta propia debe darse de alta en el Régimen Especial de Trabajadores Autónomos?",
+      "opciones": [
+        "Quien trabaja para una empresa con un contrato temporal",
+        "Quien hace prácticas no laborales en una empresa como parte de su ciclo formativo",
+        "Quien trabaja de forma habitual, personal y directa por su cuenta",
+        "Quien cobra una pensión de jubilación y ya no realiza ninguna actividad"
+      ],
+      "respuesta": 2,
+      "explicacion": "El RETA cubre a quien realiza de forma habitual, personal y directa una actividad económica por cuenta propia, como el transportista autónomo con su camión.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Desde cuándo cotizan los autónomos según sus rendimientos netos reales?",
+      "opciones": [
+        "Desde 1995, cuando se aprobó la Ley de Prevención de Riesgos Laborales",
+        "Desde 2010, con una cuota fija",
+        "No cotizan según sus rendimientos: eligen libremente su base",
+        "Desde 2023, con un sistema de tramos"
+      ],
+      "respuesta": 3,
+      "explicacion": "Desde el 1 de enero de 2023 los autónomos cotizan por tramos según sus rendimientos netos, en lugar de elegir libremente su base como antes.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué número identifica a una persona en la Seguridad Social durante toda su vida?",
+      "opciones": [
+        "El número de afiliación",
+        "El código postal",
+        "El número de la tarjeta sanitaria",
+        "El código de cuenta de cotización"
+      ],
+      "respuesta": 0,
+      "explicacion": "El número de afiliación (número de la Seguridad Social) se asigna una vez y no cambia. El código de cuenta de cotización identifica a la empresa como empleadora.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

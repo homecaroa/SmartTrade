@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "2.2",
+  "titulo": "Evaluación de riesgos y técnicas de prevención de riesgos laborales",
+  "preguntas": [
+    {
+      "id": "1709-2.2-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley de Prevención, ¿qué principio de la acción preventiva va primero?",
+      "opciones": [
+        "Evaluar todos los riesgos",
+        "Entregar equipos de protección",
+        "Formar a los trabajadores",
+        "Evitar los riesgos"
+      ],
+      "respuesta": 3,
+      "explicacion": "El art. 15.1 empieza por evitar los riesgos; después, evaluar los que no se puedan evitar y combatirlos en su origen. Los equipos de protección individual son el último recurso.",
+      "criterio": "RA2.c",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 15; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley de Prevención, ¿qué protección se antepone?",
+      "opciones": [
+        "La colectiva a la individual",
+        "La individual a la colectiva",
+        "La más barata para la empresa",
+        "La que elija cada trabajador"
+      ],
+      "respuesta": 0,
+      "explicacion": "Entre los principios de la acción preventiva está adoptar medidas que antepongan la protección colectiva (barandillas, resguardos) a la individual (casco, guantes) (art. 15.1.h).",
+      "criterio": "RA2.c",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 15; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Un almacén cambia un producto de limpieza tóxico por otro inocuo que limpia igual. ¿Qué principio preventivo aplica?",
+      "opciones": [
+        "Adaptar el trabajo a la persona",
+        "Sustituir lo peligroso por lo que entrañe poco o ningún peligro",
+        "Tener en cuenta la evolución de la técnica",
+        "Dar las debidas instrucciones a los trabajadores que usan el producto de limpieza"
+      ],
+      "respuesta": 1,
+      "explicacion": "Es el principio del art. 15.1.f: sustituir lo peligroso por lo que entrañe poco o ningún peligro. Elimina el riesgo en origen, sin depender de que el trabajador se proteja.",
+      "criterio": "RA2.c",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 15; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significa «adaptar el trabajo a la persona» en la Ley de Prevención?",
+      "opciones": [
+        "Que el trabajador se adapte al puesto que le toque",
+        "Contratar solo a personas con buena forma física",
+        "Diseñar puestos, equipos y métodos pensando en quien los usa",
+        "Cambiar de puesto al trabajador cada semana para que no se canse de las tareas"
+      ],
+      "respuesta": 2,
+      "explicacion": "El art. 15.1.d pide adaptar el trabajo a la persona en la concepción de los puestos, la elección de equipos y los métodos, en particular para atenuar el trabajo monótono y repetitivo.",
+      "criterio": "RA2.c",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 15; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Reglamento de los Servicios de Prevención, ¿a qué se extiende la evaluación inicial de riesgos?",
+      "opciones": [
+        "Solo a los puestos con trabajadores de baja frecuente",
+        "A la empresa en su conjunto, sin detallar puestos",
+        "Únicamente a los puestos que manejan maquinaria pesada o carretillas elevadoras en el almacén",
+        "A cada puesto de trabajo en que haya riesgos que no se hayan podido evitar"
+      ],
+      "respuesta": 3,
+      "explicacion": "La evaluación inicial debe extenderse a cada uno de los puestos en que concurran riesgos que no se hayan podido evitar, teniendo en cuenta las condiciones de trabajo y si el trabajador es especialmente sensible (art. 4.1).",
+      "criterio": "RA2.c",
+      "fuente": "RD 39/1997, Reglamento de los Servicios de Prevención (BOE-A-1997-1853), art. 4; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué disciplina preventiva estudia la exposición a contaminantes químicos, físicos y biológicos?",
+      "opciones": [
+        "La higiene industrial",
+        "La seguridad en el trabajo",
+        "La ergonomía",
+        "La psicosociología aplicada"
+      ],
+      "respuesta": 0,
+      "explicacion": "La higiene industrial evalúa y controla los contaminantes del ambiente (ruido, polvo, vapores, agentes biológicos) para prevenir enfermedades. La seguridad en el trabajo se centra en evitar accidentes.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué disciplina adapta el puesto, los equipos y las tareas a las características de la persona?",
+      "opciones": [
+        "La higiene industrial",
+        "La ergonomía",
+        "La medicina del trabajo",
+        "La seguridad en el trabajo"
+      ],
+      "respuesta": 1,
+      "explicacion": "La ergonomía estudia la relación entre la persona y su puesto: posturas, cargas, diseño del mobiliario y de las herramientas, iluminación, pantallas.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-008",
+      "tipo": "opcion_unica",
+      "enunciado": "El estrés por plazos de entrega muy ajustados y los turnos rotativos son riesgos de tipo:",
+      "opciones": [
+        "Químico",
+        "Biológico o infeccioso",
+        "Psicosocial",
+        "Mecánico"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los riesgos psicosociales nacen de la organización del trabajo: ritmo, plazos, turnos, carga mental, relaciones. Pueden causar estrés, fatiga o síndrome de estar quemado.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un equipo de protección individual (EPI)?",
+      "opciones": [
+        "Una barandilla que protege a todos los que pasan por la zona",
+        "Un extintor colocado cerca del puesto de trabajo",
+        "La ropa de trabajo con el logotipo de la empresa que se entrega a toda la plantilla",
+        "Un equipo que lleva el trabajador para protegerse de uno o varios riesgos"
+      ],
+      "respuesta": 3,
+      "explicacion": "El EPI lo lleva o sujeta el trabajador para protegerse (casco, guantes, calzado de seguridad, chaleco reflectante). Se usa cuando los riesgos no pueden evitarse o limitarse con medidas colectivas.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué color de señal de seguridad indica una obligación, como usar casco?",
+      "opciones": [
+        "Azul",
+        "Amarillo",
+        "Verde",
+        "Rojo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las señales de obligación son redondas y azules. Las de advertencia son triangulares y amarillas; las de salvamento, verdes; las de prohibición y las de material contra incendios, rojas.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué forma y color tiene una señal de advertencia de peligro?",
+      "opciones": [
+        "Redonda, con fondo azul y pictograma blanco",
+        "Triangular, con fondo amarillo y borde negro",
+        "Cuadrada, con fondo verde y pictograma blanco",
+        "Redonda, con borde y banda transversal roja"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las señales de advertencia (por ejemplo, de carretillas en movimiento) son triangulares, con fondo amarillo y borde y pictograma negros.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-012",
+      "tipo": "opcion_unica",
+      "enunciado": "En el método general de evaluación del INSST, ¿qué hay que hacer ante un riesgo calificado como intolerable?",
+      "opciones": [
+        "Seguir trabajando y revisarlo en la próxima evaluación",
+        "Entregar a cada trabajador un equipo de protección individual",
+        "No empezar ni continuar el trabajo hasta reducir el riesgo",
+        "Comunicarlo a la mutua para que pague las bajas"
+      ],
+      "respuesta": 2,
+      "explicacion": "El método clasifica los riesgos (trivial, tolerable, moderado, importante, intolerable) según probabilidad y consecuencias. Si es intolerable, no se empieza ni se continúa el trabajo hasta reducirlo.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la guía técnica de manipulación manual de cargas del INSST, ¿qué peso máximo se recomienda en condiciones ideales para la mayoría de los trabajadores?",
+      "opciones": [
+        "15 kg",
+        "40 kg",
+        "50 kg",
+        "25 kg"
+      ],
+      "respuesta": 3,
+      "explicacion": "La guía del INSST recomienda no superar 25 kg en condiciones ideales; para proteger a más población (mujeres, jóvenes, mayores) baja a 15 kg. Por encima se deben usar ayudas mecánicas.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo se levanta correctamente una caja del suelo?",
+      "opciones": [
+        "Con la espalda recta, flexionando las piernas y la carga pegada al cuerpo",
+        "Con las piernas estiradas y doblando la espalda hacia delante",
+        "Girando el tronco a la vez que se levanta para ganar tiempo y no tener que mover los pies",
+        "Con los brazos extendidos para alejar la carga del cuerpo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Hay que acercarse a la carga, separar los pies, doblar las rodillas con la espalda recta, sujetarla firmemente pegada al cuerpo y levantarse con las piernas, sin girar el tronco.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué norma de seguridad rige el uso de una carretilla elevadora en el almacén?",
+      "opciones": [
+        "Puede manejarla cualquier trabajador si va despacio",
+        "Solo la maneja personal formado y autorizado, sin llevar pasajeros",
+        "Puede llevar a un compañero en las horquillas si es un tramo corto",
+        "No necesita revisiones si es eléctrica"
+      ],
+      "respuesta": 1,
+      "explicacion": "La carretilla solo la conduce personal formado y autorizado por la empresa; no se transportan personas, se circula con la carga baja y se respetan las vías señalizadas.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿A partir de qué nivel de exposición diaria al ruido es obligatorio usar protectores auditivos?",
+      "opciones": [
+        "60 dB(A)",
+        "70 dB(A)",
+        "85 dB(A)",
+        "120 dB(A)"
+      ],
+      "respuesta": 2,
+      "explicacion": "La normativa sobre ruido (RD 286/2006) fija un valor inferior de 80 dB(A), a partir del cual la empresa debe poner protectores a disposición, y uno superior de 85 dB(A), a partir del cual es obligatorio usarlos.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué medida preventiva corresponde al trabajo prolongado con pantallas de ordenador?",
+      "opciones": [
+        "Usar casco y calzado de seguridad durante la jornada",
+        "Trabajar con la pantalla a contraluz para evitar reflejos",
+        "Aumentar el brillo al máximo para no forzar la vista",
+        "Hacer pausas y ajustar silla, pantalla e iluminación"
+      ],
+      "respuesta": 3,
+      "explicacion": "El trabajo con pantallas exige pausas o cambios de actividad, una silla regulable, la pantalla a la altura de los ojos y sin reflejos, y buena iluminación, para evitar fatiga visual y problemas posturales.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa registró 6 accidentes con baja en 1.200.000 horas trabajadas. ¿Cuál es su índice de frecuencia (accidentes por millón de horas)?",
+      "opciones": [
+        "5",
+        "0,5",
+        "200",
+        "7,2"
+      ],
+      "respuesta": 0,
+      "explicacion": "Índice de frecuencia = accidentes con baja × 1.000.000 / horas trabajadas = 6 × 1.000.000 / 1.200.000 = 5.",
+      "criterio": "RA2.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un almacén de 400 trabajadores tuvo 8 accidentes con baja en el año. ¿Cuál es su índice de incidencia (accidentes por cada mil trabajadores)?",
+      "opciones": [
+        "50",
+        "20",
+        "3,2",
+        "0,02"
+      ],
+      "respuesta": 1,
+      "explicacion": "Índice de incidencia = accidentes × 1.000 / trabajadores = 8 × 1.000 / 400 = 20. 50 sale al dividir al revés (400 / 8).",
+      "criterio": "RA2.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué disciplina preventiva se ocupa de evitar los accidentes de trabajo?",
+      "opciones": [
+        "La higiene industrial",
+        "La psicosociología aplicada",
+        "La seguridad en el trabajo",
+        "La ergonomía"
+      ],
+      "respuesta": 2,
+      "explicacion": "La seguridad en el trabajo actúa sobre las condiciones materiales (máquinas, lugares, instalaciones, herramientas) para evitar accidentes. La higiene previene enfermedades por contaminantes.",
+      "criterio": "RA2.c",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}
