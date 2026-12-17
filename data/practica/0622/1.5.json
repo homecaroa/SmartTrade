@@ -200,6 +200,168 @@
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0622-1.5-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ríos concentran la mayor parte del transporte fluvial de mercancías en Europa?",
+      "opciones": [
+        "El Ebro y el Tajo",
+        "El Támesis y el Sena",
+        "El Rin y el Danubio",
+        "El Po y el Ródano"
+      ],
+      "respuesta": 2,
+      "explicacion": "El Rin, que une Suiza, Alemania, Francia y los Países Bajos con Róterdam, es la vía fluvial más transitada de Europa; el Danubio cruza Europa central y oriental hasta el mar Negro.",
+      "criterio": "RA1.d",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte fluvial: marco normativo. Zonas navegables. Clasificación de naves»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.5-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un convoy de empuje?",
+      "opciones": [
+        "Un tren de mercancías con dos locomotoras",
+        "Una columna de camiones que circula con escolta policial",
+        "Un buque que remolca a otro averiado en el mar",
+        "Varias barcazas sin motor movidas por un empujador"
+      ],
+      "respuesta": 3,
+      "explicacion": "En el transporte fluvial varias barcazas sin propulsión se unen y las mueve un empujador. Así un solo motor y una tripulación mueven miles de toneladas.",
+      "criterio": "RA1.a",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte fluvial: marco normativo. Zonas navegables. Clasificación de naves»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.5-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Una barcaza fluvial carga 1.500 t. Si cada camión lleva 25 t, ¿a cuántos camiones equivale?",
+      "opciones": [
+        "60 camiones",
+        "37,5 camiones",
+        "1.525 camiones",
+        "16 camiones"
+      ],
+      "respuesta": 0,
+      "explicacion": "1.500 / 25 = 60 camiones. Por eso el transporte fluvial descongestiona carreteras y emite menos por tonelada.",
+      "criterio": "RA1.b",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.5-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué el transporte fluvial de mercancías es poco relevante en España?",
+      "opciones": [
+        "Está prohibido por la normativa española de aguas",
+        "Hay muy pocos ríos navegables para el tráfico comercial",
+        "Los puertos fluviales españoles no tienen aduana habilitada",
+        "El Convenio CMNI no permite su uso en España"
+      ],
+      "respuesta": 1,
+      "explicacion": "Los ríos españoles tienen caudal irregular y fuertes desniveles. Prácticamente solo el Guadalquivir, hasta el puerto de Sevilla, tiene tráfico comercial relevante.",
+      "criterio": "RA1.c",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte fluvial: marco normativo. Zonas navegables. Clasificación de naves»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.5-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué circunstancias limitan la navegación fluvial?",
+      "opciones": [
+        "El precio del combustible y el número de conductores",
+        "Las mareas del mar y los temporales del océano abierto",
+        "El nivel del agua, las heladas, las esclusas y los puentes",
+        "Los peajes de las autopistas que discurren en paralelo"
+      ],
+      "respuesta": 2,
+      "explicacion": "En estiaje baja el calado y los barcos cargan menos; las heladas pueden cortar la navegación; las esclusas y los puentes limitan el tamaño de las embarcaciones y la altura de la carga.",
+      "criterio": "RA1.b",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte fluvial: marco normativo. Zonas navegables. Clasificación de naves»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.5-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve una esclusa en una vía navegable?",
+      "opciones": [
+        "Para cargar mercancía desde el muelle al barco",
+        "Para medir el calado de cada embarcación",
+        "Para frenar a los barcos en las curvas cerradas del río",
+        "Para que los barcos salven un desnivel del agua"
+      ],
+      "respuesta": 3,
+      "explicacion": "La esclusa es un recinto con compuertas en el que se sube o baja el nivel del agua para que el barco pase de un tramo a otro de distinta altura.",
+      "criterio": "RA1.d",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte fluvial: marco normativo. Zonas navegables. Clasificación de naves»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.5-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué organismo internacional con sede en Budapest supervisa la navegación por el Danubio?",
+      "opciones": [
+        "La Comisión del Danubio",
+        "La Comisión Central para la Navegación del Rin",
+        "La Organización Marítima Internacional",
+        "La CEPE"
+      ],
+      "respuesta": 0,
+      "explicacion": "La Comisión del Danubio, con sede en Budapest, vela por la libertad de navegación en el Danubio. La del Rin (CCNR) está en Estrasburgo y la OMI, en Londres.",
+      "criterio": "RA1.f",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte fluvial: marco normativo. Zonas navegables. Clasificación de naves»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.5-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el transporte fluvio-marítimo?",
+      "opciones": [
+        "El que combina barcaza fluvial y camión en el mismo puerto",
+        "El de buques que navegan por mar y por río sin transbordar",
+        "El de cualquier buque que entra en un puerto de estuario",
+        "El de barcazas que llevan contenedores vacíos al mar"
+      ],
+      "respuesta": 1,
+      "explicacion": "Los buques fluvio-marítimos están diseñados para navegar por mar y remontar ríos, así que llevan la carga de un puerto interior a otro marítimo sin transbordo.",
+      "criterio": "RA1.a",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte fluvial: marco normativo. Zonas navegables. Clasificación de naves»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.5-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué tipo de mercancía se adapta mejor al transporte fluvial?",
+      "opciones": [
+        "Paquetería urgente de alto valor para el comercio electrónico",
+        "Animales vivos en viajes de más de ocho horas",
+        "Graneles pesados de poco valor y contenedores sin urgencia",
+        "Productos frescos con fecha de caducidad muy corta"
+      ],
+      "respuesta": 2,
+      "explicacion": "El fluvial es lento y barato: encaja con cereales, minerales, carbón, áridos o contenedores sin prisa. Lo urgente o perecedero pide modos más rápidos.",
+      "criterio": "RA1.c",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte fluvial: marco normativo. Zonas navegables. Clasificación de naves»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

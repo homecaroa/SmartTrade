@@ -218,6 +218,150 @@
       "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0622-1.7-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué reglamento regula el transporte internacional de mercancías peligrosas por ferrocarril?",
+      "opciones": [
+        "El RID",
+        "El ADR",
+        "El ADN",
+        "El IMDG"
+      ],
+      "respuesta": 0,
+      "explicacion": "El RID es el reglamento del ferrocarril, anejo al COTIF. El ADR es el de carretera, el ADN el de vías navegables y el IMDG el marítimo.",
+      "criterio": "RA1.e",
+      "fuente": "Clasificación de las clases ADR/ONU (conocimiento general; ADR 2025, parte 2).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.7-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué acuerdo regula el transporte de mercancías peligrosas por vías navegables interiores?",
+      "opciones": [
+        "El RID",
+        "El ADN",
+        "El ATP",
+        "El CMNI"
+      ],
+      "respuesta": 1,
+      "explicacion": "El ADN regula las mercancías peligrosas en la navegación interior. El ATP es para perecederos y el CMNI, el contrato de transporte fluvial.",
+      "criterio": "RA1.e",
+      "fuente": "Clasificación de las clases ADR/ONU (conocimiento general; ADR 2025, parte 2).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.7-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué normas rigen el transporte aéreo de mercancías peligrosas?",
+      "opciones": [
+        "El Código IMDG de la Organización Marítima Internacional, adaptado al avión",
+        "El ADR, ampliado para los envíos por avión",
+        "Las Instrucciones Técnicas de la OACI y la reglamentación DGR de IATA",
+        "El Convenio de Montreal de 1999, en su anexo"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las Instrucciones Técnicas de la OACI son la norma; la Reglamentación sobre Mercancías Peligrosas (DGR) de IATA las recoge y es la que usan aerolíneas y agentes en la práctica.",
+      "criterio": "RA4.a",
+      "fuente": "Clasificación de las clases ADR/ONU (conocimiento general; ADR 2025, parte 2).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.7-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el número ONU de una mercancía peligrosa?",
+      "opciones": [
+        "El número de la clase de peligro, del 1 al 9",
+        "El código de la aduana que autoriza la salida del envío",
+        "El número de serie del vehículo cisterna",
+        "Un número de cuatro cifras que identifica la materia"
+      ],
+      "respuesta": 3,
+      "explicacion": "El número ONU (por ejemplo, UN 1203 para la gasolina) identifica la materia o el grupo de materias. Figura en los documentos, en los bultos y en los paneles naranja.",
+      "criterio": "RA4.c",
+      "fuente": "Clasificación de las clases ADR/ONU (conocimiento general; ADR 2025, parte 2).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.7-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el ADR, ¿qué figura deben tener las empresas que transportan o cargan mercancías peligrosas?",
+      "opciones": [
+        "Un consejero de seguridad",
+        "Un gestor de transporte aéreo",
+        "Un agente de aduanas propio",
+        "Un inspector de la OACI"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las empresas cuya actividad incluye transportar, cargar, descargar o embalar mercancías peligrosas deben designar un consejero de seguridad, que asesora y vigila el cumplimiento de la normativa.",
+      "criterio": "RA1.e",
+      "fuente": "Clasificación de las clases ADR/ONU (conocimiento general; ADR 2025, parte 2).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.7-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿A qué clase del ADR pertenecen las materias corrosivas, como el ácido sulfúrico?",
+      "opciones": [
+        "A la clase 3",
+        "A la clase 8",
+        "A la clase 6.1",
+        "A la clase 2"
+      ],
+      "respuesta": 1,
+      "explicacion": "La clase 8 es la de corrosivas. La 3 son líquidos inflamables, la 6.1 materias tóxicas y la 2, gases.",
+      "criterio": "RA4.a",
+      "fuente": "Clasificación de las clases ADR/ONU (conocimiento general; ADR 2025, parte 2).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.7-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la cadena de frío?",
+      "opciones": [
+        "Usar transporte refrigerado solo en la parte marítima del viaje internacional",
+        "Congelar todos los alimentos antes de enviarlos",
+        "Mantener la temperatura exigida sin cortes de origen a destino",
+        "Enfriar la mercancía solo en el almacén de destino"
+      ],
+      "respuesta": 2,
+      "explicacion": "La cadena de frío exige que el producto perecedero se mantenga a la temperatura que necesita en cada fase: almacén, carga, transporte, transbordos y entrega. Una rotura en cualquier punto puede estropearlo.",
+      "criterio": "RA4.a",
+      "fuente": "Clasificación de las clases ADR/ONU (conocimiento general; ADR 2025, parte 2).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.7-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En los viajes largos de animales entre Estados miembros, ¿qué documento exige el Reglamento (CE) 1/2005?",
+      "opciones": [
+        "El cuaderno TIR del transportista",
+        "La declaración de mercancías peligrosas",
+        "La carta de porte aéreo del envío",
+        "El cuaderno de a bordo u hoja de ruta"
+      ],
+      "respuesta": 3,
+      "explicacion": "En los viajes largos (más de 8 horas) entre Estados miembros o con terceros países hay que llevar el cuaderno de a bordo, que planifica el viaje y registra paradas, descansos y alimentación de los animales.",
+      "criterio": "RA4.a",
+      "fuente": "Clasificación de las clases ADR/ONU (conocimiento general; ADR 2025, parte 2).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

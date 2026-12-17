@@ -182,6 +182,186 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0622-1.8-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué organismo acredita en España a las entidades que certifican normas como la ISO 9001?",
+      "opciones": [
+        "La Organización Internacional de Normalización (ISO)",
+        "El Ministerio de Transportes y Movilidad Sostenible",
+        "La Entidad Nacional de Acreditación (ENAC)",
+        "La Cámara de Comercio Internacional (ICC)"
+      ],
+      "respuesta": 2,
+      "explicacion": "ENAC es el organismo nacional de acreditación: comprueba que las certificadoras (AENOR, Bureau Veritas…) son competentes. ISO redacta la norma, pero no certifica ni acredita.",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de gestión de calidad.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.8-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué trata la norma ISO 39001?",
+      "opciones": [
+        "La gestión de la energía",
+        "La gestión ambiental",
+        "La seguridad de la información digital",
+        "La gestión de la seguridad vial"
+      ],
+      "respuesta": 3,
+      "explicacion": "La ISO 39001 establece los requisitos de un sistema de gestión de la seguridad vial, útil para flotas de transporte. La de energía es la 50001, la ambiental la 14001 y la de información la 27001.",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de gestión de calidad.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.8-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué norma ISO establece un sistema de gestión de la seguridad y salud en el trabajo?",
+      "opciones": [
+        "ISO 45001",
+        "ISO 9001",
+        "ISO 14001",
+        "ISO 28000"
+      ],
+      "respuesta": 0,
+      "explicacion": "La ISO 45001 sustituyó a la OHSAS 18001 como norma de seguridad y salud laboral. La 28000 trata la seguridad de la cadena de suministro, no la de los trabajadores.",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de gestión de calidad.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.8-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Un transportista hizo 1.200 envíos en un mes y 18 llegaron con daños. ¿Qué porcentaje llegó sin daños?",
+      "opciones": [
+        "1,5 %",
+        "98,5 %",
+        "66,7 %",
+        "101,5 %"
+      ],
+      "respuesta": 1,
+      "explicacion": "98,5 %. Sin daños = (1.200 − 18) / 1.200 × 100 = 98,5 %. El 1,5 % es la tasa de daños.",
+      "criterio": "RA6.f",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.8-015",
+      "tipo": "opcion_unica",
+      "enunciado": "De 800 entregas, 760 se hicieron dentro del plazo comprometido. ¿Cuál es el OTD?",
+      "opciones": [
+        "5 %",
+        "105 %",
+        "95 %",
+        "76 %"
+      ],
+      "respuesta": 2,
+      "explicacion": "95 %. OTD = entregas a tiempo / entregas totales × 100 = 760 / 800 × 100 = 95 %. 105 % sale de dividir al revés.",
+      "criterio": "RA2.h",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.8-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En un sistema de gestión de la calidad, ¿qué es una no conformidad?",
+      "opciones": [
+        "Una reclamación que se ha resuelto",
+        "Un cliente que no renueva el contrato",
+        "Un proveedor sin certificado ISO",
+        "El incumplimiento de un requisito"
+      ],
+      "respuesta": 3,
+      "explicacion": "Una no conformidad es el incumplimiento de un requisito: del cliente, de la norma o de un procedimiento interno. Se registra, se analiza su causa y se corrige.",
+      "criterio": "RA6.f",
+      "fuente": "Conocimiento general de gestión de calidad.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.8-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué norma ISO sirve para calcular las emisiones de gases de efecto invernadero de una cadena de transporte?",
+      "opciones": [
+        "ISO 14083",
+        "ISO 9001",
+        "ISO 28000",
+        "ISO 45001"
+      ],
+      "respuesta": 0,
+      "explicacion": "La ISO 14083 (2023) fija cómo cuantificar y comunicar las emisiones de gases de efecto invernadero de las operaciones de transporte y de los hubs, para comparar rutas y modos con el mismo método.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de gestión de calidad.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.8-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es SQAS en el transporte?",
+      "opciones": [
+        "Un recargo de seguridad que se aplica en el transporte aéreo de mercancías peligrosas",
+        "Un sistema de evaluación de proveedores logísticos de la industria química",
+        "Un tipo de contenedor para graneles líquidos",
+        "El sistema europeo de peajes para camiones"
+      ],
+      "respuesta": 1,
+      "explicacion": "SQAS es un sistema de evaluación, promovido por la industria química europea (Cefic), que audita con un cuestionario común la seguridad, la calidad y el medio ambiente de transportistas y almacenes.",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de gestión de calidad.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.8-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué son los costes de la no calidad en el transporte?",
+      "opciones": [
+        "Los de certificar la empresa en la norma ISO 9001 y mantener el certificado",
+        "Los de formar al personal en atención al cliente",
+        "Los que causan los fallos: reenvíos, indemnizaciones y reclamaciones",
+        "Los del seguro obligatorio de los vehículos"
+      ],
+      "respuesta": 2,
+      "explicacion": "Son los costes que generan los fallos: repetir entregas, pagar indemnizaciones, atender reclamaciones o perder clientes. Medirlos ayuda a justificar la inversión en prevención.",
+      "criterio": "RA6.f",
+      "fuente": "Conocimiento general de gestión de calidad.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.8-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuánto tiempo es válido un certificado ISO 9001 y cómo se mantiene?",
+      "opciones": [
+        "Para siempre, una vez obtenido",
+        "Un año, sin auditorías intermedias",
+        "Cinco años, con una sola auditoría final de renovación",
+        "Tres años, con auditorías de seguimiento anuales"
+      ],
+      "respuesta": 3,
+      "explicacion": "El certificado suele tener un ciclo de tres años, con auditorías de seguimiento anuales y una de renovación al final. Si en ellas aparecen incumplimientos graves, puede suspenderse.",
+      "criterio": "RA2.h",
+      "fuente": "Conocimiento general de gestión de calidad.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

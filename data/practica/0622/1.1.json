@@ -231,6 +231,150 @@
         "2024-25",
         "2025-26"
       ]
+    },
+    {
+      "id": "0622-1.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué modo de transporte mueve la mayor parte del comercio mundial medido en toneladas?",
+      "opciones": [
+        "El marítimo",
+        "La carretera",
+        "El aéreo",
+        "El ferrocarril"
+      ],
+      "respuesta": 0,
+      "explicacion": "El marítimo: la UNCTAD estima que en torno al 80 % del volumen del comercio mundial viaja por mar. El aéreo mueve poco peso, aunque mucho valor.",
+      "criterio": "RA1.a",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte y logística. Importancia del transporte en el comercio internacional»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué se usa el transporte por tubería (oleoductos y gasoductos)?",
+      "opciones": [
+        "Para llevar mercancía paletizada entre almacenes cercanos",
+        "Para mover líquidos y gases en flujo continuo y gran volumen",
+        "Para la distribución urbana de paquetería ligera",
+        "Para transportar contenedores entre el puerto y la terminal interior"
+      ],
+      "respuesta": 1,
+      "explicacion": "Es un modo fijo para líquidos y gases (petróleo, gas, productos químicos) en flujo continuo. Tiene un coste de explotación bajo, pero una inversión muy alta y ninguna flexibilidad de ruta.",
+      "criterio": "RA1.a",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte y logística. Importancia del transporte en el comercio internacional»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Un fabricante de Valencia envía cada semana 20 palés a un cliente de Lyon. ¿Qué modo suele ser el más adecuado?",
+      "opciones": [
+        "El aéreo, por la rapidez del envío",
+        "El marítimo, en un buque granelero",
+        "La carretera, en camión completo",
+        "La tubería, por su bajo coste"
+      ],
+      "respuesta": 2,
+      "explicacion": "Para 20 palés a unos 1.000 km, sin transbordos, el camión completo es lo habitual: puerta a puerta, plazo de uno o dos días y coste razonable. El avión sería caro y el granelero no lleva carga paletizada.",
+      "criterio": "RA1.c",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte y logística. Importancia del transporte en el comercio internacional»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la carga general o fraccionada?",
+      "opciones": [
+        "Mercancía líquida que se carga directamente en cisternas",
+        "Mercancía sólida sin embalar que se vierte en bodega",
+        "Mercancía que se reparte entre varios destinatarios distintos",
+        "Mercancía en bultos que se manipulan uno a uno o agrupados"
+      ],
+      "respuesta": 3,
+      "explicacion": "Es la mercancía en bultos (cajas, sacos, palés, bidones) que se manipulan uno a uno o agrupados en unidades de carga. Se opone al granel, que va sin embalar y se vierte o bombea.",
+      "criterio": "RA1.b",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte y logística. Importancia del transporte en el comercio internacional»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué variable del transporte mide el tiempo que pasa desde la recogida hasta la entrega?",
+      "opciones": [
+        "El tiempo de tránsito",
+        "La frecuencia del servicio",
+        "La capacidad de carga",
+        "La regularidad de la línea"
+      ],
+      "respuesta": 0,
+      "explicacion": "El tiempo de tránsito es lo que tarda la mercancía de origen a destino. La frecuencia es cuántas salidas hay, la capacidad cuánto cabe y la regularidad si se cumplen los horarios.",
+      "criterio": "RA1.b",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte y logística. Importancia del transporte en el comercio internacional»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En un servicio de transporte, ¿qué es la frecuencia?",
+      "opciones": [
+        "El tiempo que tarda en llegar a destino",
+        "El número de salidas que ofrece en un periodo",
+        "El porcentaje de envíos que llegan sin daños",
+        "La velocidad media del vehículo durante el trayecto"
+      ],
+      "respuesta": 1,
+      "explicacion": "La frecuencia es el número de salidas en un periodo (por ejemplo, dos buques semanales). Una frecuencia alta permite enviar sin esperar y reduce el stock que hay que mantener.",
+      "criterio": "RA1.b",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte y logística. Importancia del transporte en el comercio internacional»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Para elegir el modo de transporte, ¿qué características de la mercancía hay que considerar?",
+      "opciones": [
+        "El peso, que es lo que determina el precio final del flete",
+        "El valor, porque es lo que decide el seguro de la mercancía",
+        "Valor, peso, volumen, urgencia y si es perecedera o peligrosa",
+        "El color y la marca del embalaje que la protege"
+      ],
+      "respuesta": 2,
+      "explicacion": "Una mercancía de alto valor y urgente aguanta el coste del avión; una pesada y barata pide barco o tren; las perecederas y las peligrosas exigen equipos y normas propias. El peso por sí solo no decide.",
+      "criterio": "RA1.c",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte y logística. Importancia del transporte en el comercio internacional»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja principal tiene el transporte marítimo frente al aéreo?",
+      "opciones": [
+        "Un tiempo de tránsito más corto en largas distancias",
+        "Mayor frecuencia de salidas a cualquier destino",
+        "Llega puerta a puerta sin transbordos ni acarreos intermedios",
+        "Un coste por tonelada mucho menor y una gran capacidad"
+      ],
+      "respuesta": 3,
+      "explicacion": "El barco mueve enormes cantidades a un coste por tonelada muy bajo. A cambio es lento y necesita acarreos hasta el puerto y desde él. La rapidez es la ventaja del avión.",
+      "criterio": "RA1.a",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte y logística. Importancia del transporte en el comercio internacional»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

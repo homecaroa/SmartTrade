@@ -19,7 +19,9 @@
       "fuente": "Currículo del módulo 0622 (Decreto 95/2012, «Transporte aéreo: variables, características y limitaciones»).",
       "verificacion": "general",
       "dificultad": 1,
-      "visto_en": ["2025-26"]
+      "visto_en": [
+        "2025-26"
+      ]
     },
     {
       "id": "0622-1.6-002",
@@ -37,7 +39,9 @@
       "fuente": "Convenio de Montreal, art. 7 (BOE-A-2004-9347, texto consolidado). Juego de ocho copias: IATA Res. 600a, Cargo Agent's Handbook.",
       "verificacion": "oficial",
       "dificultad": 1,
-      "visto_en": ["2025-26"]
+      "visto_en": [
+        "2025-26"
+      ]
     },
     {
       "id": "0622-1.6-003",
@@ -73,7 +77,10 @@
       "fuente": "IATA, Cargo Agent's Handbook, Res. 600a (6.000 cm³ = 1 kg); IATA Knowledge Hub, «Air Cargo Tariffs and Rules». Divisor 5.000 en express: Maersk (fuente secundaria).",
       "verificacion": "oficial",
       "dificultad": 1,
-      "visto_en": ["2023-24", "2025-26"]
+      "visto_en": [
+        "2023-24",
+        "2025-26"
+      ]
     },
     {
       "id": "0622-1.6-005",
@@ -91,7 +98,10 @@
       "fuente": "IATA Knowledge Hub, «Air Cargo Tariffs and Rules» (se usa el mayor de ambos); Res. 600a.",
       "verificacion": "oficial",
       "dificultad": 1,
-      "visto_en": ["2023-24", "2025-26"]
+      "visto_en": [
+        "2023-24",
+        "2025-26"
+      ]
     },
     {
       "id": "0622-1.6-006",
@@ -109,7 +119,10 @@
       "fuente": "Cálculo con la regla IATA (cm³ ÷ 6.000, Res. 600a).",
       "verificacion": "oficial",
       "dificultad": 2,
-      "visto_en": ["2023-24", "2025-26"]
+      "visto_en": [
+        "2023-24",
+        "2025-26"
+      ]
     },
     {
       "id": "0622-1.6-007",
@@ -145,7 +158,10 @@
       "fuente": "IATA Res. 600a, Attachment B, apdo. 2.18.5 (Cargo Agent's Handbook).",
       "verificacion": "oficial",
       "dificultad": 2,
-      "visto_en": ["2024-25", "2025-26"]
+      "visto_en": [
+        "2024-25",
+        "2025-26"
+      ]
     },
     {
       "id": "0622-1.6-009",
@@ -163,7 +179,10 @@
       "fuente": "IATA Cargo Agent's Handbook, glosario («RATE, NORMAL», «QUANTITY DISCOUNT»).",
       "verificacion": "oficial",
       "dificultad": 2,
-      "visto_en": ["2024-25", "2025-26"]
+      "visto_en": [
+        "2024-25",
+        "2025-26"
+      ]
     },
     {
       "id": "0622-1.6-010",
@@ -181,7 +200,9 @@
       "fuente": "IATA Res. 600a, Attachment B, apdo. 2.18.7.2 (líneas U y E del AWB). El ejemplo numérico es ilustrativo.",
       "verificacion": "oficial",
       "dificultad": 3,
-      "visto_en": ["2024-25"]
+      "visto_en": [
+        "2024-25"
+      ]
     },
     {
       "id": "0622-1.6-011",
@@ -199,7 +220,9 @@
       "fuente": "IATA Res. 600a, Attachment B, apdos. 2.14.2, 2.15 y 2.16.2.",
       "verificacion": "oficial",
       "dificultad": 2,
-      "visto_en": ["2025-26"]
+      "visto_en": [
+        "2025-26"
+      ]
     },
     {
       "id": "0622-1.6-012",
@@ -217,7 +240,9 @@
       "fuente": "IATA DG AutoCheck, «Air Waybill number validation» (11 dígitos, dígito 11 de control módulo 7); prefijo de 3 dígitos: brochure ICAO/OMA «Moving Air Cargo Globally». El ejemplo coincide con el modelo de examen de Madrid 2025-26.",
       "verificacion": "oficial",
       "dificultad": 2,
-      "visto_en": ["2025-26"]
+      "visto_en": [
+        "2025-26"
+      ]
     },
     {
       "id": "0622-1.6-013",
@@ -270,6 +295,96 @@
       "criterio": "RA3.g",
       "fuente": "Convenio de Montreal, art. 22.3 (BOE-A-2004-9347, texto consolidado: 26 DEG/kg). Revisión de 2024 y cifras históricas: ICAO, según resultados de búsqueda (no he abierto el PDF de ICAO).",
       "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.6-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Un envío aéreo tiene un peso tarifario de 80 kg. La tarifa es de 2,50 €/kg con un mínimo (M) de 75 €. ¿Cuánto se paga de flete?",
+      "opciones": [
+        "200 €",
+        "75 €",
+        "275 €",
+        "32 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "200 €. 80 × 2,50 = 200 €, que supera el mínimo de 75 €, así que se paga lo calculado. El mínimo solo se aplica cuando el cálculo queda por debajo.",
+      "criterio": "RA3.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.6-017",
+      "tipo": "opcion_unica",
+      "enunciado": "En una tarifa aérea, ¿qué indica «Q45»?",
+      "opciones": [
+        "El cargo mínimo de un envío de 45 kg",
+        "La tarifa por kilo para envíos de 45 kg o más",
+        "Un recargo de 45 € por seguridad",
+        "La tarifa por kilo para los envíos de menos de 45 kg"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las tarifas por cantidad (Q) bajan el precio por kilo a partir de un peso: Q45 se aplica a envíos de 45 kg o más. Por debajo se aplica la normal (N).",
+      "criterio": "RA3.c",
+      "fuente": "Currículo del módulo 0622 (Decreto 95/2012, «Transporte aéreo: variables, características y limitaciones»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.6-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Tarifa N: 4 €/kg; tarifa Q45: 3 €/kg. Un envío pesa 40 kg. ¿Cuánto se paga si se aplica la regla del punto de corte?",
+      "opciones": [
+        "160 €",
+        "120 €",
+        "135 €",
+        "180 €"
+      ],
+      "respuesta": 2,
+      "explicacion": "135 €. Por N: 40 × 4 = 160 €. Facturándolo como 45 kg por Q45: 45 × 3 = 135 €. Se cobra lo más barato, 135 €. 120 € aplica Q45 a 40 kg, cosa que no se puede.",
+      "criterio": "RA3.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.6-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En el transporte aéreo, ¿qué es un ULD?",
+      "opciones": [
+        "Un tipo de carta de porte para mercancía urgente",
+        "Un recargo por combustible en la tarifa aérea",
+        "Un agente de carga autorizado por la aerolínea para cargar el avión",
+        "Un contenedor o palé aéreo adaptado a la bodega del avión"
+      ],
+      "respuesta": 3,
+      "explicacion": "ULD (unit load device) son los contenedores y palés aéreos con la forma de la bodega del avión. Agrupan la carga para cargar y descargar más deprisa.",
+      "criterio": "RA1.a",
+      "fuente": "Currículo del módulo 0622 (Decreto 95/2012, «Transporte aéreo: variables, características y limitaciones»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.6-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En el transporte aéreo, ¿qué recargo traslada al cliente las variaciones del precio del queroseno?",
+      "opciones": [
+        "El recargo de seguridad (SSC)",
+        "El recargo por combustible (FSC)",
+        "El cargo de emisión de la AWB",
+        "El cargo por manipulación en terminal"
+      ],
+      "respuesta": 1,
+      "explicacion": "El recargo por combustible (fuel surcharge, FSC). Se cobra por kilo de peso tarifario y sube o baja con el precio del queroseno. El de seguridad cubre los controles de la carga y los cargos de AWB y de terminal son gastos de gestión.",
+      "criterio": "RA1.f",
+      "fuente": "Currículo del módulo 0622 (Decreto 95/2012, «Transporte aéreo: variables, características y limitaciones»).",
+      "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
     }

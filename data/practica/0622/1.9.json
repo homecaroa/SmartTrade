@@ -220,6 +220,150 @@
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0622-1.9-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Dónde tiene su sede la Organización de Aviación Civil Internacional (OACI)?",
+      "opciones": [
+        "Ginebra",
+        "Londres",
+        "Montreal",
+        "Nueva York"
+      ],
+      "respuesta": 2,
+      "explicacion": "La OACI, organismo de la ONU para la aviación civil, está en Montreal, como IATA. En Londres está la OMI y en Ginebra, la CEPE.",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general del marco institucional español; no consultado el texto refundido de la Ley de Puertos.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.9-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué organismo internacional gestiona el Sistema Armonizado de clasificación de mercancías?",
+      "opciones": [
+        "La Organización Mundial del Comercio (OMC)",
+        "La Unión Europea",
+        "La Organización Marítima Internacional (OMI)",
+        "La Organización Mundial de Aduanas (OMA)"
+      ],
+      "respuesta": 3,
+      "explicacion": "La OMA, con sede en Bruselas, gestiona el Sistema Armonizado, la nomenclatura en que se basan los aranceles de casi todos los países. La OMC regula las normas del comercio, no la nomenclatura.",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general del marco institucional español; no consultado el texto refundido de la Ley de Puertos.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.9-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el Foro Internacional del Transporte (ITF)?",
+      "opciones": [
+        "Un organismo intergubernamental de política de transporte, vinculado a la OCDE",
+        "Una asociación privada que agrupa a las grandes empresas de transporte por carretera",
+        "Una feria comercial anual de empresas de logística",
+        "Un tribunal que resuelve conflictos entre transportistas"
+      ],
+      "respuesta": 0,
+      "explicacion": "El ITF, heredero de la CEMT y con sede en París en la OCDE, reúne a gobiernos para estudiar la política de transporte. Gestiona el cupo de autorizaciones multilaterales CEMT.",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general del marco institucional español; no consultado el texto refundido de la Ley de Puertos.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.9-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ministerio tiene las competencias de transporte en España?",
+      "opciones": [
+        "El Ministerio de Hacienda",
+        "El Ministerio de Transportes y Movilidad Sostenible",
+        "El Ministerio del Interior, a través de la Dirección General de Tráfico",
+        "El Ministerio de Asuntos Exteriores"
+      ],
+      "respuesta": 1,
+      "explicacion": "El Ministerio de Transportes y Movilidad Sostenible (así llamado desde noviembre de 2023) regula el transporte por carretera, ferrocarril, mar y aire. De él dependen Puertos del Estado, Adif y AESA.",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general del marco institucional español; no consultado el texto refundido de la Ley de Puertos.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.9-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué función tiene la Agencia Estatal de Seguridad Aérea (AESA)?",
+      "opciones": [
+        "Gestionar los aeropuertos españoles de interés general",
+        "Vender carga aérea a los exportadores españoles",
+        "Supervisar la seguridad de la aviación civil en España",
+        "Controlar las aduanas de los aeropuertos españoles"
+      ],
+      "respuesta": 2,
+      "explicacion": "AESA inspecciona y sanciona en materia de seguridad de la aviación civil. Los aeropuertos los gestiona Aena y las aduanas, la Agencia Tributaria.",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general del marco institucional español; no consultado el texto refundido de la Ley de Puertos.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.9-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué organismo español se encarga del salvamento y la lucha contra la contaminación en el mar?",
+      "opciones": [
+        "Puertos del Estado",
+        "La Guardia Civil del Mar, en solitario",
+        "La Organización Marítima Internacional",
+        "Salvamento Marítimo (SASEMAR)"
+      ],
+      "respuesta": 3,
+      "explicacion": "La Sociedad de Salvamento y Seguridad Marítima (Salvamento Marítimo) coordina el rescate, el control del tráfico marítimo y la lucha contra la contaminación en las aguas españolas.",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general del marco institucional español; no consultado el texto refundido de la Ley de Puertos.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.9-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En España, ¿qué órgano resuelve por arbitraje los conflictos de un contrato de transporte terrestre de hasta 15.000 €?",
+      "opciones": [
+        "La Junta Arbitral del Transporte",
+        "El Tribunal Supremo, en primera instancia",
+        "La Agencia Tributaria",
+        "La Comisión Nacional de los Mercados"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las Juntas Arbitrales del Transporte resuelven las controversias de los contratos de transporte terrestre. Si la cuantía no supera 15.000 €, se presume que las partes se someten a ellas salvo pacto expreso en contrario (art. 37 LOTT).",
+      "criterio": "RA1.g",
+      "fuente": "Conocimiento general del marco institucional español; no consultado el texto refundido de la Ley de Puertos.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.9-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es BIMCO?",
+      "opciones": [
+        "El organismo de la ONU que regula la seguridad marítima y la contaminación",
+        "Una asociación naviera internacional que redacta contratos tipo",
+        "La federación internacional de transitarios",
+        "Una alianza de navieras de contenedores"
+      ],
+      "respuesta": 1,
+      "explicacion": "BIMCO agrupa a navieras, brokers y otros agentes del sector y elabora contratos tipo muy usados, como las pólizas de fletamento GENCON. La OMI es el organismo de la ONU y FIATA, la federación de transitarios.",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general del marco institucional español; no consultado el texto refundido de la Ley de Puertos.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }
