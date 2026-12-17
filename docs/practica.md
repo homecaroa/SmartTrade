@@ -516,3 +516,28 @@ corregida para decir exactamente qué se leyó y qué no.
   - criterio sin asignatura;
   - criterio inexistente.
 - **Banco:** 2.600 preguntas (2.636 con el nivel 3 y 2.672 con el 4; 2.839 tras ampliar Incoterms a 20 por test).
+
+## Itinerario personal para la empleabilidad I (1709) (17/12/2026)
+
+- **Origen.** El dueño mandó fotos de la portada y el índice del libro («Módulo Profesional 1709», edición de Técnico
+  Superior en Transporte y Logística). Es un módulo común a todos los ciclos.
+- **Currículo leído.** Los RA y los 39 criterios se copian literales del RD 659/2023 (BOE-A-2023-16889), **anexo V**.
+  La búsqueda web decía anexo III; ese es el de Grado Básico (código 3159). El anexo V solo trae RA y criterios, sin
+  contenidos, así que las unidades salen del índice del libro. Las páginas de las unidades 4 y 5 no se leen en la foto.
+- **Estructura.** 5 unidades y 18 tests (uno por apartado del índice), 20 preguntas cada uno: 360 preguntas.
+  - UD1 sector y competencias (RA1), UD2 prevención de riesgos (RA2), UD3 relación laboral y Seguridad Social (RA3),
+    UD4 autoorientación (RA4), UD5 plan de desarrollo individual (RA5).
+- **Fuentes.** Lo legal se leyó en el texto consolidado del BOE el 17/12/2026 y va como «oficial» con su artículo:
+  Estatuto de los Trabajadores, Ley 31/1995, RD 39/1997 y Ley General de la Seguridad Social. El resto es «general».
+  - Dos cifras que la memoria daba mal: el permiso por nacimiento es hoy de **20 semanas** por progenitor (34 en familia
+    monoparental; art. 48.4 ET), y el desempleo es el 70 % los 180 primeros días y el 60 % después, sin tramo del 50 %
+    (art. 270.2 LGSS).
+  - Quedan como «general», sin fuente primaria leída: porcentajes de la IT (60 % / 75 %), tipo del 4,70 %, cotización
+    de autónomos por tramos, umbrales de ruido 80/85 dB(A), 25 kg de carga manual y RCP 30:2.
+- **Sesgo de longitud.** Al redactarlas, la correcta era la opción más larga en el 55-80 % según la unidad. Tras alargar
+  distractores queda en el extremo (más larga o más corta) en 30 de 360 (8 %), casi todas con opciones de una palabra.
+- **Solapes evitados.** La auditoría cazó «¿Qué es la empatía?» en 1.3 y 4.2; además se cambiaron otras cuatro de 4.2
+  que repetían conceptos de 1.3 (inteligencia emocional, asertividad, proactividad, escucha activa) y una de 5.3 que
+  llamaba «organismo» a Europass.
+- **Horas:** 50 según el RD 659/2023; la Orden EFD/659/2024 da 100 en el currículo del Ministerio. Constan en la fuente.
+- **Banco:** 3.272 preguntas (incluye las 73 nuevas de la unidad 1 de Transporte).

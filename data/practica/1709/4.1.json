@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "4.1",
+  "titulo": "Proceso de autoconocimiento",
+  "preguntas": [
+    {
+      "id": "1709-4.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el autoconocimiento en el proceso de orientación profesional?",
+      "opciones": [
+        "Analizar los propios intereses, valores, habilidades y limitaciones",
+        "Estudiar las empresas del sector que están contratando ahora",
+        "Conocer la legislación laboral que se aplica a cada contrato",
+        "Memorizar las respuestas típicas que se hacen en una entrevista de trabajo"
+      ],
+      "respuesta": 0,
+      "explicacion": "El autoconocimiento es el primer paso de la autoorientación: saber qué te interesa, qué valoras, qué se te da bien y qué te falta, para elegir un objetivo realista.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál de estos es un ejemplo de interés profesional?",
+      "opciones": [
+        "Haber aprobado el módulo de inglés profesional con un notable",
+        "Preferir trabajos en los que se organiza y planifica",
+        "Tener el carné de conducir de la categoría C",
+        "Vivir a veinte minutos del polígono logístico"
+      ],
+      "respuesta": 1,
+      "explicacion": "Los intereses son las actividades que atraen a una persona (organizar, tratar con gente, analizar datos). Las notas, los carnés o la ubicación son otros datos del perfil.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre una habilidad y una motivación?",
+      "opciones": [
+        "La habilidad se aprende en la escuela y la motivación se adquiere después en la empresa",
+        "La habilidad es innata y la motivación se adquiere con un título",
+        "La habilidad es lo que se sabe hacer; la motivación, lo que impulsa a hacerlo",
+        "Son sinónimos en el lenguaje de la orientación profesional"
+      ],
+      "respuesta": 2,
+      "explicacion": "Una habilidad es una capacidad para hacer algo bien (negociar, manejar un ERP). La motivación es la razón que mueve a actuar (aprender, estabilidad, reto).",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué herramienta ayuda a descubrir qué ven los demás de uno mismo que uno no ve?",
+      "opciones": [
+        "El diagrama de Gantt",
+        "La matriz de Eisenhower",
+        "El método ABC de inventario",
+        "La ventana de Johari"
+      ],
+      "respuesta": 3,
+      "explicacion": "La ventana de Johari distingue el área abierta, la oculta, la ciega (lo que los demás ven y uno no) y la desconocida. Pedir opinión reduce el área ciega.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve pedir a compañeros o profesores que describan nuestras cualidades?",
+      "opciones": [
+        "Para contrastar la propia imagen con la que tienen los demás",
+        "Para que redacten ellos nuestra carta de presentación",
+        "Para saber qué nota nos pondrán en el próximo examen",
+        "Para elegir a quién incluir como persona de contacto en el currículo"
+      ],
+      "respuesta": 0,
+      "explicacion": "La valoración externa completa el autoconocimiento: aparecen cualidades que uno no se reconoce y puntos de mejora que no se ven desde dentro.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la autoestima?",
+      "opciones": [
+        "La opinión de la empresa sobre un trabajador",
+        "La valoración que una persona hace de sí misma",
+        "La nota media del expediente académico de una persona",
+        "La capacidad de imponer la propia opinión en un grupo"
+      ],
+      "respuesta": 1,
+      "explicacion": "La autoestima es la valoración, positiva o negativa, que hacemos de nosotros mismos. Influye en cómo afrontamos los rechazos y en cómo nos presentamos ante una empresa.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué es importante la autoestima en la búsqueda de empleo?",
+      "opciones": [
+        "Porque sustituye la experiencia laboral que se pide en las ofertas",
+        "Porque las empresas miden la autoestima con un test obligatorio",
+        "Porque ayuda a afrontar los rechazos y a presentar con seguridad los propios logros",
+        "Porque permite aceptar cualquier oferta de trabajo sin valorar antes sus condiciones"
+      ],
+      "respuesta": 2,
+      "explicacion": "Buscar trabajo implica recibir negativas. Una autoestima sana permite no tomarlas como algo personal, seguir intentándolo y hablar de las propias cualidades sin exagerarlas ni ocultarlas.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Tras cinco procesos de selección sin éxito, ¿qué actitud refleja una autoestima sana?",
+      "opciones": [
+        "Dejar de buscar hasta que cambie el mercado",
+        "Atribuir los rechazos a que los seleccionadores no saben elegir",
+        "Rebajar las expectativas y enviar el currículo a cualquier oferta",
+        "Analizar qué se puede mejorar sin pensar que uno no vale"
+      ],
+      "respuesta": 3,
+      "explicacion": "La autoestima sana permite reconocer los fallos como algo que se puede mejorar (el currículo, la entrevista) sin convertirlos en una valoración global negativa de uno mismo.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál de estas frases refleja una baja autoestima en una entrevista?",
+      "opciones": [
+        "«No sé si sabré hacerlo, nunca he sido muy bueno en nada»",
+        "«En las prácticas organicé las rutas de reparto de la zona norte»",
+        "«Me falta experiencia en aduanas, pero hago un curso»",
+        "«Prefiero un puesto donde pueda aprender a gestionar almacenes»"
+      ],
+      "respuesta": 0,
+      "explicacion": "Desvalorizarse de forma general transmite inseguridad. Reconocer una carencia concreta y lo que se hace para cubrirla, en cambio, muestra realismo y actitud de mejora.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué analiza un DAFO personal?",
+      "opciones": [
+        "Datos académicos, formación, objetivos y preferencias salariales",
+        "Debilidades, amenazas, fortalezas y oportunidades para la inserción profesional",
+        "Derechos, ayudas, funciones y obligaciones del puesto de trabajo",
+        "Duración, actividad, formación y oficio de cada una de las experiencias laborales previas"
+      ],
+      "respuesta": 1,
+      "explicacion": "El DAFO (o FODA) cruza lo interno (fortalezas y debilidades) con lo externo (oportunidades y amenazas del mercado) para orientar el plan de inserción.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "En un DAFO personal, ¿qué elementos son internos?",
+      "opciones": [
+        "Las oportunidades y las amenazas",
+        "Las amenazas y las fortalezas",
+        "Las fortalezas y las debilidades",
+        "Las oportunidades y las debilidades"
+      ],
+      "respuesta": 2,
+      "explicacion": "Fortalezas y debilidades dependen de la persona (formación, idiomas, actitudes). Oportunidades y amenazas vienen del entorno (sectores que contratan, competencia, cambios tecnológicos).",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "En el DAFO de un técnico en transporte y logística, ¿qué sería una oportunidad?",
+      "opciones": [
+        "Tener un buen nivel de inglés acreditado con un certificado oficial de nivel B2",
+        "No tener experiencia previa en ninguna empresa del sector",
+        "Haber hecho las prácticas en un operador logístico de la zona",
+        "El crecimiento del comercio electrónico, que demanda más logística"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las oportunidades son factores externos favorables. El auge del comercio electrónico aumenta la demanda de perfiles logísticos; el inglés o las prácticas son fortalezas, y la falta de experiencia, una debilidad.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "En un DAFO personal, ¿qué sería una amenaza?",
+      "opciones": [
+        "La automatización de tareas administrativas en los almacenes",
+        "La falta de experiencia propia en la gestión de flotas de transporte",
+        "El dominio de hojas de cálculo y del software de gestión",
+        "La disponibilidad para cambiar de residencia por trabajo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las amenazas son factores externos desfavorables, como la automatización de tareas. La falta de experiencia es una debilidad (interna) y las otras dos son fortalezas.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "En un DAFO personal, ¿cómo se clasifica no tener carné de conducir?",
+      "opciones": [
+        "Como una amenaza",
+        "Como una debilidad",
+        "Como una oportunidad",
+        "Como una fortaleza"
+      ],
+      "respuesta": 1,
+      "explicacion": "Es una carencia de la propia persona, interna y desfavorable: una debilidad. Puede corregirse con un plan de acción, por ejemplo sacándose el carné.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Una vez hecho el DAFO personal, ¿qué conviene hacer con sus resultados?",
+      "opciones": [
+        "Guardarlo como anexo del currículo para enviarlo a las empresas",
+        "Repetirlo cada semana hasta que no aparezcan debilidades",
+        "Diseñar acciones para aprovechar fortalezas y corregir debilidades",
+        "Compararlo con el de los compañeros para ver quién tiene más fortalezas"
+      ],
+      "respuesta": 2,
+      "explicacion": "El DAFO es un diagnóstico, no un fin. Sirve para trazar un plan: usar las fortalezas para aprovechar oportunidades y trabajar las debilidades que más limitan la inserción.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué son los hitos de la trayectoria vital con valor profesionalizador?",
+      "opciones": [
+        "Los títulos oficiales que aparecen en el expediente académico",
+        "Las fechas de alta y baja en la Seguridad Social que recoge el informe de vida laboral",
+        "Los cursos que paga la empresa durante el contrato de trabajo",
+        "Experiencias personales que han aportado competencias útiles para el empleo"
+      ],
+      "respuesta": 3,
+      "explicacion": "Un voluntariado, un viaje, un deporte de equipo o cuidar de un familiar pueden haber desarrollado responsabilidad, organización o trabajo en equipo, competencias que valen para el empleo.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué competencia puede aportar haber sido entrenador de un equipo infantil?",
+      "opciones": [
+        "Liderazgo y capacidad de organizar a un grupo",
+        "Conocimiento de la normativa de transporte por carretera",
+        "Dominio de los programas de almacén",
+        "Experiencia en la tramitación de documentos aduaneros"
+      ],
+      "respuesta": 0,
+      "explicacion": "Entrenar implica coordinar personas, planificar sesiones y gestionar conflictos: liderazgo y organización, aplicables a un puesto de jefe de equipo en un almacén.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo conviene reflejar en el currículo un voluntariado relevante?",
+      "opciones": [
+        "Omitiéndolo porque no fue un trabajo remunerado",
+        "Indicando la actividad y las competencias que se desarrollaron",
+        "Poniéndolo como experiencia laboral con contrato",
+        "Incluyéndolo sin fechas para que parezca que duró más tiempo del real"
+      ],
+      "respuesta": 1,
+      "explicacion": "El voluntariado puede ir en un apartado propio o en otras experiencias, con lo que se hizo y lo que se aprendió. Presentarlo como empleo con contrato sería falsear el currículo.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué técnica ayuda a recuperar los hitos vitales con valor profesional?",
+      "opciones": [
+        "Una tabla con las notas obtenidas en cada curso desde la educación primaria",
+        "Una lista con los nombres de todas las empresas de la provincia",
+        "Una línea de vida con los acontecimientos y lo aprendido en cada uno",
+        "Un presupuesto con los gastos de formación de los últimos años"
+      ],
+      "respuesta": 2,
+      "explicacion": "La línea de vida ordena en el tiempo estudios, trabajos, viajes y otras experiencias, y para cada una se anota qué se aprendió. Así afloran competencias que no constan en ningún título.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-4.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué son los valores profesionales?",
+      "opciones": [
+        "Las cifras de facturación que consigue cada trabajador para su empresa a lo largo del año natural",
+        "Las cualidades técnicas que exige la descripción de cada puesto",
+        "Los conceptos salariales que aparecen en la nómina de cada mes",
+        "Lo que una persona considera importante en su trabajo, como la estabilidad o el aprendizaje"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los valores (estabilidad, salario, conciliación, reto, ayudar a otros) ayudan a elegir entre ofertas y sectores. Si un trabajo choca con ellos, es difícil mantener la motivación.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de orientación profesional y búsqueda de empleo; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

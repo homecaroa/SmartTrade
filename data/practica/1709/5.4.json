@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "5.4",
+  "titulo": "El entorno de aprendizaje como desarrollo individual",
+  "preguntas": [
+    {
+      "id": "1709-5.4-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un plan de desarrollo individual?",
+      "opciones": [
+        "Un documento con los objetivos de aprendizaje y empleo y las acciones para lograrlos",
+        "El contrato que firma el alumno con el centro educativo al empezar el primer curso del ciclo formativo",
+        "El informe que hace la empresa sobre el trabajador cada año",
+        "El horario semanal de las clases de cada módulo del ciclo"
+      ],
+      "respuesta": 0,
+      "explicacion": "El plan de desarrollo individual recoge dónde está la persona, a dónde quiere llegar y qué acciones de aprendizaje y búsqueda de empleo va a seguir, con plazos.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué parte del plan de desarrollo individual va primero?",
+      "opciones": [
+        "La lista de empresas del sector a las que se enviará el currículo por correo",
+        "El diagnóstico de la situación actual: competencias, intereses y carencias",
+        "La fecha prevista de incorporación al primer empleo",
+        "El salario que se quiere alcanzar en cinco años"
+      ],
+      "respuesta": 1,
+      "explicacion": "Primero se diagnostica (autoconocimiento, DAFO), después se fijan objetivos y luego se planifican acciones y su seguimiento.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué indicador permite comprobar el avance de un plan de desarrollo individual?",
+      "opciones": [
+        "El número de horas que se pasa conectado a internet cada día de la semana",
+        "La cantidad de seguidores en las redes sociales personales",
+        "El número de acciones previstas que se han completado en su plazo",
+        "El número de ofertas de empleo publicadas en la provincia"
+      ],
+      "respuesta": 2,
+      "explicacion": "Un plan se sigue con indicadores ligados a sus acciones: cursos terminados, certificados obtenidos, candidaturas enviadas, entrevistas logradas.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hacer si a mitad de curso el plan de desarrollo individual ya no encaja con los intereses de la persona?",
+      "opciones": [
+        "Seguirlo tal como está porque ya se aprobó al principio",
+        "Abandonarlo y esperar a terminar el ciclo para hacer otro nuevo",
+        "Pedir al tutor que lo cambie sin explicarle los motivos",
+        "Revisarlo y ajustar objetivos y acciones a la nueva situación"
+      ],
+      "respuesta": 3,
+      "explicacion": "El plan es una herramienta flexible: si cambian los intereses o las circunstancias, se revisa. Lo importante es que siga sirviendo para avanzar.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué relación hay entre el plan de desarrollo individual y el entorno personal de aprendizaje?",
+      "opciones": [
+        "El entorno de aprendizaje se diseña para alcanzar los objetivos del plan",
+        "Son lo mismo con distinto nombre en cada comunidad autónoma",
+        "El plan sustituye al entorno de aprendizaje cuando se trabaja",
+        "El entorno de aprendizaje lo decide la empresa y el plan lo decide el centro educativo"
+      ],
+      "respuesta": 0,
+      "explicacion": "El plan fija a dónde se quiere llegar; el entorno personal de aprendizaje reúne las herramientas, fuentes y contactos que se usarán para llegar.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Un técnico quiere especializarse en comercio internacional. ¿Qué elemento sería coherente en su entorno de aprendizaje?",
+      "opciones": [
+        "Seguir cuentas de videojuegos y cursos de cocina creativa",
+        "Seguir las publicaciones de organismos de comercio exterior y cursos de aduanas",
+        "Leer sobre todo noticias de deporte y de tecnología de consumo en los ratos libres",
+        "Apuntarse a grupos de mensajería sin relación con el sector"
+      ],
+      "respuesta": 1,
+      "explicacion": "El entorno debe responder al objetivo: fuentes oficiales de comercio exterior, cursos de aduanas e Incoterms, y contactos del sector.",
+      "criterio": "RA5.i",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué debe incluir el diseño de un entorno de aprendizaje orientado a un plan de desarrollo?",
+      "opciones": [
+        "Todas las aplicaciones que estén disponibles para no perderse ninguna novedad",
+        "Las mismas herramientas que usan los compañeros de clase",
+        "Fuentes, herramientas, contactos y actividades elegidos según los objetivos",
+        "Únicamente la plataforma virtual del centro educativo"
+      ],
+      "respuesta": 2,
+      "explicacion": "No se trata de acumular herramientas sino de elegir las que sirven a los objetivos del plan, y quitar las que distraen.",
+      "criterio": "RA5.i",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-008",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo se justifica que un entorno de aprendizaje mejora la empleabilidad?",
+      "opciones": [
+        "Comprobando que tiene más herramientas que el entorno de los otros compañeros",
+        "Explicando que todas las herramientas usadas son gratuitas",
+        "Indicando que se ha diseñado en una sola tarde de trabajo",
+        "Mostrando cómo cada elemento ayuda a adquirir competencias que pide el mercado"
+      ],
+      "respuesta": 3,
+      "explicacion": "La justificación relaciona cada fuente, herramienta o contacto con una competencia o un objetivo de empleo concreto. Así se ve si el entorno tiene sentido.",
+      "criterio": "RA5.f",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué elemento del entorno de aprendizaje favorece más el acceso a ofertas no publicadas?",
+      "opciones": [
+        "La red de contactos profesionales del sector",
+        "Un programa de edición de vídeo",
+        "Un procesador de textos sin conexión",
+        "Una aplicación de juegos educativos"
+      ],
+      "respuesta": 0,
+      "explicacion": "Muchas vacantes se cubren por recomendación antes de anunciarse. Mantener contactos del sector da acceso a ese mercado oculto.",
+      "criterio": "RA5.f",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el mercado laboral oculto?",
+      "opciones": [
+        "El trabajo que se hace sin contrato y sin dar de alta al trabajador en la Seguridad Social",
+        "Las vacantes que se cubren sin publicarse, por contactos o candidaturas espontáneas",
+        "Las ofertas que solo pueden ver los usuarios de pago de un portal",
+        "Los empleos que se ofrecen en otros países de la Unión Europea"
+      ],
+      "respuesta": 1,
+      "explicacion": "Una parte importante del empleo no llega a publicarse. Se accede a él con la red de contactos, la autocandidatura y una buena identidad digital profesional.",
+      "criterio": "RA5.f",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué plazo es razonable para revisar un plan de desarrollo individual durante el curso?",
+      "opciones": [
+        "Solo una vez, al final de los estudios",
+        "Cada día, antes de empezar a estudiar",
+        "Cada pocos meses o al terminar cada etapa importante",
+        "Una vez al año, coincidiendo con el inicio de cada curso"
+      ],
+      "respuesta": 2,
+      "explicacion": "Una revisión periódica, por ejemplo trimestral o al terminar una evaluación, permite ajustar sin perder el rumbo. Revisarlo a diario es excesivo y no revisarlo lo vuelve inútil.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué acción concreta encaja en un plan de desarrollo individual para mejorar la competencia digital?",
+      "opciones": [
+        "Pasar más horas en las redes sociales personales cada semana",
+        "Comprar un ordenador más potente para el curso siguiente",
+        "Descargar todas las aplicaciones de productividad que haya disponibles en la tienda",
+        "Hacer un curso de hojas de cálculo avanzadas y aplicarlo a un caso de inventario"
+      ],
+      "respuesta": 3,
+      "explicacion": "Una acción útil es concreta, ligada a un objetivo y aplicable: un curso con un caso práctico del sector. Comprar equipo o acumular aplicaciones no desarrolla competencias.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué conviene hacer con las herramientas del entorno de aprendizaje que no se usan?",
+      "opciones": [
+        "Eliminarlas o sustituirlas para mantener el entorno útil y manejable",
+        "Mantenerlas todas por si algún día hacen falta",
+        "Recomendárselas a los compañeros de clase aunque uno no las conozca bien",
+        "Pagar su versión premium para empezar a usarlas"
+      ],
+      "respuesta": 0,
+      "explicacion": "Un entorno con demasiadas herramientas dispersa. Conviene revisarlo y dejar lo que de verdad se usa para los objetivos.",
+      "criterio": "RA5.i",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué el entorno de aprendizaje debe ser coherente con la identidad digital?",
+      "opciones": [
+        "Porque las empresas exigen ver el historial completo de navegación del candidato antes de contratar",
+        "Porque lo que se aprende y se comparte en la red forma parte de la imagen profesional",
+        "Porque la ley obliga a publicar los cursos realizados en redes",
+        "Porque así se evita tener que hacer un currículo tradicional"
+      ],
+      "respuesta": 1,
+      "explicacion": "Compartir proyectos, certificaciones o reflexiones del sector en perfiles profesionales refuerza la identidad digital y hace visibles las competencias.",
+      "criterio": "RA5.f",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué tipo de contacto aporta más a la red de aprendizaje de un técnico en logística?",
+      "opciones": [
+        "Personas famosas con muchos seguidores",
+        "Cuentas anónimas que publican memes",
+        "Profesionales del sector y antiguos tutores de prácticas",
+        "Contactos aleatorios para aumentar el número total de la red"
+      ],
+      "respuesta": 2,
+      "explicacion": "La red de aprendizaje vale por la calidad: profesionales que comparten conocimiento y pueden orientar o recomendar.",
+      "criterio": "RA5.i",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué herramienta digital sirve para planificar y seguir las acciones del plan de desarrollo?",
+      "opciones": [
+        "Un programa de edición de audio",
+        "Un reproductor de música en streaming con listas de reproducción",
+        "Un juego de estrategia en línea",
+        "Un calendario o gestor de tareas con fechas y recordatorios"
+      ],
+      "respuesta": 3,
+      "explicacion": "Un calendario o gestor de tareas convierte el plan en compromisos con fecha y recuerda los plazos. Ayuda a no dejar acciones pendientes.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué documento europeo permite reunir en un mismo espacio el currículo, títulos y certificados?",
+      "opciones": [
+        "El perfil Europass",
+        "La tarjeta sanitaria europea",
+        "El pasaporte de la Unión Europea",
+        "El certificado de residencia fiscal"
+      ],
+      "respuesta": 0,
+      "explicacion": "El perfil Europass permite guardar el currículo, cartas, títulos y certificados, y generar documentos para candidaturas en cualquier país europeo.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué criterio indica que un entorno de aprendizaje está bien diseñado?",
+      "opciones": [
+        "Que incluye el mayor número posible de redes sociales",
+        "Que se usa de forma regular y ayuda a avanzar en los objetivos del plan",
+        "Que es idéntico al entorno que recomienda en sus vídeos un influencer del sector",
+        "Que se ha diseñado sin tener en cuenta los objetivos"
+      ],
+      "respuesta": 1,
+      "explicacion": "Un buen entorno se mide por su utilidad: se usa con frecuencia y acerca a los objetivos de empleo y aprendizaje.",
+      "criterio": "RA5.f",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un estudiante quiere trabajar en un almacén automatizado. ¿Qué curso es más coherente con su plan?",
+      "opciones": [
+        "Un curso de fotografía de producto para las tiendas en línea del sector textil",
+        "Un curso de atención al cliente en hostelería",
+        "Un curso sobre sistemas de gestión de almacenes y automatización",
+        "Un curso de diseño de moda sostenible"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los sistemas de gestión de almacenes (SGA) y la automatización son competencias directamente ligadas a ese objetivo.",
+      "criterio": "RA5.i",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre el plan de desarrollo individual y el currículo?",
+      "opciones": [
+        "El plan se envía a las empresas y el currículo se guarda para uso de uno mismo",
+        "El plan lo hace el centro y el currículo, el servicio de empleo",
+        "No hay diferencia: el plan es el currículo con otro formato",
+        "El plan mira al futuro y fija acciones; el currículo resume lo ya conseguido"
+      ],
+      "respuesta": 3,
+      "explicacion": "El currículo presenta la formación y experiencia que ya se tienen. El plan de desarrollo es una hoja de ruta personal con objetivos y acciones futuras.",
+      "criterio": "RA5.g",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

@@ -244,6 +244,132 @@
       "visto_en": [
         "2025-26"
       ]
+    },
+    {
+      "id": "0622-1.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Se pierden 2.000 kg en un transporte ferroviario internacional regido por el CIM, sin valor declarado. ¿Cuál es la indemnización máxima?",
+      "opciones": [
+        "16.660 DEG",
+        "17.000 DEG",
+        "117,65 DEG",
+        "34.000 DEG"
+      ],
+      "respuesta": 3,
+      "explicacion": "34.000 DEG. Límite CIM = 17 DEG/kg × 2.000 kg = 34.000 DEG. 16.660 DEG aplica por error el límite del CMR (8,33 DEG/kg).",
+      "criterio": "RA3.g",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una autopista ferroviaria?",
+      "opciones": [
+        "Un servicio que lleva camiones o semirremolques sobre vagones",
+        "Una línea de alta velocidad reservada a pasajeros",
+        "Una carretera paralela a la vía férrea reservada a los acarreos",
+        "Un tren que solo transporta graneles sólidos"
+      ],
+      "respuesta": 0,
+      "explicacion": "En una autopista ferroviaria el camión o el semirremolque sube al tren y recorre así el trayecto largo. Ahorra conductores y emisiones y mantiene la flexibilidad de la carretera en los extremos.",
+      "criterio": "RA1.b",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte ferroviario: aspectos técnicos, limitaciones, conexiones con otros medios»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un tren completo (block train)?",
+      "opciones": [
+        "Un tren que lleva vagones de muchos clientes distintos en cada trayecto",
+        "Un tren entero que va de origen a destino sin clasificarse en ruta",
+        "Un tren con todos sus vagones de la misma longitud",
+        "Un tren que solo circula de noche por la red"
+      ],
+      "respuesta": 1,
+      "explicacion": "Un tren completo lleva la carga de un cliente o de una ruta, de origen a destino, sin pasar por estaciones de clasificación. Es más rápido y fiable que el envío por vagones sueltos.",
+      "criterio": "RA1.b",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte ferroviario: aspectos técnicos, limitaciones, conexiones con otros medios»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Pueden operar trenes de mercancías en España empresas distintas de Renfe?",
+      "opciones": [
+        "No: Renfe mantiene por ley el monopolio del transporte de mercancías",
+        "Empresas públicas de otros Estados de la UE, no privadas",
+        "Sí: el transporte de mercancías por ferrocarril está liberalizado",
+        "Sí, pero en las líneas de ancho estándar europeo"
+      ],
+      "respuesta": 2,
+      "explicacion": "Sí. Desde 2005 el transporte de mercancías por ferrocarril está abierto a empresas privadas con licencia y certificado de seguridad, que pagan cánones a Adif por usar la red.",
+      "criterio": "RA1.g",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte ferroviario: aspectos técnicos, limitaciones, conexiones con otros medios»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué solución técnica evita el transbordo de la mercancía en el cambio de ancho de vía entre España y Francia?",
+      "opciones": [
+        "Bajar mucho la velocidad del tren al cruzar la frontera",
+        "Usar locomotoras eléctricas en lugar de diésel",
+        "Cargar la mercancía en contenedores de 45 pies",
+        "Ejes de ancho variable o el cambio de ejes del vagón"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los vagones con ejes de ancho variable se adaptan al pasar por un cambiador; otra opción es cambiar los ejes o los bogies. Si no, hay que transbordar la carga de un tren a otro.",
+      "criterio": "RA1.b",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte ferroviario: aspectos técnicos, limitaciones, conexiones con otros medios»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué posición ocupa el tren China–Europa entre el barco y el avión?",
+      "opciones": [
+        "Más rápido que el barco y más barato que el avión",
+        "Más lento que el barco y además más caro que el avión",
+        "Más rápido y más barato que el avión",
+        "Igual de lento y caro que el barco"
+      ],
+      "respuesta": 0,
+      "explicacion": "Los servicios ferroviarios de contenedores entre China y Europa tardan unas dos o tres semanas, frente a más de un mes por mar, con un coste intermedio entre el barco y el avión.",
+      "criterio": "RA1.c",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte ferroviario: aspectos técnicos, limitaciones, conexiones con otros medios»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En términos medioambientales, ¿qué ventaja tiene el ferrocarril frente a la carretera?",
+      "opciones": [
+        "Más emisiones, pero menos ruido urbano",
+        "Menos emisiones por tonelada y kilómetro",
+        "Ninguna: los dos emiten lo mismo por tonelada",
+        "Menos emisiones solo con trenes diésel"
+      ],
+      "respuesta": 1,
+      "explicacion": "El ferrocarril, sobre todo el electrificado, emite bastante menos CO₂ por tonelada-kilómetro que el camión. Por eso la UE promueve pasar carga de la carretera al tren.",
+      "criterio": "RA1.b",
+      "fuente": "Currículo del módulo (Decreto 95/2012: «Transporte ferroviario: aspectos técnicos, limitaciones, conexiones con otros medios»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

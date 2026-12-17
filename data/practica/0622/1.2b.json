@@ -278,6 +278,96 @@
       "verificacion": "oficial",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0622-1.2b-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la e-CMR?",
+      "opciones": [
+        "Un seguro electrónico",
+        "La carta de porte CMR en formato electrónico",
+        "Una plataforma de cargas para buscar transportistas",
+        "El registro europeo de empresas de transporte"
+      ],
+      "respuesta": 1,
+      "explicacion": "La e-CMR es la carta de porte electrónica que permite el Protocolo Adicional al CMR de 2008. Tiene el mismo valor que la de papel en los países que lo han ratificado, entre ellos España.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.2b-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el CMR, ¿quién responde de que sean exactos los datos que el remitente da para la carta de porte?",
+      "opciones": [
+        "El transportista",
+        "El destinatario",
+        "El propio remitente",
+        "La aseguradora del transporte"
+      ],
+      "respuesta": 2,
+      "explicacion": "El remitente responde de los gastos y daños que sufra el transportista por la inexactitud o insuficiencia de los datos que da para la carta de porte.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.2b-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En un transporte CMR con varios transportistas sucesivos, ¿de qué responde cada uno?",
+      "opciones": [
+        "Del tramo que realiza él mismo",
+        "De los daños visibles al recibir la carga",
+        "De nada si no ha firmado la carta de porte",
+        "De la ejecución del transporte completo"
+      ],
+      "respuesta": 3,
+      "explicacion": "Cuando varios transportistas sucesivos ejecutan un mismo contrato, cada uno, al aceptar la mercancía y la carta de porte, responde del transporte completo. Luego pueden repetir entre ellos.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.2b-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué indica la placa TIR en un vehículo?",
+      "opciones": [
+        "Que transporta mercancías bajo el régimen TIR",
+        "Que el vehículo lleva mercancías peligrosas",
+        "Que el conductor procede de fuera de la UE",
+        "Que la carga viaja con temperatura controlada"
+      ],
+      "respuesta": 0,
+      "explicacion": "La placa rectangular azul con las letras TIR en blanco, delante y detrás, indica que el vehículo viaja con un cuaderno TIR. Se retira o se tapa cuando no hay operación TIR.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de transporte internacional; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.2b-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Se pierde un envío de 500 kg sin valor declarado en un transporte CMR. ¿Cuál es la indemnización máxima en DEG?",
+      "opciones": [
+        "8.330 DEG",
+        "4.165 DEG",
+        "500 DEG",
+        "60,02 DEG"
+      ],
+      "respuesta": 1,
+      "explicacion": "4.165 DEG. Límite CMR = 8,33 DEG/kg × 500 kg = 4.165 DEG. 8.330 DEG sale de usar 1.000 kg y 60,02 DEG de dividir 500 entre 8,33.",
+      "criterio": "RA3.g",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

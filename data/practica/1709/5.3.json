@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "5.3",
+  "titulo": "Herramientas de aprendizaje autónomo",
+  "preguntas": [
+    {
+      "id": "1709-5.3-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un entorno personal de aprendizaje (PLE)?",
+      "opciones": [
+        "La plataforma virtual que el centro educativo asigna a cada alumno al matricularse en el ciclo formativo",
+        "El aula donde se imparten las clases presenciales del ciclo",
+        "El horario de estudio que fija el tutor para cada semana",
+        "El conjunto de herramientas, fuentes, contactos y actividades que uno usa para aprender"
+      ],
+      "respuesta": 3,
+      "explicacion": "El PLE (Personal Learning Environment) es personal: lo construye cada uno con las herramientas, fuentes de información, personas y actividades que le sirven para aprender.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué partes suelen distinguirse en un entorno personal de aprendizaje?",
+      "opciones": [
+        "Herramientas y fuentes para leer, para crear y para relacionarse",
+        "Asignaturas, exámenes y notas de cada una de las evaluaciones del curso",
+        "Libros de texto, apuntes y calculadora",
+        "Profesorado, dirección y personal administrativo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Se suele hablar de tres partes: dónde se accede a la información (leer), dónde se elabora y comparte (hacer) y la red de personas con las que se aprende (relacionarse).",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una red personal de aprendizaje (PLN)?",
+      "opciones": [
+        "La conexión wifi que se usa para estudiar en casa",
+        "Las personas con las que se comparte e intercambia conocimiento",
+        "La plataforma de cursos en línea que ofrece una universidad pública",
+        "El grupo de mensajería de la familia y los amigos"
+      ],
+      "respuesta": 1,
+      "explicacion": "La PLN (Personal Learning Network) es la parte social del PLE: profesionales, compañeros y expertos de los que se aprende y con los que se comparte.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un MOOC?",
+      "opciones": [
+        "Un máster oficial con prácticas obligatorias en empresa",
+        "Un manual de uso de un programa de gestión logística",
+        "Un curso en línea, abierto y con muchos participantes",
+        "Un examen oficial de idiomas que se hace por internet"
+      ],
+      "respuesta": 2,
+      "explicacion": "MOOC significa Massive Open Online Course: cursos en línea, abiertos y masivos, que ofrecen universidades y plataformas, a menudo gratuitos.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué herramienta sirve para recibir en un solo lugar las novedades de varias webs del sector?",
+      "opciones": [
+        "Un programa de edición de fotografías",
+        "Una hoja de cálculo con fórmulas de control de inventario",
+        "Un procesador de textos sin conexión",
+        "Un lector de noticias o agregador de fuentes RSS"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los lectores RSS o agregadores reúnen las publicaciones de las webs y blogs que se siguen, y ahorran tiempo para estar al día.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué fuente es más fiable para consultar la normativa de transporte vigente?",
+      "opciones": [
+        "El Boletín Oficial del Estado y las webs de los ministerios",
+        "Un foro de conductores profesionales donde se comparten experiencias",
+        "Un vídeo de una red social con muchas visualizaciones",
+        "Un blog personal que no cita de dónde saca los datos"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las fuentes oficiales publican el texto vigente. Foros, vídeos o blogs pueden estar desactualizados o equivocados, y conviene contrastarlos.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué criterio ayuda a evaluar la fiabilidad de una web?",
+      "opciones": [
+        "Fijarse en si tiene un diseño moderno y atractivo",
+        "Comprobar quién es el autor, la fecha y si cita sus fuentes",
+        "Ver si aparece entre los primeros resultados del buscador de internet",
+        "Contar cuántos anuncios publicitarios muestra la página"
+      ],
+      "respuesta": 1,
+      "explicacion": "Autoría, actualización, fuentes citadas y propósito son criterios básicos. Aparecer arriba en un buscador o tener buen diseño no garantiza que la información sea correcta.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-008",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué técnica de estudio organiza las ideas de forma visual alrededor de un concepto central?",
+      "opciones": [
+        "La lectura en voz alta",
+        "El subrayado lineal",
+        "El mapa mental",
+        "La copia literal"
+      ],
+      "respuesta": 2,
+      "explicacion": "El mapa mental parte de una idea central y ramifica conceptos relacionados con palabras clave, colores e imágenes. Ayuda a entender y recordar.",
+      "criterio": "RA5.h",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué consiste la técnica Pomodoro?",
+      "opciones": [
+        "Estudiar toda la noche anterior a cada examen con café",
+        "Repasar el temario solo los fines de semana",
+        "Leer cada tema una vez sin hacer descansos",
+        "Trabajar en bloques de unos 25 minutos con pausas cortas"
+      ],
+      "respuesta": 3,
+      "explicacion": "La técnica Pomodoro alterna periodos de concentración de unos 25 minutos con descansos de unos cinco, y uno más largo cada cuatro bloques.",
+      "criterio": "RA5.h",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve la repetición espaciada?",
+      "opciones": [
+        "Para fijar lo aprendido repasándolo a intervalos cada vez más largos",
+        "Para estudiar todo el temario del curso en una única sesión intensiva de trabajo",
+        "Para leer muchas veces seguidas el mismo párrafo",
+        "Para dejar el repaso para el final del curso"
+      ],
+      "respuesta": 0,
+      "explicacion": "Repasar a intervalos crecientes combate el olvido mejor que acumular el estudio en una sesión. Muchas aplicaciones de tarjetas se basan en esta técnica.",
+      "criterio": "RA5.h",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace la autoevaluación en el aprendizaje autónomo?",
+      "opciones": [
+        "Sustituye a las evaluaciones oficiales que hace el centro educativo al final de cada trimestre",
+        "Permite comprobar lo aprendido y detectar lo que falta por reforzar",
+        "Sirve para ponerse la nota más alta posible en el curso",
+        "Evita tener que repasar los temas que ya se han visto"
+      ],
+      "respuesta": 1,
+      "explicacion": "Hacerse preguntas o tests, como los de esta aplicación, muestra qué se domina y qué no, y orienta el repaso. Recuperar la información de memoria también refuerza el aprendizaje.",
+      "criterio": "RA5.h",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué técnica sirve para priorizar tareas según su urgencia e importancia?",
+      "opciones": [
+        "La ventana de Johari",
+        "El método STAR",
+        "La matriz de Eisenhower",
+        "El análisis DAFO"
+      ],
+      "respuesta": 2,
+      "explicacion": "La matriz de Eisenhower clasifica las tareas en cuatro cuadrantes (urgente e importante, importante no urgente, urgente no importante y ni lo uno ni lo otro) para decidir qué hacer primero.",
+      "criterio": "RA5.h",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un portafolio de aprendizaje?",
+      "opciones": [
+        "Una carpeta con los apuntes fotocopiados de otros compañeros del curso",
+        "El registro de faltas de asistencia que lleva el centro",
+        "Una cartera de inversiones financieras para estudiantes",
+        "Una recopilación de trabajos y evidencias que muestran lo aprendido"
+      ],
+      "respuesta": 3,
+      "explicacion": "El portafolio reúne proyectos, prácticas, certificados y reflexiones. Sirve para seguir el propio progreso y para mostrar competencias a una empresa.",
+      "criterio": "RA5.h",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué técnica consiste en explicar un tema con palabras sencillas como si se enseñara a otra persona?",
+      "opciones": [
+        "La técnica Feynman",
+        "La técnica Pomodoro",
+        "La matriz de Eisenhower",
+        "El diagrama de Ishikawa"
+      ],
+      "respuesta": 0,
+      "explicacion": "Explicar un concepto con palabras sencillas deja ver qué partes no se entienden del todo; se vuelve a estudiar esa parte y se simplifica de nuevo.",
+      "criterio": "RA5.h",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tienen los marcadores sociales o gestores de favoritos en la nube?",
+      "opciones": [
+        "Aumentar la velocidad de la conexión a internet en casa",
+        "Guardar y organizar recursos con etiquetas accesibles desde cualquier dispositivo",
+        "Bloquear la publicidad de las webs que se visitan",
+        "Traducir de forma automática al español las páginas web que están escritas en otros idiomas"
+      ],
+      "respuesta": 1,
+      "explicacion": "Permiten guardar enlaces, etiquetarlos y recuperarlos desde cualquier dispositivo, e incluso compartir colecciones. Son una pieza útil del PLE.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un pódcast como recurso de aprendizaje?",
+      "opciones": [
+        "Un vídeo en directo que se puede ver una vez, en el momento de la emisión",
+        "Un libro electrónico con ejercicios interactivos",
+        "Un programa de audio que se puede escuchar cuando se quiera",
+        "Una red social de mensajes cortos"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los pódcast son audios descargables o en streaming. Permiten aprender en desplazamientos o mientras se hacen otras tareas.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué conviene alternar distintas técnicas de estudio?",
+      "opciones": [
+        "Porque así se reduce el tiempo total de estudio a la mitad",
+        "Porque el profesorado exige usar una técnica de estudio diferente para cada tema",
+        "Porque repetir una técnica produce cansancio visual",
+        "Porque cada técnica sirve mejor para un tipo de contenido u objetivo"
+      ],
+      "respuesta": 3,
+      "explicacion": "Un mapa mental ayuda a relacionar ideas, la repetición espaciada a memorizar datos y los tests a comprobar lo aprendido. Combinar técnicas da mejores resultados.",
+      "criterio": "RA5.h",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el aprendizaje basado en la práctica en el puesto de trabajo?",
+      "opciones": [
+        "Aprender haciendo tareas reales, con apoyo y reflexión sobre lo hecho",
+        "Aprender leyendo manuales antes de empezar a trabajar",
+        "Aprender mirando cómo trabajan los compañeros más veteranos sin intervenir en la tarea",
+        "Aprender con cursos teóricos fuera de la jornada laboral"
+      ],
+      "respuesta": 0,
+      "explicacion": "Gran parte de lo que se aprende en el trabajo viene de hacer tareas reales, recibir indicaciones y reflexionar sobre los errores y los aciertos.",
+      "criterio": "RA5.h",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un diario de aprendizaje?",
+      "opciones": [
+        "La agenda donde se apuntan las fechas de los exámenes",
+        "Un registro donde se anota lo aprendido, las dudas y cómo se resolvieron",
+        "El libro de texto oficial que se usa en cada asignatura del ciclo formativo de grado superior",
+        "Un periódico especializado en noticias del sector"
+      ],
+      "respuesta": 1,
+      "explicacion": "Escribir con regularidad qué se aprendió, qué costó y cómo se resolvió favorece la reflexión y la mejora del propio método de estudio.",
+      "criterio": "RA5.h",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una comunidad de práctica profesional?",
+      "opciones": [
+        "Un aula de prácticas del centro donde se simulan operaciones de almacén",
+        "La empresa donde el alumnado hace la formación en centros de trabajo",
+        "Un grupo de profesionales que comparte saberes sobre su oficio",
+        "Una asociación de vecinos que organiza actividades culturales en el barrio"
+      ],
+      "respuesta": 2,
+      "explicacion": "En una comunidad de práctica (foros, grupos profesionales, asociaciones del sector) se comparten dudas, soluciones y novedades. Es una parte valiosa de la red personal de aprendizaje.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

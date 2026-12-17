@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "2.4",
+  "titulo": "Protocolos de actuación en caso de emergencia y técnicas básicas de primeros auxilios",
+  "preguntas": [
+    {
+      "id": "1709-2.4-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Ante un accidente, ¿qué orden de actuación se sigue?",
+      "opciones": [
+        "Socorrer, proteger y avisar",
+        "Proteger, avisar y socorrer",
+        "Avisar, socorrer y proteger",
+        "Socorrer y después avisar a la familia"
+      ],
+      "respuesta": 1,
+      "explicacion": "La conducta PAS: primero proteger (que no haya más víctimas, empezando por uno mismo), luego avisar a emergencias y después socorrer a los heridos.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es el teléfono único de emergencias en la Unión Europea?",
+      "opciones": [
+        "091",
+        "061",
+        "112",
+        "016"
+      ],
+      "respuesta": 2,
+      "explicacion": "El 112 funciona en toda la UE, gratis y desde cualquier teléfono. Coordina sanitarios, bomberos y policía.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Al llegar junto a un accidentado, ¿qué se comprueba primero?",
+      "opciones": [
+        "Si tiene heridas en las piernas",
+        "Qué ha comido ese día",
+        "Si lleva la documentación encima",
+        "Si está consciente y si respira"
+      ],
+      "respuesta": 3,
+      "explicacion": "La valoración primaria comprueba la consciencia (hablarle, estimularle) y la respiración (ver, oír y sentir), porque de eso depende la actuación inmediata.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-004",
+      "tipo": "opcion_unica",
+      "enunciado": "En la reanimación cardiopulmonar (RCP) de un adulto, ¿qué secuencia se recomienda?",
+      "opciones": [
+        "30 compresiones torácicas y 2 ventilaciones",
+        "15 compresiones torácicas y 1 ventilación boca a boca",
+        "5 compresiones y 5 ventilaciones",
+        "2 compresiones y 30 ventilaciones"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las recomendaciones europeas de reanimación indican ciclos de 30 compresiones y 2 ventilaciones; si no se sabe o no se quiere ventilar, compresiones continuas.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿A qué ritmo se hacen las compresiones torácicas en la RCP de un adulto?",
+      "opciones": [
+        "Entre 40 y 60 por minuto",
+        "Entre 100 y 120 por minuto",
+        "Unas 200 por minuto",
+        "Una compresión cada cinco segundos"
+      ],
+      "respuesta": 1,
+      "explicacion": "Se recomienda un ritmo de 100 a 120 compresiones por minuto, hundiendo el pecho unos 5 a 6 cm y dejando que se recupere entre una y otra.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un DEA?",
+      "opciones": [
+        "Un tipo de camilla para evacuar heridos por escaleras",
+        "Un medicamento para el dolor que se guarda en el botiquín de primeros auxilios de la empresa",
+        "Un desfibrilador externo automático que puede usar cualquier persona",
+        "Un equipo de respiración autónoma para incendios"
+      ],
+      "respuesta": 2,
+      "explicacion": "El desfibrilador externo automático analiza el ritmo del corazón y, si hace falta, da una descarga. Da instrucciones por voz, así que puede usarlo cualquier persona mientras sigue la RCP.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Un accidentado está inconsciente pero respira con normalidad. ¿En qué posición se le coloca?",
+      "opciones": [
+        "Boca arriba con las piernas en alto",
+        "Sentado y con la cabeza hacia atrás",
+        "Boca abajo con los brazos estirados",
+        "En posición lateral de seguridad"
+      ],
+      "respuesta": 3,
+      "explicacion": "La posición lateral de seguridad mantiene libre la vía aérea y evita que se ahogue con vómitos. No se usa si se sospecha una lesión de columna, salvo que sea imprescindible.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-008",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué se hace primero ante una herida que sangra mucho?",
+      "opciones": [
+        "Presionar directamente sobre la herida con gasas o un paño limpio",
+        "Hacer un torniquete por encima de la herida en cuanto empiece a sangrar",
+        "Lavar la herida con alcohol para desinfectar",
+        "Dar de beber agua al herido para que se recupere"
+      ],
+      "respuesta": 0,
+      "explicacion": "La primera medida es la presión directa sobre la herida, sin retirar las gasas empapadas (se añaden encima). El torniquete es el último recurso en hemorragias que no se controlan.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo se actúa ante una quemadura térmica leve?",
+      "opciones": [
+        "Aplicar hielo directamente sobre la piel quemada",
+        "Enfriarla con agua a temperatura ambiente durante varios minutos",
+        "Untar aceite o pasta de dientes en la zona",
+        "Reventar las ampollas con una aguja limpia para que la quemadura se seque antes"
+      ],
+      "respuesta": 1,
+      "explicacion": "Se enfría con agua a temperatura ambiente durante 10 a 20 minutos y se cubre con un apósito limpio. Hielo, aceites o pomadas caseras empeoran la lesión; las ampollas no se revientan.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Un compañero se atraganta, no puede hablar ni toser y está consciente. ¿Qué se hace?",
+      "opciones": [
+        "Darle agua para que pase el alimento",
+        "Tumbarle boca arriba y esperar a los sanitarios",
+        "Golpes en la espalda y compresiones abdominales (maniobra de Heimlich)",
+        "Meterle los dedos hasta el fondo de la garganta para sacar el alimento a ciegas"
+      ],
+      "respuesta": 2,
+      "explicacion": "Si la obstrucción es completa, se alternan golpes entre los omóplatos y compresiones abdominales hasta que expulse el objeto. Si pierde la consciencia, se avisa al 112 y se empieza la RCP.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Un trabajador cae desde una estantería y se queja de dolor en el cuello. ¿Qué se debe evitar?",
+      "opciones": [
+        "Avisar al 112 y describir con detalle lo ocurrido",
+        "Hablarle para mantenerlo tranquilo",
+        "Abrigarlo si tiene frío",
+        "Moverlo, salvo que haya un peligro inmediato"
+      ],
+      "respuesta": 3,
+      "explicacion": "Ante una posible lesión de columna no se mueve al herido salvo peligro inminente (fuego, derrumbe): un mal movimiento puede causar una lesión medular. Se le inmoviliza y se espera a los sanitarios.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué no debe contener el botiquín de primeros auxilios de la empresa?",
+      "opciones": [
+        "Medicamentos que necesitan receta médica",
+        "Gasas estériles y vendas",
+        "Desinfectante, apósitos y esparadrapo hipoalergénico",
+        "Guantes desechables y tijeras"
+      ],
+      "respuesta": 0,
+      "explicacion": "El botiquín lleva material de curas (desinfectante, gasas, vendas, esparadrapo, apósitos, tijeras, pinzas, guantes). No se administran medicamentos que requieren prescripción.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué clase de fuego es el de líquidos inflamables, como la gasolina?",
+      "opciones": [
+        "Clase A",
+        "Clase B",
+        "Clase D",
+        "Clase F"
+      ],
+      "respuesta": 1,
+      "explicacion": "Clase A: sólidos (madera, papel, cartón); B: líquidos (gasolina, disolventes); C: gases; D: metales; F: aceites y grasas de cocina.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué extintor es adecuado para un fuego en un cuadro eléctrico?",
+      "opciones": [
+        "De agua a chorro",
+        "De espuma física de baja expansión",
+        "De dióxido de carbono (CO2)",
+        "Ninguno: se deja arder"
+      ],
+      "respuesta": 2,
+      "explicacion": "El CO2 no conduce la electricidad ni deja residuos, por eso es el adecuado en equipos eléctricos. El agua y la espuma conducen la corriente y pueden electrocutar a quien lo apaga.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué elementos forman el triángulo del fuego?",
+      "opciones": [
+        "Agua, tierra y aire",
+        "Humo, llama y ceniza",
+        "Combustible, humo y agua",
+        "Combustible, comburente (oxígeno) y calor"
+      ],
+      "respuesta": 3,
+      "explicacion": "Para que haya fuego hacen falta combustible, comburente (normalmente el oxígeno del aire) y energía de activación (calor). Apagar es quitar uno de ellos. Con la reacción en cadena se habla de tetraedro.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Durante la evacuación de un almacén por incendio, ¿qué no se debe hacer?",
+      "opciones": [
+        "Usar los ascensores",
+        "Seguir las señales de salida",
+        "Salir sin correr",
+        "Cerrar las puertas al salir"
+      ],
+      "respuesta": 0,
+      "explicacion": "En un incendio no se usan los ascensores: pueden detenerse o llevar a una planta con fuego. Se sale por las vías señalizadas, sin correr, cerrando puertas y se acude al punto de encuentro.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué sirve el punto de encuentro de un plan de evacuación?",
+      "opciones": [
+        "Para que los trabajadores recojan sus pertenencias antes de volver a sus casas",
+        "Para reunir a las personas evacuadas y comprobar que no falta nadie",
+        "Para que lleguen los camiones de reparto",
+        "Para fumar durante la emergencia"
+      ],
+      "respuesta": 1,
+      "explicacion": "En el punto de encuentro, en el exterior y en lugar seguro, se cuenta a la plantilla y a las visitas para saber si queda alguien dentro y avisar a los bomberos.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un compañero está en contacto con un cable eléctrico. ¿Qué es lo primero?",
+      "opciones": [
+        "Tirar de él con las manos para separarle",
+        "Echarle agua para enfriar la zona",
+        "Cortar la corriente antes de tocarle",
+        "Hacerle la RCP sin separarle del cable"
+      ],
+      "respuesta": 2,
+      "explicacion": "Primero hay que protegerse: cortar la corriente o separar a la víctima con un objeto aislante seco. Tocarla mientras pasa corriente electrocuta al socorrista.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Ante una posible fractura en un brazo, ¿qué se hace?",
+      "opciones": [
+        "Intentar colocar el hueso en su sitio",
+        "Masajear la zona para aliviar el dolor",
+        "Pedirle que mueva el brazo despacio para comprobar si está roto",
+        "Inmovilizar la zona en la posición en que está"
+      ],
+      "respuesta": 3,
+      "explicacion": "Se inmoviliza la zona tal como está, incluyendo las articulaciones de encima y de debajo, y se traslada o se espera a los sanitarios. Intentar recolocar el hueso puede causar más daño.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Al llamar al 112 por un accidente en el almacén, ¿qué información hay que dar?",
+      "opciones": [
+        "Qué ha pasado, dónde, cuántos heridos y su estado",
+        "El nombre de la empresa y colgar enseguida para dejar libre la línea",
+        "El número de la póliza del seguro de la empresa",
+        "El convenio colectivo aplicable al trabajador"
+      ],
+      "respuesta": 0,
+      "explicacion": "Hay que decir qué ha ocurrido, la dirección exacta y cómo llegar, el número de heridos y su estado, y no colgar hasta que lo indique el operador.",
+      "criterio": "RA2.d",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

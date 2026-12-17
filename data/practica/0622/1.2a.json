@@ -232,6 +232,150 @@
       "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0622-1.2a-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Desde mayo de 2022, ¿qué vehículos necesitan licencia comunitaria para hacer transporte internacional de mercancías por carretera en la UE?",
+      "opciones": [
+        "Los de más de 2,5 t de masa máxima, también furgonetas",
+        "Los camiones de más de 12 toneladas de masa máxima",
+        "Los vehículos articulados con semirremolque",
+        "Ninguno: la licencia comunitaria se suprimió en 2022"
+      ],
+      "respuesta": 0,
+      "explicacion": "El Reglamento (UE) 2020/1055 extendió la licencia comunitaria a los vehículos ligeros de más de 2,5 t que hacen transporte internacional, a partir del 21 de mayo de 2022. Antes solo se exigía por encima de 3,5 t.",
+      "criterio": "RA1.g",
+      "fuente": "Conocimiento general del currículo («Acceso al mercado de transporte. Autorizaciones bilaterales y multilaterales», Decreto 95/2012).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.2a-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué documento de la licencia comunitaria debe llevar cada vehículo?",
+      "opciones": [
+        "El original de la licencia",
+        "Una copia certificada de la licencia",
+        "Una fotocopia simple firmada por el gerente",
+        "Ninguno: basta con que la empresa la tenga"
+      ],
+      "respuesta": 1,
+      "explicacion": "El original de la licencia queda en la empresa y en cada vehículo va una copia certificada, que hay que mostrar en los controles.",
+      "criterio": "RA1.g",
+      "fuente": "Conocimiento general del currículo («Acceso al mercado de transporte. Autorizaciones bilaterales y multilaterales», Decreto 95/2012).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.2a-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Un transportista español contrata a un conductor nacional de un país de fuera de la UE para viajes internacionales. ¿Qué documento necesita además de la licencia comunitaria?",
+      "opciones": [
+        "Una autorización bilateral para cada viaje",
+        "El cuaderno TIR",
+        "El certificado de conductor",
+        "La tarjeta de transporte de su país"
+      ],
+      "respuesta": 2,
+      "explicacion": "El certificado de conductor acredita que el conductor de un tercer país está empleado legalmente por el transportista comunitario. Lo exige el Reglamento (CE) 1072/2009.",
+      "criterio": "RA1.g",
+      "fuente": "Conocimiento general del currículo («Acceso al mercado de transporte. Autorizaciones bilaterales y multilaterales», Decreto 95/2012).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.2a-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una autorización multilateral CEMT?",
+      "opciones": [
+        "Una licencia para hacer cabotaje sin ningún límite en cualquier país de la UE",
+        "Una autorización para transportar mercancías peligrosas por Europa",
+        "Un permiso para circular con camiones de más de 44 toneladas",
+        "Un permiso de cupo para transportes entre los países del ITF (antigua CEMT)"
+      ],
+      "respuesta": 3,
+      "explicacion": "Son autorizaciones de cupo limitado que permiten transportes entre los países miembros del Foro Internacional del Transporte (antigua CEMT), incluidos muchos de fuera de la UE. No permiten el cabotaje.",
+      "criterio": "RA1.g",
+      "fuente": "Conocimiento general del currículo («Acceso al mercado de transporte. Autorizaciones bilaterales y multilaterales», Decreto 95/2012).",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.2a-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Para acceder a la profesión de transportista por carretera, ¿a quién debe designar la empresa?",
+      "opciones": [
+        "A un gestor de transporte con competencia profesional",
+        "A un consejero de seguridad de mercancías peligrosas",
+        "A un agente de aduanas con habilitación oficial",
+        "A un auditor externo de calidad con certificado oficial"
+      ],
+      "respuesta": 0,
+      "explicacion": "La empresa debe designar un gestor de transporte que tenga el certificado de competencia profesional y dirija de forma efectiva las actividades de transporte (Reglamento (CE) 1071/2009).",
+      "criterio": "RA1.g",
+      "fuente": "Conocimiento general del currículo («Acceso al mercado de transporte. Autorizaciones bilaterales y multilaterales», Decreto 95/2012).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.2a-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la LOTT, ¿quién es el operador de transporte?",
+      "opciones": [
+        "El conductor que realiza materialmente el transporte",
+        "Quien contrata el transporte en nombre propio y lo encarga a otros",
+        "El organismo público que concede las autorizaciones de transporte por carretera",
+        "El destinatario que recibe la mercancía en destino"
+      ],
+      "respuesta": 1,
+      "explicacion": "El operador de transporte intermedia: contrata con el cliente en nombre propio, como porteador, y encarga el transporte a transportistas. Desde 2013 la figura agrupa a las antiguas agencias de transporte, transitarios y almacenistas-distribuidores.",
+      "criterio": "RA1.g",
+      "fuente": "Conocimiento general del currículo («Acceso al mercado de transporte. Autorizaciones bilaterales y multilaterales», Decreto 95/2012).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.2a-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ley regula el contrato de transporte terrestre de mercancías en España?",
+      "opciones": [
+        "El Convenio CMR",
+        "La Ley 14/2014",
+        "La Ley 15/2009",
+        "El Código de Comercio de 1885, sin cambios"
+      ],
+      "respuesta": 2,
+      "explicacion": "La Ley 15/2009 del contrato de transporte terrestre de mercancías regula los transportes nacionales por carretera y ferrocarril. El CMR rige los internacionales por carretera y la Ley 14/2014 es la de navegación marítima.",
+      "criterio": "RA1.g",
+      "fuente": "Conocimiento general del currículo («Acceso al mercado de transporte. Autorizaciones bilaterales y multilaterales», Decreto 95/2012).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.2a-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el cabotaje en el transporte por carretera?",
+      "opciones": [
+        "Un transporte entre dos países distintos del país donde está establecido el transportista",
+        "Un transporte que cruza un tercer país sin cargar ni descargar",
+        "Un transporte de corta distancia dentro de un mismo puerto",
+        "Un transporte nacional que hace un transportista no residente en ese país"
+      ],
+      "respuesta": 3,
+      "explicacion": "Cabotaje es hacer un transporte dentro de un país (carga y descarga en él) con un transportista de otro Estado. En la UE está permitido con límites tras un transporte internacional.",
+      "criterio": "RA1.g",
+      "fuente": "Conocimiento general del currículo («Acceso al mercado de transporte. Autorizaciones bilaterales y multilaterales», Decreto 95/2012).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

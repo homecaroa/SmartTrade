@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "2.1",
+  "titulo": "La prevención de riesgos laborales en la empresa",
+  "preguntas": [
+    {
+      "id": "1709-2.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley de Prevención de Riesgos Laborales, ¿qué es un riesgo laboral?",
+      "opciones": [
+        "Un accidente ya ocurrido que obliga a dar de baja al trabajador",
+        "Cualquier situación incómoda en el trabajo",
+        "La posibilidad de que un trabajador sufra un daño derivado del trabajo",
+        "La sanción que impone la Inspección de Trabajo a la empresa por incumplir la norma"
+      ],
+      "respuesta": 2,
+      "explicacion": "Es la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo (art. 4.2.º). El daño ya producido es otra cosa: un accidente o una enfermedad.",
+      "criterio": "RA2.a",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 4; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Para calificar la gravedad de un riesgo, ¿qué se valora según la Ley de Prevención?",
+      "opciones": [
+        "Solo el número de trabajadores expuestos",
+        "El coste de las medidas preventivas para la empresa",
+        "La antigüedad del trabajador en el puesto",
+        "La probabilidad del daño y su severidad"
+      ],
+      "respuesta": 3,
+      "explicacion": "La ley manda valorar conjuntamente la probabilidad de que se produzca el daño y la severidad del mismo (art. 4.2.º).",
+      "criterio": "RA2.a",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 4; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley de Prevención, ¿qué es la prevención?",
+      "opciones": [
+        "Las actividades o medidas para evitar o disminuir los riesgos del trabajo",
+        "La indemnización que paga la empresa al trabajador después de sufrir un accidente laboral",
+        "El seguro obligatorio de accidentes de la empresa",
+        "La revisión médica anual de toda la plantilla"
+      ],
+      "respuesta": 0,
+      "explicacion": "Es el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa para evitar o disminuir los riesgos derivados del trabajo (art. 4.1.º).",
+      "criterio": "RA2.a",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 4; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué daños derivados del trabajo se distinguen habitualmente?",
+      "opciones": [
+        "Solo los accidentes que causan una baja de más de tres días",
+        "Accidentes de trabajo, enfermedades profesionales y otras patologías como el estrés",
+        "Únicamente las enfermedades que recoge de forma expresa el convenio colectivo aplicable en el sector",
+        "Los daños materiales a los equipos y a las instalaciones de la empresa"
+      ],
+      "respuesta": 1,
+      "explicacion": "Se distinguen los accidentes de trabajo, las enfermedades profesionales y otras patologías ligadas al trabajo (fatiga, estrés, insatisfacción) que no encajan en las dos primeras.",
+      "criterio": "RA2.b",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Un trabajador sufre un golpe con el coche cuando va de su casa al almacén. ¿Cómo se califica?",
+      "opciones": [
+        "Accidente no laboral, porque fuera del almacén no hay trabajo",
+        "Enfermedad profesional",
+        "Accidente de trabajo «in itinere»",
+        "Incidente sin consecuencias legales para la empresa ni la Seguridad Social"
+      ],
+      "respuesta": 2,
+      "explicacion": "La Ley General de la Seguridad Social considera accidente de trabajo el que sufre el trabajador al ir o al volver del lugar de trabajo (art. 156.2.a).",
+      "criterio": "RA2.b",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 156; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una enfermedad profesional?",
+      "opciones": [
+        "Cualquier enfermedad que se sufre durante la jornada",
+        "La que padece un profesional con título universitario",
+        "Una lesión súbita y violenta que sufre el trabajador mientras está en su puesto de trabajo",
+        "La contraída por el trabajo en actividades y por agentes del cuadro oficial"
+      ],
+      "respuesta": 3,
+      "explicacion": "Es la contraída a consecuencia del trabajo por cuenta ajena en las actividades del cuadro oficial y provocada por los elementos o sustancias que ese cuadro indica para cada enfermedad (art. 157).",
+      "criterio": "RA2.b",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 157; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Un trabajador contrae por su trabajo una enfermedad que no está en el cuadro de enfermedades profesionales. Si se prueba que la causa es el trabajo, ¿cómo se califica?",
+      "opciones": [
+        "Como accidente de trabajo",
+        "Como enfermedad común",
+        "Como enfermedad profesional",
+        "Como accidente no laboral"
+      ],
+      "respuesta": 0,
+      "explicacion": "La ley considera accidente de trabajo las enfermedades no incluidas en el cuadro que contraiga el trabajador con motivo de su trabajo, siempre que se pruebe que el trabajo fue la causa exclusiva (art. 156.2.e).",
+      "criterio": "RA2.b",
+      "fuente": "Ley General de la Seguridad Social (RDL 8/2015, BOE-A-2015-11724), art. 156; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué grupos de factores de riesgo se distinguen en el trabajo?",
+      "opciones": [
+        "Solo los relacionados con máquinas y equipos de trabajo",
+        "De seguridad, ambientales, ergonómicos y psicosociales",
+        "Los económicos, los fiscales y los comerciales",
+        "Los climáticos, los geográficos y los demográficos"
+      ],
+      "respuesta": 1,
+      "explicacion": "Se agrupan en condiciones de seguridad (máquinas, lugares), ambientales (físicos, químicos, biológicos), de carga de trabajo o ergonómicos y psicosociales (organización, ritmo, relaciones).",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es un riesgo típico de un almacén logístico?",
+      "opciones": [
+        "La exposición a radiaciones de un quirófano",
+        "La caída al agua desde un buque pesquero",
+        "El atropello por una carretilla elevadora",
+        "El contacto con animales en una granja"
+      ],
+      "respuesta": 2,
+      "explicacion": "En los almacenes son frecuentes los atropellos y golpes con carretillas, las caídas de objetos desde las estanterías, los sobreesfuerzos al manipular cargas y las caídas al mismo nivel.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general de prevención de riesgos laborales y primeros auxilios; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley de Prevención, ¿qué obligación tiene cada trabajador?",
+      "opciones": [
+        "Pagar de su bolsillo los equipos de protección individual que necesite para su puesto",
+        "Elaborar la evaluación de riesgos de su puesto",
+        "Ninguna: todas las obligaciones son del empresario",
+        "Velar por su seguridad y la de quienes puedan verse afectados por su trabajo"
+      ],
+      "respuesta": 3,
+      "explicacion": "El art. 29.1 dispone que cada trabajador debe velar, según sus posibilidades y cumpliendo las medidas de prevención, por su propia seguridad y salud y por la de las demás personas a las que pueda afectar su actividad.",
+      "criterio": "RA2.e",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 29; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Ante un riesgo grave e inminente, ¿qué debe hacer el empresario según la Ley de Prevención?",
+      "opciones": [
+        "Informar y dar instrucciones para que los trabajadores puedan interrumpir la actividad",
+        "Esperar a que la Inspección de Trabajo lo confirme",
+        "Seguir trabajando hasta acabar el turno",
+        "Pedir a los trabajadores que firmen un documento en el que declaran que asumen el riesgo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Debe informar lo antes posible a los afectados y dar las instrucciones para que, en caso de peligro grave, inminente e inevitable, puedan interrumpir su actividad y, si es necesario, abandonar el lugar de trabajo (art. 21.1).",
+      "criterio": "RA2.e",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 21; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Ley de Prevención, ¿cuándo debe recibir el trabajador formación en prevención?",
+      "opciones": [
+        "Una vez al año, en el mes que fije el convenio colectivo de su sector",
+        "Al contratarlo y cuando cambien sus funciones o sus equipos",
+        "Solo si su contrato dura más de seis meses",
+        "Cuando lo pida por escrito a la empresa"
+      ],
+      "respuesta": 1,
+      "explicacion": "El empresario debe garantizar formación teórica y práctica, suficiente y adecuada, al contratar (cualquiera que sea la modalidad o duración del contrato) y cuando cambien las funciones o se introduzcan nuevas tecnologías o equipos (art. 19.1).",
+      "criterio": "RA2.e",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 19; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Quién designa a los delegados de prevención?",
+      "opciones": [
+        "El empresario, entre los trabajadores de su confianza en la plantilla",
+        "La Inspección de Trabajo, por sorteo",
+        "Los representantes del personal, de entre ellos mismos",
+        "El servicio de prevención ajeno de la empresa"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los delegados de prevención son designados por y entre los representantes del personal, según la escala de la ley (art. 35.2).",
+      "criterio": "RA2.f",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 35; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿A partir de cuántos trabajadores hay que constituir un Comité de Seguridad y Salud?",
+      "opciones": [
+        "25 trabajadores",
+        "11 trabajadores",
+        "500 trabajadores",
+        "50 trabajadores"
+      ],
+      "respuesta": 3,
+      "explicacion": "Se constituye en todas las empresas o centros de trabajo con 50 o más trabajadores. Es paritario: delegados de prevención y, en igual número, el empresario o sus representantes (art. 38.2).",
+      "criterio": "RA2.f",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 38; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa de transporte tiene 320 trabajadores. ¿Cuántos delegados de prevención le corresponden?",
+      "opciones": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "respuesta": 0,
+      "explicacion": "La escala del art. 35.2 asigna 3 delegados de prevención de 101 a 500 trabajadores. De 50 a 100 son 2 y de 501 a 1.000, 4.",
+      "criterio": "RA2.f",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 35; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En una empresa de 20 trabajadores, ¿quién es el delegado de prevención?",
+      "opciones": [
+        "El propio empresario",
+        "El delegado de personal",
+        "Un técnico del servicio de prevención ajeno",
+        "No hay: solo existe a partir de 50 trabajadores"
+      ],
+      "respuesta": 1,
+      "explicacion": "En las empresas de hasta treinta trabajadores el delegado de prevención es el delegado de personal (art. 35.2).",
+      "criterio": "RA2.f",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 35; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿De qué formas puede organizar la empresa la prevención según la Ley de Prevención?",
+      "opciones": [
+        "Solo contratando un servicio de prevención ajeno",
+        "Dejándola por completo en manos de los delegados de prevención elegidos",
+        "Con trabajadores designados, un servicio propio o uno ajeno",
+        "Encargándola a la mutua sin intervenir la empresa"
+      ],
+      "respuesta": 2,
+      "explicacion": "El empresario designa uno o varios trabajadores, constituye un servicio de prevención o lo concierta con una entidad especializada ajena (art. 30.1). El reglamento añade la asunción personal y los servicios mancomunados.",
+      "criterio": "RA2.f",
+      "fuente": "Ley 31/1995 de Prevención de Riesgos Laborales (BOE-A-1995-24292), art. 30; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuándo puede el empresario asumir personalmente la prevención?",
+      "opciones": [
+        "En cualquier empresa, sea cual sea su tamaño, si el empresario tiene un título universitario",
+        "Solo en empresas de más de 500 trabajadores",
+        "Nunca: la ley lo prohíbe desde 1997",
+        "En empresas de hasta 10 trabajadores, o 25 con un solo centro, sin actividades peligrosas"
+      ],
+      "respuesta": 3,
+      "explicacion": "Puede hacerlo si la empresa tiene hasta diez trabajadores (o hasta veinticinco con un único centro), no hace actividades del anexo I, trabaja habitualmente en el centro y tiene la formación necesaria. La vigilancia de la salud nunca la asume él (art. 11).",
+      "criterio": "RA2.f",
+      "fuente": "RD 39/1997, Reglamento de los Servicios de Prevención (BOE-A-1997-1853), art. 11; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuándo está obligada una empresa a tener un servicio de prevención propio?",
+      "opciones": [
+        "Cuando tiene más de 500 trabajadores",
+        "Cuando tiene más de 50 trabajadores",
+        "Cuando tiene un único centro de trabajo",
+        "Cuando lo pide el comité de empresa"
+      ],
+      "respuesta": 0,
+      "explicacion": "Es obligatorio con más de 500 trabajadores, o de 250 a 500 si hace actividades del anexo I, o si lo decide la autoridad laboral por la peligrosidad o la siniestralidad (art. 14).",
+      "criterio": "RA2.f",
+      "fuente": "RD 39/1997, Reglamento de los Servicios de Prevención (BOE-A-1997-1853), art. 14; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-2.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un servicio de prevención mancomunado?",
+      "opciones": [
+        "El que contrata una empresa con una entidad externa acreditada por la autoridad laboral competente",
+        "El que comparten empresas que trabajan en un mismo centro, edificio o centro comercial",
+        "El que forman los delegados de prevención con el empresario",
+        "El que presta la Inspección de Trabajo a las pymes"
+      ],
+      "respuesta": 1,
+      "explicacion": "Pueden constituirlo empresas que desarrollan actividades a la vez en un mismo centro de trabajo, edificio o centro comercial, o por negociación colectiva en un mismo sector o zona (art. 21).",
+      "criterio": "RA2.f",
+      "fuente": "RD 39/1997, Reglamento de los Servicios de Prevención (BOE-A-1997-1853), art. 21; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

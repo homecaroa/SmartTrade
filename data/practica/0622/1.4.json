@@ -282,6 +282,96 @@
       "visto_en": [
         "2025-26"
       ]
+    },
+    {
+      "id": "0622-1.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre una línea regular y el tráfico tramp?",
+      "opciones": [
+        "La línea lleva graneles sólidos; el tramp, contenedores",
+        "La línea es privada y el tramp lo opera el Estado",
+        "La línea tiene itinerario y escalas fijas; el tramp va a demanda",
+        "La línea es nacional y el tramp es siempre internacional"
+      ],
+      "respuesta": 2,
+      "explicacion": "La línea regular sale con calendario, ruta y escalas publicadas, y suele llevar carga general en contenedores. El tramp no tiene ruta fija: el buque se fleta para un viaje o un periodo, sobre todo para graneles.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general del sector. Pregunta equivalente en el modelo de Madrid 2025-26 (nº 29).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un TEU?",
+      "opciones": [
+        "Un contenedor refrigerado de 40 pies",
+        "La tonelada de peso de la carga marítima",
+        "Un buque portacontenedores de tamaño medio o pequeño",
+        "La unidad equivalente a un contenedor de 20 pies"
+      ],
+      "respuesta": 3,
+      "explicacion": "TEU (twenty-foot equivalent unit) mide la capacidad en contenedores de 20 pies: uno de 40 pies cuenta como 2 TEU. Se usa para medir buques y tráfico portuario.",
+      "criterio": "RA1.a",
+      "fuente": "Conocimiento general del sector. Pregunta equivalente en el modelo de Madrid 2025-26 (nº 29).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué son las alianzas navieras?",
+      "opciones": [
+        "Acuerdos operativos entre navieras para compartir buques y servicios",
+        "Fusiones obligatorias de navieras impuestas por la OMI",
+        "Seguros mutuos que cubren a la vez los buques de varias navieras asociadas",
+        "Asociaciones de cargadores para negociar los fletes"
+      ],
+      "respuesta": 0,
+      "explicacion": "En una alianza varias navieras de línea comparten buques y escalas para ofrecer más frecuencia con menos barcos. Cada una sigue vendiendo sus fletes por separado.",
+      "criterio": "RA1.f",
+      "fuente": "Conocimiento general del sector. Pregunta equivalente en el modelo de Madrid 2025-26 (nº 29).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un envío marítimo de carga general pesa 5 t y ocupa 8 m³. La tarifa es de 60 € por W/M (1 t = 1 m³). ¿Cuál es el flete?",
+      "opciones": [
+        "300 €",
+        "480 €",
+        "780 €",
+        "2.400 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "480 €. Se factura por lo mayor entre peso y volumen: 8 m³ > 5 t, así que 8 × 60 = 480 €. 300 € cobra por el peso y 780 € suma los dos.",
+      "criterio": "RA3.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0622-1.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Con las reglas de La Haya-Visby, ¿responde el porteador del daño causado por un error náutico del capitán al gobernar el buque?",
+      "opciones": [
+        "Sí, porque el capitán es su empleado",
+        "Sí, pero solo si el buque es de línea regular",
+        "No: la culpa náutica es una causa de exoneración",
+        "Sí, si la carga iba en un contenedor refrigerado"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las reglas de La Haya-Visby exoneran al porteador de los daños causados por actos, negligencia o falta del capitán o la tripulación en la navegación o la administración del buque (culpa náutica). No le exoneran de la culpa comercial, es decir, del cuidado de la carga.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general del sector. Pregunta equivalente en el modelo de Madrid 2025-26 (nº 29).",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
     }
   ]
 }

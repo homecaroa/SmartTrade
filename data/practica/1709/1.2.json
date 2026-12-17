@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "1.2",
+  "titulo": "Mercado laboral. Requisitos y requerimientos",
+  "preguntas": [
+    {
+      "id": "1709-1.2-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué principios rigen el acceso al empleo público en España?",
+      "opciones": [
+        "Edad y residencia",
+        "Recomendación y afinidad política",
+        "Igualdad, mérito y capacidad",
+        "Nacionalidad española en todo caso"
+      ],
+      "respuesta": 2,
+      "explicacion": "La Constitución (art. 103.3) y el Estatuto Básico del Empleado Público exigen igualdad, mérito y capacidad, además de publicidad y transparencia en los procesos.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué sistemas de selección se usan para acceder al empleo público?",
+      "opciones": [
+        "Entrevista personal y periodo de prueba",
+        "Sorteo entre todos los candidatos inscritos",
+        "Solo la oposición, sin otras posibilidades",
+        "Oposición, concurso y concurso-oposición"
+      ],
+      "respuesta": 3,
+      "explicacion": "La oposición mide la capacidad con pruebas; el concurso valora méritos (experiencia, formación); el concurso-oposición combina los dos.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-003",
+      "tipo": "opcion_unica",
+      "enunciado": "En la selección de empleados públicos, ¿en qué consiste el concurso?",
+      "opciones": [
+        "En valorar los méritos de los aspirantes",
+        "En superar varios exámenes eliminatorios",
+        "En una entrevista con el jefe del servicio",
+        "En un periodo de prácticas sin evaluación"
+      ],
+      "respuesta": 0,
+      "explicacion": "El concurso valora méritos según un baremo: experiencia, títulos, cursos. La oposición, en cambio, son pruebas (exámenes teóricos, prácticos) que hay que superar.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Estatuto Básico del Empleado Público, ¿a qué grupo de funcionarios da acceso el título de Técnico Superior?",
+      "opciones": [
+        "Al grupo A1",
+        "Al grupo B",
+        "Al grupo C2",
+        "A ninguno: solo da acceso a puestos laborales"
+      ],
+      "respuesta": 1,
+      "explicacion": "El grupo B exige el título de Técnico Superior. El A1 y el A2 piden un grado universitario; el C1, bachiller o técnico, y el C2, la ESO.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia a un funcionario del personal laboral de una administración?",
+      "opciones": [
+        "El funcionario cobra menos y no puede ascender",
+        "El personal laboral no puede trabajar en ministerios ni en organismos del Estado",
+        "El funcionario tiene una relación estatutaria; el laboral, un contrato de trabajo",
+        "No hay diferencia: los dos tienen el mismo régimen"
+      ],
+      "respuesta": 2,
+      "explicacion": "El funcionario se rige por el derecho administrativo (relación estatutaria); el personal laboral firma un contrato de trabajo y se rige por el Estatuto de los Trabajadores y su convenio.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Pueden los nacionales de otros Estados de la UE acceder al empleo público en España?",
+      "opciones": [
+        "No: el empleo público exige siempre ser español",
+        "Sí, pero únicamente como personal laboral con contrato temporal",
+        "Solo si llevan diez años residiendo en España",
+        "Sí, salvo a puestos que impliquen ejercer poder público"
+      ],
+      "respuesta": 3,
+      "explicacion": "El Estatuto Básico del Empleado Público les permite acceder como el resto, salvo a los puestos que implican participar en el ejercicio del poder público o proteger los intereses del Estado.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Dónde se publican las convocatorias de empleo público?",
+      "opciones": [
+        "En los boletines oficiales (BOE, autonómicos o provinciales)",
+        "Solo en los portales de empleo privados",
+        "En el tablón de anuncios previsto en el convenio colectivo del sector",
+        "En las oficinas de las empresas de trabajo temporal"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las convocatorias se publican en el boletín oficial que corresponda: BOE para la Administración del Estado, los boletines autonómicos y provinciales para las demás. Las bases fijan requisitos, pruebas y plazos.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-008",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la Oferta de Empleo Público?",
+      "opciones": [
+        "El listado de ofertas privadas que publica el SEPE",
+        "Las plazas que una administración prevé convocar en el año",
+        "El sueldo y los complementos que se ofrecen a cada funcionario nuevo",
+        "Las prácticas que ofrecen los ministerios a estudiantes"
+      ],
+      "respuesta": 1,
+      "explicacion": "Cada administración aprueba cada año su Oferta de Empleo Público con las plazas que va a convocar. Después salen las convocatorias concretas.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Estatuto de los Trabajadores, ¿a partir de qué edad se puede trabajar?",
+      "opciones": [
+        "A partir de los 14 años",
+        "A partir de los 18 años",
+        "A partir de los 16 años",
+        "A cualquier edad con permiso de los padres"
+      ],
+      "respuesta": 2,
+      "explicacion": "Se prohíbe la admisión al trabajo a los menores de dieciséis años (art. 6.1). Su intervención en espectáculos públicos es una excepción que autoriza la autoridad laboral.",
+      "criterio": "RA1.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 6.1; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Un trabajador de 17 años quiere hacer horas extra en una campaña. ¿Puede?",
+      "opciones": [
+        "Sí, con un máximo de 80 horas al año",
+        "Sí, si sus padres o tutores lo autorizan por escrito ante la empresa",
+        "Sí, si la empresa tiene menos de 25 trabajadores",
+        "No: los menores de 18 años no pueden hacer horas extraordinarias"
+      ],
+      "respuesta": 3,
+      "explicacion": "El Estatuto de los Trabajadores prohíbe las horas extraordinarias a los menores de dieciocho años (art. 6.3). Tampoco pueden hacer trabajo nocturno (art. 6.2).",
+      "criterio": "RA1.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 6.2 y 6.3; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué certificado acredita la competencia profesional para dirigir una empresa de transporte por carretera?",
+      "opciones": [
+        "El certificado de competencia profesional para el transporte",
+        "El carné de conducir de la clase C+E",
+        "El certificado de aptitud profesional (CAP) del conductor",
+        "La tarjeta de empresa del tacógrafo digital que llevan sus camiones"
+      ],
+      "respuesta": 0,
+      "explicacion": "El certificado de competencia profesional (antes, «capacitación») es el que necesita el gestor de transporte. El CAP habilita al conductor profesional y el carné C+E, a conducir el vehículo.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre competencias técnicas y competencias transversales?",
+      "opciones": [
+        "Las técnicas se aprenden; las transversales son innatas y no se pueden mejorar con práctica",
+        "Las técnicas son propias del oficio; las transversales sirven en cualquier puesto",
+        "Las transversales las exige la ley; las técnicas, solo la empresa",
+        "No hay diferencia: son dos nombres para lo mismo"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las técnicas (hard skills) son los conocimientos del oficio: tarifas, documentos, normativa. Las transversales (soft skills), como comunicarse o trabajar en equipo, sirven en cualquier puesto y también se entrenan.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué piden tantas ofertas de logística internacional un buen nivel de inglés?",
+      "opciones": [
+        "Porque la ley exige un certificado oficial de inglés para trabajar en el transporte internacional",
+        "Porque los convenios colectivos se redactan en inglés",
+        "Porque la documentación y el trato con clientes y agentes extranjeros suelen ser en inglés",
+        "Porque las aduanas españolas solo admiten documentos en inglés"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los documentos de transporte, los Incoterms, los correos con agentes y navieras y muchas plataformas se manejan en inglés. No es una exigencia legal general, sino del puesto.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un funcionario interino?",
+      "opciones": [
+        "Un funcionario de carrera que ha aprobado la oposición",
+        "Un trabajador de una empresa privada que colabora de forma habitual con la administración",
+        "Un estudiante en prácticas en un organismo público",
+        "Quien ocupa temporalmente una plaza de funcionario por necesidad urgente"
+      ],
+      "respuesta": 3,
+      "explicacion": "El interino cubre una plaza de forma temporal por razones justificadas de necesidad y urgencia (vacante, sustitución), sin haber obtenido la plaza en propiedad como el funcionario de carrera.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "En un concurso-oposición, la fase de oposición pesa un 60 % y la de concurso un 40 %. Un aspirante saca un 7 en la oposición y un 5 en el concurso. ¿Cuál es su nota final?",
+      "opciones": [
+        "6,2",
+        "6,0",
+        "12,0",
+        "5,8"
+      ],
+      "respuesta": 0,
+      "explicacion": "6,2. Nota = 7 × 0,60 + 5 × 0,40 = 4,2 + 2,0 = 6,2. 6,0 es la media simple, sin ponderar, y 5,8 aplica los pesos al revés.",
+      "criterio": "RA1.b",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja suele tener el empleo público frente al privado?",
+      "opciones": [
+        "Sueldos variables por objetivos",
+        "Mayor estabilidad en el puesto",
+        "Acceso sin pruebas de selección",
+        "Libertad total de horario"
+      ],
+      "respuesta": 1,
+      "explicacion": "El funcionario de carrera tiene una plaza estable. El empleo privado suele ofrecer más flexibilidad para cambiar de puesto o negociar el sueldo, pero menos estabilidad.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la experiencia que pide una oferta de empleo cuando dice «experiencia mínima de dos años en puesto similar»?",
+      "opciones": [
+        "Haber estudiado y aprobado los dos cursos completos de un ciclo formativo",
+        "Tener dos años de antigüedad en el carné de conducir",
+        "Haber trabajado al menos dos años en funciones parecidas",
+        "Haber estado inscrito dos años como demandante"
+      ],
+      "respuesta": 2,
+      "explicacion": "Se refiere a experiencia profesional en funciones similares, que se acredita con la vida laboral y los contratos o certificados de empresa. Las prácticas del ciclo suelen contar como formación, no siempre como experiencia.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué documento acredita los periodos en que una persona ha estado dada de alta en la Seguridad Social?",
+      "opciones": [
+        "El certificado de empadronamiento",
+        "La declaración de la renta",
+        "El título de Técnico Superior",
+        "El informe de vida laboral"
+      ],
+      "respuesta": 3,
+      "explicacion": "El informe de vida laboral, que se pide a la Seguridad Social, recoge las altas y bajas, las empresas y los días cotizados. Sirve para acreditar experiencia.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué requisito se pide para presentarse a unas oposiciones del grupo C1?",
+      "opciones": [
+        "El título de bachiller o de técnico",
+        "Un grado universitario en Derecho",
+        "Diez años de experiencia en la empresa privada",
+        "Ser socio de un sindicato del sector público"
+      ],
+      "respuesta": 0,
+      "explicacion": "El grupo C1 exige el título de bachiller o de técnico (grado medio). Con el de Técnico Superior se puede optar también al B, si la convocatoria lo prevé.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-1.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre trabajar por cuenta ajena y por cuenta propia?",
+      "opciones": [
+        "Por cuenta ajena se cobra en efectivo a final de mes; por cuenta propia, por transferencia bancaria",
+        "Por cuenta ajena se trabaja para otro que dirige y paga; por cuenta propia, para uno mismo",
+        "Por cuenta propia no se paga Seguridad Social",
+        "No hay diferencia en los derechos laborales"
+      ],
+      "respuesta": 1,
+      "explicacion": "El trabajador por cuenta ajena presta servicios dentro de la organización y bajo la dirección de un empresario que le paga (Estatuto de los Trabajadores). El autónomo trabaja por su cuenta y cotiza en su propio régimen.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general de orientación laboral y del sector del transporte y la logística; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

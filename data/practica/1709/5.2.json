@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "5.2",
+  "titulo": "Competencia digital",
+  "preguntas": [
+    {
+      "id": "1709-5.2-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es DigComp?",
+      "opciones": [
+        "Un programa informático para gestionar almacenes y stocks",
+        "El certificado oficial que exige la ley para usar un ordenador en el trabajo",
+        "El marco europeo de referencia de la competencia digital de la ciudadanía",
+        "Una red social profesional para buscar empleo en Europa"
+      ],
+      "respuesta": 2,
+      "explicacion": "DigComp es el marco de la Comisión Europea que describe qué significa ser competente digitalmente. Sirve para autoevaluarse y planificar la formación.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuántas áreas de competencia define el marco DigComp?",
+      "opciones": [
+        "Tres",
+        "Ocho",
+        "Doce",
+        "Cinco"
+      ],
+      "respuesta": 3,
+      "explicacion": "DigComp organiza la competencia digital en cinco áreas: información y alfabetización de datos, comunicación y colaboración, creación de contenidos, seguridad y resolución de problemas.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál de estas es un área del marco DigComp?",
+      "opciones": [
+        "Seguridad",
+        "Contabilidad",
+        "Mecanografía",
+        "Logística"
+      ],
+      "respuesta": 0,
+      "explicacion": "La seguridad (proteger dispositivos, datos personales, salud y medio ambiente) es una de las cinco áreas. Las otras tres opciones no forman parte del marco.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿A qué área de DigComp corresponde evaluar si una fuente de información en internet es fiable?",
+      "opciones": [
+        "Creación de contenidos digitales propios",
+        "Búsqueda y gestión de información y datos",
+        "Comunicación y colaboración",
+        "Resolución de problemas técnicos"
+      ],
+      "respuesta": 1,
+      "explicacion": "Buscar, filtrar, evaluar y gestionar información pertenece al área de información y alfabetización de datos.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué práctica protege mejor las cuentas que se usan para buscar empleo?",
+      "opciones": [
+        "Usar la misma contraseña sencilla en todas las cuentas para recordarla",
+        "Guardar las contraseñas en una nota pública del móvil",
+        "Usar contraseñas distintas y activar la verificación en dos pasos",
+        "Compartir la contraseña con un amigo por si se olvida"
+      ],
+      "respuesta": 2,
+      "explicacion": "Contraseñas únicas y robustas y la verificación en dos pasos reducen el riesgo de que roben la cuenta si se filtra una contraseña de otro servicio.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Recibes un correo de una supuesta empresa que te ofrece un trabajo y te pide tus datos bancarios para «darte de alta». ¿Qué es probable?",
+      "opciones": [
+        "Que sea un trámite normal",
+        "Que la empresa esté obligada a pedirlos por ley",
+        "Que se trate de una oferta del servicio público de empleo",
+        "Que sea un intento de fraude o phishing"
+      ],
+      "respuesta": 3,
+      "explicacion": "Pedir datos bancarios o pagos antes de una entrevista es típico del fraude. Conviene comprobar la empresa por otros medios y no facilitar datos sensibles por correo.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué herramienta digital permite trabajar a la vez sobre un mismo documento con otras personas?",
+      "opciones": [
+        "Un editor en la nube con edición colaborativa",
+        "Un programa de tratamiento de textos sin conexión",
+        "Una memoria USB que se pasa de mano en mano",
+        "Un correo electrónico con el documento en PDF"
+      ],
+      "respuesta": 0,
+      "explicacion": "Los editores en la nube permiten que varias personas editen el mismo documento, vean los cambios y comenten. Es parte del área de comunicación y colaboración.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-008",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué niveles de dominio tiene la competencia digital según DigComp 2.2?",
+      "opciones": [
+        "Tres niveles: usuario, técnico e ingeniero",
+        "Ocho niveles agrupados en básico, intermedio, avanzado y altamente especializado",
+        "Seis niveles iguales a los del Marco Común Europeo de Referencia para las lenguas",
+        "Dos niveles: con certificado y sin certificado"
+      ],
+      "respuesta": 1,
+      "explicacion": "DigComp 2.1 y 2.2 describen ocho niveles de dominio, agrupados en cuatro bloques: básico, intermedio, avanzado y altamente especializado.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué comportamiento corresponde a la «netiqueta»?",
+      "opciones": [
+        "Responder a los correos en mayúsculas para que se lean mejor y destaquen",
+        "Reenviar cadenas de mensajes a todos los contactos",
+        "Escribir con respeto y cuidar el tono en los mensajes en línea",
+        "Publicar en grupos de trabajo asuntos personales de otros"
+      ],
+      "respuesta": 2,
+      "explicacion": "La netiqueta son las normas de buena conducta en la red: respeto, claridad, no escribir en mayúsculas (equivale a gritar), no difundir datos ajenos.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la computación en la nube para el usuario?",
+      "opciones": [
+        "Guardar los archivos en el disco duro del ordenador sin copia en otro lugar",
+        "Conectar el ordenador a una red sin cables dentro de casa",
+        "Instalar programas desde un disco óptico comprado en tienda",
+        "Usar programas y guardar archivos en servidores accesibles por internet"
+      ],
+      "respuesta": 3,
+      "explicacion": "Con la nube, los archivos y aplicaciones están en servidores remotos y se accede desde cualquier dispositivo con conexión, lo que facilita el aprendizaje y la colaboración.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la identidad digital?",
+      "opciones": [
+        "La imagen de una persona que se forma con lo que hay sobre ella en internet",
+        "El certificado electrónico que expide la Fábrica Nacional de Moneda y Timbre",
+        "La contraseña que se usa para entrar en las redes sociales",
+        "El número del DNI electrónico que identifica a cada persona"
+      ],
+      "respuesta": 0,
+      "explicacion": "La identidad digital es lo que internet dice de alguien: perfiles, publicaciones, fotos, comentarios y lo que otros publican sobre esa persona.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la huella digital?",
+      "opciones": [
+        "La lectura del dedo que desbloquea el móvil",
+        "El rastro que dejan nuestras acciones en internet",
+        "El registro de horas de entrada que lleva la empresa",
+        "La firma electrónica que se usa en los trámites oficiales"
+      ],
+      "respuesta": 1,
+      "explicacion": "Cada búsqueda, publicación, «me gusta» o registro deja un rastro. Parte es visible para cualquiera y puede consultarla un seleccionador.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué influye la identidad digital en la búsqueda de empleo?",
+      "opciones": [
+        "Porque la ley exige tener un perfil en redes sociales para poder trabajar",
+        "Porque las empresas contratan por el número de seguidores",
+        "Porque muchos seleccionadores buscan a los candidatos en internet",
+        "Porque sustituye al currículo en todos los procesos"
+      ],
+      "respuesta": 2,
+      "explicacion": "Es habitual que los seleccionadores revisen redes y buscadores. Publicaciones ofensivas pueden descartar a un candidato; un perfil profesional cuidado puede ayudarle.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué conviene hacer antes de empezar a buscar empleo respecto a la identidad digital?",
+      "opciones": [
+        "Cerrar todas las cuentas de redes sociales que se tengan abiertas desde hace años",
+        "Crear un perfil falso para que no se encuentre el real",
+        "Publicar el currículo completo con el DNI en abierto",
+        "Buscar el propio nombre en internet y revisar la privacidad de las redes"
+      ],
+      "respuesta": 3,
+      "explicacion": "Buscarse para ver qué aparece, ajustar la privacidad de las redes personales y cuidar los perfiles profesionales permite controlar la imagen que llega a la empresa.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué red social está orientada al ámbito profesional?",
+      "opciones": [
+        "LinkedIn",
+        "TikTok",
+        "Snapchat",
+        "Pinterest"
+      ],
+      "respuesta": 0,
+      "explicacion": "LinkedIn está pensada para el perfil profesional, el contacto con empresas y la búsqueda de empleo. Las demás se usan sobre todo con fines personales o creativos.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué debe incluir un buen perfil profesional en una red como LinkedIn?",
+      "opciones": [
+        "Fotos de vacaciones y opiniones políticas para mostrar personalidad",
+        "Una foto adecuada, un titular claro, la formación y la experiencia",
+        "El sueldo que se cobra y el que se pide a la próxima empresa",
+        "Las direcciones y teléfonos de todos los antiguos jefes"
+      ],
+      "respuesta": 1,
+      "explicacion": "Un perfil profesional cuidado muestra quién eres y qué ofreces: foto profesional, titular, extracto, formación, experiencia, competencias y recomendaciones.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la reputación digital?",
+      "opciones": [
+        "La puntuación que da cada red social a sus usuarios más activos cada mes del año",
+        "El número de publicaciones que hace una persona al mes",
+        "La opinión que otros se forman de una persona por lo que ven de ella en internet",
+        "La valoración que dan los clientes a una tienda en línea"
+      ],
+      "respuesta": 2,
+      "explicacion": "La reputación digital es la consecuencia de la identidad digital: cómo perciben los demás a alguien según lo que encuentran en la red.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un candidato publicó hace años comentarios ofensivos en una red social. ¿Qué es lo más adecuado?",
+      "opciones": [
+        "Dejarlos porque nadie revisa las publicaciones antiguas",
+        "Abrir una cuenta nueva y mantener la antigua activa",
+        "Explicar en el currículo que eran una broma",
+        "Eliminarlos y cuidar a partir de ahora lo que publica"
+      ],
+      "respuesta": 3,
+      "explicacion": "Lo publicado puede seguir siendo visible. Conviene borrar lo que dañe la imagen profesional, revisar etiquetas y publicar con criterio en adelante.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué derecho permite pedir a un buscador que deje de mostrar enlaces con información personal obsoleta?",
+      "opciones": [
+        "El derecho al olvido o de supresión",
+        "El derecho de huelga",
+        "El derecho de rectificación de prensa",
+        "El derecho a la portabilidad del salario"
+      ],
+      "respuesta": 0,
+      "explicacion": "La normativa de protección de datos reconoce el derecho de supresión, que en buscadores se conoce como derecho al olvido, para información inadecuada o que ya no es pertinente.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es una videoconferencia en el contexto de la búsqueda de empleo?",
+      "opciones": [
+        "Un vídeo grabado que la empresa publica en sus redes sociales para anunciar una vacante nueva",
+        "Una entrevista o reunión a distancia por vídeo que exige preparar el entorno y la conexión",
+        "Una llamada telefónica sin imagen con el departamento de personal",
+        "Un curso en línea que se sigue a cualquier hora sin conexión"
+      ],
+      "respuesta": 1,
+      "explicacion": "Muchas entrevistas son por vídeo. Hay que probar antes la aplicación, la cámara y el micrófono, cuidar la luz y el fondo y vestirse como en una entrevista presencial.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "5.1",
+  "titulo": "Aprendizaje permanente",
+  "preguntas": [
+    {
+      "id": "1709-5.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el aprendizaje permanente?",
+      "opciones": [
+        "Repetir un mismo curso hasta obtener la máxima nota posible",
+        "Aprender a lo largo de toda la vida para mejorar las competencias",
+        "Estudiar sin descanso durante todos los años de formación obligatoria",
+        "Aprender únicamente lo que exige la empresa en cada momento"
+      ],
+      "respuesta": 1,
+      "explicacion": "El aprendizaje permanente (a lo largo de la vida) abarca la formación formal, la no formal y la informal, en cualquier edad, para el desarrollo personal y profesional.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué es necesario el aprendizaje permanente en el sector de la logística?",
+      "opciones": [
+        "Porque los títulos de formación profesional caducan a los cinco años de obtenerse",
+        "Porque la ley obliga a repetir el ciclo cada cierto tiempo",
+        "Porque la tecnología, la normativa y los procesos cambian con rapidez",
+        "Porque las empresas no contratan a quien tiene un solo título"
+      ],
+      "respuesta": 2,
+      "explicacion": "Software de gestión, automatización, normativa aduanera o de sostenibilidad cambian con frecuencia. Quien no se actualiza pierde empleabilidad.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la formación formal?",
+      "opciones": [
+        "La que se aprende de manera espontánea en el día a día",
+        "La que organiza una empresa para su plantilla sin ningún tipo de certificado oficial",
+        "La que se hace en internet mediante vídeos de divulgación",
+        "La que se imparte en el sistema educativo y conduce a un título oficial"
+      ],
+      "respuesta": 3,
+      "explicacion": "La formación formal es la reglada: ciclos, bachillerato, grados universitarios. La no formal es organizada pero sin título oficial y la informal se da en la vida diaria.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué tipo de aprendizaje es aprender a usar un programa viendo cómo lo hace un compañero?",
+      "opciones": [
+        "Aprendizaje informal",
+        "Aprendizaje formal",
+        "Aprendizaje reglado",
+        "Aprendizaje acreditado"
+      ],
+      "respuesta": 0,
+      "explicacion": "Se produce en la actividad diaria, sin planificación ni certificado: es aprendizaje informal. Puede acreditarse después mediante el procedimiento de reconocimiento de competencias.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué tipo de formación es un curso de carretillas elevadoras que organiza una empresa y que no da un título oficial?",
+      "opciones": [
+        "Formación formal",
+        "Formación no formal",
+        "Formación informal",
+        "Formación reglada"
+      ],
+      "respuesta": 1,
+      "explicacion": "Es una formación organizada, con objetivos y duración, pero fuera del sistema educativo oficial: no formal. Puede dar un certificado de aprovechamiento.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Quién es el principal responsable del desarrollo profesional de una persona?",
+      "opciones": [
+        "La empresa donde trabaja, que es quien decide qué cursos debe hacer",
+        "El centro educativo donde obtuvo su último título oficial",
+        "La propia persona, que decide cómo formarse y qué metas perseguir",
+        "El servicio público de empleo de su comunidad autónoma"
+      ],
+      "respuesta": 2,
+      "explicacion": "Empresas, centros y servicios de empleo ofrecen recursos, pero quien toma las decisiones y asume el esfuerzo de desarrollarse es cada persona.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la formación profesional para el empleo dirigida a trabajadores ocupados?",
+      "opciones": [
+        "Formación que se exige para poder firmar el primer contrato",
+        "Formación que sustituye al ciclo formativo cuando ya se está trabajando",
+        "Formación que pagan los trabajadores con su cuota sindical",
+        "Formación que permite a quien trabaja actualizar sus competencias"
+      ],
+      "respuesta": 3,
+      "explicacion": "La formación para el empleo permite a ocupados y desempleados actualizarse. Las empresas pueden financiar cursos con bonificaciones en sus cotizaciones.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué actitud demuestra compromiso con el aprendizaje permanente?",
+      "opciones": [
+        "Buscar por iniciativa propia cursos y recursos para mejorar",
+        "Formarse cuando la empresa lo exige de manera obligatoria",
+        "Esperar a tener más experiencia antes de seguir estudiando",
+        "Limitarse a lo aprendido en el ciclo porque ya es suficiente"
+      ],
+      "respuesta": 0,
+      "explicacion": "Quien busca oportunidades para aprender sin esperar a que se lo impongan demuestra iniciativa y responsabilidad sobre su propio desarrollo.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la curiosidad profesional como actitud de aprendizaje?",
+      "opciones": [
+        "El interés por conocer el salario que cobran los compañeros de trabajo",
+        "El interés por entender cómo funcionan las cosas y por qué se hacen así",
+        "La tendencia a cambiar de tarea antes de terminar la anterior",
+        "La costumbre de preguntar lo mismo varias veces al responsable"
+      ],
+      "respuesta": 1,
+      "explicacion": "La curiosidad lleva a preguntar, investigar y probar mejoras. Es el motor del aprendizaje autónomo y de la innovación en el puesto.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo se relaciona la empleabilidad con la capacidad de adaptación?",
+      "opciones": [
+        "La empleabilidad depende del título obtenido y no de la capacidad de adaptación de la persona",
+        "Adaptarse supone aceptar condiciones peores y reduce la empleabilidad",
+        "Quien se adapta a los cambios del entorno laboral mantiene y mejora su empleabilidad",
+        "La adaptación solo importa a quienes trabajan por cuenta propia"
+      ],
+      "respuesta": 2,
+      "explicacion": "El mercado cambia (tecnologías, sectores, normas). La empleabilidad no es un estado fijo: se conserva adaptándose y aprendiendo de forma continua.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Un almacén implanta un sistema de gestión con lectores de radiofrecuencia. ¿Qué actitud favorece la empleabilidad de sus trabajadores?",
+      "opciones": [
+        "Seguir trabajando con papel hasta que obliguen a cambiar",
+        "Pedir el traslado a un almacén que no use la nueva tecnología",
+        "Negarse a usarlo porque no figuraba en el contrato inicial",
+        "Aprender a usar el nuevo sistema y proponer mejoras en su uso"
+      ],
+      "respuesta": 3,
+      "explicacion": "Adoptar la nueva herramienta y contribuir a su buen uso refuerza el valor del trabajador. Resistirse al cambio lo hace menos empleable cuando la tecnología se generaliza.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué factor externo puede reducir la empleabilidad de un perfil profesional?",
+      "opciones": [
+        "La automatización de las tareas que ese perfil realiza",
+        "La formación continua que hace por su cuenta el propio trabajador",
+        "El dominio de un segundo idioma extranjero",
+        "La experiencia acumulada en distintas empresas"
+      ],
+      "respuesta": 0,
+      "explicacion": "La automatización reduce la demanda de tareas repetitivas. Por eso conviene desarrollar competencias que las máquinas no sustituyen con facilidad: análisis, gestión, trato con personas.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué componentes forman la empleabilidad de una persona?",
+      "opciones": [
+        "El número de títulos y la nota media del expediente académico",
+        "Competencias técnicas, transversales, formación, experiencia y actitudes",
+        "La edad, el lugar de residencia y el sexo de la persona",
+        "Las ofertas de empleo que hay publicadas en el momento de buscar trabajo"
+      ],
+      "respuesta": 1,
+      "explicacion": "La empleabilidad combina lo que se sabe (técnico), cómo se trabaja (transversal), la formación, la experiencia y las actitudes. Las ofertas son un factor del entorno.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la movilidad geográfica como factor de empleabilidad?",
+      "opciones": [
+        "La obligación de cambiar de residencia que impone al trabajador el contrato de trabajo",
+        "El derecho a no ser trasladado de centro de trabajo por la empresa",
+        "La disposición a trabajar en otra localidad o país para acceder a más ofertas",
+        "La capacidad de conducir vehículos pesados entre distintas provincias"
+      ],
+      "respuesta": 2,
+      "explicacion": "Estar dispuesto a desplazarse amplía las oportunidades. En logística, con plataformas en polígonos y puertos, puede ser decisivo.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué programa europeo facilita hacer prácticas de FP en otro país de la Unión Europea?",
+      "opciones": [
+        "Horizonte Europa",
+        "Next Generation EU",
+        "Europa Creativa",
+        "Erasmus+"
+      ],
+      "respuesta": 3,
+      "explicacion": "Erasmus+ financia movilidades de estudiantes y recién titulados de FP para hacer prácticas en empresas de otros países europeos. Horizonte Europa es investigación e innovación.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significa «aprender a aprender»?",
+      "opciones": [
+        "Saber organizar el propio aprendizaje, gestionar el tiempo y evaluar el progreso",
+        "Memorizar el temario de cada asignatura de la forma más rápida posible antes del examen",
+        "Aprender únicamente a partir de lo que explica el profesorado",
+        "Repasar los apuntes de otro compañero antes de cada examen"
+      ],
+      "respuesta": 0,
+      "explicacion": "Es una competencia clave europea: incluye planificar, buscar recursos, gestionar el tiempo y la motivación, y reflexionar sobre cómo se aprende mejor.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué el aprendizaje de idiomas mejora la empleabilidad en transporte internacional?",
+      "opciones": [
+        "Porque la ley exige un certificado C1 para trabajar en logística",
+        "Porque se trabaja con clientes, proveedores y documentos de otros países",
+        "Porque sustituye a la experiencia previa que piden las ofertas de empleo",
+        "Porque permite cobrar el doble de salario desde el primer día"
+      ],
+      "respuesta": 1,
+      "explicacion": "El comercio internacional exige comunicarse con transitarios, navieras y clientes extranjeros y leer documentos en inglés. Los idiomas abren más puestos.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué niveles tiene el Marco Común Europeo de Referencia para las lenguas?",
+      "opciones": [
+        "Básico, medio y alto",
+        "Del 1 al 10",
+        "A1, A2, B1, B2, C1 y C2",
+        "Inicial, intermedio y bilingüe"
+      ],
+      "respuesta": 2,
+      "explicacion": "El MCER define seis niveles, de A1 (acceso) a C2 (maestría). Muchas ofertas piden un B2, y conviene acreditarlo con un certificado reconocido.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la polivalencia como factor de empleabilidad?",
+      "opciones": [
+        "Tener contratos con varias empresas a la vez en el mismo año",
+        "Cambiar de sector de actividad cada vez que se cambia de empleo",
+        "Cobrar distintos complementos en la nómina por cada función",
+        "Ser capaz de desempeñar varias funciones dentro de la empresa"
+      ],
+      "respuesta": 3,
+      "explicacion": "Un trabajador que domina tareas de almacén, tráfico y atención al cliente puede cubrir distintas necesidades, lo que le hace más valioso para la empresa.",
+      "criterio": "RA5.b",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-5.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el aprendizaje a lo ancho de la vida («lifewide learning»)?",
+      "opciones": [
+        "El que se produce en todos los ámbitos: trabajo, ocio, familia o voluntariado",
+        "El que se limita a los años de la educación obligatoria",
+        "El que se hace en varios países distintos a lo largo de toda la carrera profesional",
+        "El que se obtiene acumulando títulos del mismo nivel"
+      ],
+      "respuesta": 0,
+      "explicacion": "Además de durar toda la vida, el aprendizaje se produce en muchos contextos. Lo aprendido fuera del aula también cuenta para la empleabilidad.",
+      "criterio": "RA5.a",
+      "fuente": "Conocimiento general de aprendizaje autónomo y competencia digital; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    }
+  ]
+}

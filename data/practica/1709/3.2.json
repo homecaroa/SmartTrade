@@ -1,0 +1,367 @@
+{
+  "modulo": "1709",
+  "tema": "3.2",
+  "titulo": "Modalidades de contratación",
+  "preguntas": [
+    {
+      "id": "1709-3.2-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el Estatuto de los Trabajadores, ¿cómo se presume concertado el contrato de trabajo?",
+      "opciones": [
+        "Por tiempo indefinido",
+        "Por seis meses",
+        "Por un año prorrogable",
+        "Por obra o servicio"
+      ],
+      "respuesta": 0,
+      "explicacion": "El contrato se presume concertado por tiempo indefinido (art. 15.1). El temporal solo cabe por circunstancias de la producción o por sustitución de una persona trabajadora.",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 15; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-002",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Por qué causas se puede celebrar hoy un contrato de duración determinada?",
+      "opciones": [
+        "Por obra o servicio determinado, igual que se hacía antes de la reforma de 2022",
+        "Por circunstancias de la producción o por sustitución de una persona trabajadora",
+        "Por cualquier causa que acepte el trabajador al firmar",
+        "Por el lanzamiento de una nueva actividad de la empresa, durante un máximo de tres años"
+      ],
+      "respuesta": 1,
+      "explicacion": "Desde la reforma de 2021 el art. 15.1 solo admite el contrato temporal por circunstancias de la producción o por sustitución, y exige especificar la causa, las circunstancias y su conexión con la duración.",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 15; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-003",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es la duración máxima del contrato por circunstancias de la producción por un aumento imprevisible de actividad?",
+      "opciones": [
+        "Tres meses, sin posibilidad de ampliarlo",
+        "Dos años, prorrogables por otro año más si el convenio lo permite",
+        "Seis meses, ampliable a un año por convenio sectorial",
+        "Lo que pacten libremente la empresa y el trabajador en el contrato firmado"
+      ],
+      "respuesta": 2,
+      "explicacion": "Su duración no puede superar seis meses; un convenio sectorial puede ampliarla hasta un año (art. 15.2).",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 15; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Un operador logístico necesita refuerzos para situaciones ocasionales y previsibles, como una campaña. ¿Cuántos días al año puede usar ese contrato?",
+      "opciones": [
+        "Ciento ochenta días seguidos",
+        "Todo el año natural, si lo comunica antes a los representantes de los trabajadores",
+        "Treinta días al año por cada trabajador contratado de esa forma",
+        "Noventa días en el año natural, no continuados"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las empresas solo pueden usar el contrato por situaciones ocasionales y previsibles un máximo de noventa días en el año natural, y no de manera continuada (art. 15.2). El sector agrario puede llegar a 120.",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 15; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-005",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Para qué trabajos está pensado el contrato fijo-discontinuo?",
+      "opciones": [
+        "Para trabajos de temporada o intermitentes que se repiten",
+        "Para sustituir a un trabajador de baja médica",
+        "Para el primer empleo de los recién titulados de un ciclo de formación profesional",
+        "Para trabajos de menos de cuatro semanas de duración en cualquier época del año"
+      ],
+      "respuesta": 0,
+      "explicacion": "Es un contrato indefinido para trabajos de naturaleza estacional o de temporada, o intermitentes con periodos de ejecución ciertos o inciertos (art. 16.1). Entre campaña y campaña el trabajador no pierde el vínculo con la empresa.",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 16; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-006",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Con quién se puede celebrar un contrato formativo para la obtención de práctica profesional?",
+      "opciones": [
+        "Con cualquier persona menor de treinta años, aunque no tenga ninguna titulación reconocida",
+        "Con quien tenga un título universitario, de FP de grado medio o superior u otro equivalente",
+        "Con estudiantes que estén cursando todavía un ciclo formativo de grado medio o superior",
+        "Con desempleados de larga duración mayores de 45 años, sin que importe la formación que tengan"
+      ],
+      "respuesta": 1,
+      "explicacion": "Puede concertarse con quien tenga un título universitario, de grado medio o superior, especialista, máster profesional o certificado del sistema de FP, o un título equivalente de enseñanzas artísticas o deportivas (art. 11.3.a).",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 11; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-007",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Dentro de qué plazo tras acabar los estudios hay que firmar el contrato para la obtención de práctica profesional?",
+      "opciones": [
+        "Un año, sin excepciones",
+        "Seis meses desde la fecha en que se expide el título oficial",
+        "Tres años, o cinco si la persona tiene discapacidad",
+        "Diez años desde que se acaban los estudios y se solicita el título"
+      ],
+      "respuesta": 2,
+      "explicacion": "Debe concertarse dentro de los tres años siguientes a terminar los estudios, o de los cinco años si se trata de una persona con discapacidad (art. 11.3.b).",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 11; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-008",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué duración tiene el contrato para la obtención de práctica profesional?",
+      "opciones": [
+        "Entre tres meses y dos años",
+        "Entre un mes y seis meses",
+        "Entre uno y tres años",
+        "Entre seis meses y un año"
+      ],
+      "respuesta": 3,
+      "explicacion": "Su duración no puede ser inferior a seis meses ni exceder de un año; los convenios sectoriales pueden concretarla dentro de esos límites (art. 11.3.c).",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 11; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-009",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué duración tiene el contrato de formación en alternancia?",
+      "opciones": [
+        "Entre tres meses y dos años",
+        "Entre seis meses y un año",
+        "Exactamente un curso escolar",
+        "Hasta cinco años"
+      ],
+      "respuesta": 0,
+      "explicacion": "La duración es la del plan o programa formativo, con un mínimo de tres meses y un máximo de dos años, y puede repartirse en varios periodos anuales coincidentes con los estudios (art. 11.2.g).",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 11; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-010",
+      "tipo": "opcion_unica",
+      "enunciado": "En el contrato de formación en alternancia, ¿cuántas personas tutoras tiene el trabajador?",
+      "opciones": [
+        "Una, designada por el servicio público de empleo",
+        "Dos: una del centro de formación y otra de la empresa",
+        "Ninguna, porque el trabajador aprende por su cuenta con el plan formativo",
+        "Tres: una del centro, otra de la empresa y una tercera de los sindicatos"
+      ],
+      "respuesta": 1,
+      "explicacion": "La persona contratada cuenta con una tutora designada por el centro o entidad de formación y otra designada por la empresa, que sigue el plan formativo individual (art. 11.2.d).",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 11; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-011",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es la duración máxima del periodo de prueba para un trabajador que no es técnico titulado, en una empresa de 60 trabajadores?",
+      "opciones": [
+        "Seis meses",
+        "Tres meses",
+        "Dos meses",
+        "Un mes"
+      ],
+      "respuesta": 2,
+      "explicacion": "El periodo de prueba no puede exceder de seis meses para técnicos titulados ni de dos meses para los demás; en empresas de menos de veinticinco trabajadores, tres meses para los que no son técnicos titulados (art. 14.1). Los convenios pueden fijar otros límites con justificación.",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 14; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-012",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál es la duración máxima del periodo de prueba para un técnico titulado?",
+      "opciones": [
+        "Dos meses",
+        "Tres meses",
+        "Un año",
+        "Seis meses"
+      ],
+      "respuesta": 3,
+      "explicacion": "El art. 14.1 fija como máximo seis meses para técnicos y técnicas tituladas.",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 14; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuándo es un contrato de trabajo a tiempo parcial?",
+      "opciones": [
+        "Cuando se pactan menos horas que las de un trabajador a tiempo completo comparable",
+        "Cuando el contrato dura menos de seis meses en total",
+        "Cuando el trabajador tiene dos empleos a la vez y reparte su jornada entre ambos",
+        "Cuando se trabaja por las tardes en un turno fijo de cuatro horas"
+      ],
+      "respuesta": 0,
+      "explicacion": "Es a tiempo parcial cuando se acuerda trabajar un número de horas al día, a la semana, al mes o al año inferior a la jornada de un trabajador a tiempo completo comparable de la misma empresa y centro (art. 12.1).",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 12; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Puede celebrarse un contrato de trabajo de palabra?",
+      "opciones": [
+        "No: todos los contratos de trabajo deben formalizarse por escrito y registrarse",
+        "Sí, salvo los que la ley exige por escrito, como el de tiempo parcial",
+        "Sí, pero únicamente cuando el contrato va a durar menos de una semana",
+        "Únicamente si lo autoriza de forma expresa el servicio público de empleo"
+      ],
+      "respuesta": 1,
+      "explicacion": "El contrato puede celebrarse por escrito o de palabra, pero deben constar por escrito los que exige la ley: formativos, a tiempo parcial, fijos-discontinuos y de relevo, y los de duración determinada de más de cuatro semanas, entre otros (art. 8).",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 8; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Dónde se pueden consultar los modelos oficiales de contrato de trabajo?",
+      "opciones": [
+        "En el Boletín Oficial del Registro Mercantil",
+        "En la web de la Agencia Tributaria, junto a los modelos de impuestos",
+        "En la web del Servicio Público de Empleo Estatal (SEPE)",
+        "En el registro de convenios colectivos que lleva cada empresa en su sede"
+      ],
+      "respuesta": 2,
+      "explicacion": "El SEPE publica los modelos de contrato y su comunicación por Contrat@. El criterio oficial pide localizar los modelos en las fuentes oficiales.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué contrato temporal no hay indemnización al terminar según el Estatuto de los Trabajadores?",
+      "opciones": [
+        "En el de circunstancias de la producción",
+        "En todos los contratos temporales corresponde la misma indemnización al terminar",
+        "En el temporal que haya durado más de un año completo",
+        "En el de sustitución de una persona trabajadora"
+      ],
+      "respuesta": 3,
+      "explicacion": "Al acabar un contrato de duración determinada corresponden doce días de salario por año de servicio, salvo en los contratos formativos y en el de sustitución (art. 49.1.c).",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 49; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué contrato es adecuado para cubrir a una administrativa de tráfico durante su baja por nacimiento?",
+      "opciones": [
+        "El contrato de sustitución de la trabajadora",
+        "El contrato fijo-discontinuo de temporada",
+        "El contrato de formación en alternancia",
+        "El contrato por circunstancias de la producción"
+      ],
+      "respuesta": 0,
+      "explicacion": "El contrato de sustitución sirve para sustituir a una persona con derecho a reserva del puesto (baja, permiso por nacimiento), indicando en el contrato a quién se sustituye y la causa.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un contrato por circunstancias de la producción se firmó por tres meses y el convenio no amplía el máximo legal. ¿Cuánto puede durar con la prórroga?",
+      "opciones": [
+        "Nueve meses en total, con dos prórrogas sucesivas de tres meses cada una",
+        "Seis meses en total, con una única prórroga",
+        "Un año completo, con prórrogas mensuales mientras dure la necesidad",
+        "Tres meses: no admite prórroga"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si se pactó por menos del máximo, puede prorrogarse por acuerdo de las partes una única vez, sin superar la duración máxima: seis meses, salvo que el convenio sectorial la amplíe (art. 15.2).",
+      "criterio": "RA3.b",
+      "fuente": "Estatuto de los Trabajadores (RDL 2/2015, BOE-A-2015-11430), art. 15; texto consolidado leído en el BOE el 17/12/2026.",
+      "verificacion": "oficial",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué contrato de trabajo es el más estable?",
+      "opciones": [
+        "El de sustitución",
+        "El formativo",
+        "El indefinido",
+        "El de circunstancias de la producción"
+      ],
+      "respuesta": 2,
+      "explicacion": "El indefinido no tiene fecha de fin. Por eso la ley lo presume y limita los temporales a causas concretas.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "1709-3.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué obligación tiene la empresa al contratar a un trabajador?",
+      "opciones": [
+        "Pagar una tasa por cada contrato a la Agencia Tributaria antes de que el trabajador empiece a trabajar",
+        "Firmar el contrato ante notario, con una copia para cada una de las partes",
+        "Pedir permiso por escrito al sindicato mayoritario del sector de actividad",
+        "Comunicar el contrato al servicio público de empleo y darle de alta en la Seguridad Social"
+      ],
+      "respuesta": 3,
+      "explicacion": "La empresa debe dar de alta al trabajador en la Seguridad Social antes de que empiece a trabajar y comunicar el contrato al servicio público de empleo en los diez días siguientes.",
+      "criterio": "RA3.b",
+      "fuente": "Conocimiento general de derecho laboral y Seguridad Social; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}
