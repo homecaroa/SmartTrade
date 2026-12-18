@@ -10,6 +10,14 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Aspecto más vistoso (18/12/2026)
+A petición del dueño, para la revisión del profesorado. Cabecera y pie con degradado (marca con icono, secciones en
+píldoras con la activa marcada, `components/nav-principal.tsx`), fondo con degradado suave, títulos de página
+enmarcados, tarjetas blancas con franja de color y botones principales con degradado. Casi todo es CSS en
+`app/globals.css` sobre las clases que ya había: no cambia contenido ni comportamiento. De paso, los bordes sin color
+vuelven a ser gris claro (Tailwind 4 los pintaba con el color del texto, casi negros). Comprobado con capturas de
+escritorio y móvil, sin desbordamiento horizontal ni errores de página.
+
 ## Gestión económica: 20 preguntas en todos los tests (18/12/2026)
 12 tests ampliados (+42). Con esto, todos los tests de todas las asignaturas tienen 20 o más. Banco: 3.594 preguntas.
 

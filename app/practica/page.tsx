@@ -17,7 +17,7 @@ export default function PracticaIndex() {
       <p className="text-sm"><Link href="/progreso" className="font-semibold text-indigo-800 underline">Mi progreso y tests terminados</Link></p>
       <ul className="grid gap-3 sm:grid-cols-2">
         {modulos.map((m) => (
-          <li key={m.codigo} className="rounded border bg-white p-4">
+          <li key={m.codigo} className="rounded-xl bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
             <Link href={`/practica/${m.codigo}`} className="font-semibold text-indigo-800 underline">{m.codigo} · {m.nombre}</Link>
             <p className="text-sm text-slate-600">{m.unidades.length} unidades · {totalPreguntas(m)} preguntas</p>
           </li>
