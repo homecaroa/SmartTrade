@@ -236,6 +236,132 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0623-6.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuánto tiempo deben conservarse los libros y documentos contables según el Código de Comercio?",
+      "opciones": [
+        "Cuatro años desde la fecha del cierre",
+        "Seis años desde el último asiento",
+        "Diez años desde la constitución",
+        "Hasta que se disuelva la empresa"
+      ],
+      "respuesta": 1,
+      "explicacion": "El art. 30 del Código de Comercio obliga a conservar libros, correspondencia y justificantes durante seis años desde el último asiento, salvo que otra norma diga otra cosa.",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Dónde se legalizan los libros contables obligatorios de una sociedad?",
+      "opciones": [
+        "En la Agencia Tributaria, junto con la declaración del Impuesto sobre Sociedades",
+        "En el ayuntamiento del domicilio social",
+        "En el Registro Mercantil, de forma telemática, tras el cierre del ejercicio",
+        "Ante notario, que sella cada una de las hojas antes de empezar a escribir en ellas"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los libros se llevan en formato electrónico y se presentan telemáticamente al Registro Mercantil para su legalización en los cuatro meses siguientes al cierre del ejercicio.",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué deben mostrar las cuentas anuales según el Código de Comercio y el PGC?",
+      "opciones": [
+        "El valor de mercado que tendría la empresa si se vendiera entera en el momento del cierre",
+        "La previsión de beneficios de la empresa para los próximos cinco años",
+        "Solo los datos que la empresa quiera hacer públicos ante sus clientes",
+        "La imagen fiel del patrimonio, de la situación financiera y de los resultados"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las cuentas anuales deben redactarse con claridad y mostrar la imagen fiel. Si aplicar una norma no basta, se da la información complementaria en la memoria.",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué supone el principio de empresa en funcionamiento?",
+      "opciones": [
+        "Que se supone que la empresa seguirá su actividad en el futuro próximo",
+        "Que se contabilizan únicamente las operaciones de los meses en que hubo actividad",
+        "Que la empresa debe tener beneficios para poder llevar contabilidad",
+        "Que las cuentas se valoran como si la empresa se fuera a liquidar"
+      ],
+      "respuesta": 0,
+      "explicacion": "Salvo prueba en contrario, la gestión continuará en un futuro previsible. Por eso los elementos no se valoran a precio de liquidación sino según su uso en la actividad.",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el estado de cambios en el patrimonio neto?",
+      "opciones": [
+        "El libro donde se anotan los cambios de domicilio social y de administradores de la sociedad mercantil",
+        "El documento de las cuentas anuales que explica cómo ha variado el patrimonio neto en el ejercicio",
+        "El documento que la empresa entrega al banco al pedir un préstamo hipotecario",
+        "La lista de los socios con el porcentaje de capital que tiene cada uno al cierre"
+      ],
+      "respuesta": 1,
+      "explicacion": "El ECPN muestra las variaciones del patrimonio neto: resultado, ampliaciones de capital, dividendos o ingresos imputados directamente a patrimonio.",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Es obligatorio el estado de flujos de efectivo para las empresas que aplican el PGC de pymes?",
+      "opciones": [
+        "Sí, es el único documento obligatorio de las cuentas anuales de una pyme",
+        "Sí, y debe presentarse cada mes en el Registro Mercantil de la provincia",
+        "No, el PGC de pymes no lo exige, aunque puede elaborarse de forma voluntaria",
+        "No, porque las pymes no pueden tener cuentas bancarias a nombre de la sociedad"
+      ],
+      "respuesta": 2,
+      "explicacion": "El PGC de pymes (y los modelos abreviados) no incluyen el estado de flujos de efectivo como obligatorio. Las cuentas anuales de una pyme son balance, pérdidas y ganancias, ECPN y memoria.",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la auditoría de cuentas?",
+      "opciones": [
+        "La declaración anual del Impuesto sobre Sociedades que se presenta ante la Agencia Tributaria",
+        "La reunión anual de los socios para aprobar las cuentas de la sociedad",
+        "La contabilidad diaria que lleva el departamento de administración",
+        "La revisión de las cuentas anuales por un auditor independiente que emite un informe"
+      ],
+      "respuesta": 3,
+      "explicacion": "El auditor verifica si las cuentas expresan la imagen fiel y emite su opinión en un informe. Es obligatoria para las sociedades que superan ciertos límites de tamaño.",
+      "criterio": "RA6.e",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

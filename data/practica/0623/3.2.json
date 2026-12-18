@@ -326,6 +326,42 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0623-3.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un capital de 5.000,00 € se invierte al 4 % anual de interés compuesto durante 2 años. ¿Cuál es el capital final?",
+      "opciones": [
+        "5.400,00 €",
+        "5.416,00 €",
+        "5.408,00 €",
+        "5.200,00 €"
+      ],
+      "respuesta": 2,
+      "explicacion": "Cf = 5.000 × 1,04² = 5.000 × 1,0816 = 5.408,00 €. Con interés simple serían 5.400 €: la diferencia son los intereses de los intereses del primer año.",
+      "criterio": "RA3.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-3.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuánto interés simple producen 12.000,00 € al 3 % anual durante 6 meses?",
+      "opciones": [
+        "360,00 €",
+        "90,00 €",
+        "216,00 €",
+        "180,00 €"
+      ],
+      "respuesta": 3,
+      "explicacion": "I = C × i × t = 12.000 × 0,03 × 6/12 = 180,00 €. Los 6 meses se expresan en años (6/12) porque el tipo es anual.",
+      "criterio": "RA3.e",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

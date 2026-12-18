@@ -218,6 +218,150 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0623-2.5-013",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué organismo coordina el sistema portuario de titularidad estatal en España?",
+      "opciones": [
+        "Puertos del Estado, junto con las Autoridades Portuarias de cada puerto",
+        "La Dirección General de Tráfico, que también regula la entrada de los buques",
+        "La Agencia Estatal de Seguridad Aérea, responsable de todos los modos de transporte",
+        "Cada ayuntamiento costero"
+      ],
+      "respuesta": 0,
+      "explicacion": "Puertos del Estado coordina y controla la eficiencia del sistema de puertos de interés general. Cada puerto lo gestiona su Autoridad Portuaria.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la organización administrativa del transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace la Agencia Estatal de Seguridad Aérea (AESA)?",
+      "opciones": [
+        "Gestiona los aeropuertos y cobra las tasas a las compañías aéreas",
+        "Supervisa e inspecciona la seguridad de la aviación civil en España",
+        "Vende los billetes de las compañías aéreas que operan en España",
+        "Fija los precios del transporte aéreo de mercancías entre las empresas españolas"
+      ],
+      "respuesta": 1,
+      "explicacion": "AESA vela por la seguridad de la aviación civil: inspecciona compañías, aeronaves y personal y tramita certificaciones. La gestión de aeropuertos corresponde a Aena.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la organización administrativa del transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué entidad administra la red ferroviaria de titularidad estatal en España?",
+      "opciones": [
+        "Renfe, que también decide qué empresas pueden circular",
+        "La Comisión Europea, a través de una oficina en Madrid",
+        "ADIF (Administrador de Infraestructuras Ferroviarias)",
+        "Cada comunidad autónoma por la que pasan las vías"
+      ],
+      "respuesta": 2,
+      "explicacion": "ADIF construye y administra la infraestructura ferroviaria del Estado y adjudica la capacidad. Renfe es una operadora que presta servicios sobre esa red.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la organización administrativa del transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿De qué se ocupa la Dirección General de la Marina Mercante?",
+      "opciones": [
+        "De la construcción de los muelles y de la gestión diaria de las terminales de contenedores de los puertos",
+        "Del control de los vuelos de mercancías que salen de los aeropuertos españoles",
+        "De la inspección de los camiones que embarcan en los ferris hacia las islas",
+        "De la seguridad marítima, el registro de buques y las titulaciones de la gente de mar"
+      ],
+      "respuesta": 3,
+      "explicacion": "La DGMM, en el ministerio de transportes, se ocupa de la seguridad de la navegación, la inspección y el registro de buques y las titulaciones profesionales marítimas.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la organización administrativa del transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué función tiene ENAIRE?",
+      "opciones": [
+        "Gestionar la navegación aérea y el control del tránsito en ruta en España",
+        "Supervisar la competencia entre las compañías aéreas que vuelan a España y desde España",
+        "Gestionar los puertos deportivos y las marinas de recreo de la costa",
+        "Expedir las licencias de piloto a los profesionales de la aviación"
+      ],
+      "respuesta": 0,
+      "explicacion": "ENAIRE presta los servicios de navegación aérea (control de tránsito, comunicaciones, información aeronáutica). Las licencias de piloto las tramita AESA.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la organización administrativa del transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué organismo expide los permisos de conducción en España?",
+      "opciones": [
+        "La Conferencia Nacional de Transportes",
+        "La Dirección General de Tráfico (DGT)",
+        "Las Juntas Arbitrales del Transporte",
+        "El Registro de Empresas de Transporte"
+      ],
+      "respuesta": 1,
+      "explicacion": "La DGT, dependiente del Ministerio del Interior, expide los permisos de conducción y gestiona el registro de vehículos y conductores.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la organización administrativa del transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué papel tiene la Comisión Nacional de los Mercados y la Competencia (CNMC) en el transporte?",
+      "opciones": [
+        "Conceder las autorizaciones de transporte de mercancías por carretera a las empresas que las soliciten cada año",
+        "Resolver las reclamaciones de los clientes por los daños que sufra la mercancía",
+        "Supervisar la competencia y regular aspectos del mercado ferroviario y de las tarifas aeroportuarias",
+        "Fijar el precio del gasóleo que pagan las empresas de transporte por carretera"
+      ],
+      "respuesta": 2,
+      "explicacion": "La CNMC vela por la competencia en todos los sectores y supervisa en particular el sector ferroviario y las tarifas aeroportuarias. Las autorizaciones de transporte son de la administración de transportes.",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la organización administrativa del transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0623-2.5-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la Organización Marítima Internacional (OMI)?",
+      "opciones": [
+        "La asociación de las navieras europeas que acuerda los fletes de los contenedores",
+        "El tribunal internacional que resuelve los conflictos entre los puertos de distintos países europeos",
+        "La agencia española que gestiona los faros y las señales marítimas de la costa",
+        "El organismo de la ONU que fija normas internacionales de seguridad y contaminación de los buques"
+      ],
+      "respuesta": 3,
+      "explicacion": "La OMI, con sede en Londres, es el organismo especializado de Naciones Unidas para la seguridad marítima y la prevención de la contaminación (convenios SOLAS, MARPOL…).",
+      "criterio": "RA2.f",
+      "fuente": "Conocimiento general de la organización administrativa del transporte; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

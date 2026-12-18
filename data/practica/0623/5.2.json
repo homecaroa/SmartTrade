@@ -326,6 +326,42 @@
       "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0623-5.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Una transportista alemana presta un servicio de transporte a una empresa española. ¿Quién declara el IVA en España?",
+      "opciones": [
+        "La transportista alemana, que debe darse de alta en España",
+        "Nadie, porque el transporte entre empresas no está sujeto",
+        "La aduana española",
+        "La empresa española, por inversión del sujeto pasivo"
+      ],
+      "respuesta": 3,
+      "explicacion": "En los servicios entre empresarios, el lugar de realización es la sede del destinatario. Si el prestador no está establecido en España, el destinatario se autorrepercute el IVA (inversión del sujeto pasivo).",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0623-5.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué modelo usan las empresas para la autoliquidación periódica del IVA?",
+      "opciones": [
+        "El modelo 303",
+        "El modelo 130",
+        "El modelo 200",
+        "El modelo 111"
+      ],
+      "respuesta": 0,
+      "explicacion": "El 303 es la autoliquidación del IVA (trimestral o mensual). El 130 es el pago fraccionado del IRPF, el 200 el Impuesto sobre Sociedades y el 111 las retenciones del trabajo y de profesionales.",
+      "criterio": "RA5.c",
+      "fuente": "Conocimiento general de facturación y cobros; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

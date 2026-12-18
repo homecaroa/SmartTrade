@@ -236,6 +236,132 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0623-6.4-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Con qué periodicidad presentan la autoliquidación del IVA la mayoría de las pymes?",
+      "opciones": [
+        "Anual, en enero",
+        "Semanal",
+        "Trimestral",
+        "Bienal"
+      ],
+      "respuesta": 2,
+      "explicacion": "La mayoría la presenta cada trimestre. Es mensual para las grandes empresas (más de 6 millones de facturación) y para quienes están en el registro de devolución mensual.",
+      "criterio": "RA6.f",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué requisitos tiene, en general, el IVA soportado para ser deducible?",
+      "opciones": [
+        "Que el proveedor tenga su domicilio en la misma provincia que la empresa que hace la compra del bien",
+        "Que el importe de la compra supere los 3.000 € sin contar el IVA",
+        "Que la compra se haya pagado en efectivo en el momento de la entrega",
+        "Que el gasto esté afecto a la actividad y se tenga una factura completa a nombre de la empresa"
+      ],
+      "respuesta": 3,
+      "explicacion": "Se deduce el IVA de bienes y servicios afectos a la actividad sujeta y no exenta, con factura completa que lo justifique y dentro de los plazos legales.",
+      "criterio": "RA6.f",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Una transportista factura en el trimestre 12.000 € más IVA y compra por 8.000 € más IVA, todo al 21 %. ¿Cuál es el resultado de la liquidación?",
+      "opciones": [
+        "840 € a ingresar",
+        "2.520 € a ingresar",
+        "840 € a devolver",
+        "4.200 € a ingresar"
+      ],
+      "respuesta": 0,
+      "explicacion": "IVA repercutido: 12.000 × 21 % = 2.520 €. IVA soportado: 8.000 × 21 % = 1.680 €. Resultado: 2.520 − 1.680 = 840 € a ingresar.",
+      "criterio": "RA6.f",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Pueden los ayuntamientos subir las cuotas del Impuesto sobre Vehículos de Tracción Mecánica?",
+      "opciones": [
+        "No, las cuotas son iguales en todos los municipios de España",
+        "Sí, aplicando un coeficiente sobre las cuotas de la ley, con un máximo de 2",
+        "Sí, con el límite que fije cada año el pleno del ayuntamiento, porque es un impuesto municipal",
+        "Para los vehículos de empresas con sede en otro municipio"
+      ],
+      "respuesta": 1,
+      "explicacion": "El TRLRHL fija unas cuotas mínimas y permite a los ayuntamientos incrementarlas con un coeficiente que no puede superar 2.",
+      "criterio": "RA6.g",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la diferencia entre un impuesto y una tasa?",
+      "opciones": [
+        "El impuesto lo pagan las empresas y la tasa la pagan los particulares que no tienen ninguna empresa a su nombre",
+        "La tasa la cobra el Estado y el impuesto lo cobran los ayuntamientos",
+        "La tasa se paga por un servicio o uso público concreto; el impuesto se exige sin contraprestación directa",
+        "No hay diferencia: son dos nombres distintos para el mismo tributo"
+      ],
+      "respuesta": 2,
+      "explicacion": "La tasa tiene como hecho imponible el uso del dominio público o un servicio que afecta al obligado (por ejemplo, una licencia). El impuesto se paga por una capacidad económica, sin contraprestación.",
+      "criterio": "RA6.h",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el gasóleo profesional?",
+      "opciones": [
+        "Un gasóleo de mejor calidad que pueden comprar los conductores profesionales que tienen el certificado CAP",
+        "Una tarjeta de crédito para pagar el combustible en las estaciones de servicio",
+        "Un gasóleo sin impuestos para uso agrícola, que también usan los camiones",
+        "Una devolución parcial del impuesto sobre hidrocarburos a transportistas con vehículos de cierto peso"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los transportistas con vehículos de mercancías de 7,5 t o más (y otros) pueden pedir la devolución parcial del impuesto sobre hidrocarburos del gasóleo que consumen.",
+      "criterio": "RA6.h",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué empresas están exentas del Impuesto sobre Actividades Económicas (IAE)?",
+      "opciones": [
+        "Las personas físicas y las sociedades con una cifra de negocios inferior a un millón de euros",
+        "Las empresas de transporte de cualquier tamaño, porque ya pagan el impuesto de circulación de sus camiones",
+        "Las empresas que exportan más de la mitad de lo que venden",
+        "Ninguna: lo pagan todas las empresas desde el primer día de actividad"
+      ],
+      "respuesta": 0,
+      "explicacion": "Están exentas las personas físicas y los sujetos pasivos con un importe neto de la cifra de negocios inferior a un millón de euros, además de los primeros dos periodos de actividad.",
+      "criterio": "RA6.h",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

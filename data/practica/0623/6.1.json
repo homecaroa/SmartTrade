@@ -254,6 +254,114 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0623-6.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué masa patrimonial se registra un camión propiedad de la empresa?",
+      "opciones": [
+        "En el activo corriente, porque se usa todos los días",
+        "En el pasivo no corriente, por lo que costó comprarlo",
+        "En el activo no corriente, como inmovilizado material",
+        "En el patrimonio neto, como aportación de los socios"
+      ],
+      "respuesta": 2,
+      "explicacion": "El camión es un bien que la empresa usa durante varios años en su actividad, no para venderlo. Por eso es inmovilizado material, dentro del activo no corriente.",
+      "criterio": "RA6.a",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Una deuda con un proveedor que vence en 60 días, ¿dónde se clasifica?",
+      "opciones": [
+        "En el pasivo no corriente",
+        "En el activo corriente",
+        "En el patrimonio neto",
+        "En el pasivo corriente"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las deudas que vencen en el plazo de un año son pasivo corriente. Las de más de un año son pasivo no corriente.",
+      "criterio": "RA6.a",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué masa patrimonial se registra el capital que aportan los socios al constituir la sociedad?",
+      "opciones": [
+        "En el patrimonio neto, como capital social, dentro de fondos propios",
+        "En el pasivo no corriente, como una deuda con los socios a largo plazo",
+        "En el activo corriente, porque es dinero que entra en el banco",
+        "En el pasivo corriente, porque los socios pueden pedirlo cuando quieran"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las aportaciones de los socios son fondos propios: se registran como capital social dentro del patrimonio neto. No son una deuda que la sociedad tenga que devolver en un plazo.",
+      "criterio": "RA6.a",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Activo corriente: 90.000 €. Pasivo corriente: 70.000 €. ¿Cuál es el fondo de maniobra?",
+      "opciones": [
+        "160.000 €",
+        "20.000 €",
+        "−20.000 €",
+        "1,29 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "Fondo de maniobra = 90.000 − 70.000 = 20.000 €. El 1,29 sería la ratio de liquidez (90.000 / 70.000), que no se expresa en euros.",
+      "criterio": "RA6.a",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "La compra de gasóleo para los camiones, ¿es una inversión o un gasto?",
+      "opciones": [
+        "Una inversión, porque permite que los camiones sigan funcionando",
+        "Un pago, que no llega a reflejarse en la contabilidad de la empresa",
+        "Un gasto, porque se consume en la actividad del periodo",
+        "Una inversión financiera"
+      ],
+      "respuesta": 2,
+      "explicacion": "El combustible se consume en el ejercicio y se registra como gasto. Una inversión, como el propio camión, se usa durante varios ejercicios.",
+      "criterio": "RA6.b",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Un cliente paga hoy una factura que la empresa le emitió el mes pasado. ¿Qué es lo que se produce hoy?",
+      "opciones": [
+        "Un ingreso, porque es hoy cuando entra el dinero en la cuenta del banco",
+        "Un ingreso y un cobro a la vez, por el mismo importe de la factura",
+        "Un gasto, porque la empresa pierde ese día el derecho de cobro que tenía contra el cliente",
+        "Un cobro; el ingreso se registró cuando se prestó el servicio y se facturó"
+      ],
+      "respuesta": 3,
+      "explicacion": "Con el principio de devengo, el ingreso se reconoció al prestar el servicio. Hoy solo se produce el cobro: el derecho frente al cliente se convierte en dinero.",
+      "criterio": "RA6.b",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

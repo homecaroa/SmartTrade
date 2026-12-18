@@ -344,6 +344,24 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0623-6.5-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué modelo usa el empresario individual en estimación directa para los pagos fraccionados del IRPF?",
+      "opciones": [
+        "El modelo 303",
+        "El modelo 130",
+        "El modelo 390",
+        "El modelo 347"
+      ],
+      "respuesta": 1,
+      "explicacion": "El 130 es el pago fraccionado del IRPF en estimación directa (el 131 en módulos). El 303 y el 390 son del IVA y el 347 es la declaración de operaciones con terceros.",
+      "criterio": "RA6.i",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

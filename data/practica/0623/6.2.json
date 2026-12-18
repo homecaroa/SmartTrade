@@ -308,6 +308,60 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0623-6.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En una cuenta de activo, ¿qué se anota en el debe?",
+      "opciones": [
+        "Las disminuciones del elemento",
+        "Solo el saldo final del año",
+        "Los aumentos del elemento",
+        "Los gastos del ejercicio"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las cuentas de activo aumentan por el debe y disminuyen por el haber. Las de pasivo y patrimonio neto, al revés.",
+      "criterio": "RA6.c",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué recoge el grupo 4 del PGC?",
+      "opciones": [
+        "Las inversiones en terrenos, edificios, vehículos, maquinaria y equipos informáticos de la empresa",
+        "Las compras y los gastos del ejercicio, como suministros y sueldos",
+        "El capital, las reservas y las deudas a largo plazo de la empresa",
+        "Acreedores y deudores por operaciones comerciales (clientes, proveedores, Hacienda…)"
+      ],
+      "respuesta": 3,
+      "explicacion": "El grupo 4 incluye proveedores, clientes, acreedores, deudores y las cuentas con las administraciones públicas (como el IVA). El inmovilizado está en el 2, los gastos en el 6 y el capital en el 1.",
+      "criterio": "RA6.c",
+      "fuente": "Conocimiento general de contabilidad y fiscalidad; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0623-6.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Una furgoneta cuesta 30.000 €, sin valor residual, con una vida útil de 5 años. ¿Cuál es su amortización lineal anual?",
+      "opciones": [
+        "6.000 €",
+        "5.000 €",
+        "7.500 €",
+        "3.000 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "Amortización lineal = (precio − valor residual) / vida útil = (30.000 − 0) / 5 = 6.000 € al año.",
+      "criterio": "RA6.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }
