@@ -308,6 +308,60 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0627-4.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Según la Regla General de Interpretación 1, ¿qué valor tienen los títulos de las secciones y capítulos?",
+      "opciones": [
+        "Son vinculantes y prevalecen sobre el texto de las partidas cuando hay contradicción entre ellos",
+        "Sirven para calcular el derecho de aduana cuando la partida no indica ningún porcentaje",
+        "Solo indicativo: la clasificación se determina por los textos de las partidas y de las notas",
+        "Solo se aplican a los productos agrícolas de los capítulos 1 a 24 del Sistema Armonizado"
+      ],
+      "respuesta": 2,
+      "explicacion": "La RGI 1 dice que los títulos solo tienen valor indicativo. Lo que manda son los textos de las partidas y las notas de sección o de capítulo.",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Cuando una mercancía puede clasificarse en dos partidas, ¿qué dice la RGI 3 a)?",
+      "opciones": [
+        "Se elige la partida que tenga el derecho de aduana más bajo para el importador",
+        "Se elige la partida que aparezca en primer lugar en el orden numérico del arancel",
+        "Se reparte el valor a partes iguales entre las dos partidas",
+        "Se prefiere la partida más específica frente a la de alcance más genérico"
+      ],
+      "respuesta": 3,
+      "explicacion": "La RGI 3 a) da prioridad a la partida con la descripción más específica. Si no resuelve, se aplican la 3 b) (carácter esencial) y la 3 c) (última partida por orden numérico).",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En un código arancelario, ¿qué indican los cuatro primeros dígitos?",
+      "opciones": [
+        "La partida del Sistema Armonizado",
+        "El país de origen de la mercancía según la codificación ISO",
+        "El tipo de derecho de aduana que se aplica en la importación",
+        "La subpartida de la NC"
+      ],
+      "respuesta": 0,
+      "explicacion": "Los dos primeros dígitos son el capítulo, los cuatro la partida y los seis la subpartida del SA. La NC añade dos (8) y el TARIC otros dos (10).",
+      "criterio": "RA4.e",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

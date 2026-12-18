@@ -344,6 +344,24 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0627-1.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Si la cuenta corriente de un país tiene superávit, ¿qué indica?",
+      "opciones": [
+        "Que el país importa más bienes de los que exporta y debe pedir prestado fuera",
+        "Que el banco central ha comprado más divisas de las que ha vendido durante el año",
+        "Que el Estado ha cerrado el ejercicio con más ingresos fiscales que gastos públicos en ese año",
+        "Que sus ingresos corrientes del exterior superan a sus pagos y presta al resto del mundo"
+      ],
+      "respuesta": 3,
+      "explicacion": "Un superávit corriente significa que entran más ingresos por bienes, servicios y rentas de los que salen. Ese exceso se materializa en activos frente al exterior (capacidad de financiación).",
+      "criterio": "RA1.a",
+      "fuente": "Decreto 95/2012, módulo 0627 («La balanza de pagos: concepto y estructura»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

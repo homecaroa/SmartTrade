@@ -236,6 +236,132 @@
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0627-5.6-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué requisito tiene la destrucción de mercancías no UE bajo vigilancia aduanera?",
+      "opciones": [
+        "Que la mercancía tenga más de dos años de antigüedad en el depósito temporal",
+        "Que el importador haya pagado antes todos los derechos de importación",
+        "Que la destrucción se haga siempre en el país de origen de la mercancía",
+        "Que la aduana la autorice o se le comunique previamente, según el caso"
+      ],
+      "respuesta": 3,
+      "explicacion": "La destrucción necesita autorización o, cuando así se prevé, notificación previa. Los residuos que queden se tratan como mercancías no UE y deben recibir un destino aduanero.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.6-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Puede la aduana rechazar un abandono de mercancías en favor del Estado?",
+      "opciones": [
+        "Sí, el abandono necesita autorización previa de la aduana",
+        "No, el titular puede abandonar siempre la mercancía sin ningún trámite",
+        "Si la mercancía vale más de 10.000 €",
+        "Cuando el importador no está inscrito como operador económico autorizado"
+      ],
+      "respuesta": 0,
+      "explicacion": "El abandono requiere autorización y no debe suponer gastos para el Estado. La aduana puede negarlo, por ejemplo si deshacerse de la mercancía le costaría dinero.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.6-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace la aduana con las mercancías abandonadas o retenidas sin destino?",
+      "opciones": [
+        "Las devuelve siempre al país de origen a costa del Estado",
+        "Puede venderlas, destruirlas o darles otro destino según la normativa",
+        "Las entrega gratis al primer operador que las pida",
+        "Las guarda en sus almacenes de forma indefinida sin poder disponer de ellas"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las mercancías abandonadas o que no reciben destino pueden venderse (subasta), destruirse o entregarse a otros fines, según lo que permita la normativa nacional y de la Unión.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.6-017",
+      "tipo": "opcion_unica",
+      "enunciado": "En una exportación, ¿qué diferencia hay entre la aduana de exportación y la de salida?",
+      "opciones": [
+        "La de exportación cobra los derechos y la de salida devuelve el IVA",
+        "La de exportación está en el país de destino de la mercancía y la de salida está en España",
+        "La de exportación admite la declaración; la de salida controla la salida física de la UE",
+        "No hay diferencia: es siempre la misma oficina de aduanas"
+      ],
+      "respuesta": 2,
+      "explicacion": "La declaración se presenta en la aduana del lugar del exportador. La mercancía sale de la UE por la aduana de salida, que confirma la salida al sistema.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.6-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo acredita el exportador la salida de la mercancía de la UE a efectos de la exención del IVA?",
+      "opciones": [
+        "Con la factura comercial firmada por el comprador extranjero",
+        "Con un certificado de origen expedido por la Cámara de Comercio de su provincia",
+        "Con el justificante de pago del transporte internacional",
+        "Con la confirmación electrónica de salida de la declaración de exportación"
+      ],
+      "respuesta": 3,
+      "explicacion": "La aduana de salida confirma la salida y el sistema lo comunica a la aduana de exportación. Esa confirmación electrónica es la prueba de que la mercancía salió de la UE.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.6-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuándo es necesaria una declaración de reexportación?",
+      "opciones": [
+        "Cuando salen de la UE mercancías no UE incluidas en un régimen especial que no sea el tránsito",
+        "Cuando se exportan mercancías fabricadas en España con materias primas compradas en otros países de la UE",
+        "Cuando una mercancía vuelve a España tras haber sido exportada",
+        "Cuando se envía una mercancía a otro Estado miembro de la UE"
+      ],
+      "respuesta": 0,
+      "explicacion": "Las mercancías no UE en un régimen especial (salvo tránsito) salen con declaración de reexportación. Desde depósito temporal o zona franca puede bastar una notificación de reexportación.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.6-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador envía maquinaria a una feria en Chile y la traerá de vuelta. ¿Qué documento simplifica la salida y la vuelta?",
+      "opciones": [
+        "El EUR.1",
+        "El cuaderno ATA",
+        "La declaración de origen en factura",
+        "El documento T1 de tránsito externo"
+      ],
+      "respuesta": 1,
+      "explicacion": "El cuaderno ATA es un documento internacional para la admisión temporal de mercancías (ferias, muestras, material profesional) sin pagar derechos en los países que lo aceptan.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

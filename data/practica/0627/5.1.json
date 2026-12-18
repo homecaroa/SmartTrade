@@ -290,6 +290,78 @@
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0627-5.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "En el transporte marítimo en contenedores, ¿cuándo debe presentarse la declaración sumaria de entrada (ENS)?",
+      "opciones": [
+        "Al menos 24 horas antes de cargar el contenedor en el puerto de origen",
+        "Cuando el buque ya ha atracado y empieza la descarga en el puerto de la UE",
+        "En los 90 días siguientes a la llegada de la mercancía al depósito temporal",
+        "Con la declaración de importación, en el mismo documento que el DUA"
+      ],
+      "respuesta": 0,
+      "explicacion": "Para contenedores por vía marítima, la ENS se presenta al menos 24 horas antes de la carga en el puerto de salida. Así la aduana analiza el riesgo de seguridad antes de que el buque zarpe.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué obligación tiene quien introduce mercancías en el territorio aduanero de la Unión?",
+      "opciones": [
+        "Pagar los derechos en el puerto de origen antes de cargarlas en el medio de transporte internacional",
+        "Llevarlas sin demora, por la ruta fijada, a la aduana designada u otro lugar autorizado",
+        "Venderlas en un plazo de 30 días a un comprador establecido en la UE",
+        "Comunicar su llegada a la Cámara de Comercio de la provincia de destino"
+      ],
+      "respuesta": 1,
+      "explicacion": "El CAU obliga a trasladar las mercancías a la aduana designada o a otro lugar autorizado sin demora y por la ruta prevista, donde se presentan ante la aduana.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la «presentación» de las mercancías en aduana?",
+      "opciones": [
+        "Exponer las mercancías en una feria para que los compradores las conozcan",
+        "Entregar la factura comercial y los documentos al banco para cobrar el crédito documentario abierto",
+        "Comunicar a la aduana que las mercancías han llegado y están a su disposición para controles",
+        "Enviar al cliente una muestra de las mercancías antes de la importación"
+      ],
+      "respuesta": 2,
+      "explicacion": "Con la presentación, las mercancías quedan a disposición de la aduana en la oficina o lugar autorizado. Desde ese momento pueden ser controladas y pasar a depósito temporal.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el número EORI?",
+      "opciones": [
+        "El número de referencia de cada declaración en aduana admitida por el sistema informático de la aduana",
+        "El código del régimen aduanero que se declara en la casilla 37 del DUA",
+        "El número del contenedor que figura en el conocimiento de embarque",
+        "El número que identifica a los operadores en sus relaciones con las aduanas de toda la UE"
+      ],
+      "respuesta": 3,
+      "explicacion": "El EORI (Registro e Identificación de Operadores Económicos) es obligatorio para los operadores establecidos en la UE que tratan con las aduanas. En España suele coincidir con el NIF precedido de ES.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

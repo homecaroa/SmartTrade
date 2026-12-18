@@ -254,6 +254,114 @@
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0627-5.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿En qué plazo debe notificarse, como regla general, la deuda aduanera al deudor?",
+      "opciones": [
+        "En el mes siguiente a la importación de las mercancías",
+        "En los diez años siguientes, como el resto de deudas tributarias",
+        "En los tres años siguientes a la fecha en que nació la deuda",
+        "No hay plazo: la aduana puede notificarla en cualquier momento"
+      ],
+      "respuesta": 2,
+      "explicacion": "El art. 103 del CAU fija tres años desde el nacimiento de la deuda. El plazo puede ampliarse cuando la deuda resulta de un acto perseguible judicialmente.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cuál de estas es una causa de extinción de la deuda aduanera?",
+      "opciones": [
+        "El cambio de domicilio del deudor",
+        "La venta de la mercancía a un tercero después del levante",
+        "El paso de seis meses desde la importación sin reclamación",
+        "El pago del importe de los derechos"
+      ],
+      "respuesta": 3,
+      "explicacion": "La deuda se extingue, entre otras causas, por el pago, la condonación, la invalidación de la declaración o la destrucción de la mercancía por causa de fuerza mayor antes del levante.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Puede concederse el levante si la deuda aduanera no está pagada?",
+      "opciones": [
+        "Sí, si se ha constituido una garantía que cubra su importe",
+        "No: el levante exige el pago previo de la deuda en efectivo",
+        "Sí, si el importador promete por escrito que pagará en un año",
+        "Solo si la mercancía es perecedera y no puede esperar"
+      ],
+      "respuesta": 0,
+      "explicacion": "El levante exige que la deuda esté pagada o garantizada. Con una garantía (por ejemplo, un aval) la mercancía sale y el pago se hace después en plazo.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la devolución de los derechos de importación?",
+      "opciones": [
+        "La entrega de la mercancía al vendedor cuando el comprador no la paga",
+        "El reembolso de derechos pagados indebidamente o en los casos que prevé la normativa",
+        "El descuento que concede la aduana a los importadores habituales",
+        "El cobro de los derechos al vendedor extranjero en lugar de al importador que los declaró"
+      ],
+      "respuesta": 1,
+      "explicacion": "Se devuelven, por ejemplo, los derechos pagados por encima de lo debido, los de mercancías defectuosas devueltas o los pagados por error de la aduana, con los requisitos y plazos del CAU.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué hace la aduana al verificar una declaración?",
+      "opciones": [
+        "Calcula el beneficio que obtendrá el importador al vender la mercancía",
+        "Decide el precio de venta de la mercancía en el mercado interior",
+        "Examina los documentos o reconoce la mercancía para comprobar que lo declarado es correcto",
+        "Comprueba que el importador tiene clientes suficientes para vender toda la mercancía importada"
+      ],
+      "respuesta": 2,
+      "explicacion": "La verificación puede ser documental o física, con toma de muestras si hace falta. Comprueba la exactitud de los datos: clasificación, origen, valor y cantidades.",
+      "criterio": "RA4.g",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ocurre si el deudor no paga la deuda aduanera en el plazo fijado?",
+      "opciones": [
+        "La deuda se anula y la mercancía se devuelve al vendedor",
+        "La aduana reduce la deuda a la mitad para facilitar el pago",
+        "La deuda pasa a pagarla el transportista que llevó la mercancía",
+        "Se exigen intereses de demora y puede ejecutarse la garantía"
+      ],
+      "respuesta": 3,
+      "explicacion": "Si no se paga en plazo, se devengan intereses de demora y la aduana recurre a la garantía o a los procedimientos de recaudación ejecutiva.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

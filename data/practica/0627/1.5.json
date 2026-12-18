@@ -344,6 +344,24 @@
       "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0627-1.5-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Es el Comité Económico y Social Europeo una institución de la UE?",
+      "opciones": [
+        "Sí, es la institución que aprueba el presupuesto anual junto con el Parlamento Europeo",
+        "Sí, es la institución que dirige la política monetaria de los países que no usan el euro",
+        "No, es un organismo privado de patronales europeas sin relación con los Tratados",
+        "No, es un órgano consultivo que representa a empresarios, trabajadores y otros grupos"
+      ],
+      "respuesta": 3,
+      "explicacion": "El art. 13 TUE enumera siete instituciones y el CESE no está entre ellas. Es un órgano consultivo del Parlamento, el Consejo y la Comisión, como el Comité de las Regiones.",
+      "criterio": "RA1.e",
+      "fuente": "Conocimiento general sobre las instituciones de la UE.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

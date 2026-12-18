@@ -10,6 +10,9 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Gestión administrativa: 20 preguntas en todos los tests (18/12/2026)
+19 tests ampliados (+65); todos los de 0627 tienen ya 20 o más. Banco: 3.552 preguntas. Pendiente 0623 (42).
+
 ## Logística de almacenamiento: 20 preguntas en todos los tests (17/12/2026)
 21 tests ampliados (+89); los 32 de 0625 tienen ya 20 o más. Banco: 3.487 preguntas. Pendientes 0627 (65) y 0623 (42).
 

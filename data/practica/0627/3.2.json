@@ -344,6 +344,24 @@
       "verificacion": "secundaria",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0627-3.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es la «regla del derecho inferior» en la defensa comercial de la UE?",
+      "opciones": [
+        "Aplicar el derecho más bajo de entre todos los que haya propuesto cada Estado miembro durante la investigación",
+        "Rebajar el derecho cada año hasta que desaparezca cuando la medida cumpla cinco años",
+        "Cobrar el derecho solo a la empresa exportadora que tenga el menor volumen de ventas en la UE",
+        "Fijar el derecho antidumping por debajo del margen de dumping si basta para eliminar el perjuicio"
+      ],
+      "respuesta": 3,
+      "explicacion": "Con la regla del derecho inferior, el derecho se limita al nivel necesario para eliminar el perjuicio a la industria de la UE, si es menor que el margen de dumping. La reforma de 2018 restringió su uso en algunos casos.",
+      "criterio": "RA3.d",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Reconocimiento de las distintas barreras al comercio internacional»).",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
     }
   ]
 }

@@ -344,6 +344,24 @@
       "verificacion": "general",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0627-3.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué exige el Reglamento REACH de la UE a quien fabrica o importa sustancias químicas?",
+      "opciones": [
+        "Pagar un arancel adicional por cada tonelada de producto químico que entre en el territorio de la UE",
+        "Pedir una licencia de importación distinta en cada Estado miembro donde se vaya a vender la sustancia química",
+        "Etiquetar los envases en todas las lenguas oficiales de la UE aunque solo se venda en un país",
+        "Registrarlas ante la Agencia Europea de Sustancias y Mezclas Químicas a partir de cierta cantidad anual"
+      ],
+      "respuesta": 3,
+      "explicacion": "REACH obliga a registrar las sustancias fabricadas o importadas a partir de una tonelada al año, con datos sobre sus riesgos. Es una barrera técnica: sin registro no se pueden comercializar.",
+      "criterio": "RA3.f",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Barreras no arancelarias, técnicas, administrativas y fiscales»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

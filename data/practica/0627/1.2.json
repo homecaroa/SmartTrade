@@ -344,6 +344,24 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0627-1.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el Mecanismo de Examen de las Políticas Comerciales de la OMC?",
+      "opciones": [
+        "Un tribunal que impone multas a los miembros que suben sus aranceles por encima de lo pactado",
+        "Una auditoría anual de las cuentas de la OMC realizada por los países donantes",
+        "Un comité que fija cada año los aranceles máximos que puede aplicar cada miembro",
+        "Una revisión periódica de la política comercial de cada miembro para darle transparencia"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los miembros someten su política comercial a exámenes periódicos ante el resto. No sanciona: busca transparencia y que se conozcan las medidas de cada país.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general; Decreto 95/2012 («La Organización Mundial de Comercio (OMC)»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

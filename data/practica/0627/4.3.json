@@ -290,6 +290,78 @@
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0627-4.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Si no puede aplicarse el valor de transacción, ¿qué método se aplica en segundo lugar?",
+      "opciones": [
+        "El valor calculado a partir de los costes de fabricación del producto",
+        "El precio de venta al público de la mercancía en el mercado español",
+        "El valor de transacción de mercancías idénticas",
+        "El valor que declare el importador"
+      ],
+      "respuesta": 2,
+      "explicacion": "El orden es: valor de transacción, mercancías idénticas, mercancías similares, método deductivo, valor calculado y, por último, el método del último recurso. El deductivo y el calculado pueden invertirse a petición del declarante.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Comprador y vendedor son empresas vinculadas. ¿Impide eso usar el valor de transacción?",
+      "opciones": [
+        "Sí, en todo caso, y se pasa directamente al método del último recurso",
+        "Sí, salvo si ambas están en la UE",
+        "No, y además la aduana no puede pedir ninguna justificación del precio",
+        "No, si la vinculación no ha influido en el precio"
+      ],
+      "respuesta": 3,
+      "explicacion": "La vinculación por sí sola no descarta el valor de transacción. La aduana puede examinar las circunstancias de la venta y, si comprueba que el precio está influido, aplicar otro método.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Una mercancía cuesta 15.000,00 € EXW. El transporte hasta la frontera de la UE cuesta 900,00 € y el seguro 60,00 €. ¿Cuál es el valor en aduana?",
+      "opciones": [
+        "15.960,00 €",
+        "15.900,00 €",
+        "15.060,00 €",
+        "15.000,00 €"
+      ],
+      "respuesta": 0,
+      "explicacion": "Al precio EXW se suman el transporte y el seguro hasta la entrada en la UE: 15.000 + 900 + 60 = 15.960,00 €.",
+      "criterio": "RA4.d",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En el valor en aduana, ¿qué ocurre con el transporte desde el punto de entrada en la UE hasta el almacén del comprador?",
+      "opciones": [
+        "Se incluye siempre, porque forma parte del coste total de la operación",
+        "No se incluye, siempre que se distinga del precio pagado",
+        "Se incluye solo si lo ha pagado el vendedor y no el comprador",
+        "Se incluye si va por carretera"
+      ],
+      "respuesta": 1,
+      "explicacion": "El valor en aduana llega hasta el lugar de entrada en la UE. El transporte posterior se excluye si figura separado del precio, aunque sí cuenta en la base del IVA de importación.",
+      "criterio": "RA4.d",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

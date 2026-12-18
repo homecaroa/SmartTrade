@@ -290,6 +290,78 @@
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0627-5.5-017",
+      "tipo": "opcion_unica",
+      "enunciado": "En el tránsito, ¿qué diferencia hay entre el documento T1 y el T2?",
+      "opciones": [
+        "El T1 ampara mercancías no pertenecientes a la Unión y el T2 mercancías de la Unión",
+        "El T1 se usa en el transporte por carretera y el T2 en el transporte marítimo y aéreo",
+        "El T1 lo emite el transportista y el T2 lo emite la aduana de destino",
+        "El T1 sirve para importar y el T2 sirve para exportar a terceros países"
+      ],
+      "respuesta": 0,
+      "explicacion": "El tránsito externo (T1) mueve mercancías no UE sin pagar derechos. El T2 se usa para mercancías de la Unión que pasan por un país de tránsito común, como Suiza, sin perder su estatuto.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.5-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En el perfeccionamiento activo, ¿qué son los productos transformados?",
+      "opciones": [
+        "Las mercancías importadas antes de que se transformen",
+        "Los que resultan de transformar las mercancías incluidas en el régimen",
+        "Los residuos que se destruyen al acabar la producción",
+        "Los productos de la UE que se usan para reparar la maquinaria de la fábrica"
+      ],
+      "respuesta": 1,
+      "explicacion": "Las mercancías no UE se incluyen en el régimen sin pagar derechos y se transforman. El resultado (producto transformado) normalmente se exporta y ultima el régimen.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.5-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre un depósito aduanero público y uno privado?",
+      "opciones": [
+        "El público es propiedad del Estado y el privado de una empresa extranjera",
+        "En el público se pagan los derechos al entrar en el depósito y en el privado se pagan al salir de él",
+        "El público puede usarlo cualquiera; el privado, el titular de la autorización para sus mercancías",
+        "El público solo admite mercancías de la UE y el privado mercancías no UE"
+      ],
+      "respuesta": 2,
+      "explicacion": "Un depósito público está abierto a cualquier depositante. El privado se reserva al titular de la autorización, que almacena allí sus propias mercancías.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.5-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En la importación temporal con exención parcial, ¿cuánto se paga?",
+      "opciones": [
+        "La mitad de los derechos, sea cual sea la duración del régimen de importación",
+        "El total de los derechos, que se devuelven al reexportar",
+        "Solo el IVA, sin ningún derecho de aduana",
+        "Un 3 % de los derechos que corresponderían por cada mes o fracción"
+      ],
+      "respuesta": 3,
+      "explicacion": "Si no procede la exención total, se paga cada mes o fracción el 3 % de los derechos que se pagarían por despachar la mercancía a libre práctica, sin superar ese importe total.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
     }
   ]
 }

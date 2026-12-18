@@ -308,6 +308,60 @@
       "verificacion": "oficial",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0627-4.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Según el CAU, ¿qué transformación confiere el origen no preferencial cuando intervienen varios países?",
+      "opciones": [
+        "La primera operación que se haga sobre la materia prima en cualquier país, aunque después se transforme en otros países",
+        "La última transformación sustancial, económicamente justificada, que dé un producto nuevo o una fase importante",
+        "Cualquier operación hecha en el país desde el que se expide la mercancía hacia la UE",
+        "La operación en la que se haya pagado más mano de obra, sin importar el resultado"
+      ],
+      "respuesta": 1,
+      "explicacion": "El art. 60 del CAU atribuye el origen al país de la última transformación o elaboración sustancial, económicamente justificada, en una empresa equipada, que dé un producto nuevo o una fase importante de fabricación.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Confiere origen reenvasar una mercancía o cambiarle la etiqueta en otro país?",
+      "opciones": [
+        "Sí, siempre que el nuevo envase lleve impresa la marca del país donde se reenvasa",
+        "Sí, si la empresa que reenvasa está dada de alta como exportadora en ese país",
+        "No, son operaciones mínimas que no bastan para dar origen al país donde se hacen",
+        "Depende del medio de transporte con el que se envíe después la mercancía a la UE"
+      ],
+      "respuesta": 2,
+      "explicacion": "Envasar, etiquetar, dividir lotes o limpiar son operaciones mínimas. Las reglas de origen no les dan valor para conferir origen, porque no transforman el producto.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "En los acuerdos preferenciales de la UE, ¿qué es una declaración de origen en factura?",
+      "opciones": [
+        "Una factura que emite la aduana de destino con los derechos que se han dejado de pagar",
+        "Una copia de la factura comercial sellada por la Cámara de Comercio del país importador",
+        "Un certificado que expide el transportista al cargar la mercancía en el medio de transporte internacional",
+        "Una declaración del exportador en la factura que acredita el origen preferencial de la mercancía"
+      ],
+      "respuesta": 3,
+      "explicacion": "Según el acuerdo, el exportador (registrado en REX o autorizado, o cualquiera por debajo de cierto valor) puede declarar el origen en la factura u otro documento comercial, sin certificado EUR.1.",
+      "criterio": "RA4.c",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }
