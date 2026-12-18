@@ -2,8 +2,83 @@
 
 body { @apply bg-slate-50 text-slate-900 antialiased; }
 
+/* Aspecto general (18/12/2026, a petición del dueño: más vistoso para la revisión del profesorado). Todo es CSS
+   sobre la estructura que ya había: fondo con degradado, cabecera y pie oscuros con degradado, títulos de página
+   enmarcados y tarjetas blancas con una franja de color arriba. Nada de esto cambia contenido ni comportamiento, y
+   la impresión lo desactiva más abajo. */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(1100px 520px at 0% 0%, rgb(224 231 255 / .75), transparent 62%),
+    radial-gradient(900px 480px at 100% 6%, rgb(204 251 241 / .65), transparent 60%),
+    linear-gradient(180deg, #f8fafc 0%, #eef2ff 55%, #f5f3ff 100%);
+}
+body > main { width: 100%; flex: 1 0 auto; }
+
+.cabecera, .pie {
+  background:
+    radial-gradient(560px 220px at 88% -30%, rgb(45 212 191 / .45), transparent 70%),
+    radial-gradient(520px 240px at 8% 130%, rgb(236 72 153 / .28), transparent 70%),
+    linear-gradient(115deg, #1e1b4b 0%, #3730a3 48%, #0f766e 100%);
+}
+.cabecera::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(rgb(255 255 255 / .14) 1px, transparent 1.2px) 0 0 / 18px 18px;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 55%, transparent 100%);
+}
+.cabecera::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
+  background: linear-gradient(90deg, #fbbf24, #f472b6, #818cf8, #2dd4bf);
+}
+.nav-pildoras { scrollbar-width: none; }
+@media (max-width: 1023px) { .nav-pildoras { mask-image: linear-gradient(90deg, #000 88%, transparent); } }
+.nav-pildoras::-webkit-scrollbar { display: none; }
+
+main h1 {
+  position: relative;
+  padding: .5rem 1rem .5rem 1.2rem;
+  border: 1px solid rgb(199 210 254);
+  border-radius: .9rem;
+  background: linear-gradient(100deg, #eef2ff 0%, rgb(255 255 255 / .9) 58%, #f0fdfa 100%);
+  box-shadow: 0 8px 22px -14px rgb(55 48 163 / .55);
+  color: #1e1b4b;
+}
+main h1::before {
+  content: ""; position: absolute; left: 0; top: .45rem; bottom: .45rem; width: 5px; border-radius: 0 6px 6px 0;
+  background: linear-gradient(180deg, #6366f1, #14b8a6);
+}
+
+/* Tailwind 4 pinta con el color del texto los bordes sin color (`border` a secas), y por eso las tarjetas y tablas
+   salían con un marco casi negro. Se vuelve al gris claro de Tailwind 3; un color explícito sigue mandando. */
+@layer base {
+  *, ::before, ::after, ::backdrop { border-color: var(--color-slate-200, currentColor); }
+}
+
+main :is(section, div, li, a, article).bg-white.shadow-sm {
+  border: 1px solid rgb(224 231 255);
+  box-shadow: 0 1px 2px rgb(15 23 42 / .04), 0 12px 30px -20px rgb(55 48 163 / .45);
+  background-image: linear-gradient(90deg, #6366f1, #8b5cf6, #14b8a6);
+  background-size: 100% 4px;
+  background-repeat: no-repeat;
+}
+main .bg-white.shadow-sm > h2:first-child {
+  padding-bottom: .4rem;
+  background: linear-gradient(90deg, #6366f1, #14b8a6) left bottom / 2.75rem 3px no-repeat;
+}
+
+main :is(a, button).bg-indigo-700, main :is(a, button).bg-indigo-600 {
+  background-image: linear-gradient(135deg, #4f46e5, #7c3aed);
+  box-shadow: 0 6px 14px -6px rgb(79 70 229 / .7);
+}
+main :is(a, button):is(.bg-indigo-700, .bg-indigo-600):hover:not(:disabled) { filter: brightness(1.1); }
+
 @media print {
-  body { background: #fff; }
+  body { background: #fff; display: block; }
+  main h1 { background: none; box-shadow: none; border: 0; padding: 0; }
+  main h1::before { display: none; }
+  main .bg-white.shadow-sm { background-image: none; }
   main { max-width: none; padding: 0; }
   section { break-inside: avoid; box-shadow: none; border: 1px solid #e2e8f0; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.7em; color: #475569; word-break: break-all; }
