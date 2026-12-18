@@ -32,6 +32,21 @@ body > main { width: 100%; flex: 1 0 auto; }
   content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
   background: linear-gradient(90deg, #fbbf24, #f472b6, #818cf8, #2dd4bf);
 }
+/* Presentación de la portada (components/portada.tsx): el mismo degradado que la cabecera, con más luz, y su h1
+   sin el marco de los títulos de página. */
+.heroe {
+  background:
+    radial-gradient(520px 320px at 92% 0%, rgb(45 212 191 / .45), transparent 70%),
+    radial-gradient(480px 300px at 0% 100%, rgb(236 72 153 / .35), transparent 70%),
+    linear-gradient(125deg, #1e1b4b 0%, #4338ca 50%, #0f766e 100%);
+}
+.heroe::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(rgb(255 255 255 / .16) 1px, transparent 1.2px) 0 0 / 20px 20px;
+  mask-image: radial-gradient(ellipse at 80% 10%, #000, transparent 70%);
+}
+main .heroe h1 { padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; color: #fff; }
+main .heroe h1::before { display: none; }
 .nav-pildoras { scrollbar-width: none; }
 @media (max-width: 1023px) { .nav-pildoras { mask-image: linear-gradient(90deg, #000 88%, transparent); } }
 .nav-pildoras::-webkit-scrollbar { display: none; }

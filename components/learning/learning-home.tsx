@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CaseProgress } from "@/components/learning/case-progress";
 import { SimulatedNotice } from "@/components/learning/simulated-notice";
+import { Portada } from "@/components/portada";
 import { EXPORT_SCENARIOS } from "@/lib/learning/export/scenarios";
 import { IMPORT_SCENARIOS } from "@/lib/learning/import/scenarios";
 import { NEGOTIATION_SCENARIOS } from "@/lib/learning/negotiation/scenarios";
@@ -11,18 +12,17 @@ const DIFF_STYLE = { básica: "bg-emerald-100 text-emerald-900", media: "bg-ambe
 export function LearningHome() {
   const card = "space-y-2 rounded-lg border border-slate-200 bg-white p-4 shadow-sm";
   return (
-    <div className="space-y-4">
-      <section className="space-y-2 rounded-lg bg-white p-6 shadow-sm">
-        <h1 className="text-xl font-bold">Modo Aprendizaje</h1>
+    <div className="space-y-6">
+      <Portada casos={EXPORT_SCENARIOS.length + IMPORT_SCENARIOS.length + NEGOTIATION_SCENARIOS.length} />
+
+      {/* Desde el 18/12/2026 el h1 es el titular de la presentación; esta sección pasa a h2 y es el destino del
+          enlace «Casos prácticos» de la presentación. El aviso del Business Simulator que había aquí se quitó:
+          la presentación ya lo enlaza con su tarjeta. */}
+      <section id="casos" className="scroll-mt-4 space-y-2 rounded-lg bg-white p-6 shadow-sm">
+        <h2 className="text-xl font-bold">Casos prácticos</h2>
         <p className="text-sm">Practica situaciones reales del comercio internacional, pensadas para el Grado Superior de Comercio Internacional: <b>gestionar una exportación</b> de principio a fin (incluida la planificación del transporte internacional), <b>gestionar una importación</b> (aranceles, antidumping, valor en aduana, IVA y despacho) y <b>negociar con un comprador extranjero</b>. Cada decisión tiene consecuencias y al final recibes una nota de conocimientos y, por separado, el resultado económico.</p>
         <p className="text-sm">Todo es simulado y no se consulta ninguna API externa. El progreso se guarda solo en este navegador. Si quieres consultar estadísticas reales de comercio exterior, está el <Link className="underline" href="/mercados">análisis de mercados</Link>.</p>
         <SimulatedNotice />
-      </section>
-
-      <section className="space-y-2 rounded-lg border border-emerald-300 bg-emerald-50 p-4" aria-labelledby="mod-sim">
-        <h2 id="mod-sim" className="text-lg font-semibold">Nuevo: Business Simulator</h2>
-        <p className="text-sm">Dirige un pequeño operador logístico de Valencia semana a semana: acepta trabajos según tu capacidad, cobra, paga y mantén la caja a flote durante una temporada de 26 semanas.</p>
-        <Link href="/simulador" className="inline-block rounded bg-indigo-600 px-3 py-1 text-sm font-semibold text-white hover:bg-indigo-700">Jugar</Link>
       </section>
 
       <div className="grid gap-4 lg:grid-cols-2">

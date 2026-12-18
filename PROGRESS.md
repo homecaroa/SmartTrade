@@ -10,6 +10,13 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Portada de presentación (18/12/2026)
+Bloque de presentación arriba de la portada (`components/portada.tsx`): titular, cifras calculadas del propio contenido
+(preguntas del banco, asignaturas, casos y niveles jugables de la Campaña; ninguna escrita a mano) y cuatro tarjetas con
+icono hacia casos, simulador, tests y mercados. La sección de casos pasa a h2 («Casos prácticos», ancla `#casos`) y se
+quita el aviso del Business Simulator, que la presentación ya enlaza. Comprobado en escritorio y móvil: un solo h1, el
+ancla lleva a los casos, sin desbordamiento horizontal.
+
 ## Aspecto más vistoso (18/12/2026)
 A petición del dueño, para la revisión del profesorado. Cabecera y pie con degradado (marca con icono, secciones en
 píldoras con la activa marcada, `components/nav-principal.tsx`), fondo con degradado suave, títulos de página
