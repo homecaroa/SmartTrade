@@ -326,6 +326,42 @@
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0627-3.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es ICEX España Exportación e Inversiones?",
+      "opciones": [
+        "Una aseguradora privada que cubre a los exportadores del riesgo de impago de sus clientes extranjeros",
+        "El organismo que recauda los derechos de aduana en las importaciones de mercancías en España",
+        "Una entidad pública que promueve la internacionalización de las empresas españolas y atrae inversión",
+        "Un banco que concede préstamos a los países en desarrollo para que compren productos españoles"
+      ],
+      "respuesta": 2,
+      "explicacion": "ICEX es una entidad pública empresarial que ofrece información, ferias, formación y apoyo para exportar, además de atraer inversión extranjera. El seguro de crédito es cosa de CESCE.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Barreras no arancelarias, técnicas, administrativas y fiscales»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-3.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el Consenso de la OCDE sobre créditos a la exportación?",
+      "opciones": [
+        "Un tratado que prohíbe a los países de la OCDE conceder cualquier crédito a sus exportadores",
+        "Un fondo común de la OCDE que presta dinero a las empresas que exportan a países pobres",
+        "Una lista de países a los que está prohibido exportar con financiación de bancos públicos",
+        "Un acuerdo que fija condiciones mínimas para los créditos a la exportación con apoyo oficial"
+      ],
+      "respuesta": 3,
+      "explicacion": "El Consenso (Arrangement) fija plazos máximos, tipos de interés mínimos y primas de riesgo para que los países no compitan regalando financiación pública a sus exportadores.",
+      "criterio": "RA3.g",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Barreras no arancelarias, técnicas, administrativas y fiscales»).",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
     }
   ]
 }

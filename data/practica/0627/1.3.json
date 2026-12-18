@@ -344,6 +344,24 @@
       "verificacion": "general",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0627-1.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué informe publica el FMI sobre las previsiones de crecimiento de las economías del mundo?",
+      "opciones": [
+        "El Informe sobre el comercio mundial, con las cifras de exportación de cada país",
+        "El Doing Business, la clasificación de facilidad para hacer negocios en cada país",
+        "El Índice de Desarrollo Humano (IDH)",
+        "Perspectivas de la economía mundial (World Economic Outlook)"
+      ],
+      "respuesta": 3,
+      "explicacion": "El FMI publica dos veces al año las Perspectivas de la economía mundial. El Informe sobre el comercio mundial es de la OMC, el Doing Business era del Banco Mundial y el IDH es del PNUD.",
+      "criterio": "RA1.b",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 (organismos internacionales).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

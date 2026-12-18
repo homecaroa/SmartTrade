@@ -254,6 +254,114 @@
       "verificacion": "oficial",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0627-5.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "En el DUA, ¿qué se declara en la casilla 34?",
+      "opciones": [
+        "El peso bruto total de la mercancía en kilogramos",
+        "El número de bultos y su descripción",
+        "El importe total de la factura en divisa",
+        "El código del país de origen de la mercancía"
+      ],
+      "respuesta": 3,
+      "explicacion": "La casilla 34 recoge el país de origen, clave para los derechos y las preferencias. El peso bruto va en la casilla 35 y la descripción de los bultos en la 31.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "En el DUA, ¿qué se declara en la casilla 20?",
+      "opciones": [
+        "Las condiciones de entrega (el Incoterm y el lugar)",
+        "El código arancelario de la mercancía declarada",
+        "El régimen aduanero solicitado y el precedente",
+        "El nombre y el NIF del destinatario de la mercancía"
+      ],
+      "respuesta": 0,
+      "explicacion": "La casilla 20 indica las condiciones de entrega, con el Incoterm y el lugar. Ayuda a comprobar qué gastos hay que sumar o restar para llegar al valor en aduana.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué significa que una declaración se asigne al circuito rojo?",
+      "opciones": [
+        "Que la declaración se ha rechazado y la mercancía debe reexportarse",
+        "Que la aduana va a reconocer físicamente la mercancía antes del levante",
+        "Que se concede el levante sin ningún control documental ni físico",
+        "Que el importador debe pagar un recargo por presentar la declaración tarde"
+      ],
+      "respuesta": 1,
+      "explicacion": "El análisis de riesgo asigna circuitos: verde (levante automático), naranja (control documental) y rojo (reconocimiento físico de la mercancía).",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el MRN de una declaración en aduana?",
+      "opciones": [
+        "El código del agente de aduanas que firma y presenta la declaración en nombre del importador",
+        "La matrícula del vehículo que transporta la mercancía a la aduana",
+        "El número de referencia único que el sistema asigna a la declaración admitida",
+        "El número de la factura comercial que se adjunta a la declaración"
+      ],
+      "respuesta": 2,
+      "explicacion": "El MRN (Movement Reference Number) identifica cada declaración en toda la UE y permite seguirla, por ejemplo para confirmar la salida de una exportación.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "En el DUA, ¿qué se declara en la casilla 44?",
+      "opciones": [
+        "El cálculo de los tributos a pagar: derechos de aduana, IVA e impuestos especiales",
+        "El valor estadístico de la mercancía en euros",
+        "El número y la fecha del documento de transporte",
+        "Los documentos presentados, certificados, autorizaciones y menciones especiales"
+      ],
+      "respuesta": 3,
+      "explicacion": "La casilla 44 relaciona los documentos que acompañan a la declaración (facturas, certificados de origen, licencias…) con sus códigos. El cálculo de tributos va en la casilla 47.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Cómo se presentan hoy, como regla general, las declaraciones en aduana en la UE?",
+      "opciones": [
+        "Por medios electrónicos de tratamiento de datos",
+        "En papel, en el formulario oficial que se compra en la aduana",
+        "Verbalmente en la frontera",
+        "Por correo postal, con una copia firmada para cada aduana"
+      ],
+      "respuesta": 0,
+      "explicacion": "El CAU establece que los intercambios con las aduanas se hacen por medios electrónicos. La declaración en papel o verbal queda para casos excepcionales, como viajeros o fallos del sistema.",
+      "criterio": "RA5.d",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

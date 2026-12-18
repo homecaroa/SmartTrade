@@ -344,6 +344,24 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0627-3.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué diferencia hay entre un derecho arancelario convencional y uno autónomo?",
+      "opciones": [
+        "El convencional se paga en efectivo en la aduana y el autónomo mediante una domiciliación bancaria",
+        "El convencional grava las importaciones y el autónomo grava solo las exportaciones a terceros países",
+        "El convencional lo fija cada Estado miembro por su cuenta y el autónomo lo aprueba el Parlamento Europeo para toda la UE",
+        "El convencional se ha negociado con otros países (por ejemplo, en la OMC); el autónomo lo fija la UE por su cuenta"
+      ],
+      "respuesta": 3,
+      "explicacion": "Los derechos convencionales resultan de compromisos internacionales y se aplican a los miembros de la OMC. Los autónomos los decide la UE unilateralmente, por ejemplo cuando no hay derecho convencional o es más alto.",
+      "criterio": "RA3.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0627 («Reconocimiento de las distintas barreras al comercio internacional»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

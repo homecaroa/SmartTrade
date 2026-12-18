@@ -290,6 +290,78 @@
       "verificacion": "oficial",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0627-4.5-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Desde julio de 2021, ¿a partir de qué volumen anual de ventas a distancia a particulares de otros Estados miembros tributan en destino?",
+      "opciones": [
+        "10.000 € en conjunto para toda la UE",
+        "35.000 € por país",
+        "100.000 € en el conjunto de todos los Estados miembros",
+        "No hay umbral: siempre tributan en el país del vendedor"
+      ],
+      "respuesta": 0,
+      "explicacion": "Por encima de 10.000 € anuales en el conjunto de la UE, las ventas a distancia tributan con el IVA del país del consumidor. Pueden declararse en España mediante la Ventanilla Única (OSS).",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.5-018",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Ante qué organismo se presenta en España la declaración INTRASTAT?",
+      "opciones": [
+        "Ante el Instituto Nacional de Estadística, que la tramita en cada provincia",
+        "Ante la Agencia Tributaria (Departamento de Aduanas e Impuestos Especiales)",
+        "Ante el Banco de España, junto con la declaración de la balanza de pagos",
+        "Ante la Cámara de Comercio de la provincia donde tenga su sede la empresa"
+      ],
+      "respuesta": 1,
+      "explicacion": "La AEAT recoge INTRASTAT y elabora con ella la estadística del comercio de bienes entre Estados miembros. Solo están obligadas las empresas que superan el umbral de exención.",
+      "criterio": "RA4.h",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.5-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa española vende a un cliente alemán y la mercancía va directamente desde su proveedor francés a Alemania. ¿Cómo se llama esta operación?",
+      "opciones": [
+        "Operación de perfeccionamiento pasivo",
+        "Venta a distancia a particulares",
+        "Operación triangular",
+        "Reimportación"
+      ],
+      "respuesta": 2,
+      "explicacion": "En una operación triangular intervienen tres operadores de tres Estados miembros y la mercancía va del primero al último. La ley del IVA prevé reglas para que el intermediario no tenga que registrarse en el país de destino.",
+      "criterio": "RA4.a",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.5-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Es una entrega intracomunitaria la venta de una empresa española a una empresa de Canarias?",
+      "opciones": [
+        "Sí, porque Canarias es territorio de la UE y forma parte de la unión aduanera europea",
+        "Sí, siempre que la empresa canaria tenga un NIF-IVA válido en VIES",
+        "No, es una entrega interior sujeta al IVA con el tipo general del 21 %",
+        "No, Canarias está fuera del territorio del IVA y el envío se trata como exportación"
+      ],
+      "respuesta": 3,
+      "explicacion": "Canarias forma parte de la UE pero no del territorio del IVA armonizado. Las ventas desde la Península no son intracomunitarias: se documentan como exportación.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

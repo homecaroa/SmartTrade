@@ -171,7 +171,11 @@ Encargo del dueño: el centro va a revisar la app. Se buscó lo que un profesor 
   - Hecho (17/12/2026): Logística de almacenamiento, sus 32 tests con 20 o más (+89 en 21 tests). Todas «general»
     (hoja de cálculo, depósito, normativa de almacenaje, equipos, stocks) o cálculos con los datos del enunciado.
     Sesgo de longitud: siete de cada diez con la correcta como la más larga al redactarlas; corregidas hasta cero.
-  - Pendiente: Gestión administrativa (65) y Gestión económica (42). Inglés profesional y Habilidades
+  - Hecho (18/12/2026): Gestión administrativa, sus tests con 20 o más (+65 en 19 tests). Todas «general» (balanza
+    de pagos, organismos, defensa comercial, origen, clasificación, valoración, IVA, DUA, deuda aduanera, OEA,
+    regímenes y destinos) o cálculos con los datos del enunciado. Sesgo de longitud: 45 de 65 en un extremo al
+    redactarlas; corregidas hasta cero. Tres distractores absolutos («nunca», «solo») reescritos.
+  - Pendiente: Gestión económica (42). Inglés profesional y Habilidades
     comunicativas ya tienen 20 o más en cada test.
 - **Lo que cuesta:** un intento de un test que hoy tiene 20-30 preguntas pasa a tener 10. A cambio, repetir trae
   preguntas distintas.

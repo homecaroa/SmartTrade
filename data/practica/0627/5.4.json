@@ -218,6 +218,150 @@
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0627-5.4-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Tras una declaración simplificada, ¿qué debe presentar el declarante después?",
+      "opciones": [
+        "Una nueva declaración normal que anula y sustituye a la simplificada",
+        "Una declaración complementaria con los datos que faltaban",
+        "Un certificado de la Cámara de Comercio que confirme los datos",
+        "Nada, porque la declaración simplificada ya es definitiva"
+      ],
+      "respuesta": 1,
+      "explicacion": "La declaración simplificada permite el levante con menos datos o documentos. Después, en el plazo fijado, se presenta la declaración complementaria con todos los datos.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.4-014",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es un OEA de simplificaciones aduaneras (AEOC)?",
+      "opciones": [
+        "Un agente de aduanas con título oficial que puede representar a otros operadores ante cualquier aduana de la UE",
+        "Un operador que ha pagado una tasa para que sus mercancías no se controlen nunca",
+        "Un operador autorizado que accede más fácilmente a simplificaciones y tiene menos controles documentales",
+        "Un funcionario de aduanas especializado en procedimientos simplificados"
+      ],
+      "respuesta": 2,
+      "explicacion": "El AEOC da facilidades en las simplificaciones aduaneras. El AEOS (protección y seguridad) da ventajas en los controles de seguridad. Un operador puede tener ambas.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué requisitos exige el CAU para obtener el estatuto OEA?",
+      "opciones": [
+        "Tener más de cien trabajadores en plantilla y una facturación anual superior a diez millones de euros en los tres últimos años",
+        "Ser una empresa con sede en España desde hace al menos diez años",
+        "Haber importado mercancías de al menos cinco países distintos en el último año",
+        "Historial de cumplimiento, registros adecuados, solvencia y, según el tipo, competencia profesional o seguridad"
+      ],
+      "respuesta": 3,
+      "explicacion": "El art. 39 del CAU exige ausencia de infracciones graves, un sistema de registros que permita los controles, solvencia acreditada y, según el tipo, competencia profesional (AEOC) o normas de seguridad (AEOS).",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Es obligatorio el estatuto OEA para importar o exportar en la UE?",
+      "opciones": [
+        "No, es voluntario: lo solicita quien quiere sus ventajas",
+        "Sí, para cualquier empresa que haga más de una operación al año",
+        "Sí, para todas las empresas que importan desde fuera de Europa",
+        "Solo para exportadores de alimentos"
+      ],
+      "respuesta": 0,
+      "explicacion": "El estatuto OEA es voluntario. Se pide porque reduce controles, agiliza el despacho y es condición o ventaja para otras autorizaciones.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué es el reconocimiento mutuo del estatuto OEA?",
+      "opciones": [
+        "La obligación de que los dos socios de una operación tengan el estatuto OEA para poder comerciar",
+        "Un acuerdo por el que la UE y otro país aceptan los operadores certificados por el otro",
+        "La autorización para usar el logotipo OEA en los productos que se venden",
+        "La revisión anual del estatuto entre la empresa y su agente de aduanas"
+      ],
+      "respuesta": 1,
+      "explicacion": "La UE tiene acuerdos de reconocimiento mutuo con países como Estados Unidos, China o Japón. Sus aduanas tienen en cuenta el estatuto concedido por la otra parte al analizar el riesgo.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "En el tránsito, ¿qué es un expedidor autorizado?",
+      "opciones": [
+        "El transportista que tiene permiso para circular con la mercancía por todos los países de la UE sin parar en frontera",
+        "La empresa que puede exportar sin presentar ninguna declaración en aduana",
+        "Un operador que puede iniciar el tránsito en sus instalaciones sin llevar la mercancía a la aduana",
+        "Un agente que firma los documentos de transporte en nombre del vendedor"
+      ],
+      "respuesta": 2,
+      "explicacion": "El expedidor autorizado coloca la mercancía en tránsito desde su propio local. El destinatario autorizado puede recibirla en el suyo y ultimar el tránsito sin pasar por la aduana.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué ventaja tiene la autorización de garantía global?",
+      "opciones": [
+        "No tener que pagar nunca los derechos de aduana ni el IVA de las operaciones que estén cubiertas por la garantía",
+        "Asegurar la mercancía contra robo durante el transporte internacional",
+        "Garantizar al vendedor el cobro de las facturas de exportación",
+        "Cubrir con una sola garantía las deudas de varias operaciones, con posible reducción para operadores fiables"
+      ],
+      "respuesta": 3,
+      "explicacion": "La garantía global cubre varias operaciones o deudas a la vez. Para operadores que cumplen criterios de fiabilidad, su importe puede reducirse o incluso dispensarse.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-5.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Quién concede el estatuto OEA en España?",
+      "opciones": [
+        "La Agencia Tributaria, a través del Departamento de Aduanas e Impuestos Especiales",
+        "El Ministerio de Industria, junto con la Cámara de Comercio de cada provincia española",
+        "La Comisión Europea, desde Bruselas, para todas las empresas de la UE",
+        "El Consejo General de Agentes de Aduanas, previo examen de la empresa"
+      ],
+      "respuesta": 0,
+      "explicacion": "Lo concede la autoridad aduanera del Estado donde está el operador; en España, la AEAT. El estatuto es válido en toda la UE.",
+      "criterio": "RA5.e",
+      "fuente": "Conocimiento general de gestión aduanera; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

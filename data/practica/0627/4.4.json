@@ -236,6 +236,132 @@
       "verificacion": "general",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0627-4.4-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Además del tipo general, ¿qué tipos reducidos de IVA existen en España?",
+      "opciones": [
+        "El reducido del 10 % y el superreducido del 4 %",
+        "Un único tipo reducido del 7 % para todos los alimentos y medicinas",
+        "El reducido del 12 % y el superreducido del 6 %",
+        "El reducido del 15 % y el superreducido del 8 %"
+      ],
+      "respuesta": 0,
+      "explicacion": "En España, además del 21 %, se aplican el 10 % y el 4 % a determinados bienes y servicios. A la importación se le aplica el tipo que correspondería a la entrega del mismo bien en el interior.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Valor en aduana: 10.000,00 €. Arancel: 8 %. IVA: 21 %. Sin otros gastos, ¿cuál es la cuota de IVA de importación?",
+      "opciones": [
+        "2.100,00 €",
+        "2.268,00 €",
+        "2.268,80 €",
+        "2.436,00 €"
+      ],
+      "respuesta": 1,
+      "explicacion": "Arancel: 10.000 × 8 % = 800 €. Base del IVA: 10.000 + 800 = 10.800 €. IVA: 10.800 × 21 % = 2.268,00 €.",
+      "criterio": "RA4.f",
+      "fuente": "Cálculo con los datos del enunciado.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Se incluyen los impuestos especiales en la base imponible del IVA de importación?",
+      "opciones": [
+        "No, porque los impuestos especiales se pagan aparte, al vender el producto",
+        "Cuando la mercancía procede de un país sin acuerdo con la UE",
+        "Sí, junto con el valor en aduana y los derechos de importación",
+        "Solo si el importador no puede deducirse el IVA soportado"
+      ],
+      "respuesta": 2,
+      "explicacion": "La base del IVA de importación es el valor en aduana más los derechos, tributos y gravámenes que se devenguen con la importación, impuestos especiales incluidos, y los gastos hasta el primer lugar de destino.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Desde el 1 de julio de 2021, ¿qué ocurre con el IVA de las importaciones de escaso valor (antes exentas hasta 22 €)?",
+      "opciones": [
+        "La exención se amplió y alcanza ahora a los envíos de hasta 150 €",
+        "Se mantiene la exención para los envíos que compran los particulares por internet",
+        "Solo pagan IVA si el vendedor está registrado en la Ventanilla Única",
+        "Ya no hay exención: todas las importaciones pagan IVA, sea cual sea su valor"
+      ],
+      "respuesta": 3,
+      "explicacion": "El paquete de IVA del comercio electrónico suprimió la exención de 22 €. Para envíos de hasta 150 € existe la Ventanilla Única de Importación (IOSS), que permite cobrar el IVA en la venta.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "A efectos del IVA, ¿cómo se trata un envío de mercancía desde la Península a Canarias?",
+      "opciones": [
+        "Como una exportación, porque Canarias no forma parte del territorio de aplicación del IVA",
+        "Como una entrega interior, con IVA español al tipo general del 21 %",
+        "Como una entrega intracomunitaria exenta que debe declararse en el modelo 349 cada trimestre",
+        "Como una operación no sujeta que no necesita ningún trámite aduanero"
+      ],
+      "respuesta": 0,
+      "explicacion": "Canarias está fuera del territorio del IVA (allí se aplica el IGIC). El envío desde la Península se trata como exportación, exenta, con su declaración aduanera; en Canarias se liquida la importación.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué permite el sistema de diferimiento del IVA a la importación?",
+      "opciones": [
+        "Aplazar la importación hasta que el comprador haya vendido toda la mercancía a sus clientes en España",
+        "Ingresar la cuota en la autoliquidación periódica del IVA en lugar de pagarla en la aduana",
+        "Pagar el IVA en el país de origen de la mercancía en lugar de en España",
+        "No pagar el IVA si la mercancía va a reexportarse en el plazo de un año"
+      ],
+      "respuesta": 1,
+      "explicacion": "Con el diferimiento, el importador que cumple los requisitos incluye la cuota en su declaración periódica (modelo 303), donde normalmente también la deduce. Así no adelanta el IVA en la aduana.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "0627-4.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué productos gravan los impuestos especiales de fabricación en España?",
+      "opciones": [
+        "Todos los productos considerados de lujo, como las joyas, los perfumes, las pieles y los coches de alta gama",
+        "Los alimentos frescos y los medicamentos importados de fuera de la UE",
+        "El alcohol y las bebidas alcohólicas, los hidrocarburos, las labores del tabaco y la electricidad",
+        "Los productos textiles y el calzado procedentes de países asiáticos"
+      ],
+      "respuesta": 2,
+      "explicacion": "Los impuestos especiales de fabricación gravan alcohol y bebidas alcohólicas, hidrocarburos, labores del tabaco y electricidad. En la importación se devengan junto con el IVA, salvo que la mercancía entre en un depósito fiscal.",
+      "criterio": "RA4.f",
+      "fuente": "Conocimiento general de comercio exterior; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }
