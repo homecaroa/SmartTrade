@@ -344,6 +344,24 @@
       "verificacion": "secundaria",
       "dificultad": 3,
       "visto_en": []
+    },
+    {
+      "id": "0623-2.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué función tiene la administración concursal?",
+      "opciones": [
+        "Juzgar si el deudor ha cometido un delito y fijar la pena que le corresponda",
+        "Prestar dinero al deudor para que pueda seguir con su actividad durante el concurso",
+        "Representar a los trabajadores en la negociación de sus salarios durante el concurso",
+        "Intervenir o sustituir al deudor en la gestión de su patrimonio durante el concurso"
+      ],
+      "respuesta": 3,
+      "explicacion": "El juez nombra la administración concursal. En concurso voluntario suele intervenir las facultades del deudor y en el necesario, sustituirlo. Además elabora el inventario y la lista de acreedores.",
+      "criterio": "RA2.i",
+      "fuente": "Conocimiento general; no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

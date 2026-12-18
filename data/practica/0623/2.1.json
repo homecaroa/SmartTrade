@@ -346,6 +346,24 @@
       "verificacion": "oficial",
       "dificultad": 2,
       "visto_en": []
+    },
+    {
+      "id": "0623-2.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Tiene personalidad jurídica propia una comunidad de bienes?",
+      "opciones": [
+        "Sí, desde que se inscribe en el Registro Mercantil de la provincia",
+        "Sí, siempre que sus comuneros aporten un capital mínimo de 3.000 €",
+        "Depende del número de comuneros que la formen en cada momento",
+        "No: los comuneros actúan como titulares y responden de las deudas"
+      ],
+      "respuesta": 3,
+      "explicacion": "La comunidad de bienes no es una persona jurídica distinta de sus miembros. Tiene NIF a efectos fiscales, pero los comuneros responden personalmente de las deudas.",
+      "criterio": "RA2.a",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Establecimiento de la forma jurídica de la empresa»).",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
     }
   ]
 }

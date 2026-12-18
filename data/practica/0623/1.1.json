@@ -344,6 +344,24 @@
       "verificacion": "general",
       "dificultad": 1,
       "visto_en": []
+    },
+    {
+      "id": "0623-1.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "¿Qué se entiende por una empresa emergente (startup)?",
+      "opciones": [
+        "Una empresa que lleva más de veinte años en el mercado y quiere renovar su imagen",
+        "Una empresa pública creada por un ayuntamiento para dar empleo en su municipio",
+        "Una empresa que solo vende sus productos en el mercado local donde se fundó",
+        "Una empresa joven e innovadora, con un modelo de negocio que puede crecer rápido"
+      ],
+      "respuesta": 3,
+      "explicacion": "Una startup es una empresa de reciente creación, de base innovadora (a menudo tecnológica) y escalable. En España, la Ley 28/2022 fija requisitos para acogerse a sus incentivos.",
+      "criterio": "RA1.c",
+      "fuente": "Conocimiento general; Decreto 95/2012, módulo 0623 («Recopilación de la información sobre iniciativas emprendedoras»).",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
     }
   ]
 }

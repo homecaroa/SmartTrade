@@ -175,8 +175,11 @@ Encargo del dueño: el centro va a revisar la app. Se buscó lo que un profesor 
     de pagos, organismos, defensa comercial, origen, clasificación, valoración, IVA, DUA, deuda aduanera, OEA,
     regímenes y destinos) o cálculos con los datos del enunciado. Sesgo de longitud: 45 de 65 en un extremo al
     redactarlas; corregidas hasta cero. Tres distractores absolutos («nunca», «solo») reescritos.
-  - Pendiente: Gestión económica (42). Inglés profesional y Habilidades
-    comunicativas ya tienen 20 o más en cada test.
+  - Hecho (18/12/2026): Gestión económica, sus tests con 20 o más (+42 en 12 tests). Todas «general» (organismos
+    del transporte, interés, IVA, balance, PGC, cuentas anuales, tributos, inversiones) o cálculos con los datos del
+    enunciado. Sesgo de longitud corregido salvo un cálculo cuya correcta es «0 €». La auditoría cazó un enunciado
+    casi repetido con la unidad 7 (fondo de maniobra), sustituido.
+  - Con esto, todos los tests de todas las asignaturas tienen 20 preguntas o más.
 - **Lo que cuesta:** un intento de un test que hoy tiene 20-30 preguntas pasa a tener 10. A cambio, repetir trae
   preguntas distintas.
 - **El banco se amplía a un mínimo de 20 por test** (decisión del dueño), empezando por Transporte internacional e
