@@ -80,6 +80,26 @@ describe("monográfico INCOTERMS en el banco", () => {
     expect(u.tests.flatMap(preguntasDe)).toHaveLength(60);
   });
 
+  // Nivel 5 (21/12/2026, a petición del dueño): muchos más supuestos para elegir la regla idónea.
+  it("nivel 5: seis tests de supuestos, 120 preguntas", () => {
+    const u = m.unidades[4];
+    expect(u.titulo).toBe("Elige el Incoterm idóneo: supuestos reales");
+    expect(u.tests.map((t) => t.id)).toEqual(["5.1", "5.2", "5.3", "5.4", "5.5", "5.6"]);
+    expect(u.tests.flatMap(preguntasDe)).toHaveLength(120);
+  });
+  // Cuando la correcta empieza por una regla («FCA Terminal…»), la explicación tiene que nombrar esa regla. Caza una
+  // respuesta marcada en la opción equivocada, que la validación de forma no ve.
+  // La explicación abre con la regla correcta. Comprobar solo que «aparece»
+  // no bastaba: muchas explicaciones nombran también la regla descartada, y
+  // cambiar la respuesta a esa opción seguía en verde (mutación del 21/12/2026).
+  it("nivel 5: la primera regla que nombra la explicación es la de la opción correcta", () => {
+    const qs5 = m.unidades[4].tests.flatMap(preguntasDe);
+    const patron = new RegExp(`\\b(${REGLAS.join("|")})\\b`);
+    const conRegla = qs5.filter((q) => (REGLAS as readonly string[]).includes(q.opciones[q.respuesta].slice(0, 3)));
+    expect(conRegla.length).toBeGreaterThan(100);
+    for (const q of conRegla) expect(q.explicacion.match(patron)?.[1], q.id).toBe(q.opciones[q.respuesta].slice(0, 3));
+  });
+
   it("es un monográfico sin RA propios, con un test por cada regla", () => {
     expect(m.monografico).toBe(true);
     expect(Object.keys(m.resultados_aprendizaje ?? {})).toEqual([]);

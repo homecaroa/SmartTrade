@@ -10,6 +10,13 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Incoterms: nivel 5, supuestos reales (21/12/2026)
+A petición del dueño, más casos prácticos que obliguen a pensar qué Incoterm conviene. Nivel nuevo «Elige el Incoterm
+idóneo: supuestos reales»: 6 tests × 20 = 120 preguntas (carretera y tren, mar, avión, importar a España, aduanas y
+seguros, negociación). Con el nivel 4 suman 180 supuestos. Todas «general». Banco: 3.714 preguntas. Prueba nueva: la
+explicación abre con la regla correcta (comprobada con mutación). Pendiente: nivel 6 de cálculo y la hoja de
+presentación para el profesorado, aplazada por el dueño.
+
 ## Portada de presentación (18/12/2026)
 Bloque de presentación arriba de la portada (`components/portada.tsx`): titular, cifras calculadas del propio contenido
 (preguntas del banco, asignaturas, casos y niveles jugables de la Campaña; ninguna escrita a mano) y cuatro tarjetas con

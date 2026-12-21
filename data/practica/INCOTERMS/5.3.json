@@ -1,0 +1,367 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "5.3",
+  "titulo": "Avión, mensajería y envíos urgentes",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-5.3-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Un distribuidor de recambios de Madrid envía un pedido urgente por avión a Bogotá. Contrata y paga la aerolínea hasta El Dorado, pero el riesgo debe pasar al cliente cuando entrega la carga en Barajas. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CPT Aeropuerto El Dorado, Bogotá",
+        "DAP Aeropuerto El Dorado, Bogotá",
+        "CFR Aeropuerto El Dorado, Bogotá",
+        "FCA Aeropuerto El Dorado, Bogotá"
+      ],
+      "respuesta": 0,
+      "explicacion": "Transporte pagado por el vendedor y riesgo transmitido al entregar al porteador en origen: CPT. CFR no sirve para avión.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Un contrato de envío por avión dice «FOB Aeropuerto de Madrid-Barajas». El comprador contrata la aerolínea. ¿Qué regla debería haberse usado?",
+      "opciones": [
+        "FAS Terminal de carga del aeropuerto de Madrid-Barajas",
+        "FCA Terminal de carga del aeropuerto de Madrid-Barajas",
+        "EXW Terminal de carga del aeropuerto de Madrid-Barajas",
+        "CPT Terminal de carga del aeropuerto de Madrid-Barajas"
+      ],
+      "respuesta": 1,
+      "explicacion": "FCA en la terminal de carga: el comprador contrata el transporte y el riesgo pasa al entregar al agente o a la aerolínea. FOB es una regla para barco y no sirve en avión.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Un contrato de envío por avión dice «CIF Aeropuerto de Miami». El vendedor paga el avión y el seguro. ¿Qué regla debería haberse usado?",
+      "opciones": [
+        "CFR Aeropuerto de Miami",
+        "CPT Aeropuerto de Miami",
+        "CIP Aeropuerto de Miami",
+        "DAP Aeropuerto de Miami"
+      ],
+      "respuesta": 2,
+      "explicacion": "CIP: avión, con transporte y seguro a cargo del vendedor; además exige por defecto la cobertura amplia (cláusulas A). CIF es solo para barco.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Un laboratorio envía vacunas de alto valor por avión a Lima. Paga el avión y el cliente exige que el laboratorio contrate un seguro con la cobertura más amplia hasta el aeropuerto de Lima. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CPT Aeropuerto Jorge Chávez, Lima",
+        "CIF Aeropuerto Jorge Chávez, Lima",
+        "FCA Aeropuerto de Madrid-Barajas",
+        "CIP Aeropuerto Jorge Chávez, Lima"
+      ],
+      "respuesta": 3,
+      "explicacion": "Transporte y seguro del vendedor en avión: CIP. Su cobertura por defecto (cláusulas A, por el 110 % del valor) es la más amplia, como pide el cliente.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Una tienda en línea de Barcelona vende a empresas de EE. UU. por mensajería puerta a puerta. Quiere que el cliente no pague nada al recibir el paquete, y la empresa de mensajería se ocupa de la importación por cuenta de la tienda, que paga los aranceles. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DDP Oficina del cliente en EE. UU.",
+        "DAP Oficina del cliente en EE. UU.",
+        "CPT Oficina del cliente en EE. UU.",
+        "CIP Oficina del cliente en EE. UU."
+      ],
+      "respuesta": 0,
+      "explicacion": "Si el vendedor asume también la importación y los aranceles, la regla es DDP. Con DAP el cliente pagaría los aranceles y los impuestos al recibir el envío.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Una tienda en línea vende a empresas de Noruega por mensajería puerta a puerta. Paga el envío y responde del paquete hasta la oficina del cliente, pero el cliente paga los aranceles y el IVA noruego al recibirlo. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DDP Oficina del cliente en Noruega",
+        "DAP Oficina del cliente en Noruega",
+        "CPT Oficina del cliente en Noruega",
+        "EXW Almacén de la tienda en España"
+      ],
+      "respuesta": 1,
+      "explicacion": "Transporte y riesgo del vendedor hasta destino, con la importación a cargo del cliente: DAP. Conviene avisar al cliente de que pagará aranceles e IVA al recibirlo.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-007",
+      "tipo": "opcion_unica",
+      "enunciado": "El cliente de una empresa de Madrid tiene cuenta con una empresa de mensajería internacional, que recoge los paquetes en las oficinas de la empresa. La empresa los prepara y tramita la exportación. ¿Qué regla es la idónea?",
+      "opciones": [
+        "EXW Oficinas del vendedor, Madrid",
+        "CPT Domicilio del cliente",
+        "FCA Oficinas del vendedor, Madrid",
+        "DAP Domicilio del cliente"
+      ],
+      "respuesta": 2,
+      "explicacion": "El comprador contrata y paga la mensajería, y el vendedor entrega en sus oficinas y despacha la exportación: FCA. En EXW la exportación sería del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de flores frescas las envía por avión a Tokio. El comprador japonés contrata la aerolínea y el exportador las entrega en la terminal de carga de El Prat. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FOB Terminal de carga del aeropuerto de Barcelona-El Prat",
+        "CPT Aeropuerto de Narita, Tokio",
+        "DAP Aeropuerto de Narita, Tokio",
+        "FCA Terminal de carga del aeropuerto de Barcelona-El Prat"
+      ],
+      "respuesta": 3,
+      "explicacion": "Por avión y con el transporte a cargo del comprador: FCA en la terminal de origen. Para mercancía perecedera, que el riesgo pase pronto evita discusiones sobre retrasos que el vendedor no controla.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Un fabricante fleta un avión de carga para llevar una máquina a Lagos. Paga el vuelo y responde de la máquina hasta que el avión aterriza. El comprador la descarga con sus medios y hace la importación. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Aeropuerto de Lagos",
+        "DPU Aeropuerto de Lagos",
+        "CPT Aeropuerto de Lagos",
+        "DDP Aeropuerto de Lagos"
+      ],
+      "respuesta": 0,
+      "explicacion": "En DAP el vendedor entrega en el medio de transporte que llega (el avión), listo para descargar. Como descarga y despacha el comprador, no es DPU ni DDP.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador envía por avión piezas a São Paulo y se compromete a dejarlas descargadas en la terminal de carga del aeropuerto de destino. El comprador las recoge allí y hace la importación. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Terminal de carga del aeropuerto de Guarulhos",
+        "DPU Terminal de carga del aeropuerto de Guarulhos",
+        "CPT Terminal de carga del aeropuerto de Guarulhos",
+        "CIP Terminal de carga del aeropuerto de Guarulhos"
+      ],
+      "respuesta": 1,
+      "explicacion": "Entregar descargado en destino, en este caso en una terminal de carga, es DPU. Con DAP la entrega sería en el avión, lista para descargar.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa envía mercancía a Ciudad de México en camión hasta Barajas, avión hasta México y camión hasta el almacén del cliente. Paga todo el trayecto y quiere que el riesgo pase al entregar al primer transportista. El cliente asegura. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CFR Almacén del cliente, Ciudad de México",
+        "DAP Almacén del cliente, Ciudad de México",
+        "CPT Almacén del cliente, Ciudad de México",
+        "FCA Almacén del cliente, Ciudad de México"
+      ],
+      "respuesta": 2,
+      "explicacion": "Transporte multimodal pagado por el vendedor sin asumir el riesgo del viaje: CPT. Con varios porteadores, el riesgo pasa al entregar al primero, salvo que se pacte otra cosa.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador propone «FOB Aeropuerto de Barajas» porque quiere que el riesgo pase cuando la mercancía esté dentro del avión. ¿Qué le responderías?",
+      "opciones": [
+        "Que FOB es correcta para avión si se añade la palabra «aéreo» detrás de la regla",
+        "Que en avión el riesgo pasa cuando el avión despega del aeropuerto, sin depender de la regla elegida",
+        "Que debe usar CFR, que es la regla prevista para la carga dentro del avión",
+        "Que FOB es para barco; con FCA el riesgo pasa al entregar a la aerolínea o a su agente"
+      ],
+      "respuesta": 3,
+      "explicacion": "No hay ninguna regla que transmita el riesgo «dentro del avión». En transporte aéreo, la entrega es al porteador o a su agente en la terminal, y la regla adecuada es FCA.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa manda por correo postal internacional un paquete de muestras de valor a un cliente de Toronto. Paga el envío y contrata un seguro con la cobertura más amplia por el 110 % del valor. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CIP Domicilio del cliente, Toronto",
+        "CPT Domicilio del cliente, Toronto",
+        "CIF Domicilio del cliente, Toronto",
+        "DAP Domicilio del cliente, Toronto"
+      ],
+      "respuesta": 0,
+      "explicacion": "Transporte y seguro pagados por el vendedor, con un modo que no es el barco: CIP. La cobertura descrita coincide con la que CIP exige por defecto.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Un cliente de Nueva York quiere que el vendedor pague el avión y el seguro, pero le basta la cobertura mínima para abaratar el precio. ¿Cómo debería escribirse?",
+      "opciones": [
+        "CIF Aeropuerto JFK, Nueva York, porque CIF ya lleva por defecto la cobertura mínima",
+        "CIP Aeropuerto JFK, Nueva York, pactando expresamente la cobertura mínima",
+        "CPT Aeropuerto JFK, Nueva York, y que el vendedor asegure si quiere",
+        "CIP Aeropuerto JFK, Nueva York, porque CIP lleva la cobertura mínima"
+      ],
+      "respuesta": 1,
+      "explicacion": "CIP exige por defecto la cobertura amplia (cláusulas A), pero las partes pueden pactar una menor. CIF lleva la mínima por defecto, pero no sirve para avión.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador lleva la mercancía en su furgoneta hasta la terminal de carga de Barajas, donde la recoge el agente del comprador para enviarla a Manila. El exportador no la descarga. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Terminal de carga del aeropuerto de Madrid-Barajas",
+        "DPU Terminal de carga del aeropuerto de Madrid-Barajas",
+        "FCA Terminal de carga del aeropuerto de Madrid-Barajas",
+        "EXW Almacén del vendedor, Madrid"
+      ],
+      "respuesta": 2,
+      "explicacion": "FCA en un lugar distinto de las instalaciones del vendedor: la entrega es en su vehículo, listo para descargar, y el riesgo pasa al llegar. DAP y DPU son reglas de destino, no de origen.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa de moda de Valencia envía por avión a una tienda de Sídney. Paga el avión hasta Sídney, pero el cliente asume el riesgo desde que la mercancía se entrega en Valencia y no quiere seguro del vendedor. El cliente despacha. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CIP Aeropuerto de Sídney",
+        "DAP Aeropuerto de Sídney",
+        "CFR Aeropuerto de Sídney",
+        "CPT Aeropuerto de Sídney"
+      ],
+      "respuesta": 3,
+      "explicacion": "Transporte pagado, riesgo transmitido en origen y sin seguro obligatorio del vendedor: CPT. En avión, CFR no sirve.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Un fabricante envía por avión recambios urgentes a un taller de Helsinki. Paga el avión y el último tramo en furgoneta y responde de ellos hasta el taller. El taller los descarga. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Taller del cliente, Helsinki",
+        "DPU Taller del cliente, Helsinki",
+        "CPT Taller del cliente, Helsinki",
+        "DDP Taller del cliente, Helsinki"
+      ],
+      "respuesta": 0,
+      "explicacion": "Transporte y riesgo del vendedor hasta destino, con descarga del comprador: DAP. Dentro de la UE no hay importación, así que DDP no añade nada.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa vende a un cliente de Querétaro (México) y se envía por avión. El cliente quiere un precio con todo incluido, también los aranceles mexicanos. La empresa tiene una filial en México que puede actuar como importadora. El cliente descarga. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Fábrica del cliente, Querétaro",
+        "DDP Fábrica del cliente, Querétaro",
+        "CIP Fábrica del cliente, Querétaro",
+        "DPU Fábrica del cliente, Querétaro"
+      ],
+      "respuesta": 1,
+      "explicacion": "Todo incluido hasta destino, con importación y aranceles a cargo del vendedor: DDP. Es viable porque la filial puede actuar como importadora.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Una joyería de Córdoba envía por avión joyas de mucho valor a una tienda de Ginebra. Quiere responder de ellas hasta la tienda, con su propio seguro y transporte de valores. La tienda hace la importación. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CIP Tienda del cliente, Ginebra",
+        "CPT Tienda del cliente, Ginebra",
+        "DAP Tienda del cliente, Ginebra",
+        "DDP Tienda del cliente, Ginebra"
+      ],
+      "respuesta": 2,
+      "explicacion": "Si el vendedor quiere el riesgo de todo el viaje, la regla es D. Como la importación es del cliente, DAP. Con CIP o CPT el riesgo pasaría al cliente al salir de Córdoba.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.3-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa de Chicago compra componentes a tres proveedores europeos y quiere compararlos en igualdad: todos con el precio en el aeropuerto de salida, y contratar ella los vuelos con su agente de carga. ¿Qué regla debería pedir a los tres?",
+      "opciones": [
+        "EXW Fábrica de cada proveedor, para pagar menos en origen y recoger allí",
+        "FOB Aeropuerto de salida de cada proveedor",
+        "CPT Aeropuerto de Chicago O'Hare, para los tres por igual",
+        "FCA Terminal de carga del aeropuerto de salida de cada uno"
+      ],
+      "respuesta": 3,
+      "explicacion": "Si el comprador contrata el transporte aéreo, FCA en la terminal de salida. Además, al pedir la misma regla a todos, los precios se pueden comparar. FOB no sirve para avión.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

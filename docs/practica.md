@@ -505,8 +505,24 @@ corregida para decir exactamente qué se leyó y qué no.
   - Sesgo de longitud del nivel: 47 % al redactarlo; tras reescribir 17 preguntas, ninguna correcta es la más larga ni
     la más corta en el nivel. Módulo: 17 % más larga, 6 % más corta. La auditoría avisó de distractores absolutos
     («solo», «siempre», «nada») en cuatro preguntas; reescritos.
-- **Pendiente:** nivel 5 (ejercicios de cálculo).
-- **Fuentes y verificación:** 50 preguntas oficiales, 6 de fuente secundaria y 85 generales.
+- **Nivel 5, elige el Incoterm idóneo: supuestos reales (21/12/2026):** 6 tests × 20 = 120 preguntas. Lo pidió el
+  dueño: más supuestos que obliguen a pensar qué regla conviene, no solo a recordar qué dice cada una. Cada enunciado
+  es una operación con sus datos (medio de transporte, quién contrata, quién puede despachar, dónde se carga y se
+  descarga, qué quiere evitar cada parte) y las cuatro opciones son reglas con su lugar nombrado.
+  - 5.1 carretera y ferrocarril; 5.2 mar (contenedor, granel, carga suelta); 5.3 avión y mensajería; 5.4 importar a
+    España; 5.5 aduanas, licencias, cobros y seguros; 5.6 supuestos completos de negociación.
+  - Criterios: 0622-RA3.a (elegir la regla), 0622-RA7.f (seguro) y 0627-RA4.g (aduanas).
+  - Todas «general»: mecánica estable de las reglas aplicada a casos inventados; no contrastadas con el texto de la
+    ICC, que es de pago.
+  - Sesgo de longitud del nivel: corregido a 0 (ninguna correcta es la más larga ni la más corta). Módulo: 7 % más
+    larga, 3 % más corta.
+  - Prueba propia (`tests/incoterms.test.ts`): la primera regla que nombra la explicación es la de la opción
+    correcta. La primera versión solo exigía que «apareciera», y la mutación (cambiar la respuesta de 5.2-004 a CFR)
+    seguía en verde porque la explicación también nombraba la regla descartada; se reescribieron 9 explicaciones para
+    que abran con la regla correcta y ahora la mutación sale roja.
+- **Pendiente:** nivel 6 (ejercicios de cálculo).
+- **Fuentes y verificación (recuento del 21/12/2026, 500 preguntas):** 112 oficiales, 7 de fuente secundaria y 381
+  generales.
   - **Oficial:** solo lo leído de la ICC el 03/12/2026. La nota de orientación sobre Incoterms 2020 y riesgo
     arancelario (abril de 2025) da, regla a regla, quién despacha la exportación, quién despacha la importación y quién
     paga los aranceles. La página de Incoterms 2020 de la ICC da los cambios de 2020 (cláusulas C en CIF y A en CIP,

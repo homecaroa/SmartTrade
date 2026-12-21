@@ -4231,6 +4231,88 @@
       }
      ],
      "en_alcance": true
+    },
+    {
+     "num": 5,
+     "titulo": "Elige el Incoterm idóneo: supuestos reales",
+     "ra": [],
+     "apartados": [
+      {
+       "id": "5.1",
+       "titulo": "Exportar por carretera y ferrocarril"
+      },
+      {
+       "id": "5.2",
+       "titulo": "Exportar por mar: contenedor, granel y carga suelta"
+      },
+      {
+       "id": "5.3",
+       "titulo": "Avión, mensajería y envíos urgentes"
+      },
+      {
+       "id": "5.4",
+       "titulo": "Importar a España: qué regla pedir al proveedor"
+      },
+      {
+       "id": "5.5",
+       "titulo": "Aduanas, licencias, cobros y seguros"
+      },
+      {
+       "id": "5.6",
+       "titulo": "Supuestos completos: negociar la regla"
+      }
+     ],
+     "tests": [
+      {
+       "id": "5.1",
+       "titulo": "Exportar por carretera y ferrocarril",
+       "apartados": [
+        "5.1"
+       ],
+       "archivo": "INCOTERMS/5.1"
+      },
+      {
+       "id": "5.2",
+       "titulo": "Exportar por mar: contenedor, granel y carga suelta",
+       "apartados": [
+        "5.2"
+       ],
+       "archivo": "INCOTERMS/5.2"
+      },
+      {
+       "id": "5.3",
+       "titulo": "Avión, mensajería y envíos urgentes",
+       "apartados": [
+        "5.3"
+       ],
+       "archivo": "INCOTERMS/5.3"
+      },
+      {
+       "id": "5.4",
+       "titulo": "Importar a España: qué regla pedir al proveedor",
+       "apartados": [
+        "5.4"
+       ],
+       "archivo": "INCOTERMS/5.4"
+      },
+      {
+       "id": "5.5",
+       "titulo": "Aduanas, licencias, cobros y seguros",
+       "apartados": [
+        "5.5"
+       ],
+       "archivo": "INCOTERMS/5.5"
+      },
+      {
+       "id": "5.6",
+       "titulo": "Supuestos completos: negociar la regla",
+       "apartados": [
+        "5.6"
+       ],
+       "archivo": "INCOTERMS/5.6"
+      }
+     ],
+     "en_alcance": true
     }
    ]
   }
