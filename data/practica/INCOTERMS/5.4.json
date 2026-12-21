@@ -1,0 +1,367 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "5.4",
+  "titulo": "Importar a España: qué regla pedir al proveedor",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-5.4-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Valencia tiene un contrato anual con una naviera con muy buenas tarifas. Compra a un fabricante chino que entrega los contenedores en la terminal de Ningbo. ¿Qué regla debería pedir?",
+      "opciones": [
+        "FCA Terminal de contenedores de Ningbo",
+        "CIF Puerto de Valencia",
+        "FOB Puerto de Ningbo",
+        "DAP Almacén de la importadora, Valencia"
+      ],
+      "respuesta": 0,
+      "explicacion": "Si la importadora contrata la naviera, le conviene una regla F. En contenedor entregado en terminal, FCA: el riesgo pasa en la terminal, que es donde realmente se entrega.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Valencia compra a un proveedor de Estambul. Quiere que el proveedor pague el camión hasta su almacén, pero asumir ella el riesgo desde Estambul, porque su póliza flotante cubre todas sus importaciones. ¿Qué regla debería pedir?",
+      "opciones": [
+        "CIP Almacén de la importadora, Valencia",
+        "CPT Almacén de la importadora, Valencia",
+        "DAP Almacén de la importadora, Valencia",
+        "FCA Almacén del proveedor, Estambul"
+      ],
+      "respuesta": 1,
+      "explicacion": "Transporte pagado por el proveedor y riesgo del comprador desde el origen, sin seguro del vendedor: CPT. Con CIP pagaría un segundo seguro que no necesita.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de piensos compra soja a granel en Brasil y fleta ella el buque. El proveedor carga la soja a bordo en el puerto de Paranaguá. ¿Qué regla debería pedir?",
+      "opciones": [
+        "FCA Puerto de Paranaguá",
+        "CFR Puerto de Tarragona",
+        "FOB Puerto de Paranaguá",
+        "FAS Puerto de Paranaguá"
+      ],
+      "respuesta": 2,
+      "explicacion": "Granel cargado a bordo por el vendedor en un buque que fleta el comprador: FOB.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Zaragoza compra a un fabricante de Lyon y manda su propio camión a la fábrica, donde el fabricante lo carga. ¿Qué regla debería pedir?",
+      "opciones": [
+        "EXW Fábrica del proveedor, Lyon",
+        "DAP Almacén de la importadora, Zaragoza",
+        "CPT Almacén de la importadora, Zaragoza",
+        "FCA Fábrica del proveedor, Lyon"
+      ],
+      "respuesta": 3,
+      "explicacion": "El comprador contrata el transporte y el vendedor carga en su fábrica: FCA. En EXW cargar no sería obligación del vendedor.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Madrid necesita con urgencia piezas de un proveedor de Boston. Tiene un agente de carga aérea con tarifas pactadas, que recogerá las piezas en el almacén del proveedor. ¿Qué regla debería pedir?",
+      "opciones": [
+        "FCA Almacén del proveedor, Boston",
+        "CPT Aeropuerto de Madrid-Barajas",
+        "FOB Aeropuerto de Boston",
+        "DAP Almacén de la importadora, Madrid"
+      ],
+      "respuesta": 0,
+      "explicacion": "La importadora contrata el transporte aéreo: regla F. En el almacén del proveedor, FCA, que además obliga al proveedor a despachar la exportación en EE. UU.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Un proveedor chino ofrece «EXW Fábrica, Shenzhen» a una importadora española, que no puede hacer la exportación en China. ¿Qué regla debería pedir a cambio?",
+      "opciones": [
+        "EXW Fábrica del proveedor con un agente local",
+        "FCA Fábrica del proveedor, Shenzhen",
+        "DDP Almacén de la importadora en España",
+        "FAS Puerto de Shenzhen"
+      ],
+      "respuesta": 1,
+      "explicacion": "FCA en la fábrica: el vendedor despacha la exportación y carga en sus instalaciones. En EXW la exportación correría a cargo del comprador, que no puede hacerla.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Sevilla deduce el IVA de importación y quiere controlar el despacho y el valor en aduana. Pide que el proveedor marroquí se encargue del camión y responda de la mercancía hasta su almacén. ¿Qué regla debería pedir?",
+      "opciones": [
+        "DDP Almacén de la importadora, Sevilla",
+        "CPT Almacén de la importadora, Sevilla",
+        "DAP Almacén de la importadora, Sevilla",
+        "FCA Almacén del proveedor, Tánger"
+      ],
+      "respuesta": 2,
+      "explicacion": "Transporte y riesgo del proveedor hasta el almacén, con la importación a cargo de la importadora: DAP. En DDP el despacho y los impuestos los haría el proveedor.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora compra en Vietnam y quiere que el proveedor pague el flete hasta Valencia y contrate un seguro con la cobertura amplia. La mercancía va en contenedor. ¿Qué regla debería pedir?",
+      "opciones": [
+        "CIF Puerto de Valencia",
+        "CFR Puerto de Valencia",
+        "FCA Terminal de Ho Chi Minh",
+        "CIP Puerto de Valencia"
+      ],
+      "respuesta": 3,
+      "explicacion": "Flete y seguro del vendedor con contenedor: CIP, que además lleva por defecto la cobertura amplia. Con CIF la cobertura mínima bastaría para cumplir.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Almería compra a un proveedor de Tánger y usa su transportista habitual, que cruza el Estrecho. El proveedor carga en su almacén y despacha la exportación en Marruecos. ¿Qué regla debería pedir?",
+      "opciones": [
+        "FCA Almacén del proveedor, Tánger",
+        "EXW Almacén del proveedor, Tánger",
+        "FOB Puerto de Tánger Med",
+        "CPT Almacén de la importadora, Almería"
+      ],
+      "respuesta": 0,
+      "explicacion": "Transporte contratado por la importadora, con carga y exportación a cargo del proveedor: FCA en el almacén del proveedor.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Valencia quiere contratar ella el flete y pide ofertas a dos proveedores de Asia. Uno ofrece FOB y otro CIF, y la mercancía va en contenedor. ¿Qué regla debería pedir a los dos?",
+      "opciones": [
+        "CIF Puerto de Valencia, para no tener que contratar ningún flete",
+        "FCA Terminal de contenedores del puerto de origen",
+        "EXW Fábrica de cada proveedor",
+        "DAP Almacén de la importadora, Valencia"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si quiere contratar el flete, le conviene una regla F. En contenedor, FCA en la terminal. Además, pedir la misma regla a los dos permite comparar las ofertas.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de fertilizantes compra a granel en Marruecos. El proveedor fleta el buque hasta Huelva y la importadora tiene una póliza que asegura todas sus compras. ¿Qué regla debería pedir?",
+      "opciones": [
+        "CIF Puerto de Huelva",
+        "CPT Puerto de Huelva",
+        "CFR Puerto de Huelva",
+        "FOB Puerto de Jorf Lasfar"
+      ],
+      "respuesta": 2,
+      "explicacion": "Granel por barco con flete del vendedor y sin seguro del vendedor, porque ya asegura la importadora: CFR.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Zaragoza compra a la India. El proveedor tiene buenas tarifas de transporte y acepta responder de la mercancía hasta el almacén de Zaragoza, en el interior. La importadora descarga y despacha. ¿Qué regla debería pedir?",
+      "opciones": [
+        "CIF Puerto de Valencia",
+        "DPU Almacén de la importadora, Zaragoza",
+        "CPT Almacén de la importadora, Zaragoza",
+        "DAP Almacén de la importadora, Zaragoza"
+      ],
+      "respuesta": 3,
+      "explicacion": "Transporte y riesgo del proveedor hasta el almacén, con descarga e importación a cargo de la importadora: DAP. CIF dejaría el riesgo del viaje en la importadora y la entrega en el puerto.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora compra a cinco proveedores chinos y su transitario consolida la mercancía en su almacén de Shenzhen antes de cargarla en un contenedor. ¿Qué regla debería pedir a cada proveedor?",
+      "opciones": [
+        "FCA Almacén del transitario, Shenzhen",
+        "FOB Puerto de Shenzhen",
+        "EXW Fábrica de cada uno de los proveedores",
+        "CFR Puerto de Valencia"
+      ],
+      "respuesta": 0,
+      "explicacion": "Cada proveedor entrega en el almacén del transitario del comprador: FCA en ese almacén. FOB obligaría a cada proveedor a responder hasta que el contenedor estuviera a bordo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora compra en Corea y quiere que el proveedor pague el flete hasta Valencia y le entregue los contenedores descargados en la terminal del puerto. Ella hace la importación. ¿Qué regla debería pedir?",
+      "opciones": [
+        "DAP Terminal de contenedores del puerto de Valencia",
+        "DPU Terminal de contenedores del puerto de Valencia",
+        "CFR Terminal de contenedores del puerto de Valencia",
+        "CPT Terminal de contenedores del puerto de Valencia"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si el vendedor entrega descargado en destino, la regla es DPU, que admite una terminal como lugar.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Madrid no tiene agente de aduanas y no quiere ocuparse de nada. El proveedor estadounidense tiene un representante aduanero en España y acepta hacer la importación. ¿Qué regla debería pedir?",
+      "opciones": [
+        "DAP Almacén de la importadora, Madrid",
+        "CIP Almacén de la importadora, Madrid",
+        "DDP Almacén de la importadora, Madrid",
+        "DPU Almacén de la importadora, Madrid"
+      ],
+      "respuesta": 2,
+      "explicacion": "Importación y aranceles a cargo del vendedor: DDP. Es viable porque el proveedor puede hacer la importación en España. La importadora debe saber que, en DDP, el IVA de importación lo paga el proveedor y ella no lo deduce en su declaración.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Bilbao compra a un proveedor de Leeds (Reino Unido) que ofrece EXW. La importadora no tiene representante aduanero en el Reino Unido. ¿Qué regla debería pedir?",
+      "opciones": [
+        "EXW Almacén del proveedor, Leeds",
+        "DAP Almacén de la importadora, Bilbao",
+        "FAS Puerto de Liverpool",
+        "FCA Almacén del proveedor, Leeds"
+      ],
+      "respuesta": 3,
+      "explicacion": "Tras el Brexit hay exportación en el Reino Unido. Si la importadora no puede hacerla, debe pedir FCA, en la que la exportación corre a cargo del proveedor.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de madera tropical fleta el buque en Douala (Camerún). Los estibadores que contrata ella cargan los troncos desde el muelle. ¿Qué regla debería pedir?",
+      "opciones": [
+        "FAS Puerto de Douala",
+        "FOB Puerto de Douala",
+        "FCA Puerto de Douala",
+        "CFR Puerto de Vigo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Si la carga a bordo la hace el comprador, el vendedor entrega al costado del buque: FAS.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora compra en Japón y el envío va por avión. El proveedor paga el avión hasta Barajas, y la importadora asume el riesgo desde Tokio, porque tiene su propio seguro. ¿Qué regla debería pedir?",
+      "opciones": [
+        "CIP Aeropuerto de Madrid-Barajas",
+        "CPT Aeropuerto de Madrid-Barajas",
+        "CFR Aeropuerto de Madrid-Barajas",
+        "DAP Aeropuerto de Madrid-Barajas"
+      ],
+      "respuesta": 1,
+      "explicacion": "Transporte pagado por el proveedor y riesgo del comprador desde el origen, sin seguro del vendedor: CPT.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Badajoz compra a un proveedor de Oporto que no tiene personal de carga. La importadora manda un camión con plataforma elevadora y su conductor carga solo. ¿Qué regla debería pedir?",
+      "opciones": [
+        "FCA Almacén del proveedor, Oporto",
+        "DAP Almacén de la importadora, Badajoz",
+        "EXW Almacén del proveedor, Oporto",
+        "CPT Almacén de la importadora, Badajoz"
+      ],
+      "respuesta": 2,
+      "explicacion": "Dentro de la UE no hay exportación que despachar. Si el proveedor no carga y lo hace el comprador, EXW refleja la operación.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.4-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Una importadora de Valencia compra a un proveedor de Turquía. El proveedor organiza el camión y responde de la mercancía hasta el almacén. La importadora descarga y hace la importación. ¿Qué regla debería pedir?",
+      "opciones": [
+        "DDP Almacén de la importadora, Valencia",
+        "DPU Almacén de la importadora, Valencia",
+        "CIP Almacén de la importadora, Valencia",
+        "DAP Almacén de la importadora, Valencia"
+      ],
+      "respuesta": 3,
+      "explicacion": "Transporte y riesgo del proveedor hasta el almacén, con descarga e importación de la importadora: DAP.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    }
+  ]
+}

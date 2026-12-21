@@ -1,0 +1,367 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "5.5",
+  "titulo": "Aduanas, licencias, cobros y seguros",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-5.5-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de harina a granel cobra con un crédito documentario que exige un conocimiento de embarque «a bordo». Paga el flete hasta Argel y el comprador asegura la mercancía. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CFR Puerto de Argel",
+        "CPT Puerto de Argel",
+        "CIF Puerto de Argel",
+        "DAP Puerto de Argel"
+      ],
+      "respuesta": 0,
+      "explicacion": "Granel entregado a bordo, con flete del vendedor y sin seguro del vendedor: CFR. Además, el conocimiento a bordo encaja con una entrega a bordo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Un fabricante vende equipos de doble uso, que necesitan una licencia de exportación que solo él puede pedir. El comprador recoge con su camión en la fábrica. ¿Qué regla es la idónea?",
+      "opciones": [
+        "EXW Fábrica del vendedor",
+        "FCA Fábrica del vendedor",
+        "DAP Almacén del comprador",
+        "FAS Puerto de salida"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si la licencia de exportación solo la puede tramitar el vendedor, la exportación debe ser suya: FCA. En EXW la exportación es del comprador.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador vende a Argelia una mercancía que necesita una licencia de importación que solo el comprador puede obtener. El exportador se encarga del transporte hasta el almacén de Argel. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DDP Almacén del comprador, Argel",
+        "CIF Puerto de Argel",
+        "DAP Almacén del comprador, Argel",
+        "EXW Almacén del vendedor"
+      ],
+      "respuesta": 2,
+      "explicacion": "La importación debe ser del comprador, que es quien puede obtener la licencia. Con el transporte y el riesgo del vendedor hasta el almacén, DAP.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador cobra con una remesa documentaria y quiere ser él quien contrate la naviera para recibir el conocimiento de embarque y entregarlo al banco. Envía contenedores y el comprador asegura. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FCA Terminal de origen",
+        "CIP Puerto de destino",
+        "EXW Almacén del vendedor",
+        "CPT Puerto de destino"
+      ],
+      "respuesta": 3,
+      "explicacion": "Si el vendedor contrata el transporte, recibe el documento de transporte y puede controlarlo hasta cobrar. En contenedor y sin seguro del vendedor, CPT.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-005",
+      "tipo": "opcion_unica",
+      "enunciado": "El crédito documentario de un comprador de Lima exige, entre los documentos, una póliza de seguro a nombre del comprador. La mercancía va en contenedor y el vendedor paga el flete. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CIP Puerto del Callao",
+        "CPT Puerto del Callao",
+        "CFR Puerto del Callao",
+        "FCA Terminal de origen"
+      ],
+      "respuesta": 0,
+      "explicacion": "Si el vendedor debe aportar la póliza de seguro y paga el flete, la regla es C con seguro. En contenedor, CIP.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador vende fuera de la UE y, para no cobrar IVA, tiene que poder acreditar que la mercancía salió de la UE. El comprador propone EXW. ¿Qué regla le conviene proponer?",
+      "opciones": [
+        "EXW Almacén del vendedor",
+        "FCA Almacén del vendedor",
+        "FAS Puerto de salida",
+        "DDP Almacén del comprador"
+      ],
+      "respuesta": 1,
+      "explicacion": "FCA: el vendedor despacha la exportación y tiene la prueba de salida que necesita para la exención del IVA. En EXW la exportación la hace el comprador y el vendedor puede quedarse sin esa prueba.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de fresas a Polonia sabe que el cliente solo pagará si la fruta llega en buen estado. Contrata el camión frigorífico y quiere controlar la cadena de frío hasta destino. El cliente descarga. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CPT Almacén del cliente, Varsovia",
+        "FCA Almacén del vendedor",
+        "DAP Almacén del cliente, Varsovia",
+        "CIP Almacén del cliente, Varsovia"
+      ],
+      "respuesta": 2,
+      "explicacion": "Si el vendedor asume el riesgo del viaje, la regla es D. Con la descarga a cargo del cliente, DAP. Con CPT o CIP, el riesgo de la cadena de frío sería del cliente desde el origen.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Un cliente de Francia pide a un exportador español una venta DDP. ¿Qué le conviene responder?",
+      "opciones": [
+        "Que DDP es obligatoria en la UE para que el cliente no pague nada al recibir la mercancía",
+        "Que DDP no se puede usar entre países de la UE porque lo prohíbe expresamente la normativa europea de aduanas",
+        "Que tiene que usar CIF, que es la regla prevista para las ventas entre países de la UE",
+        "Que DAP basta: en la UE no hay aduana ni aranceles, y el IVA de la venta sigue sus propias normas"
+      ],
+      "respuesta": 3,
+      "explicacion": "Dentro de la UE no hay despacho de importación ni aranceles. DDP puede confundir sobre el IVA, que en las entregas intracomunitarias entre empresas se rige por la ley del IVA, no por la regla.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa de Valencia vende a un cliente de Las Palmas. Organiza el transporte y responde hasta el almacén del cliente, pero no quiere hacer la importación en Canarias ni pagar sus impuestos. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Almacén del cliente, Las Palmas",
+        "DDP Almacén del cliente, Las Palmas",
+        "CPT Almacén del cliente, Las Palmas",
+        "EXW Almacén del vendedor, Valencia"
+      ],
+      "respuesta": 0,
+      "explicacion": "Canarias está fuera del territorio del IVA y hay trámites aduaneros. Transporte y riesgo del vendedor hasta el almacén, con la importación en Canarias a cargo del cliente: DAP.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador vende a un país con riesgo político alto y quiere que el riesgo de la mercancía pase al comprador lo antes posible. El comprador paga por adelantado y contrata el transporte. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Almacén del comprador, en destino",
+        "FCA Almacén del vendedor, en origen",
+        "CIP Almacén del comprador",
+        "DPU Almacén del comprador"
+      ],
+      "respuesta": 1,
+      "explicacion": "Si el vendedor quiere desprenderse pronto del riesgo y el comprador contrata el transporte, una regla F en su almacén: FCA.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de maíz a granel paga el flete y el seguro, pero el comprador quiere la cobertura más amplia, no la mínima. ¿Qué regla y qué pacto?",
+      "opciones": [
+        "CIF Puerto de destino, sin pactar nada sobre la cobertura",
+        "CIP Puerto de destino, para cargar el maíz a granel en el buque",
+        "CIF Puerto de destino, pactando la cobertura de las cláusulas A",
+        "CFR Puerto de destino, y que el vendedor asegure si lo desea"
+      ],
+      "respuesta": 2,
+      "explicacion": "En CIF la cobertura por defecto es la mínima (cláusulas C). Para el granel, CIF sigue siendo la regla adecuada, pero hay que pactar la cobertura más amplia si el comprador la quiere.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de pinturas, mercancía peligrosa por carretera, vende a una planta de Colonia. Contrata a un transportista autorizado para mercancías peligrosas y quiere responder de la carga hasta la planta, que la descarga con su personal. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CPT Planta del cliente, Colonia",
+        "DPU Planta del cliente, Colonia",
+        "FCA Almacén del vendedor",
+        "DAP Planta del cliente, Colonia"
+      ],
+      "respuesta": 3,
+      "explicacion": "Transporte y riesgo del vendedor hasta destino, con descarga del cliente: DAP. Al contratar él el transporte, el vendedor controla que el transportista cumpla las normas de mercancías peligrosas.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-013",
+      "tipo": "opcion_unica",
+      "enunciado": "El comprador quiere guardar la mercancía sin despachar en un depósito aduanero de Róterdam e importarla poco a poco, según venda. El vendedor paga el transporte y responde hasta el depósito. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Depósito aduanero del comprador, Róterdam",
+        "DDP Depósito aduanero del comprador, Róterdam",
+        "CIF Puerto de Róterdam",
+        "EXW Almacén del vendedor"
+      ],
+      "respuesta": 0,
+      "explicacion": "El vendedor entrega en destino sin hacer la importación, que el comprador hará más tarde, al sacar la mercancía del depósito: DAP con el depósito como lugar.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador japonés quiere que el flete hasta Yokohama, pagado por el vendedor, incluya los gastos de descarga en la terminal de destino. La mercancía va en contenedor. ¿Qué es lo idóneo?",
+      "opciones": [
+        "CPT Terminal de Yokohama, porque CPT incluye la descarga en destino en todo caso",
+        "CPT Terminal de Yokohama, aclarando en el contrato que el flete incluye la descarga",
+        "DPU Terminal de Yokohama, porque es la única regla que menciona los gastos de destino",
+        "CFR Terminal de Yokohama, porque en CFR la descarga es del vendedor"
+      ],
+      "respuesta": 1,
+      "explicacion": "En CPT la descarga en destino es del comprador, salvo que esté incluida en el contrato de transporte del vendedor. Si se quiere incluir, conviene dejarlo escrito.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador quiere que la propiedad de la mercancía no pase al comprador hasta que cobre. ¿Qué regla le protege?",
+      "opciones": [
+        "DDP, porque el vendedor mantiene la propiedad hasta la entrega en destino",
+        "EXW, porque la mercancía no sale del almacén hasta que el comprador paga",
+        "Ninguna: los Incoterms no regulan la propiedad; hay que pactar una reserva de dominio",
+        "CIF, porque el vendedor conserva los documentos de transporte y con ellos la propiedad hasta el pago"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las reglas Incoterms reparten costes, riesgos y trámites, pero no dicen cuándo pasa la propiedad. Eso se pacta en el contrato de compraventa, por ejemplo con una cláusula de reserva de dominio.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador chino de chatarra a granel exige contratar él el flete con navieras de su país. El vendedor carga la chatarra a bordo en Bilbao. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CFR Puerto de Ningbo",
+        "FAS Puerto de Bilbao",
+        "CPT Puerto de Ningbo",
+        "FOB Puerto de Bilbao"
+      ],
+      "respuesta": 3,
+      "explicacion": "El comprador contrata el flete y el vendedor carga a bordo un granel: FOB.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador de cereal a granel ya tiene una póliza flotante para todas sus compras. El vendedor paga el flete hasta Alejandría. ¿Qué regla evita pagar dos seguros?",
+      "opciones": [
+        "CFR Puerto de Alejandría",
+        "CIF Puerto de Alejandría",
+        "CIP Puerto de Alejandría",
+        "DAP Puerto de Alejandría"
+      ],
+      "respuesta": 0,
+      "explicacion": "CFR es como CIF pero sin seguro del vendedor. Si el comprador ya asegura, CFR evita un seguro duplicado.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-018",
+      "tipo": "opcion_unica",
+      "enunciado": "El crédito documentario de un comprador de Kampala (Uganda) exige un seguro hasta su almacén. La mercancía va por barco hasta Mombasa y en camión hasta Kampala, y el vendedor paga todo el transporte. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CIF Puerto de Mombasa",
+        "CIP Almacén del comprador, Kampala",
+        "CPT Almacén del comprador, Kampala",
+        "CFR Puerto de Mombasa"
+      ],
+      "respuesta": 1,
+      "explicacion": "Con transporte multimodal hasta el interior, flete y seguro del vendedor: CIP con el almacén como lugar. CIF terminaría en el puerto de Mombasa.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de bloques de granito vende a un comprador que fleta el buque en Marín. El puerto exige que la estiba la contrate el armador, así que el vendedor solo puede dejar los bloques en el muelle. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FOB Puerto de Marín",
+        "FCA Puerto de Marín",
+        "FAS Puerto de Marín",
+        "CFR Puerto de destino"
+      ],
+      "respuesta": 2,
+      "explicacion": "Si el vendedor no puede cargar a bordo y entrega en el muelle, al costado del buque que contrata el comprador, la regla es FAS.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.5-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador vende estructuras metálicas a una obra de Tánger, donde el comprador no tiene grúas. El exportador las lleva en un camión pluma y las descarga. El comprador hace la importación. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Obra del comprador, Tánger",
+        "DDP Obra del comprador, Tánger",
+        "CPT Obra del comprador, Tánger",
+        "DPU Obra del comprador, Tánger"
+      ],
+      "respuesta": 3,
+      "explicacion": "La descarga en destino a cargo del vendedor solo la recoge DPU. La importación sigue siendo del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

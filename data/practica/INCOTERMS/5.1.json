@@ -1,0 +1,367 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "5.1",
+  "titulo": "Exportar por carretera y ferrocarril",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-5.1-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Un fabricante de embutidos de Salamanca vende a un supermercado de Oporto. El cliente envía su propio camión frigorífico a la fábrica y el fabricante lo carga con su muelle y sus carretillas. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FCA Fábrica del vendedor, Salamanca",
+        "EXW Fábrica del vendedor, Salamanca",
+        "DAP Supermercado del cliente, Oporto",
+        "CPT Supermercado del cliente, Oporto"
+      ],
+      "respuesta": 0,
+      "explicacion": "El transporte lo contrata el comprador, así que va una regla E o F. Como el vendedor carga en su fábrica, FCA: en EXW la carga no es obligación del vendedor y, si un palé se cae al cargar, el riesgo quedaría mal repartido.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa de Murcia vende fruta a una cadena alemana. Contrata y paga el camión frigorífico hasta el centro logístico de la cadena en Hamburgo y quiere responder de la fruta hasta que llegue, porque confía en su transportista. La cadena descarga. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CPT Centro logístico del cliente, Hamburgo",
+        "DAP Centro logístico del cliente, Hamburgo",
+        "DPU Centro logístico del cliente, Hamburgo",
+        "FCA Almacén del vendedor, Murcia"
+      ],
+      "respuesta": 1,
+      "explicacion": "El vendedor paga el transporte y asume el riesgo hasta destino: regla D. Como descarga el comprador, DAP. Con CPT pagaría el camión pero el riesgo del viaje sería del cliente, y con DPU tendría que descargar.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa de Zaragoza envía contenedores por tren a un cliente de Duisburgo. Paga el transporte ferroviario hasta la terminal de Duisburgo, pero el riesgo del viaje debe ser del cliente desde que entrega el contenedor al operador ferroviario en Zaragoza. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Terminal ferroviaria de Duisburgo",
+        "FCA Terminal ferroviaria de Duisburgo",
+        "CPT Terminal ferroviaria de Duisburgo",
+        "CFR Terminal ferroviaria de Duisburgo"
+      ],
+      "respuesta": 2,
+      "explicacion": "Vendedor que paga el transporte principal pero no asume su riesgo: regla C. Por tren, CPT (CFR solo sirve para barco). El riesgo pasa al entregar al primer porteador, aunque el lugar nombrado sea el de destino.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Un pequeño exportador de Toledo manda tres palés a un cliente de Bruselas por grupaje. El cliente contrata la agencia de grupaje y el exportador lleva los palés con su furgoneta hasta el almacén de la agencia en Madrid. ¿Qué regla es la idónea?",
+      "opciones": [
+        "EXW Almacén del vendedor, Toledo",
+        "FOB Almacén de la agencia de grupaje, Madrid",
+        "CPT Almacén del cliente, Bruselas",
+        "FCA Almacén de la agencia de grupaje, Madrid"
+      ],
+      "respuesta": 3,
+      "explicacion": "El comprador contrata el transporte y la entrega se hace en un punto distinto de la fábrica: FCA con ese lugar. El riesgo pasa cuando la furgoneta llega al almacén de la agencia, lista para descargar. FOB solo sirve para barco.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Un proveedor de piezas de Vitoria sirve a una planta de automóviles de Bratislava que trabaja «justo a tiempo» y exige recibir las piezas descargadas en el muelle de la línea de montaje. El proveedor contrata el transporte y tiene personal para descargar. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DPU Muelle de la planta del cliente, Bratislava",
+        "DAP Muelle de la planta del cliente, Bratislava",
+        "DDP Muelle de la planta del cliente, Bratislava",
+        "CPT Muelle de la planta del cliente, Bratislava"
+      ],
+      "respuesta": 0,
+      "explicacion": "DPU es la única regla en la que el vendedor descarga en destino. Con DAP la descarga sería del cliente. DDP no aporta nada dentro de la UE, donde no hay aduana, y además tampoco obliga a descargar.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa de Jaén vende a un importador de Casablanca. Se encarga del camión y del ferry hasta el almacén del importador y quiere responder de la mercancía hasta allí. El importador despacha la importación y paga los aranceles marroquíes. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DDP Almacén del importador, Casablanca",
+        "DAP Almacén del importador, Casablanca",
+        "CPT Almacén del importador, Casablanca",
+        "CIF Puerto de Casablanca"
+      ],
+      "respuesta": 1,
+      "explicacion": "Riesgo y transporte del vendedor hasta destino, con la importación a cargo del comprador: DAP. DDP pondría la importación y los aranceles a cargo del vendedor.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Un cliente británico pide precio DDP en su almacén de Birmingham. El exportador español puede organizar el camión hasta allí, pero no puede registrarse a efectos de IVA en el Reino Unido ni actuar como importador. ¿Qué regla le propondrías?",
+      "opciones": [
+        "DDP Almacén del cliente, Birmingham",
+        "EXW Almacén del vendedor en España",
+        "DAP Almacén del cliente, Birmingham",
+        "FCA Almacén del cliente, Birmingham"
+      ],
+      "respuesta": 2,
+      "explicacion": "DAP es lo razonable: el vendedor mantiene el transporte y el riesgo hasta el almacén y el cliente se ocupa de la importación. En DDP el vendedor haría la importación y pagaría aranceles e impuestos en destino, y no puede actuar como importador.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-008",
+      "tipo": "opcion_unica",
+      "enunciado": "Un fabricante de Girona vende maquinaria a un cliente de Basilea, que quiere recibirla sin hacer ningún trámite ni pagar nada más. El fabricante tiene un representante fiscal en Suiza y conoce los aranceles y el IVA suizos. El cliente descarga. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Nave del cliente, Basilea",
+        "DPU Nave del cliente, Basilea",
+        "CIP Nave del cliente, Basilea",
+        "DDP Nave del cliente, Basilea"
+      ],
+      "respuesta": 3,
+      "explicacion": "El cliente quiere que el vendedor se ocupe también de la importación: DDP. Es razonable aquí porque el vendedor tiene representante fiscal en Suiza y conoce el coste de la importación. La descarga sigue siendo del cliente.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa de Badajoz vende a un cliente de Lisboa, que manda un camión con plataforma elevadora y carga él mismo. La empresa no tiene muelle ni carretillas y la mercancía no pasa por ninguna aduana. ¿Qué regla es la idónea?",
+      "opciones": [
+        "EXW Almacén del vendedor, Badajoz",
+        "FCA Almacén del vendedor, Badajoz",
+        "DAP Almacén del cliente, Lisboa",
+        "CPT Almacén del cliente, Lisboa"
+      ],
+      "respuesta": 0,
+      "explicacion": "Dentro de la UE no hay despacho de exportación, que es el gran problema de EXW. Si además el vendedor no puede cargar y el comprador lo hace, EXW refleja bien lo que pasa: el vendedor solo pone la mercancía a disposición.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de Lleida envía contenedores por tren hasta Xi'an (China). Paga el transporte y el cliente le pide un seguro con la cobertura más amplia hasta la terminal de Xi'an. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CIF Terminal ferroviaria de Xi'an",
+        "CIP Terminal ferroviaria de Xi'an",
+        "CPT Terminal ferroviaria de Xi'an",
+        "DAP Terminal ferroviaria de Xi'an"
+      ],
+      "respuesta": 1,
+      "explicacion": "Transporte y seguro pagados por el vendedor con un modo que no es el barco: CIP. Desde 2020, CIP exige por defecto la cobertura amplia del Instituto (cláusulas A). CIF solo sirve para transporte marítimo.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Un contrato de venta a Burdeos dice «FOB Zaragoza». La mercancía sale en camión desde el almacén del vendedor, que lo carga y despacha, y el transporte lo contrata el cliente. ¿Qué regla debería haberse usado?",
+      "opciones": [
+        "FAS Almacén del vendedor, Zaragoza",
+        "EXW Almacén del vendedor, Zaragoza",
+        "FCA Almacén del vendedor, Zaragoza",
+        "CPT Almacén del cliente, Burdeos"
+      ],
+      "respuesta": 2,
+      "explicacion": "FCA con el almacén de Zaragoza como lugar: el comprador contrata el camión y el vendedor carga en su almacén. FOB es una regla para barco y Zaragoza no es un puerto.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa de Valencia vende a Lyon con un contrato «CIF Lyon». El vendedor paga el camión hasta Lyon y contrata el seguro. ¿Qué regla refleja bien esa operación?",
+      "opciones": [
+        "CFR Almacén del cliente, Lyon",
+        "DAP Almacén del cliente, Lyon",
+        "FCA Almacén del vendedor, Valencia",
+        "CIP Almacén del cliente, Lyon"
+      ],
+      "respuesta": 3,
+      "explicacion": "Transporte y seguro a cargo del vendedor, pero por carretera: CIP, no CIF, que es solo para barco. Además, CIP exige por defecto una cobertura más amplia que CIF.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador manda la mercancía en su camión hasta una plataforma de cruce de muelles en Le Boulou, en la frontera francesa. Allí el personal del cliente la pasa a sus propios camiones. El exportador responde de la mercancía hasta esa plataforma. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Plataforma de cruce de muelles, Le Boulou",
+        "DPU Plataforma de cruce de muelles, Le Boulou",
+        "FCA Plataforma de cruce de muelles, Le Boulou",
+        "CPT Plataforma de cruce de muelles, Le Boulou"
+      ],
+      "respuesta": 0,
+      "explicacion": "El vendedor lleva y asume el riesgo hasta la plataforma y no descarga: lo hace el personal del cliente. Eso es DAP con la plataforma como lugar. En DPU tendría que descargar él.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador quiere ofrecer a un cliente de Milán un precio con el transporte incluido hasta su almacén, pero sin responder de la mercancía durante el viaje ni contratar seguro. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Almacén del cliente, Milán",
+        "CPT Almacén del cliente, Milán",
+        "CIP Almacén del cliente, Milán",
+        "FCA Almacén del vendedor en España"
+      ],
+      "respuesta": 1,
+      "explicacion": "Transporte pagado sin riesgo del viaje ni seguro obligatorio: CPT. Con DAP respondería hasta Milán y con CIP tendría que asegurar.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Un fabricante de Huesca vende a una tienda de Andorra, fuera de la unión aduanera. El cliente recoge con su camión y su agente de aduanas hace la exportación en España y la importación en Andorra. El fabricante no quiere ni cargar. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FCA Almacén del vendedor, Huesca",
+        "DAP Tienda del cliente, Andorra la Vella",
+        "EXW Almacén del vendedor, Huesca",
+        "DDP Tienda del cliente, Andorra la Vella"
+      ],
+      "respuesta": 2,
+      "explicacion": "EXW encaja cuando el comprador puede hacer la exportación y cargar. Aquí tiene agente de aduanas para despachar en España, así que el gran riesgo de EXW (que el comprador no pueda exportar) no existe.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador entrega contenedores en la terminal ferroviaria de Madrid-Abroñigal al operador que ha contratado el comprador alemán, que paga el tren hasta Alemania. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FOB Terminal ferroviaria de Madrid-Abroñigal",
+        "CPT Terminal ferroviaria de Madrid-Abroñigal",
+        "EXW Terminal ferroviaria de Madrid-Abroñigal",
+        "FCA Terminal ferroviaria de Madrid-Abroñigal"
+      ],
+      "respuesta": 3,
+      "explicacion": "El comprador contrata el transporte principal y la entrega es en una terminal: FCA con ese lugar. FOB es marítima y CPT supondría que el vendedor paga el tren.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-017",
+      "tipo": "opcion_unica",
+      "enunciado": "Un contrato de venta a Alemania dice «DAP Alemania». ¿Cuál sería la forma idónea de escribir la regla?",
+      "opciones": [
+        "DAP Almacén del cliente, calle y número, Hamburgo, Incoterms® 2020",
+        "DAP Alemania, Incoterms® 2020, con entrega en cualquier lugar del país del comprador",
+        "DAP Puerto de Hamburgo o cualquier otro lugar de Alemania",
+        "DAP Hamburgo, con la versión de Incoterms que esté vigente"
+      ],
+      "respuesta": 0,
+      "explicacion": "La regla DAP está bien elegida, pero el lugar nombrado tiene que ser lo más preciso posible, porque allí pasan el riesgo y los costes. Y hay que citar la versión (Incoterms® 2020) para que no haya dudas sobre las reglas aplicables.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador envía a Atenas por carretera, con un tramo en ferri entre Bari y Patras. Paga todo el trayecto y quiere que el riesgo pase al cliente al entregar la mercancía al primer transportista en su fábrica. El cliente asegura. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CFR Almacén del cliente, Atenas",
+        "CPT Almacén del cliente, Atenas",
+        "CIF Almacén del cliente, Atenas",
+        "DAP Almacén del cliente, Atenas"
+      ],
+      "respuesta": 1,
+      "explicacion": "Con varios modos de transporte, aunque uno sea el barco, sirven las reglas para cualquier modo. Transporte pagado y riesgo transmitido en origen, sin seguro del vendedor: CPT.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador lleva un contenedor en camión hasta una terminal intermodal de Lyon y allí debe bajarlo del camión y dejarlo en la terminal, donde lo recoge el comprador. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Terminal intermodal de Lyon",
+        "FCA Terminal intermodal de Lyon",
+        "DPU Terminal intermodal de Lyon",
+        "CPT Terminal intermodal de Lyon"
+      ],
+      "respuesta": 2,
+      "explicacion": "Entregar descargado en destino es DPU, que vale para cualquier lugar, también una terminal. Por eso sustituyó en 2020 a la antigua regla DAT (entregado en terminal).",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.1-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Una empresa de Málaga vende a un importador de Rabat. Contrata y paga el camión y el ferri hasta el almacén del importador, pero quiere que el riesgo pase al cliente al cargar en Málaga. El importador asegura y despacha la importación. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Almacén del importador, Rabat",
+        "CFR Puerto de Tánger Med",
+        "FCA Almacén del importador, Rabat",
+        "CPT Almacén del importador, Rabat"
+      ],
+      "respuesta": 3,
+      "explicacion": "El vendedor paga el transporte hasta Rabat pero no responde del viaje: CPT. En CPT el vendedor despacha la exportación y el comprador la importación, como pide el caso.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    }
+  ]
+}

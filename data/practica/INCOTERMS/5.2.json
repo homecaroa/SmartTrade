@@ -1,0 +1,367 @@
+{
+  "modulo": "INCOTERMS",
+  "tema": "5.2",
+  "titulo": "Exportar por mar: contenedor, granel y carga suelta",
+  "preguntas": [
+    {
+      "id": "INCOTERMS-5.2-001",
+      "tipo": "opcion_unica",
+      "enunciado": "Una salinera de Torrevieja vende sal a granel a un comprador noruego, que fleta el buque. La salinera carga la sal a bordo con sus cintas transportadoras. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FOB Puerto de Torrevieja",
+        "FAS Puerto de Torrevieja",
+        "FCA Puerto de Torrevieja",
+        "CFR Puerto de Oslo"
+      ],
+      "respuesta": 0,
+      "explicacion": "Granel cargado a bordo por el vendedor en un buque que contrata el comprador: FOB. Con FAS el vendedor dejaría la sal en el muelle, al costado del buque.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-002",
+      "tipo": "opcion_unica",
+      "enunciado": "Una acería de Avilés vende bobinas de acero sin contenedor a un comprador de Lagos (Nigeria). Paga el flete hasta Lagos y quiere que el riesgo pase al cargar a bordo. El comprador contrata su propio seguro. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CIF Puerto de Lagos",
+        "CFR Puerto de Lagos",
+        "CPT Puerto de Lagos",
+        "FOB Puerto de Avilés"
+      ],
+      "respuesta": 1,
+      "explicacion": "Carga convencional por barco, flete pagado por el vendedor y riesgo a bordo en origen: CFR. Sin seguro a cargo del vendedor, no es CIF.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-003",
+      "tipo": "opcion_unica",
+      "enunciado": "Un fabricante de Bilbao vende una máquina de 40 toneladas, que va suelta en la bodega del buque, a un comprador de Veracruz. Paga el flete y el comprador le pide que asegure la máquina durante el viaje. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CFR Puerto de Veracruz",
+        "CIP Puerto de Veracruz",
+        "CIF Puerto de Veracruz",
+        "DAP Puerto de Veracruz"
+      ],
+      "respuesta": 2,
+      "explicacion": "Carga que no va en contenedor y se entrega a bordo: reglas marítimas. Flete y seguro del vendedor: CIF. CIP es para contenedores y otros modos; aquí la entrega a bordo encaja con CIF.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-004",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de Castellón envía contenedores a Shanghái. Paga el flete hasta Shanghái y el riesgo debe pasar al comprador cuando entrega el contenedor en la terminal de Valencia, días antes de cargarlo. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CFR Puerto de Shanghái",
+        "DAP Puerto de Shanghái",
+        "FCA Terminal de Valencia",
+        "CPT Puerto de Shanghái"
+      ],
+      "respuesta": 3,
+      "explicacion": "Con contenedor, la entrega real es en la terminal, no a bordo. Si el vendedor paga el flete y el riesgo pasa en la terminal, la regla es CPT. Con CFR el vendedor seguiría respondiendo en la terminal hasta que el contenedor estuviera a bordo.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-005",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador vende contenedores a un cliente de Santos (Brasil) y, por costumbre, escribe «CIF Santos». Entrega los contenedores en la terminal de Barcelona. ¿Qué regla sería la idónea?",
+      "opciones": [
+        "CIP Puerto de Santos",
+        "CFR Puerto de Santos",
+        "FOB Puerto de Barcelona",
+        "DAP Puerto de Santos"
+      ],
+      "respuesta": 0,
+      "explicacion": "Para contenedores entregados en terminal, la ICC recomienda las reglas para cualquier modo. Con flete y seguro del vendedor, CIP. Además, CIP exige por defecto una cobertura más amplia que CIF.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-006",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de madera en rollo vende a un comprador que fleta el buque en Huelva. El comprador contrata la estiba y el exportador deja los troncos en el muelle, junto al buque. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FOB Puerto de Huelva",
+        "FAS Puerto de Huelva",
+        "FCA Puerto de Huelva",
+        "EXW Puerto de Huelva"
+      ],
+      "respuesta": 1,
+      "explicacion": "Entrega al costado del buque, sin cargar a bordo, en un barco que contrata el comprador: FAS. El vendedor despacha la exportación.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 1,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-007",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador manda cinco palés a un cliente de Chile en grupaje marítimo. El cliente contrata a un transitario y el exportador entrega los palés en el almacén del transitario en Barcelona, donde se consolidan en un contenedor. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FOB Puerto de Barcelona",
+        "FAS Almacén del transitario, Barcelona",
+        "FCA Almacén del transitario, Barcelona",
+        "EXW Almacén del vendedor, Barcelona"
+      ],
+      "respuesta": 2,
+      "explicacion": "En grupaje, el vendedor entrega la mercancía en el almacén del transitario, mucho antes de que se cargue en el buque. Por eso conviene FCA en ese almacén y no FOB.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-008",
+      "tipo": "opcion_unica",
+      "enunciado": "El transportista que contrata el comprador lleva un contenedor vacío a la fábrica del vendedor, que lo llena, lo precinta y lo deja cargado en el camión. Después va al puerto de Valencia. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FOB Puerto de Valencia",
+        "EXW Fábrica del vendedor, Alcoy",
+        "FAS Puerto de Valencia",
+        "FCA Fábrica del vendedor, Alcoy"
+      ],
+      "respuesta": 3,
+      "explicacion": "La entrega se hace en la fábrica, en el vehículo del transportista del comprador, y el vendedor carga: FCA en la fábrica. Con FOB, el vendedor respondería del contenedor hasta que estuviera a bordo, sin controlar el trayecto.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-009",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador vende «FOB Valencia» un contenedor que entrega en la terminal cinco días antes de que salga el buque. Un incendio en la terminal lo destruye antes de cargarlo. ¿Qué regla le habría convenido usar?",
+      "opciones": [
+        "FCA Terminal de contenedores, Valencia",
+        "FAS Terminal de contenedores, Valencia",
+        "CFR Puerto de destino",
+        "EXW Almacén del vendedor, Valencia"
+      ],
+      "respuesta": 0,
+      "explicacion": "FCA en la terminal: el riesgo pasa al comprador al entregarle el contenedor allí. Con FOB, el riesgo del vendedor seguiría hasta que el contenedor está a bordo, aunque lo entregó cinco días antes en la terminal.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-010",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de aceite de Jaén lo vende a granel en un buque cisterna a un comprador de Yeda. Paga el flete y el comprador tiene su propia póliza de seguro para todas sus compras. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CIF Puerto de Yeda",
+        "CFR Puerto de Yeda",
+        "CPT Puerto de Yeda",
+        "FOB Puerto de Sevilla"
+      ],
+      "respuesta": 1,
+      "explicacion": "Granel por barco con flete pagado por el vendedor y sin seguro del vendedor: CFR. Si el comprador ya asegura, CIF le haría pagar un seguro duplicado.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-011",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de cemento vende a un comprador de Argel y quiere entregar la mercancía en el puerto de Argel ya descargada del buque y depositada en el muelle. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Muelle del puerto de Argel",
+        "CIF Puerto de Argel",
+        "DPU Muelle del puerto de Argel",
+        "CFR Puerto de Argel"
+      ],
+      "respuesta": 2,
+      "explicacion": "Entregar descargado en destino es DPU, que admite como lugar un muelle o una terminal. Con DAP la entrega es en el buque, lista para descargar.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-012",
+      "tipo": "opcion_unica",
+      "enunciado": "Un fabricante español monta una planta llave en mano en Antofagasta (Chile). Su filial chilena puede actuar como importadora y el contrato le obliga a ponerlo todo en la obra, con aranceles pagados. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Obra del comprador, Antofagasta",
+        "CIF Puerto de Antofagasta",
+        "DPU Puerto de Antofagasta",
+        "DDP Obra del comprador, Antofagasta"
+      ],
+      "respuesta": 3,
+      "explicacion": "El vendedor asume el transporte, el riesgo y la importación hasta la obra: DDP. Es viable porque tiene una filial en Chile que puede hacer la importación.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-013",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador vende contenedores a un comprador de Nueva Jersey. Asume el flete y el riesgo hasta el almacén del comprador, que despacha la importación y paga los aranceles. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DAP Almacén del comprador, Nueva Jersey",
+        "DDP Almacén del comprador, Nueva Jersey",
+        "CIP Almacén del comprador, Nueva Jersey",
+        "CFR Puerto de Nueva York"
+      ],
+      "respuesta": 0,
+      "explicacion": "Riesgo y transporte del vendedor hasta el destino, con la importación a cargo del comprador: DAP. Este reparto del riesgo arancelario es el que recomienda la ICC cuando el vendedor no controla los aranceles de destino.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-014",
+      "tipo": "opcion_unica",
+      "enunciado": "Un fabricante vende un transformador de 200 toneladas a una eléctrica sudafricana. Asume el flete y el riesgo hasta que el buque llega a Durban. La eléctrica lo descarga del buque con sus propias grúas flotantes. ¿Qué regla es la idónea?",
+      "opciones": [
+        "DPU Puerto de Durban",
+        "DAP Puerto de Durban",
+        "CFR Puerto de Durban",
+        "FAS Puerto de Durban"
+      ],
+      "respuesta": 1,
+      "explicacion": "En DAP la entrega es en el medio de transporte que llega, listo para descargar, y eso incluye un buque en el puerto de destino. Como descarga el comprador, no es DPU.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-015",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador vende a un cliente de Róterdam mercancía que viaja en barcaza por el Rin desde Duisburgo. El comprador contrata la barcaza y el vendedor carga la mercancía a bordo. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FCA Puerto fluvial de Duisburgo",
+        "FAS Puerto fluvial de Duisburgo",
+        "FOB Puerto fluvial de Duisburgo",
+        "CFR Puerto de Róterdam"
+      ],
+      "respuesta": 2,
+      "explicacion": "FOB: el vendedor carga a bordo de una barcaza que contrata el comprador. Las reglas marítimas (FAS, FOB, CFR, CIF) sirven también para vías navegables interiores.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-016",
+      "tipo": "opcion_unica",
+      "enunciado": "Un intermediario compra gasóleo que ya navega a bordo de un buque, con el flete y el seguro contratados, y lo revende durante el viaje a un comprador de Génova. ¿Qué regla es la idónea para esta venta?",
+      "opciones": [
+        "CIP Puerto de Génova",
+        "DAP Puerto de Génova",
+        "FCA Puerto de origen",
+        "CIF Puerto de Génova"
+      ],
+      "respuesta": 3,
+      "explicacion": "Las reglas marítimas permiten «procurar» mercancía ya entregada a bordo, lo que facilita las ventas sucesivas de cargamentos en tránsito. Con flete y seguro ya contratados, CIF.",
+      "criterio": "0622-RA7.f",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-017",
+      "tipo": "opcion_unica",
+      "enunciado": "El comprador contrata la naviera y el contenedor se entrega en la terminal de Valencia, pero su banco exige al vendedor un conocimiento de embarque «a bordo» para pagar el crédito documentario. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FCA Terminal de Valencia, pactando que se emita un conocimiento a bordo",
+        "FOB Puerto de Valencia, sin ninguna cláusula añadida sobre el documento",
+        "EXW Almacén del vendedor, pidiendo el conocimiento a la naviera",
+        "CFR Puerto de destino, aunque el flete lo pague el comprador"
+      ],
+      "respuesta": 0,
+      "explicacion": "Desde 2020, FCA permite pactar que el comprador ordene a su porteador emitir al vendedor un conocimiento de embarque a bordo. Así se mantiene la entrega en la terminal y se cumple lo que pide el banco.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-018",
+      "tipo": "opcion_unica",
+      "enunciado": "Un exportador de baterías de litio quiere elegir él la naviera, porque son mercancía peligrosa y conoce las navieras que las aceptan, y pagar el flete hasta Busan. No quiere responder de la mercancía durante el viaje. Van en contenedor. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CFR Puerto de Busan",
+        "CPT Puerto de Busan",
+        "DAP Puerto de Busan",
+        "FCA Terminal de origen"
+      ],
+      "respuesta": 1,
+      "explicacion": "Contratar y pagar el flete sin asumir el riesgo del viaje es una regla C. En contenedor, CPT. Así controla la naviera y la documentación de mercancía peligrosa.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-019",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador quiere que el vendedor pague el flete y además entregue el contenedor descargado en la terminal de destino, en Callao (Perú). El comprador hace la importación. ¿Qué regla es la idónea?",
+      "opciones": [
+        "CPT Terminal de contenedores del Callao",
+        "CFR Terminal de contenedores del Callao",
+        "DPU Terminal de contenedores del Callao",
+        "DAP Terminal de contenedores del Callao"
+      ],
+      "respuesta": 2,
+      "explicacion": "El vendedor entrega descargado en destino: DPU, que admite una terminal como lugar. Con DAP o CPT la descarga sería del comprador.",
+      "criterio": "0622-RA3.a",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 2,
+      "visto_en": []
+    },
+    {
+      "id": "INCOTERMS-5.2-020",
+      "tipo": "opcion_unica",
+      "enunciado": "Un comprador estadounidense tiene en España una filial que puede despachar la exportación y un transitario que recoge el contenedor en la fábrica. El fabricante no carga ni hace trámites. ¿Qué regla es la idónea?",
+      "opciones": [
+        "FCA Fábrica del vendedor, Elche",
+        "FAS Puerto de Alicante",
+        "FOB Puerto de Alicante",
+        "EXW Fábrica del vendedor, Elche"
+      ],
+      "respuesta": 3,
+      "explicacion": "EXW es razonable cuando el comprador puede despachar la exportación en el país del vendedor y cargar. Aquí tiene filial en España, así que el riesgo típico de EXW no aparece.",
+      "criterio": "0627-RA4.g",
+      "fuente": "Conocimiento general de las reglas Incoterms® 2020. El texto oficial de la ICC es de pago y no lo he leído: no contrastado con fuente primaria.",
+      "verificacion": "general",
+      "dificultad": 3,
+      "visto_en": []
+    }
+  ]
+}
