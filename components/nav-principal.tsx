@@ -14,7 +14,7 @@ const ENLACES: { href: string; texto: string; activoEn: string[] }[] = [
   { href: "/simulador", texto: "Business Simulator", activoEn: [] },
   { href: "/practica", texto: "Tests de estudio", activoEn: [] },
   { href: "/progreso", texto: "Mi progreso", activoEn: [] },
-  { href: "/logistica", texto: "Transporte e Incoterms", activoEn: [] },
+  { href: "/logistica", texto: "Transporte e Incoterms®", activoEn: [] },
   { href: "/mercados", texto: "Análisis de mercados", activoEn: ["/oportunidad", "/comparar", "/compradores"] },
 ];
 

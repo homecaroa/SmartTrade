@@ -106,3 +106,22 @@ describe("404 de verdad (auditoría del 11/11/2026)", () => {
     expect(detail.indexOf("idSchema.safeParse(id)")).toBeLessThan(detail.indexOf("<Suspense"));
   });
 });
+
+/**
+ * Propiedad intelectual (27/12/2026, docs/propiedad-intelectual.md). La política de la ICC pide reconocer la marca y
+ * decir que su uso no implica asociación; la página tiene que estar enlazada desde todas (el pie) y no puede afirmar lo
+ * que no se ha comprobado: que ninguna pregunta copia un libro (no se ha cotejado con los libros).
+ */
+describe("créditos y propiedad intelectual", () => {
+  const pagina = sinComentarios(readFileSync("app/creditos/page.tsx", "utf8"));
+  it("reconoce la marca de la ICC y que su uso no implica asociación", () => {
+    expect(pagina).toMatch(/Incoterms® y el logotipo Incoterms® 2020 son marcas de la Cámara de Comercio\s+Internacional \(ICC\)/);
+    expect(pagina).toMatch(/no implica asociación\s+con la ICC/);
+  });
+  it("el pie de todas las páginas enlaza a los créditos", () => {
+    expect(sinComentarios(readFileSync("app/layout.tsx", "utf8"))).toMatch(/<footer[\s\S]*href="\/creditos"[\s\S]*<\/footer>/);
+  });
+  it("no afirma lo que no se ha cotejado con los libros", () => {
+    expect(pagina).not.toMatch(/no copian|no reproducen? textos? de (esos|los) libros/);
+  });
+});

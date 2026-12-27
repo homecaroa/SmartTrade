@@ -1,0 +1,28 @@
+SmarTrade
+Copyright (c) 2026 el titular de SmarTrade. Todos los derechos reservados.
+
+El código, los textos, las preguntas y explicaciones del banco de tests, los casos
+prácticos, los simuladores y el diseño de este repositorio están protegidos por la
+propiedad intelectual. Que el repositorio se pueda consultar NO concede ninguna
+licencia: no se autoriza reproducir, copiar, modificar, distribuir, comunicar
+públicamente ni explotar, en todo o en parte, nada de su contenido sin autorización
+previa y por escrito del titular.
+
+Contenido de terceros, que conserva sus propias condiciones:
+
+- Textos legales y currículos oficiales (BOE, boletines autonómicos): no son objeto
+  de propiedad intelectual (art. 13 del texto refundido de la Ley de Propiedad
+  Intelectual).
+- Incoterms® y el logotipo Incoterms® 2020 son marcas de la Cámara de Comercio
+  Internacional (ICC). Su uso aquí no implica asociación con la ICC ni su aprobación.
+  Las reglas Incoterms® están protegidas por derechos de autor de la ICC.
+- Datos de Eurostat (data/snapshots/comext): reutilizables citando la fuente
+  («Fuente: Eurostat»), según el aviso de copyright de Eurostat.
+- Datos de UN Comtrade (data/snapshots/comtrade): sujetos al acuerdo de licencia de
+  UN Comtrade (comtrade.un.org/en/license-agreement), que prohíbe redistribuirlos o
+  explotarlos comercialmente sin permiso escrito de las Naciones Unidas. Este
+  fichero no concede ningún derecho sobre ellos.
+- Dependencias de npm: cada una con su licencia (MIT, ISC, BSD, Apache-2.0, MPL-2.0),
+  indicada en su propio paquete.
+
+Detalle y cuestiones pendientes: docs/propiedad-intelectual.md.

@@ -16,6 +16,7 @@ Alcance: esta sesión trabaja **solo** sobre el repo `homecaroa/SmartTrade`. Otr
 - **Tests de estudio** (`/practica`; `lib/practica`, `data/practica`, `scripts/practica`, `docs/practica.md`): 3.714 preguntas y 10 ejercicios de 0622, 0623, 0625, 0627, 0179, 1709 (RA del RD 659/2023, anexo V) y COM001 (este, sin currículo oficial: sus criterios salen del índice del libro y van marcados «no oficial»), más el monográfico de Incoterms (`INCOTERMS`, sin RA propios: cada pregunta lleva el criterio de su asignatura, «0622-RA3.a», y cuenta en ella). **Desde el 29/11/2026 este repositorio es la fuente de verdad del banco** (antes lo era una web aparte, ya retirada, y aquí había una copia). Se editan los JSON de `data/practica` y se ejecutan `npm run practica:validar` y `practica:auditar` (las auditorías son pruebas: `tests/practica.test.ts` las ejecuta y comprueba el código de salida). Azar solo con semilla; cada pregunta muestra su nivel de verificación; la correcta no puede ser la más larga ni la más corta en más del 40 % de un módulo.
 - **Datos guardados** (`data/snapshots`): los genera `npm run datos:actualizar` (cada dos meses vía GitHub Actions → PR). No se editan a mano. Ver `docs/data-sources.md`.
 - **No instalar dependencias** sin justificación técnica clara.
+- **Propiedad intelectual** (`docs/propiedad-intelectual.md`, `/creditos`, `LICENSE`): todos los derechos reservados; «Incoterms®» con ® en títulos, menús y avisos; no afirmar en la app nada sin cotejar (por ejemplo, que ninguna pregunta se parezca a un libro).
 - Español en UI, código comentado y docs.
 
 ## Verificar antes de dar algo por terminado
@@ -24,7 +25,7 @@ Alcance: esta sesión trabaja **solo** sobre el repo `homecaroa/SmartTrade`. Otr
 npm test && npm run typecheck && npm run build
 ```
 
-Estado confirmado el 17/12/2026: 766 pruebas correctas (53 archivos), `tsc` y `build` sin errores. Antes de usar datos reales: `npm run verify:comext` / `verify:comtrade` (salida 0 coherente, 1 fallo, 2 no concluyente).
+Estado confirmado el 27/12/2026: 771 pruebas correctas (53 archivos), `tsc` y `build` sin errores. Antes de usar datos reales: `npm run verify:comext` / `verify:comtrade` (salida 0 coherente, 1 fallo, 2 no concluyente).
 
 ## Ritmo
 

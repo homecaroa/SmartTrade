@@ -5,6 +5,11 @@ import { modulo as buscarModulo, modulosDisponibles, preguntasDe } from "@/lib/p
 export const dynamicParams = false;
 export const generateStaticParams = () => modulosDisponibles().map((m) => ({ modulo: m.codigo }));
 
+export async function generateMetadata({ params }: { params: Promise<{ modulo: string }> }) {
+  const m = buscarModulo((await params).modulo);
+  return { title: `Test final · ${m?.nombre ?? "Módulo"} · SmarTrade` };
+}
+
 export default async function FinalPage({ params }: { params: Promise<{ modulo: string }> }) {
   const m = buscarModulo((await params).modulo);
   if (!m) notFound();

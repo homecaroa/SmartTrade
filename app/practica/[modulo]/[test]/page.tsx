@@ -8,6 +8,12 @@ import { TAM_TEMA } from "@/lib/practica/engine";
 export const dynamicParams = false;
 export const generateStaticParams = () => modulosDisponibles().flatMap((m) => m.unidades.flatMap((u) => u.tests.map((t) => ({ modulo: m.codigo, test: t.id }))));
 
+export async function generateMetadata({ params }: { params: Promise<{ modulo: string; test: string }> }) {
+  const { modulo, test } = await params;
+  const hit = buscarTest(modulo, test);
+  return { title: hit ? `${hit.test.titulo} · ${hit.modulo.nombre} · SmarTrade` : "Test · SmarTrade" };
+}
+
 export default async function TestPage({ params }: { params: Promise<{ modulo: string; test: string }> }) {
   const { modulo, test } = await params;
   const hit = buscarTest(modulo, test);

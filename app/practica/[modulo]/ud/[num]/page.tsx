@@ -7,6 +7,13 @@ export const dynamicParams = false;
 export const generateStaticParams = () => modulosDisponibles().flatMap((m) => m.unidades.filter((u) => u.tests.length).map((u) => ({ modulo: m.codigo, num: String(u.num) })));
 
 /** Test de una unidad didáctica completa: muestra de sus apartados repartida por peso, corrección al entregar. */
+export async function generateMetadata({ params }: { params: Promise<{ modulo: string; num: string }> }) {
+  const p = await params;
+  const m = buscarModulo(p.modulo);
+  const u = m?.unidades.find((x) => String(x.num) === p.num);
+  return { title: `${u?.titulo ?? "Unidad"} · ${m?.nombre ?? "Módulo"} · SmarTrade` };
+}
+
 export default async function UnidadPage({ params }: { params: Promise<{ modulo: string; num: string }> }) {
   const p = await params;
   const m = buscarModulo(p.modulo);
