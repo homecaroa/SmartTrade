@@ -24,6 +24,8 @@ function Celdas({ lados, fila, tipo }: { lados: Lado[]; fila: FilaIncoterm; tipo
  * Tabla de reparto de costes y riesgos (03/12/2026). Las celdas salen de lib/practica/incoterms.ts, donde está explicado
  * qué se leyó, qué es conocimiento general y en qué se aparta de la tabla de los apuntes del dueño.
  */
+export const metadata = { title: "Tabla de reparto de costes y riesgos · Incoterms® 2020 · SmarTrade" };
+
 export default async function TablaPage({ params }: { params: Promise<{ modulo: string }> }) {
   const m = buscarModulo((await params).modulo);
   if (!m?.monografico) notFound();

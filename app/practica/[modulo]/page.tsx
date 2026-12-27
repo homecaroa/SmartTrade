@@ -13,6 +13,11 @@ export const generateStaticParams = () => modulosDisponibles().map((m) => ({ mod
  * 03/12/2026) usa la misma página con otras palabras: «niveles» en vez de unidades didácticas y, en lugar de sus RA (no
  * tiene), los RA oficiales de las asignaturas en las que cuentan sus preguntas.
  */
+export async function generateMetadata({ params }: { params: Promise<{ modulo: string }> }) {
+  const m = modulo((await params).modulo);
+  return { title: `${m?.nombre ?? "Módulo"} · Tests de estudio · SmarTrade` };
+}
+
 export default async function ModuloPage({ params }: { params: Promise<{ modulo: string }> }) {
   const m = modulo((await params).modulo);
   if (!m) notFound();

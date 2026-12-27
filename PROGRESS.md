@@ -10,6 +10,16 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Icono, imagen al compartir y propiedad intelectual (27/12/2026)
+- **Presentación:** icono propio (`app/icon.svg`, con versión PNG para iPhone), imagen de 1200×630 al compartir el
+  enlace con las cifras calculadas del contenido, y título propio en todas las páginas de `/practica` (antes salían con
+  el de la portada).
+- **Propiedad intelectual:** página `/creditos` enlazada en el pie, `LICENSE` con todos los derechos reservados (el
+  repositorio es público y no tenía licencia), aviso de marca de la ICC y ® en el menú. Revisión en
+  `docs/propiedad-intelectual.md`, con lo leído en la fuente (Ley de Propiedad Intelectual arts. 5, 10, 12, 13 y 133;
+  política de la ICC; avisos de Eurostat y UN Comtrade) y seis decisiones pendientes del dueño. Las dos más serias: el
+  repositorio es público y UN Comtrade prohíbe redistribuir sus datos sin permiso.
+
 ## Incoterms: nivel 5, supuestos reales (21/12/2026)
 A petición del dueño, más casos prácticos que obliguen a pensar qué Incoterm conviene. Nivel nuevo «Elige el Incoterm
 idóneo: supuestos reales»: 6 tests × 20 = 120 preguntas (carretera y tren, mar, avión, importar a España, aduanas y

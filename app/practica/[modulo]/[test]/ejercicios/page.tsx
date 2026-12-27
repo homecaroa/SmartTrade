@@ -9,6 +9,12 @@ export const generateStaticParams = () => modulosDisponibles().flatMap((m) => m.
 const num = (n: number) => n.toLocaleString("es-ES");
 
 /** Ejercicios de cálculo: enunciado, datos y cada parte con su solución plegada. Empresas y cifras son inventadas (lo dice `nota`). */
+export async function generateMetadata({ params }: { params: Promise<{ modulo: string; test: string }> }) {
+  const { modulo, test } = await params;
+  const hit = buscarTest(modulo, test);
+  return { title: `Ejercicios · ${hit?.test.titulo ?? "Test"} · SmarTrade` };
+}
+
 export default async function EjerciciosPage({ params }: { params: Promise<{ modulo: string; test: string }> }) {
   const { modulo, test } = await params;
   const hit = buscarTest(modulo, test);

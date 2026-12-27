@@ -8,6 +8,12 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "SmarTrade · Simulador de comercio internacional",
   description: "Simulador educativo de comercio internacional para el Grado Superior, con análisis de mercados a partir de datos oficiales",
+  // Al compartir el enlace (27/12/2026): la imagen es app/opengraph-image.tsx y el icono, app/icon.svg y
+  // app/apple-icon.tsx. Sin título ni descripción aquí a propósito: si los hubiera, todas las páginas compartirían los
+  // de la portada; sin ellos, quien lee el enlace usa el <title> y la descripción de cada página. La URL absoluta de la
+  // imagen la pone Next en Vercel con el dominio de producción (VERCEL_PROJECT_PRODUCTION_URL): no se fija a mano.
+  openGraph: { siteName: "SmarTrade", locale: "es_ES", type: "website" },
+  twitter: { card: "summary_large_image" },
 };
 
 export const dynamic = "force-dynamic";
@@ -48,7 +54,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="pie mt-10 text-sm text-indigo-100 print:hidden">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-5">
             <span><strong className="text-white">SmarTrade</strong> · herramienta educativa para el CFGS de Comercio Internacional</span>
-            <span>Los datos simulados van siempre etiquetados como tales.</span>
+            <span>Los datos simulados van siempre etiquetados como tales · <Link href="/creditos" className="underline decoration-indigo-300 underline-offset-2 hover:text-white">Créditos y propiedad intelectual</Link></span>
           </div>
         </footer>
       </body>
