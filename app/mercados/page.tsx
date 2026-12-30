@@ -28,6 +28,9 @@ function href(base: Record<string, unknown>, over: Record<string, unknown> = {})
 
 export const metadata = { title: "Análisis de mercados · SmarTrade" };
 
+// Consulta datos de mercados en cada visita (Eurostat o los guardados): nunca durante el build. Ver app/layout.tsx.
+export const dynamic = "force-dynamic";
+
 export default async function Markets({ searchParams }: { searchParams: Promise<SP> }) {
   const parsed = parseQuery(await searchParams);
   if (!parsed.success) return <ErrorState message="Algún parámetro de búsqueda no es válido." hint={parsed.error.issues.map((i) => i.path.join(".")).join(", ")} />;

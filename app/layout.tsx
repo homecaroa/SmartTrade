@@ -16,7 +16,12 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
 };
 
-export const dynamic = "force-dynamic";
+// Sin `dynamic = "force-dynamic"` desde el 30/12/2026. Estaba aquí, en la plantilla común, y volvía dinámicas las 30
+// páginas: cada visita a un test, un caso o la portada se generaba de nuevo en el servidor, aunque su contenido solo
+// cambia al desplegar. Ahora cada página decide: las de datos de mercados (/mercados, /comparar, /oportunidad/[id])
+// declaran el suyo, porque consultan Eurostat y no pueden hacerlo durante el build. El aviso del modo de datos de la
+// cabecera sale de SMARTRADE_DATA_MODE, que Vercel da también en el build: en las páginas ya generadas refleja el modo
+// con que se desplegó. Cambiar esa variable exige volver a desplegar, igual que antes en Vercel.
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   let mode: "demo" | "comext" | "comtrade" = "demo";

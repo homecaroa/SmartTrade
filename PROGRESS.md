@@ -10,6 +10,16 @@
 ## Tests de estudio (28/11/2026)
 `/practica`: 4 módulos de 1.º, 117 tests, 1.887 preguntas, test final de 60 con nota con penalización. Detalle, origen de los datos y límites en `docs/practica.md`. 681 pruebas correctas (49 archivos), `tsc` y `build` sin errores; recorrido en navegador a 390 px sin errores. Rama `claude/keen-fermi-qx09fc`, **sin fusionar** a la espera de revisión del dueño.
 
+## Páginas estáticas (30/12/2026)
+Un `force-dynamic` en la plantilla común (`app/layout.tsx`) obligaba a generar las 30 páginas en cada visita, con
+«no-store», sin caché posible. Se quita de ahí: ahora solo son dinámicas las 3 páginas de datos de mercados, que lo
+declaran explícitamente, y las 4 rutas de la API. Todo lo demás (portada, casos, tests, simulador) se genera en el
+build. Medido en local, con la mediana de 20 peticiones: de 6–8 ms a ~2 ms por página, y la cabecera pasa a
+`s-maxage`. En Vercel debería servirse desde su caché sin ejecutar el servidor; no se ha comprobado en producción. El
+aviso del modo de datos sale de la variable de entorno en el build, así que cambiarla exige volver a desplegar, como
+antes. Prueba nueva con dos mutaciones en rojo; recorrido de 24 rutas en escritorio y móvil sin errores, con la
+variante del profesor (`?variante=B`) funcionando.
+
 ## Icono, imagen al compartir y propiedad intelectual (27/12/2026)
 - **Presentación:** icono propio (`app/icon.svg`, con versión PNG para iPhone), imagen de 1200×630 al compartir el
   enlace con las cifras calculadas del contenido, y título propio en todas las páginas de `/practica` (antes salían con
