@@ -125,3 +125,19 @@ describe("créditos y propiedad intelectual", () => {
     expect(pagina).not.toMatch(/no copian|no reproducen? textos? de (esos|los) libros/);
   });
 });
+
+/**
+ * Páginas estáticas (30/12/2026). Un `dynamic = "force-dynamic"` en la plantilla común volvía dinámicas las 30
+ * páginas: cada visita se generaba en el servidor y salía con «no-store», sin caché posible. Ahora solo lo declaran las
+ * que consultan datos de mercados, que además NO deben perderlo: sin él, Next podría intentar generarlas en el build,
+ * consultando Eurostat.
+ */
+describe("qué páginas son dinámicas", () => {
+  const declara = (f: string) => /export const dynamic = "force-dynamic"/.test(sinComentarios(readFileSync(f, "utf8")));
+  it("la plantilla común no obliga a generar cada página en cada visita", () => {
+    expect(declara("app/layout.tsx")).toBe(false);
+  });
+  it("las páginas de datos de mercados siguen siendo dinámicas", () => {
+    for (const f of ["app/mercados/page.tsx", "app/comparar/page.tsx", "app/oportunidad/[id]/page.tsx"]) expect(declara(f), f).toBe(true);
+  });
+});

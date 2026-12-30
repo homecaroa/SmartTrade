@@ -32,6 +32,9 @@ const signed = (v: number | null, unit = "%") => (v === null ? "n.d." : `${v > 0
  * demás mercados del MISMO producto, contexto, acceso al mercado y comprobaciones pendientes. Las cifras dependen solo
  * del producto, el mercado y el periodo: no de la búsqueda de la que se venga.
  */
+// Consulta datos de mercados en cada visita (Eurostat o los guardados): nunca durante el build. Ver app/layout.tsx.
+export const dynamic = "force-dynamic";
+
 export default async function Detail({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ q?: string; fuente?: string }> }) {
   const { id } = await params;
   const { q, fuente } = await searchParams;

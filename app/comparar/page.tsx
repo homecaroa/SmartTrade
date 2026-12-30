@@ -10,6 +10,9 @@ import { SourceError } from "@/lib/sources/types";
 
 export const metadata = { title: "Comparar mercados · SmarTrade" };
 
+// Consulta datos de mercados en cada visita (Eurostat o los guardados): nunca durante el build. Ver app/layout.tsx.
+export const dynamic = "force-dynamic";
+
 export default async function Compare({ searchParams }: { searchParams: Promise<{ id?: string | string[]; q?: string; fuente?: string }> }) {
   const sp = await searchParams;
   const parsed = parseCompareIds(sp.id);
