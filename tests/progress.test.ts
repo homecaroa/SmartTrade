@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { etiquetaTest, modulosDisponibles, preguntasDe, preguntasDeUnidad, rasDe, TAM_UNIDAD, testsPorRA } from "@/lib/practica/catalog";
 import { muestraFinal, rng } from "@/lib/practica/engine";
-import { anotarIntento, HISTORIAL_KEY, HISTORIAL_MAX, leerHistorial, leerRespuestas, porRA, registrar, resumenPorTest, type Intento, type Respuestas } from "@/lib/practica/progress";
+import { anotarIntento, HISTORIAL_KEY, HISTORIAL_MAX, leerHistorial, leerRespuestas, porRA, registrar, resumenPorModulo, resumenPorTest, type Intento, type Respuestas } from "@/lib/practica/progress";
 import { applyLinks, CAMPAIGN_LEVELS_BY_RA, CASES_BY_RA, raCode, raModule } from "@/lib/progress/links";
 import { exportScenario } from "@/lib/learning/export/scenarios";
 import { COMPETENCE_LABELS } from "@/lib/sim/competences";
@@ -173,5 +173,27 @@ describe("módulos con código no numérico (COM001)", () => {
       expect(leerRespuestas()[q.id]).toEqual([1, "COM001-RA1"]);
     } finally { g.window = before; }
     expect(m.horas).toBeNull();
+  });
+});
+
+describe("resumen por asignatura en la lista de módulos (01/01/2027)", () => {
+  const it0 = (clave: string, nota: number, fecha: string): Intento => ({ clave, titulo: clave, href: "/", modo: "estudio", aciertos: 0, fallos: 0, blancos: 0, total: 10, nota, fecha });
+  const ids = ["1.1", "1.2", "2.1", "2.2"];
+  it("cuenta tests hechos, intentos, media de la última nota de cada test y el examen más reciente", () => {
+    const porTest = resumenPorTest([
+      it0("0622:1.1", 8, "2027-01-01T10:00"), it0("0622:1.1", 4, "2027-01-01T11:00"), // cuenta la última (4), no la mejor (8)
+      it0("0622:2.1", 5, "2027-01-01T12:00"),
+      it0("0622:ud1", 6.5, "2027-01-01T13:00"), it0("0622:final", 3, "2027-01-01T09:00"),
+      it0("0627:1.1", 10, "2027-01-01T14:00"), // otra asignatura: no cuenta
+      it0("0622:9.9", 0, "2027-01-01T15:00"), // id retirado: cuenta como intento, no en la media
+    ]);
+    expect(resumenPorModulo(porTest, "0622", ids)).toEqual({ hechos: 2, total: 4, intentos: 6, media: 4.5, examen: { nota: 6.5, fecha: "2027-01-01T13:00" } });
+  });
+  it("sin intentos no hay media: ausente no es cero", () => {
+    expect(resumenPorModulo({}, "0622", ids)).toEqual({ hechos: 0, total: 4, intentos: 0, media: null, examen: null });
+  });
+  it("un código que empieza igual que otro no se mezcla (INCOTERMS frente a INC…)", () => {
+    const porTest = resumenPorTest([it0("INCOTERMS:1.1", 9, "a"), it0("INCOTERMSX:1.1", 1, "b")]);
+    expect(resumenPorModulo(porTest, "INCOTERMS", ["1.1"]).media).toBe(9);
   });
 });
