@@ -73,3 +73,30 @@ export function resumenPorTest(h: Intento[]): Record<string, EstadoTest> {
   }
   return out;
 }
+
+/**
+ * Resumen por asignatura para la lista de módulos (petición del dueño, 01/01/2027: ver en qué asignatura hay que
+ * dedicar más tiempo y cuál se ha practicado menos, sin entrar en ellas). Sale del resumen por test.
+ *  - hechos / total: tests de tema con al menos un intento terminado, frente a los que tiene el módulo.
+ *  - intentos: todos los terminados del módulo, exámenes incluidos.
+ *  - media: media de la ÚLTIMA nota de cada test de tema hecho (cómo vas ahora, no cómo empezaste); sin penalizar,
+ *    porque así puntúan los tests de tema. null si no hay ninguno: ausente ≠ 0.
+ *  - examen: el test final (de unidad o del módulo) más reciente. Va aparte porque penaliza los fallos y su nota no es
+ *    comparable con la media de los tests de tema.
+ * Los intentos de tests que ya no existen en el catálogo (un id retirado) cuentan en «intentos» pero no en la media.
+ */
+export interface EstadoModulo { hechos: number; total: number; intentos: number; media: number | null; examen: { nota: number; fecha: string } | null }
+export function resumenPorModulo(porTest: Record<string, EstadoTest>, codigo: string, testIds: string[]): EstadoModulo {
+  const pref = `${codigo}:`;
+  let intentos = 0;
+  let examen: EstadoModulo["examen"] = null;
+  for (const [clave, e] of Object.entries(porTest)) {
+    if (!clave.startsWith(pref)) continue;
+    intentos += e.veces;
+    const id = clave.slice(pref.length);
+    if ((id === "final" || /^ud\d+$/.test(id)) && (!examen || e.fecha > examen.fecha)) examen = { nota: e.ultima, fecha: e.fecha };
+  }
+  const notas = testIds.map((id) => porTest[pref + id]).filter((e): e is EstadoTest => !!e).map((e) => e.ultima);
+  const media = notas.length ? Math.round((notas.reduce((s, n) => s + n, 0) / notas.length) * 100) / 100 : null;
+  return { hechos: notas.length, total: testIds.length, intentos, media, examen };
+}

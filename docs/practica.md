@@ -54,6 +54,14 @@ Prioridades del dueño: integración total y estudio primero por unidad didácti
 - **Test de la unidad didáctica completa** (`/practica/<módulo>/ud/<n>`): 30 preguntas de todos sus apartados, repartidas por peso y corregidas al entregar. La página del módulo sigue el orden de estudio: los tests de cada apartado, el test de la unidad y, al final, el test final del módulo.
 
 - **Registro de tests terminados** (petición del dueño, 29/11/2026). Cada intento terminado guarda fecha, test, tipo (estudio o con nota), aciertos, blancos y nota sobre 10: con penalización en los tests con nota y sin penalizar en estudio. Se ve en «Mi progreso» (con filtro por módulo y nota media) y, al terminar un test, se muestran los últimos intentos de ese mismo test. Se guarda en el navegador, como mucho los 500 últimos. La fecha la pone la interfaz; la lógica de los tests sigue sin usar la hora.
+- **Resumen por asignatura en la lista de módulos** (petición del dueño, 01/01/2027: saber a cuál dedicar más tiempo y
+  cuál se ha practicado menos). Cada tarjeta de `/practica` muestra, del historial de este navegador:
+  - los tests de tema hechos frente a los que tiene, con una barra;
+  - los intentos terminados;
+  - la **nota media**, que es la de la última nota de cada test de tema (cómo vas ahora) y se calcula sin penalizar;
+  - el **último examen** (test final de unidad o del módulo), aparte porque penaliza los fallos.
+
+  Sin intentos pone «Sin empezar», no un 0. El cálculo está en `resumenPorModulo` (`lib/practica/progress.ts`).
 - El test de la unidad completa se llama **«Test final de la UD»**, como lo llama el dueño. Si la unidad tiene menos de 30 preguntas, entran todas (la UD6 de 0625 tiene 27).
 
 **Tablas de correspondencia** (`lib/progress/links.ts`):
